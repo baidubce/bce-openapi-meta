@@ -21,12 +21,6 @@
     "required" : true,
     "position" : "URL",
     "desc_key" : "privatezone.EnableRecord.recordId"
-  }, {
-    "name" : "action",
-    "type" : "String",
-    "required" : true,
-    "position" : "QUERY",
-    "desc_key" : "privatezone.EnableRecord.action"
   } ],
   "desc_key" : "privatezone.EnableRecord.desc"
 }
