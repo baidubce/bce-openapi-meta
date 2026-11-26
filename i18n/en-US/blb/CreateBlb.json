@@ -1,7 +1,7 @@
 {
   "CreateBlb" : {
     "clientToken" : "Idempotency token, max 64 characters.",
-    "name" : "Name of the LoadBalancer for easy identification. Length 1–65 bytes, must start with a letter, may contain letters, digits, and -\\_/. characters. Auto-generated if not specified.",
+    "name" : "Name of the LoadBalancer. Supports uppercase and lowercase letters, digits, Chinese characters, and special characters -_ /. Must begin with a letter or Chinese character, 1–256 characters in length. Auto-generated if not provided.",
     "desc" : "Description of the LoadBalancer instance. Length 0–450 bytes, supports Chinese characters, defaults to empty.",
     "vpcId" : "ID of the VPC to which the LoadBalancer instance belongs.",
     "subnetId" : "ID of the subnet to which the LoadBalancer instance belongs.",
