@@ -1,7 +1,7 @@
 {
   "name" : "GetPostgresqlSlowLogTemplate",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/postgresql/slowlog/template?product=string&appId=string&nodeId=string&start=string&end=string&&dbNames=dbNames&clientIps=clientIps&fingerprintMd5=fingerprintMd5page=int&pageSize=int",
+  "uri" : "/v{version}/diagnosis/postgresql/slowlog/template?product=string&appId=string&nodeId=string&start=string&end=string&&dbNames=dbNames&clientIps=clientIps&fingerprintMd5=fingerprintMd5page=int&pageSize=int",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

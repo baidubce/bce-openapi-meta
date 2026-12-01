@@ -1,7 +1,7 @@
 {
   "name" : "GetPostgresqlSlowLogTrend",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/postgresql/slowlog/trend?product=string&appId=string&nodeId=string&start=string&end=string&period=int",
+  "uri" : "/v{version}/diagnosis/postgresql/slowlog/trend?product=string&appId=string&nodeId=string&start=string&end=string&period=int",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

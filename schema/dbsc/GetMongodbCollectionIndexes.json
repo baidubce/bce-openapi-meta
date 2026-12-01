@@ -1,7 +1,7 @@
 {
   "name" : "GetMongodbCollectionIndexes",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/mongodb/schema/collection/index?product=string&appId=string&nodeId=string&database=string&collection=string",
+  "uri" : "/v{version}/diagnosis/mongodb/schema/collection/index?product=string&appId=string&nodeId=string&database=string&collection=string",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

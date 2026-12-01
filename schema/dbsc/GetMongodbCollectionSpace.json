@@ -1,7 +1,7 @@
 {
   "name" : "GetMongodbCollectionSpace",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/mongodb/space/collection?appId=appId",
+  "uri" : "/v{version}/diagnosis/mongodb/space/collection?appId=appId",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

@@ -1,7 +1,7 @@
 {
   "name" : "GetRedisSlowLogTrend",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/redis/slowlog/trend?appId=string",
+  "uri" : "/v{version}/diagnosis/redis/slowlog/trend?appId=string",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

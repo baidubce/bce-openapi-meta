@@ -5,183 +5,233 @@
   "apis" : {
     "DeleteRedisBigKeyAnalysisTask" : {
       "title" : "删除Redis实例大Key分析任务",
-      "summary" : "删除Redis实例大Key分析任务"
+      "summary" : "删除Redis实例大Key分析任务",
+      "product_sub_category_name" : "大Key分析"
     },
     "ListMongodbSlowLogs" : {
       "title" : "获取MongoDB实例慢日志列表",
-      "summary" : "获取MongoDB实例慢日志列表"
+      "summary" : "获取MongoDB实例慢日志列表",
+      "product_sub_category_name" : "MongoDB慢日志"
     },
     "GetMysqlSlowLogTimeDistribution" : {
       "title" : "获取MySQL实例慢日志执行时间分布",
-      "summary" : "获取MySQL实例慢日志执行时间分布"
+      "summary" : "获取MySQL实例慢日志执行时间分布",
+      "product_sub_category_name" : "MySQL 慢日志"
     },
     "GetMongodbSlowLogTimeDistribution" : {
       "title" : "获取MongoDB实例慢日志执行时间分布",
-      "summary" : "获取MongoDB实例慢日志执行时间分布"
+      "summary" : "获取MongoDB实例慢日志执行时间分布",
+      "product_sub_category_name" : "MongoDB慢日志"
     },
     "GetMysqlSlowLogTemplate" : {
       "title" : "获取MySQL实例慢日志模板",
-      "summary" : "获取MySQL实例慢日志模板"
+      "summary" : "获取MySQL实例慢日志模板",
+      "product_sub_category_name" : "MySQL 慢日志"
     },
     "GetMysqlSlowLogTrend" : {
       "title" : "获取MySQL实例慢日志趋势",
-      "summary" : "获取MySQL实例慢日志趋势"
+      "summary" : "获取MySQL实例慢日志趋势",
+      "product_sub_category_name" : "MySQL 慢日志"
     },
     "GetMongodbSlowQueryTemplate" : {
       "title" : "获取MongoDB实例慢查询模板",
-      "summary" : "获取MongoDB实例慢查询模板"
+      "summary" : "获取MongoDB实例慢查询模板",
+      "product_sub_category_name" : "MongoDB慢日志"
     },
     "GetMongodbSlowLogTrend" : {
       "title" : "获取MongoDB实例慢日志趋势",
-      "summary" : "获取MongoDB实例慢日志趋势"
+      "summary" : "获取MongoDB实例慢日志趋势",
+      "product_sub_category_name" : "MongoDB慢日志"
     },
     "KillMysqlSession" : {
       "title" : "查杀MySQL实例会话",
-      "summary" : "查杀MySQL实例会话"
-    },
-    "GetPostgresqlSlowLogTemplate" : {
-      "title" : "获取PostgreSQL慢日志模板",
-      "summary" : "获取PostgreSQL慢日志模板"
-    },
-    "GetPostgresqlSlowLogTrend" : {
-      "title" : "获取PostgreSQL慢日志趋势",
-      "summary" : "获取PostgreSQL慢日志趋势"
+      "summary" : "查杀MySQL实例会话",
+      "product_sub_category_name" : "会话管理"
     },
     "GetMysqlKillSessionHistory" : {
       "title" : "获取MySQL实例查杀会话历史",
-      "summary" : "获取MySQL实例查杀会话历史"
-    },
-    "GetRedisSlowLogTrend" : {
-      "title" : "获取Redis实例慢日志趋势",
-      "summary" : "获取Redis实例慢日志趋势"
-    },
-    "GetPegadbSlowLogTrend" : {
-      "title" : "获取PegaDB实例慢日志趋势",
-      "summary" : "获取PegaDB实例慢日志趋势"
-    },
-    "UpdateMysqlRateLimitTask" : {
-      "title" : "修改MySQL实例限流任务",
-      "summary" : "修改MySQL实例限流任务"
-    },
-    "StartStopMysqlInstanceFlowLimitingTask" : {
-      "title" : "启停MySQL实例限流任务",
-      "summary" : "启停MySQL实例限流任务"
-    },
-    "GetPegadbSlowLogTemplate" : {
-      "title" : "获取PegaDB实例慢日志模版",
-      "summary" : "获取PegaDB实例慢日志模版"
+      "summary" : "获取MySQL实例查杀会话历史",
+      "product_sub_category_name" : "会话管理"
     },
     "GetMysqlRateLimitTaskDetail" : {
       "title" : "获取MySQL实例限流任务详情",
-      "summary" : "获取MySQL实例限流任务详情"
-    },
-    "GetMongodbDatabaseSpace" : {
-      "title" : "获取MongoDB实例库空间",
-      "summary" : "获取MongoDB实例库空间"
-    },
-    "GetPegadbSlowLogTimeDistribution" : {
-      "title" : "获取PegaDB实例慢日志执行时间分布",
-      "summary" : "获取PegaDB实例慢日志执行时间分布"
-    },
-    "GetMongodbSpaceSummary" : {
-      "title" : "获取MongoDB实例空间汇总信息",
-      "summary" : "获取MongoDB实例空间汇总信息"
-    },
-    "DeleteMysqlRateLimitTask" : {
-      "title" : "删除MySQL实例限流任务",
-      "summary" : "删除MySQL实例限流任务"
-    },
-    "GetMongodbCollectionSpaceTrend" : {
-      "title" : "获取MongoDB实例集合空间趋势",
-      "summary" : "获取MongoDB实例集合空间趋势"
-    },
-    "CreateMysqlRateLimitTask" : {
-      "title" : "创建MySQL实例限流任务",
-      "summary" : "创建MySQL实例限流任务"
-    },
-    "CheckMysqlRateLimitSupport" : {
-      "title" : "判断MySQL实例是否支持限流",
-      "summary" : "判断MySQL实例是否支持限流"
-    },
-    "GetMysqlSpaceSummary" : {
-      "title" : "获取MySQL实例空间汇总信息",
-      "summary" : "获取MySQL实例空间汇总信息"
-    },
-    "ListMysqlRateLimitTasks" : {
-      "title" : "获取MySQL实例限流任务列表",
-      "summary" : "获取MySQL实例限流任务列表"
-    },
-    "GetMysqlActiveSessions" : {
-      "title" : "获取MySQL实例实时会话",
-      "summary" : "获取MySQL实例实时会话"
+      "summary" : "获取MySQL实例限流任务详情",
+      "product_sub_category_name" : "SQL 限流"
     },
     "GetMysqlDeadlockInfo" : {
       "title" : "获取MySQL实例死锁信息",
-      "summary" : "获取MySQL实例死锁信息"
-    },
-    "GetMongodbDatabaseSpaceTrend" : {
-      "title" : "获取MongoDB实例数据库空间趋势",
-      "summary" : "获取MongoDB实例数据库空间趋势"
-    },
-    "GetMongodbCollectionSpace" : {
-      "title" : "获取MongoDB实例集合空间",
-      "summary" : "获取MongoDB实例集合空间"
+      "summary" : "获取MySQL实例死锁信息",
+      "product_sub_category_name" : "事务和锁"
     },
     "ListPostgresqlSlowLogs" : {
       "title" : "获取PostgreSQL慢日志列表",
-      "summary" : "获取PostgreSQL慢日志列表"
-    },
-    "GetMysqlDatabaseSpace" : {
-      "title" : "获取MySQL实例库空间",
-      "summary" : "获取MySQL实例库空间"
-    },
-    "GetMysqlTableSpace" : {
-      "title" : "获取MySQL实例表空间",
-      "summary" : "获取MySQL实例表空间"
+      "summary" : "获取PostgreSQL慢日志列表",
+      "product_sub_category_name" : "PostgreSQL慢日志"
     },
     "GetPostgresqlSlowLogTimeDistribution" : {
       "title" : "获取PostgreSQL慢日志执行时间分布",
-      "summary" : "获取PostgreSQL慢日志执行时间分布"
+      "summary" : "获取PostgreSQL慢日志执行时间分布",
+      "product_sub_category_name" : "PostgreSQL慢日志"
     },
-    "GetRedisSlowLogTimeDistribution" : {
-      "title" : "获取Redis实例慢日执行时间分布",
-      "summary" : "获取Redis实例慢日执行时间分布"
+    "UpdateMysqlRateLimitTask" : {
+      "title" : "修改MySQL实例限流任务",
+      "summary" : "修改MySQL实例限流任务",
+      "product_sub_category_name" : "SQL 限流"
     },
-    "GetMongodbCollectionIndexes" : {
-      "title" : "获取MongoDB集合索引信息",
-      "summary" : "获取MongoDB集合索引信息"
+    "GetPostgresqlSlowLogTemplate" : {
+      "title" : "获取PostgreSQL慢日志模板",
+      "summary" : "获取PostgreSQL慢日志模板",
+      "product_sub_category_name" : "PostgreSQL慢日志"
     },
-    "ListPegadbSlowLogs" : {
-      "title" : "获取PegaDB实例慢日志列表",
-      "summary" : "获取PegaDB实例慢日志列表"
+    "StartStopMysqlInstanceFlowLimitingTask" : {
+      "title" : "启停MySQL实例限流任务",
+      "summary" : "启停MySQL实例限流任务",
+      "product_sub_category_name" : "SQL 限流"
     },
-    "GetMysqlTableIndexes" : {
-      "title" : "获取MySQL表索引信息",
-      "summary" : "获取MySQL表索引信息"
-    },
-    "ListMysqlSlowLogs" : {
-      "title" : "获取MySQL实例慢日志列表",
-      "summary" : "获取MySQL实例慢日志列表"
+    "GetPostgresqlSlowLogTrend" : {
+      "title" : "获取PostgreSQL慢日志趋势",
+      "summary" : "获取PostgreSQL慢日志趋势",
+      "product_sub_category_name" : "PostgreSQL慢日志"
     },
     "ListRedisSlowLogs" : {
       "title" : "获取Redis实例慢日志列表",
-      "summary" : "获取Redis实例慢日志列表"
+      "summary" : "获取Redis实例慢日志列表",
+      "product_sub_category_name" : "Redis慢日志"
     },
     "GetRedisSlowLogTemplate" : {
       "title" : "获取Redis实例慢日志模版",
-      "summary" : "获取Redis实例慢日志模版"
+      "summary" : "获取Redis实例慢日志模版",
+      "product_sub_category_name" : "Redis慢日志"
+    },
+    "GetRedisSlowLogTrend" : {
+      "title" : "获取Redis实例慢日志趋势",
+      "summary" : "获取Redis实例慢日志趋势",
+      "product_sub_category_name" : "Redis慢日志"
+    },
+    "GetRedisSlowLogTimeDistribution" : {
+      "title" : "获取Redis实例慢日执行时间分布",
+      "summary" : "获取Redis实例慢日执行时间分布",
+      "product_sub_category_name" : "Redis慢日志"
+    },
+    "ListPegadbSlowLogs" : {
+      "title" : "获取PegaDB实例慢日志列表",
+      "summary" : "获取PegaDB实例慢日志列表",
+      "product_sub_category_name" : "PegaDB慢日志"
+    },
+    "DeleteMysqlRateLimitTask" : {
+      "title" : "删除MySQL实例限流任务",
+      "summary" : "删除MySQL实例限流任务",
+      "product_sub_category_name" : "SQL 限流"
+    },
+    "GetPegadbSlowLogTimeDistribution" : {
+      "title" : "获取PegaDB实例慢日志执行时间分布",
+      "summary" : "获取PegaDB实例慢日志执行时间分布",
+      "product_sub_category_name" : "PegaDB慢日志"
+    },
+    "CreateMysqlRateLimitTask" : {
+      "title" : "创建MySQL实例限流任务",
+      "summary" : "创建MySQL实例限流任务",
+      "product_sub_category_name" : "SQL 限流"
+    },
+    "GetPegadbSlowLogTemplate" : {
+      "title" : "获取PegaDB实例慢日志模版",
+      "summary" : "获取PegaDB实例慢日志模版",
+      "product_sub_category_name" : "PegaDB慢日志"
+    },
+    "CheckMysqlRateLimitSupport" : {
+      "title" : "判断MySQL实例是否支持限流",
+      "summary" : "判断MySQL实例是否支持限流",
+      "product_sub_category_name" : "SQL 限流"
+    },
+    "GetPegadbSlowLogTrend" : {
+      "title" : "获取PegaDB实例慢日志趋势",
+      "summary" : "获取PegaDB实例慢日志趋势",
+      "product_sub_category_name" : "PegaDB慢日志"
+    },
+    "ListMysqlRateLimitTasks" : {
+      "title" : "获取MySQL实例限流任务列表",
+      "summary" : "获取MySQL实例限流任务列表",
+      "product_sub_category_name" : "SQL 限流"
+    },
+    "GetMysqlActiveSessions" : {
+      "title" : "获取MySQL实例实时会话",
+      "summary" : "获取MySQL实例实时会话",
+      "product_sub_category_name" : "会话管理"
+    },
+    "GetMongodbDatabaseSpace" : {
+      "title" : "获取MongoDB实例库空间",
+      "summary" : "获取MongoDB实例库空间",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMongodbSpaceSummary" : {
+      "title" : "获取MongoDB实例空间汇总信息",
+      "summary" : "获取MongoDB实例空间汇总信息",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMongodbCollectionSpaceTrend" : {
+      "title" : "获取MongoDB实例集合空间趋势",
+      "summary" : "获取MongoDB实例集合空间趋势",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMysqlSpaceSummary" : {
+      "title" : "获取MySQL实例空间汇总信息",
+      "summary" : "获取MySQL实例空间汇总信息",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMongodbDatabaseSpaceTrend" : {
+      "title" : "获取MongoDB实例数据库空间趋势",
+      "summary" : "获取MongoDB实例数据库空间趋势",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMongodbCollectionSpace" : {
+      "title" : "获取MongoDB实例集合空间",
+      "summary" : "获取MongoDB实例集合空间",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMysqlDatabaseSpace" : {
+      "title" : "获取MySQL实例库空间",
+      "summary" : "获取MySQL实例库空间",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMysqlTableSpace" : {
+      "title" : "获取MySQL实例表空间",
+      "summary" : "获取MySQL实例表空间",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMongodbCollectionIndexes" : {
+      "title" : "获取MongoDB集合索引信息",
+      "summary" : "获取MongoDB集合索引信息",
+      "product_sub_category_name" : "对象结构"
+    },
+    "GetMysqlTableIndexes" : {
+      "title" : "获取MySQL表索引信息",
+      "summary" : "获取MySQL表索引信息",
+      "product_sub_category_name" : "对象结构"
+    },
+    "GetMysqlTableColumns" : {
+      "title" : "获取MySQL表字段信息",
+      "summary" : "获取MySQL表字段信息",
+      "product_sub_category_name" : "对象结构"
+    },
+    "ListMysqlSlowLogs" : {
+      "title" : "获取MySQL实例慢日志列表",
+      "summary" : "获取MySQL实例慢日志列表",
+      "product_sub_category_name" : "MySQL 慢日志"
     },
     "CreateRedisBigKeyAnalysisTask" : {
       "title" : "创建Redis实例大Key分析任务",
-      "summary" : "创建Redis实例大Key分析任务"
+      "summary" : "创建Redis实例大Key分析任务",
+      "product_sub_category_name" : "大Key分析"
     },
     "GetRedisBigKeyAnalysisResult" : {
       "title" : "获取Redis实例大Key分析任务列表",
-      "summary" : "获取Redis实例大Key分析任务列表"
+      "summary" : "获取Redis实例大Key分析任务列表",
+      "product_sub_category_name" : "大Key分析"
     },
     "ListRedisBigKeyAnalysisTasks" : {
       "title" : "获取Redis实例大Key分析结果",
-      "summary" : "获取Redis实例大Key分析结果"
+      "summary" : "获取Redis实例大Key分析结果",
+      "product_sub_category_name" : "大Key分析"
     }
   }
 }

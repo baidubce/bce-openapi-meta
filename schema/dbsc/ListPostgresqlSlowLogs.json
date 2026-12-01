@@ -1,7 +1,7 @@
 {
   "name" : "ListPostgresqlSlowLogs",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/postgresql/slowlog/list?product=string",
+  "uri" : "/v{version}/diagnosis/postgresql/slowlog/list?product=string",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

@@ -1,0 +1,8 @@
+{
+  "GetMysqlTableColumns" : {
+    "product" : "",
+    "appId" : "",
+    "database" : "",
+    "table" : ""
+  }
+}
