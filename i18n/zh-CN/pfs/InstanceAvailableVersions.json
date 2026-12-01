@@ -1,0 +1,7 @@
+{
+  "InstanceAvailableVersions" : {
+    "action" : "本接口固定为 InstanceAvailableVersions",
+    "instanceType" : "实例类型",
+    "vpcId" : "实例所在 VPC 的 ID，支持短 ID 或长 ID"
+  }
+}

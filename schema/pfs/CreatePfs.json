@@ -61,6 +61,29 @@
     "required" : false,
     "position" : "BODY",
     "desc_key" : "pfs.CreatePfs.resourceGroupId"
+  }, {
+    "name" : "versionNumber",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "pfs.CreatePfs.versionNumber"
+  }, {
+    "name" : "mountTargetBinds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "pfs.CreatePfs.mountTargetBinds",
+    "sub_parameters" : [ {
+      "name" : "mountTargetId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "pfs.CreatePfs.mountTargetBinds.mountTargetId"
+    }, {
+      "name" : "mountPath",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "pfs.CreatePfs.mountTargetBinds.mountPath"
+    } ]
   } ],
   "desc_key" : "pfs.CreatePfs.desc"
 }

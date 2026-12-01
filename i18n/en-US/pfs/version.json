@@ -5,175 +5,223 @@
   "apis" : {
     "CreateL3AccessRule" : {
       "title" : "createL3AccessRule",
-      "summary" : "createL3AccessRule"
+      "summary" : "createL3AccessRule",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "UpdateL3AccessRule" : {
       "title" : "updateL3AccessRule",
-      "summary" : "updateL3AccessRule"
+      "summary" : "updateL3AccessRule",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "ListL3AccessRule" : {
       "title" : "listL3AccessRule",
-      "summary" : "listL3AccessRule"
+      "summary" : "listL3AccessRule",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "PauseL2BucketLink" : {
       "title" : "pauseL2BucketLink",
-      "summary" : "pauseL2BucketLink"
+      "summary" : "pauseL2BucketLink",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "LstPerL2BktLnkExecLog" : {
       "title" : "lstPerL2BktLnkExecLog",
-      "summary" : "lstPerL2BktLnkExecLog"
+      "summary" : "lstPerL2BktLnkExecLog",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "DeleteL3AccessRule" : {
       "title" : "deleteL3AccessRule",
-      "summary" : "deleteL3AccessRule"
+      "summary" : "deleteL3AccessRule",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
+    },
+    "InstanceAvailableVersions" : {
+      "title" : "instanceAvailableVersions",
+      "summary" : "instanceAvailableVersions",
+      "product_sub_category_name" : "实例管理相关接口"
     },
     "DeleteL2BucketLink" : {
       "title" : "deleteL2BucketLink",
-      "summary" : "deleteL2BucketLink"
+      "summary" : "deleteL2BucketLink",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "CancelL2BucketLink" : {
       "title" : "cancelL2BucketLink",
-      "summary" : "cancelL2BucketLink"
+      "summary" : "cancelL2BucketLink",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "CreateFileset" : {
       "title" : "createFileset",
-      "summary" : "createFileset"
+      "summary" : "createFileset",
+      "product_sub_category_name" : "Fileset管理相关接口"
     },
     "DeleteFileset" : {
       "title" : "deleteFileset",
-      "summary" : "deleteFileset"
+      "summary" : "deleteFileset",
+      "product_sub_category_name" : "Fileset管理相关接口"
     },
     "UpdateFileset" : {
       "title" : "updateFileset",
-      "summary" : "updateFileset"
+      "summary" : "updateFileset",
+      "product_sub_category_name" : "Fileset管理相关接口"
     },
     "ListFileset" : {
       "title" : "listFileset",
-      "summary" : "listFileset"
+      "summary" : "listFileset",
+      "product_sub_category_name" : "Fileset管理相关接口"
     },
     "DescFileset" : {
       "title" : "descFileset",
-      "summary" : "descFileset"
-    },
-    "CreatePfs" : {
-      "title" : "createPfs",
-      "summary" : "createPfs"
+      "summary" : "descFileset",
+      "product_sub_category_name" : "Fileset管理相关接口"
     },
     "ResumeL2BucketLink" : {
       "title" : "resumeL2BucketLink",
-      "summary" : "resumeL2BucketLink"
+      "summary" : "resumeL2BucketLink",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "CreateL2BucketLink" : {
       "title" : "createL2BucketLink",
-      "summary" : "createL2BucketLink"
+      "summary" : "createL2BucketLink",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "MountTargetListClients" : {
       "title" : "mountTargetListClients",
-      "summary" : "mountTargetListClients"
+      "summary" : "mountTargetListClients",
+      "product_sub_category_name" : "挂载服务（极速型L2）相关接口"
     },
     "ListL2BucketLink" : {
       "title" : "listL2BucketLink",
-      "summary" : "listL2BucketLink"
+      "summary" : "listL2BucketLink",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "DescL2BucketLink" : {
       "title" : "descL2BucketLink",
-      "summary" : "descL2BucketLink"
+      "summary" : "descL2BucketLink",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "CreateL2Policy" : {
       "title" : "createL2Policy",
-      "summary" : "createL2Policy"
+      "summary" : "createL2Policy",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "ListL2Policy" : {
       "title" : "listL2Policy",
-      "summary" : "listL2Policy"
+      "summary" : "listL2Policy",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "DescL2Policy" : {
       "title" : "descL2Policy",
-      "summary" : "descL2Policy"
-    },
-    "DescPfs" : {
-      "title" : "descPfs",
-      "summary" : "descPfs"
-    },
-    "ListPfs" : {
-      "title" : "listPfs",
-      "summary" : "listPfs"
+      "summary" : "descL2Policy",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "InstanceListClients" : {
       "title" : "instanceListClients",
-      "summary" : "instanceListClients"
+      "summary" : "instanceListClients",
+      "product_sub_category_name" : "实例管理相关接口"
     },
     "UpdateL2Policy" : {
       "title" : "updateL2Policy",
-      "summary" : "updateL2Policy"
+      "summary" : "updateL2Policy",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "DeleteL2Policy" : {
       "title" : "deleteL2Policy",
-      "summary" : "deleteL2Policy"
+      "summary" : "deleteL2Policy",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "QryL2PolExecLog" : {
       "title" : "qryL2PolExecLog",
-      "summary" : "qryL2PolExecLog"
+      "summary" : "qryL2PolExecLog",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "QryL2PolExecDetail" : {
       "title" : "qryL2PolExecDetail",
-      "summary" : "qryL2PolExecDetail"
+      "summary" : "qryL2PolExecDetail",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "DeletePfs" : {
       "title" : "deletePfs",
-      "summary" : "deletePfs"
+      "summary" : "deletePfs",
+      "product_sub_category_name" : "实例管理相关接口"
     },
     "UpdateL3MountTarget" : {
       "title" : "updateL3MountTarget",
-      "summary" : "updateL3MountTarget"
+      "summary" : "updateL3MountTarget",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "CreateL3MountTarget" : {
       "title" : "createL3MountTarget",
-      "summary" : "createL3MountTarget"
+      "summary" : "createL3MountTarget",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "ListL3MountTarget" : {
       "title" : "listL3MountTarget",
-      "summary" : "listL3MountTarget"
+      "summary" : "listL3MountTarget",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "DescribeL3MountTarget" : {
       "title" : "describeL3MountTarget",
-      "summary" : "describeL3MountTarget"
+      "summary" : "describeL3MountTarget",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "DeleteL3MountTarget" : {
       "title" : "deleteL3MountTarget",
-      "summary" : "deleteL3MountTarget"
+      "summary" : "deleteL3MountTarget",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "ListL3Clients" : {
       "title" : "listL3Clients",
-      "summary" : "listL3Clients"
+      "summary" : "listL3Clients",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "UpdateL3AccessGroup" : {
       "title" : "updateL3AccessGroup",
-      "summary" : "updateL3AccessGroup"
+      "summary" : "updateL3AccessGroup",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "CreateL3AccessGroup" : {
       "title" : "createL3AccessGroup",
-      "summary" : "createL3AccessGroup"
+      "summary" : "createL3AccessGroup",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "DeleteL3AccessGroup" : {
       "title" : "deleteL3AccessGroup",
-      "summary" : "deleteL3AccessGroup"
+      "summary" : "deleteL3AccessGroup",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "DescribeL3AccessGroup" : {
       "title" : "describeL3AccessGroup",
-      "summary" : "describeL3AccessGroup"
+      "summary" : "describeL3AccessGroup",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "UpdatePFSTag" : {
       "title" : "updatePFSTag",
-      "summary" : "updatePFSTag"
+      "summary" : "updatePFSTag",
+      "product_sub_category_name" : "实例管理相关接口"
+    },
+    "CreatePfs" : {
+      "title" : "createPfs",
+      "summary" : "createPfs",
+      "product_sub_category_name" : "实例管理相关接口"
+    },
+    "ListPfs" : {
+      "title" : "listPfs",
+      "summary" : "listPfs",
+      "product_sub_category_name" : "实例管理相关接口"
     },
     "UpdPerL2BktLnkInfo" : {
       "title" : "updPerL2BktLnkInfo",
-      "summary" : "updPerL2BktLnkInfo"
+      "summary" : "updPerL2BktLnkInfo",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "ListL3AccessGroup" : {
       "title" : "listL3AccessGroup",
-      "summary" : "listL3AccessGroup"
+      "summary" : "listL3AccessGroup",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
+    },
+    "DescPfs" : {
+      "title" : "descPfs",
+      "summary" : "descPfs",
+      "product_sub_category_name" : "实例管理相关接口"
     }
   }
 }

@@ -9,6 +9,10 @@
     "tags" : "实例标签",
     "tags.tagKey" : "标签的键，可包含大小写字母、数字、中文以及-_ /.特殊字符，长度1–65",
     "tags.tagValue" : "标签的值，可包含大小写字母、数字、中文以及-_ /.特殊字符，长度0–65",
-    "resourceGroupId" : "资源所属资源分组 ID，格式通常为 RESG- 开头；不传或为空时使用默认分组"
+    "resourceGroupId" : "资源所属资源分组 ID，格式通常为 RESG- 开头；不传或为空时使用默认分组",
+    "versionNumber" : "指定的后端 instance 版本号",
+    "mountTargetBinds" : "创建实例时绑定的挂载服务配置列表",
+    "mountTargetBinds.mountTargetId" : "挂载服务 ID",
+    "mountTargetBinds.mountPath" : "挂载路径"
   }
 }
