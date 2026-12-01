@@ -1,7 +1,7 @@
 {
   "name" : "GetMongodbCollectionSpaceTrend",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/mongodb/space/collection/trend?appId=appId",
+  "uri" : "/v{version}/diagnosis/mongodb/space/collection/trend?appId=appId",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

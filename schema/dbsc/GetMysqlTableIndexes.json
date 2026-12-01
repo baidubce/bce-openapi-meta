@@ -1,7 +1,7 @@
 {
   "name" : "GetMysqlTableIndexes",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/mysql/schema/table/index?product=string&appId=string&database=string&table=string",
+  "uri" : "/v{version}/diagnosis/mysql/schema/table/index?product=string&appId=string&database=string&table=string",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

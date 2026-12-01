@@ -1,7 +1,7 @@
 {
   "name" : "GetMysqlDatabaseSpace",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/mysql/space/database?appId=appId",
+  "uri" : "/v{version}/diagnosis/mysql/space/database?appId=appId",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

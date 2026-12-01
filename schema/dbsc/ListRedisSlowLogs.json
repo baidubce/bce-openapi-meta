@@ -1,7 +1,7 @@
 {
   "name" : "ListRedisSlowLogs",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/redis/slowlog/list?appId=string",
+  "uri" : "/v{version}/diagnosis/redis/slowlog/list?appId=string",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

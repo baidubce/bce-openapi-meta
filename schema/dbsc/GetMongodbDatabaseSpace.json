@@ -1,7 +1,7 @@
 {
   "name" : "GetMongodbDatabaseSpace",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/mongodb/space/database?appId=appId",
+  "uri" : "/v{version}/diagnosis/mongodb/space/database?appId=appId",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

@@ -1,7 +1,7 @@
 {
   "name" : "GetRedisSlowLogTimeDistribution",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/redis/slowlog/stats/duration?appId=string",
+  "uri" : "/v{version}/diagnosis/redis/slowlog/stats/duration?appId=string",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

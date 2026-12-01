@@ -5,183 +5,233 @@
   "apis" : {
     "DeleteRedisBigKeyAnalysisTask" : {
       "title" : "deleteRedisBigKeyAnalysisTask",
-      "summary" : "deleteRedisBigKeyAnalysisTask"
+      "summary" : "deleteRedisBigKeyAnalysisTask",
+      "product_sub_category_name" : "大Key分析"
     },
     "ListMongodbSlowLogs" : {
       "title" : "listMongodbSlowLogs",
-      "summary" : "listMongodbSlowLogs"
+      "summary" : "listMongodbSlowLogs",
+      "product_sub_category_name" : "MongoDB慢日志"
     },
     "GetMysqlSlowLogTimeDistribution" : {
       "title" : "getMysqlSlowLogTimeDistribution",
-      "summary" : "getMysqlSlowLogTimeDistribution"
+      "summary" : "getMysqlSlowLogTimeDistribution",
+      "product_sub_category_name" : "MySQL 慢日志"
     },
     "GetMongodbSlowLogTimeDistribution" : {
       "title" : "getMongodbSlowLogTimeDistribution",
-      "summary" : "getMongodbSlowLogTimeDistribution"
+      "summary" : "getMongodbSlowLogTimeDistribution",
+      "product_sub_category_name" : "MongoDB慢日志"
     },
     "GetMysqlSlowLogTemplate" : {
       "title" : "getMysqlSlowLogTemplate",
-      "summary" : "getMysqlSlowLogTemplate"
+      "summary" : "getMysqlSlowLogTemplate",
+      "product_sub_category_name" : "MySQL 慢日志"
     },
     "GetMysqlSlowLogTrend" : {
       "title" : "getMysqlSlowLogTrend",
-      "summary" : "getMysqlSlowLogTrend"
+      "summary" : "getMysqlSlowLogTrend",
+      "product_sub_category_name" : "MySQL 慢日志"
     },
     "GetMongodbSlowQueryTemplate" : {
       "title" : "getMongodbSlowQueryTemplate",
-      "summary" : "getMongodbSlowQueryTemplate"
+      "summary" : "getMongodbSlowQueryTemplate",
+      "product_sub_category_name" : "MongoDB慢日志"
     },
     "GetMongodbSlowLogTrend" : {
       "title" : "getMongodbSlowLogTrend",
-      "summary" : "getMongodbSlowLogTrend"
+      "summary" : "getMongodbSlowLogTrend",
+      "product_sub_category_name" : "MongoDB慢日志"
     },
     "KillMysqlSession" : {
       "title" : "killMysqlSession",
-      "summary" : "killMysqlSession"
-    },
-    "GetPostgresqlSlowLogTemplate" : {
-      "title" : "getPostgresqlSlowLogTemplate",
-      "summary" : "getPostgresqlSlowLogTemplate"
-    },
-    "GetPostgresqlSlowLogTrend" : {
-      "title" : "getPostgresqlSlowLogTrend",
-      "summary" : "getPostgresqlSlowLogTrend"
+      "summary" : "killMysqlSession",
+      "product_sub_category_name" : "会话管理"
     },
     "GetMysqlKillSessionHistory" : {
       "title" : "getMysqlKillSessionHistory",
-      "summary" : "getMysqlKillSessionHistory"
-    },
-    "GetRedisSlowLogTrend" : {
-      "title" : "getRedisSlowLogTrend",
-      "summary" : "getRedisSlowLogTrend"
-    },
-    "GetPegadbSlowLogTrend" : {
-      "title" : "getPegadbSlowLogTrend",
-      "summary" : "getPegadbSlowLogTrend"
-    },
-    "UpdateMysqlRateLimitTask" : {
-      "title" : "updateMysqlRateLimitTask",
-      "summary" : "updateMysqlRateLimitTask"
-    },
-    "StartStopMysqlInstanceFlowLimitingTask" : {
-      "title" : "startStopMysqlInstanceFlowLimitingTask",
-      "summary" : "startStopMysqlInstanceFlowLimitingTask"
-    },
-    "GetPegadbSlowLogTemplate" : {
-      "title" : "getPegadbSlowLogTemplate",
-      "summary" : "getPegadbSlowLogTemplate"
+      "summary" : "getMysqlKillSessionHistory",
+      "product_sub_category_name" : "会话管理"
     },
     "GetMysqlRateLimitTaskDetail" : {
       "title" : "getMysqlRateLimitTaskDetail",
-      "summary" : "getMysqlRateLimitTaskDetail"
-    },
-    "GetMongodbDatabaseSpace" : {
-      "title" : "getMongodbDatabaseSpace",
-      "summary" : "getMongodbDatabaseSpace"
-    },
-    "GetPegadbSlowLogTimeDistribution" : {
-      "title" : "getPegadbSlowLogTimeDistribution",
-      "summary" : "getPegadbSlowLogTimeDistribution"
-    },
-    "GetMongodbSpaceSummary" : {
-      "title" : "getMongodbSpaceSummary",
-      "summary" : "getMongodbSpaceSummary"
-    },
-    "DeleteMysqlRateLimitTask" : {
-      "title" : "deleteMysqlRateLimitTask",
-      "summary" : "deleteMysqlRateLimitTask"
-    },
-    "GetMongodbCollectionSpaceTrend" : {
-      "title" : "getMongodbCollectionSpaceTrend",
-      "summary" : "getMongodbCollectionSpaceTrend"
-    },
-    "CreateMysqlRateLimitTask" : {
-      "title" : "createMysqlRateLimitTask",
-      "summary" : "createMysqlRateLimitTask"
-    },
-    "CheckMysqlRateLimitSupport" : {
-      "title" : "checkMysqlRateLimitSupport",
-      "summary" : "checkMysqlRateLimitSupport"
-    },
-    "GetMysqlSpaceSummary" : {
-      "title" : "getMysqlSpaceSummary",
-      "summary" : "getMysqlSpaceSummary"
-    },
-    "ListMysqlRateLimitTasks" : {
-      "title" : "listMysqlRateLimitTasks",
-      "summary" : "listMysqlRateLimitTasks"
-    },
-    "GetMysqlActiveSessions" : {
-      "title" : "getMysqlActiveSessions",
-      "summary" : "getMysqlActiveSessions"
+      "summary" : "getMysqlRateLimitTaskDetail",
+      "product_sub_category_name" : "SQL 限流"
     },
     "GetMysqlDeadlockInfo" : {
       "title" : "getMysqlDeadlockInfo",
-      "summary" : "getMysqlDeadlockInfo"
-    },
-    "GetMongodbDatabaseSpaceTrend" : {
-      "title" : "getMongodbDatabaseSpaceTrend",
-      "summary" : "getMongodbDatabaseSpaceTrend"
-    },
-    "GetMongodbCollectionSpace" : {
-      "title" : "getMongodbCollectionSpace",
-      "summary" : "getMongodbCollectionSpace"
+      "summary" : "getMysqlDeadlockInfo",
+      "product_sub_category_name" : "事务和锁"
     },
     "ListPostgresqlSlowLogs" : {
       "title" : "listPostgresqlSlowLogs",
-      "summary" : "listPostgresqlSlowLogs"
-    },
-    "GetMysqlDatabaseSpace" : {
-      "title" : "getMysqlDatabaseSpace",
-      "summary" : "getMysqlDatabaseSpace"
-    },
-    "GetMysqlTableSpace" : {
-      "title" : "getMysqlTableSpace",
-      "summary" : "getMysqlTableSpace"
+      "summary" : "listPostgresqlSlowLogs",
+      "product_sub_category_name" : "PostgreSQL慢日志"
     },
     "GetPostgresqlSlowLogTimeDistribution" : {
       "title" : "getPostgresqlSlowLogTimeDistribution",
-      "summary" : "getPostgresqlSlowLogTimeDistribution"
+      "summary" : "getPostgresqlSlowLogTimeDistribution",
+      "product_sub_category_name" : "PostgreSQL慢日志"
     },
-    "GetRedisSlowLogTimeDistribution" : {
-      "title" : "getRedisSlowLogTimeDistribution",
-      "summary" : "getRedisSlowLogTimeDistribution"
+    "UpdateMysqlRateLimitTask" : {
+      "title" : "updateMysqlRateLimitTask",
+      "summary" : "updateMysqlRateLimitTask",
+      "product_sub_category_name" : "SQL 限流"
     },
-    "GetMongodbCollectionIndexes" : {
-      "title" : "getMongodbCollectionIndexes",
-      "summary" : "getMongodbCollectionIndexes"
+    "GetPostgresqlSlowLogTemplate" : {
+      "title" : "getPostgresqlSlowLogTemplate",
+      "summary" : "getPostgresqlSlowLogTemplate",
+      "product_sub_category_name" : "PostgreSQL慢日志"
     },
-    "ListPegadbSlowLogs" : {
-      "title" : "listPegadbSlowLogs",
-      "summary" : "listPegadbSlowLogs"
+    "StartStopMysqlInstanceFlowLimitingTask" : {
+      "title" : "startStopMysqlInstanceFlowLimitingTask",
+      "summary" : "startStopMysqlInstanceFlowLimitingTask",
+      "product_sub_category_name" : "SQL 限流"
     },
-    "GetMysqlTableIndexes" : {
-      "title" : "getMysqlTableIndexes",
-      "summary" : "getMysqlTableIndexes"
-    },
-    "ListMysqlSlowLogs" : {
-      "title" : "listMysqlSlowLogs",
-      "summary" : "listMysqlSlowLogs"
+    "GetPostgresqlSlowLogTrend" : {
+      "title" : "getPostgresqlSlowLogTrend",
+      "summary" : "getPostgresqlSlowLogTrend",
+      "product_sub_category_name" : "PostgreSQL慢日志"
     },
     "ListRedisSlowLogs" : {
       "title" : "listRedisSlowLogs",
-      "summary" : "listRedisSlowLogs"
+      "summary" : "listRedisSlowLogs",
+      "product_sub_category_name" : "Redis慢日志"
     },
     "GetRedisSlowLogTemplate" : {
       "title" : "getRedisSlowLogTemplate",
-      "summary" : "getRedisSlowLogTemplate"
+      "summary" : "getRedisSlowLogTemplate",
+      "product_sub_category_name" : "Redis慢日志"
+    },
+    "GetRedisSlowLogTrend" : {
+      "title" : "getRedisSlowLogTrend",
+      "summary" : "getRedisSlowLogTrend",
+      "product_sub_category_name" : "Redis慢日志"
+    },
+    "GetRedisSlowLogTimeDistribution" : {
+      "title" : "getRedisSlowLogTimeDistribution",
+      "summary" : "getRedisSlowLogTimeDistribution",
+      "product_sub_category_name" : "Redis慢日志"
+    },
+    "ListPegadbSlowLogs" : {
+      "title" : "listPegadbSlowLogs",
+      "summary" : "listPegadbSlowLogs",
+      "product_sub_category_name" : "PegaDB慢日志"
+    },
+    "DeleteMysqlRateLimitTask" : {
+      "title" : "deleteMysqlRateLimitTask",
+      "summary" : "deleteMysqlRateLimitTask",
+      "product_sub_category_name" : "SQL 限流"
+    },
+    "GetPegadbSlowLogTimeDistribution" : {
+      "title" : "getPegadbSlowLogTimeDistribution",
+      "summary" : "getPegadbSlowLogTimeDistribution",
+      "product_sub_category_name" : "PegaDB慢日志"
+    },
+    "CreateMysqlRateLimitTask" : {
+      "title" : "createMysqlRateLimitTask",
+      "summary" : "createMysqlRateLimitTask",
+      "product_sub_category_name" : "SQL 限流"
+    },
+    "GetPegadbSlowLogTemplate" : {
+      "title" : "getPegadbSlowLogTemplate",
+      "summary" : "getPegadbSlowLogTemplate",
+      "product_sub_category_name" : "PegaDB慢日志"
+    },
+    "CheckMysqlRateLimitSupport" : {
+      "title" : "checkMysqlRateLimitSupport",
+      "summary" : "checkMysqlRateLimitSupport",
+      "product_sub_category_name" : "SQL 限流"
+    },
+    "GetPegadbSlowLogTrend" : {
+      "title" : "getPegadbSlowLogTrend",
+      "summary" : "getPegadbSlowLogTrend",
+      "product_sub_category_name" : "PegaDB慢日志"
+    },
+    "ListMysqlRateLimitTasks" : {
+      "title" : "listMysqlRateLimitTasks",
+      "summary" : "listMysqlRateLimitTasks",
+      "product_sub_category_name" : "SQL 限流"
+    },
+    "GetMysqlActiveSessions" : {
+      "title" : "getMysqlActiveSessions",
+      "summary" : "getMysqlActiveSessions",
+      "product_sub_category_name" : "会话管理"
+    },
+    "GetMongodbDatabaseSpace" : {
+      "title" : "getMongodbDatabaseSpace",
+      "summary" : "getMongodbDatabaseSpace",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMongodbSpaceSummary" : {
+      "title" : "getMongodbSpaceSummary",
+      "summary" : "getMongodbSpaceSummary",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMongodbCollectionSpaceTrend" : {
+      "title" : "getMongodbCollectionSpaceTrend",
+      "summary" : "getMongodbCollectionSpaceTrend",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMysqlSpaceSummary" : {
+      "title" : "getMysqlSpaceSummary",
+      "summary" : "getMysqlSpaceSummary",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMongodbDatabaseSpaceTrend" : {
+      "title" : "getMongodbDatabaseSpaceTrend",
+      "summary" : "getMongodbDatabaseSpaceTrend",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMongodbCollectionSpace" : {
+      "title" : "getMongodbCollectionSpace",
+      "summary" : "getMongodbCollectionSpace",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMysqlDatabaseSpace" : {
+      "title" : "getMysqlDatabaseSpace",
+      "summary" : "getMysqlDatabaseSpace",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMysqlTableSpace" : {
+      "title" : "getMysqlTableSpace",
+      "summary" : "getMysqlTableSpace",
+      "product_sub_category_name" : "空间分析"
+    },
+    "GetMongodbCollectionIndexes" : {
+      "title" : "getMongodbCollectionIndexes",
+      "summary" : "getMongodbCollectionIndexes",
+      "product_sub_category_name" : "对象结构"
+    },
+    "GetMysqlTableIndexes" : {
+      "title" : "getMysqlTableIndexes",
+      "summary" : "getMysqlTableIndexes",
+      "product_sub_category_name" : "对象结构"
+    },
+    "GetMysqlTableColumns" : {
+      "title" : "getMysqlTableColumns",
+      "summary" : "getMysqlTableColumns",
+      "product_sub_category_name" : "对象结构"
+    },
+    "ListMysqlSlowLogs" : {
+      "title" : "listMysqlSlowLogs",
+      "summary" : "listMysqlSlowLogs",
+      "product_sub_category_name" : "MySQL 慢日志"
     },
     "CreateRedisBigKeyAnalysisTask" : {
       "title" : "createRedisBigKeyAnalysisTask",
-      "summary" : "createRedisBigKeyAnalysisTask"
+      "summary" : "createRedisBigKeyAnalysisTask",
+      "product_sub_category_name" : "大Key分析"
     },
     "GetRedisBigKeyAnalysisResult" : {
       "title" : "getRedisBigKeyAnalysisResult",
-      "summary" : "getRedisBigKeyAnalysisResult"
+      "summary" : "getRedisBigKeyAnalysisResult",
+      "product_sub_category_name" : "大Key分析"
     },
     "ListRedisBigKeyAnalysisTasks" : {
       "title" : "listRedisBigKeyAnalysisTasks",
-      "summary" : "listRedisBigKeyAnalysisTasks"
+      "summary" : "listRedisBigKeyAnalysisTasks",
+      "product_sub_category_name" : "大Key分析"
     }
   }
 }

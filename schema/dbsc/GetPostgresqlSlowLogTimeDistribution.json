@@ -1,7 +1,7 @@
 {
   "name" : "GetPostgresqlSlowLogTimeDistribution",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/postgresql/slowlog/stats/duration?product=string",
+  "uri" : "/v{version}/diagnosis/postgresql/slowlog/stats/duration?product=string",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

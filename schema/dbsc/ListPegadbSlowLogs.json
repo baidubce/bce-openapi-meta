@@ -1,7 +1,7 @@
 {
   "name" : "ListPegadbSlowLogs",
   "method" : "GET",
-  "uri" : "/api/v{version}/diagnosis/pega/slowlog/list?appId=string",
+  "uri" : "/v{version}/diagnosis/pega/slowlog/list?appId=string",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",
