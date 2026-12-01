@@ -5,175 +5,223 @@
   "apis" : {
     "CreateL3AccessRule" : {
       "title" : "创建权限组规则",
-      "summary" : "创建权限组规则"
+      "summary" : "创建权限组规则",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "UpdateL3AccessRule" : {
       "title" : "更新权限组规则",
-      "summary" : "更新权限组规则"
+      "summary" : "更新权限组规则",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "ListL3AccessRule" : {
       "title" : "查询权限组规则列表",
-      "summary" : "查询权限组规则列表"
+      "summary" : "查询权限组规则列表",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "PauseL2BucketLink" : {
       "title" : "暂停数据流动任务",
-      "summary" : "暂停数据流动任务"
+      "summary" : "暂停数据流动任务",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "LstPerL2BktLnkExecLog" : {
       "title" : "查询周期性数据流动执行日志列表",
-      "summary" : "查询周期性数据流动执行日志列表"
+      "summary" : "查询周期性数据流动执行日志列表",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "DeleteL3AccessRule" : {
       "title" : "删除权限组规则",
-      "summary" : "删除权限组规则"
+      "summary" : "删除权限组规则",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
+    },
+    "InstanceAvailableVersions" : {
+      "title" : "查询实例可用版本信息",
+      "summary" : "查询实例可用版本信息",
+      "product_sub_category_name" : "实例管理相关接口"
     },
     "DeleteL2BucketLink" : {
       "title" : "删除数据流动任务",
-      "summary" : "删除数据流动任务"
+      "summary" : "删除数据流动任务",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "CancelL2BucketLink" : {
       "title" : "取消数据流动任务",
-      "summary" : "取消数据流动任务"
+      "summary" : "取消数据流动任务",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "CreateFileset" : {
       "title" : "创建Fileset",
-      "summary" : "创建Fileset"
+      "summary" : "创建Fileset",
+      "product_sub_category_name" : "Fileset管理相关接口"
     },
     "DeleteFileset" : {
       "title" : "删除Fileset",
-      "summary" : "删除Fileset"
+      "summary" : "删除Fileset",
+      "product_sub_category_name" : "Fileset管理相关接口"
     },
     "UpdateFileset" : {
       "title" : "更新Fileset",
-      "summary" : "更新Fileset"
+      "summary" : "更新Fileset",
+      "product_sub_category_name" : "Fileset管理相关接口"
     },
     "ListFileset" : {
       "title" : "获取Fileset列表",
-      "summary" : "获取Fileset列表"
+      "summary" : "获取Fileset列表",
+      "product_sub_category_name" : "Fileset管理相关接口"
     },
     "DescFileset" : {
       "title" : "查询FIleset详情",
-      "summary" : "查询FIleset详情"
-    },
-    "CreatePfs" : {
-      "title" : "创建PFS实例",
-      "summary" : "创建PFS实例"
+      "summary" : "查询FIleset详情",
+      "product_sub_category_name" : "Fileset管理相关接口"
     },
     "ResumeL2BucketLink" : {
       "title" : "启动数据流动任务",
-      "summary" : "启动数据流动任务"
+      "summary" : "启动数据流动任务",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "CreateL2BucketLink" : {
       "title" : "创建数据流动任务",
-      "summary" : "创建数据流动任务"
+      "summary" : "创建数据流动任务",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "MountTargetListClients" : {
       "title" : "查询挂载服务挂载客户端列表",
-      "summary" : "查询挂载服务挂载客户端列表"
+      "summary" : "查询挂载服务挂载客户端列表",
+      "product_sub_category_name" : "挂载服务（极速型L2）相关接口"
     },
     "ListL2BucketLink" : {
       "title" : "查询数据流动任务列表",
-      "summary" : "查询数据流动任务列表"
+      "summary" : "查询数据流动任务列表",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "DescL2BucketLink" : {
       "title" : "查询数据流动任务详情",
-      "summary" : "查询数据流动任务详情"
+      "summary" : "查询数据流动任务详情",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "CreateL2Policy" : {
       "title" : "创建生命周期规则",
-      "summary" : "创建生命周期规则"
+      "summary" : "创建生命周期规则",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "ListL2Policy" : {
       "title" : "获取生命周期规则列表",
-      "summary" : "获取生命周期规则列表"
+      "summary" : "获取生命周期规则列表",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "DescL2Policy" : {
       "title" : "查询生命周期规则详情",
-      "summary" : "查询生命周期规则详情"
-    },
-    "DescPfs" : {
-      "title" : "查询PFS实例详情",
-      "summary" : "查询PFS实例详情"
-    },
-    "ListPfs" : {
-      "title" : "获取PFS实例列表",
-      "summary" : "获取PFS实例列表"
+      "summary" : "查询生命周期规则详情",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "InstanceListClients" : {
       "title" : "查询PFS实例挂载客户端列表",
-      "summary" : "查询PFS实例挂载客户端列表"
+      "summary" : "查询PFS实例挂载客户端列表",
+      "product_sub_category_name" : "实例管理相关接口"
     },
     "UpdateL2Policy" : {
       "title" : "更新生命周期规则",
-      "summary" : "更新生命周期规则"
+      "summary" : "更新生命周期规则",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "DeleteL2Policy" : {
       "title" : "删除生命周期规则",
-      "summary" : "删除生命周期规则"
+      "summary" : "删除生命周期规则",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "QryL2PolExecLog" : {
       "title" : "查询规则任务执行日志列表",
-      "summary" : "查询规则任务执行日志列表"
+      "summary" : "查询规则任务执行日志列表",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "QryL2PolExecDetail" : {
       "title" : "查询规则任务详情",
-      "summary" : "查询规则任务详情"
+      "summary" : "查询规则任务详情",
+      "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
     "DeletePfs" : {
       "title" : "删除PFS实例",
-      "summary" : "删除PFS实例"
+      "summary" : "删除PFS实例",
+      "product_sub_category_name" : "实例管理相关接口"
     },
     "UpdateL3MountTarget" : {
       "title" : "更新挂载点",
-      "summary" : "更新挂载点"
+      "summary" : "更新挂载点",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "CreateL3MountTarget" : {
       "title" : "创建挂载点",
-      "summary" : "创建挂载点"
+      "summary" : "创建挂载点",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "ListL3MountTarget" : {
       "title" : "查询挂载点列表",
-      "summary" : "查询挂载点列表"
+      "summary" : "查询挂载点列表",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "DescribeL3MountTarget" : {
       "title" : "查询挂载点详情",
-      "summary" : "查询挂载点详情"
+      "summary" : "查询挂载点详情",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "DeleteL3MountTarget" : {
       "title" : "删除挂载点",
-      "summary" : "删除挂载点"
+      "summary" : "删除挂载点",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "ListL3Clients" : {
       "title" : "查询挂载客户端列表",
-      "summary" : "查询挂载客户端列表"
+      "summary" : "查询挂载客户端列表",
+      "product_sub_category_name" : "挂载点（极速型L3）相关接口"
     },
     "UpdateL3AccessGroup" : {
       "title" : "更新权限组",
-      "summary" : "更新权限组"
+      "summary" : "更新权限组",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "CreateL3AccessGroup" : {
       "title" : "创建权限组",
-      "summary" : "创建权限组"
+      "summary" : "创建权限组",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "DeleteL3AccessGroup" : {
       "title" : "删除权限组",
-      "summary" : "删除权限组"
+      "summary" : "删除权限组",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "DescribeL3AccessGroup" : {
       "title" : "查询权限组详情",
-      "summary" : "查询权限组详情"
+      "summary" : "查询权限组详情",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
     "UpdatePFSTag" : {
       "title" : "更新PFS实例标签",
-      "summary" : "更新PFS实例标签"
+      "summary" : "更新PFS实例标签",
+      "product_sub_category_name" : "实例管理相关接口"
+    },
+    "CreatePfs" : {
+      "title" : "创建PFS实例",
+      "summary" : "创建PFS实例",
+      "product_sub_category_name" : "实例管理相关接口"
+    },
+    "ListPfs" : {
+      "title" : "获取PFS实例列表",
+      "summary" : "获取PFS实例列表",
+      "product_sub_category_name" : "实例管理相关接口"
     },
     "UpdPerL2BktLnkInfo" : {
       "title" : "更新周期性数据流动任务",
-      "summary" : "更新周期性数据流动任务"
+      "summary" : "更新周期性数据流动任务",
+      "product_sub_category_name" : "数据流动（极速型L2）相关接口"
     },
     "ListL3AccessGroup" : {
       "title" : "查询权限组列表",
-      "summary" : "查询权限组列表"
+      "summary" : "查询权限组列表",
+      "product_sub_category_name" : "权限组（极速型L3）相关接口"
+    },
+    "DescPfs" : {
+      "title" : "查询PFS实例详情",
+      "summary" : "查询PFS实例详情",
+      "product_sub_category_name" : "实例管理相关接口"
     }
   }
 }

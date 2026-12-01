@@ -1,0 +1,32 @@
+{
+  "name" : "InstanceAvailableVersions",
+  "method" : "POST",
+  "uri" : "/?action=InstanceAvailableVersions",
+  "parameters" : [ {
+    "name" : "action",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "pfs.InstanceAvailableVersions.action"
+  }, {
+    "name" : "Version",
+    "type" : "String",
+    "required" : true,
+    "position" : "HEADER",
+    "default" : "v1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "pfs.InstanceAvailableVersions.instanceType"
+  }, {
+    "name" : "vpcId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "pfs.InstanceAvailableVersions.vpcId"
+  } ],
+  "desc_key" : "pfs.InstanceAvailableVersions.desc"
+}
