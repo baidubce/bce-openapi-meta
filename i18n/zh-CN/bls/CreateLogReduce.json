@@ -1,0 +1,14 @@
+{
+  "CreateLogReduce" : {
+    "action" : "固定为 `CreateLogReduce`",
+    "project" : "日志组名称，默认 `default`",
+    "logstoreName" : "日志集名称",
+    "logStreamName" : "日志流名称，只支持一个，不传表示不限日志流",
+    "query" : "检索语句，只取竖线之前的 match 部分用于采样。不以 `match` 开头时由服务端补上 `match `；不传或传纯 `select` 语句时等价于 `match *`",
+    "sourceFields" : "参与聚类的字段，多个字段按一个空格拼接成一行文本后聚类。不传或为空时默认 `[\"@raw\"]`，即聚类整条日志原文。`@raw` 不能与其他字段同时出现",
+    "aggFields" : "分组字段，先按取值分组再分别聚类，最多 3 个",
+    "from" : "起始时间，UTC 时间，ISO8601 格式，例如 `2026-08-26T05:13:38.000Z`，包含起始时间",
+    "to" : "结束时间，UTC 时间，ISO8601 格式，不包含结束时间，必须晚于 `from`",
+    "params" : "聚类模型参数，全部可选，结构见 [ReduceParams](./创建日志聚类任务-模型.md#ReduceParams)"
+  }
+}

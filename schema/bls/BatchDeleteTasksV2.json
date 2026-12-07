@@ -1,0 +1,19 @@
+{
+  "name" : "BatchDeleteTasksV2",
+  "method" : "POST",
+  "uri" : "/v2/task/stop",
+  "parameters" : [ {
+    "name" : "tasks",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.BatchDeleteTasksV2.tasks",
+    "sub_parameters" : [ {
+      "name" : "taskId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.BatchDeleteTasksV2.tasks.taskId"
+    } ]
+  } ],
+  "desc_key" : "bls.BatchDeleteTasksV2.desc"
+}

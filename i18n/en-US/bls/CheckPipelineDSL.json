@@ -1,0 +1,25 @@
+{
+  "CheckPipelineDSL" : {
+    "dsl" : "",
+    "dest" : "",
+    "dest.project" : "",
+    "dest.logStoreName" : "",
+    "dest.startTime" : "",
+    "dest.alias" : "",
+    "dest.region" : "",
+    "dest.userId" : "",
+    "dest.ak" : "",
+    "dest.sk" : "",
+    "dest.roleName" : "",
+    "src" : "",
+    "src.project" : "",
+    "src.logStoreName" : "",
+    "src.startTime" : "",
+    "src.alias" : "",
+    "src.region" : "",
+    "src.userId" : "",
+    "src.ak" : "",
+    "src.sk" : "",
+    "src.roleName" : ""
+  }
+}

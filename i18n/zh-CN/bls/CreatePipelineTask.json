@@ -1,0 +1,24 @@
+{
+  "CreatePipelineTask" : {
+    "name" : "加工任务名称。必须以中文或英文字母开头，其余字符只能是中文、英文字母、数字、`-` 或 `_`，总长度 2 到 128 个字符",
+    "src" : "源端日志集，至少 1 个。前置加工用作默认输入，后置加工从这些日志集消费数据",
+    "src.project" : "源日志集所属日志组，不传或为空时服务端记为 `default`",
+    "src.logStoreName" : "源日志集名称。日志集必须存在且属于当前账号，否则创建失败",
+    "src.startTime" : "加工开始时间，UTC 时间，格式 `2006-01-02T15:04:05Z`。仅历史加工（`postMode=1`）必填，必须早于 `endTime`",
+    "src.endTime" : "加工结束时间，UTC 时间，格式 `2006-01-02T15:04:05Z`。仅历史加工（`postMode=1`）必填，必须晚于 `startTime` 且不晚于当前时间",
+    "dsl" : "加工语句。传入后由服务端做语法校验，不合法时创建失败；不传表示不加工",
+    "dest" : "目的端日志集。后置加工（`isPreprocessor` 为 false）至少 1 个，第一个作为默认输出，其余供 `output` 函数按别名选择；前置加工可以不传",
+    "dest.alias" : "目的端别名，供 `output` 函数指定输出目标",
+    "dest.project" : "目的日志集所属日志组，不传或为空时服务端记为 `default`",
+    "dest.logStoreName" : "目的日志集名称。日志集必须存在，否则创建失败",
+    "dest.region" : "目的端所在地域。不传时使用当前地域。跨地域时服务端按该地域查询日志集",
+    "dest.userId" : "目的端所属账号 ID。不传时使用当前账号。跨账号投递时必填",
+    "dest.ak" : "跨账号投递时的 Access Key。响应中会脱敏，只保留首 4 位和尾 4 位",
+    "dest.sk" : "跨账号投递时的 Secret Key。响应中会脱敏，只保留首 4 位和尾 4 位",
+    "dest.roleName" : "跨账号投递时使用的角色名",
+    "isPreprocessor" : "是否为前置加工。`true` 表示前置加工，作用在写入链路；`false` 或不传表示后置加工，从源日志集消费数据",
+    "postMode" : "后置加工模式，仅后置加工生效。`0` 或不传表示持续加工，`1` 表示历史加工。历史加工时每个源端都必须带 `startTime` 和 `endTime`",
+    "keepFailureLog" : "是否保留加工失败的日志，默认 false",
+    "failureLogKey" : "失败日志写入的字段名。仅 `keepFailureLog` 为 true 时有意义"
+  }
+}

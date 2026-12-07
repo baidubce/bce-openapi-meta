@@ -1,0 +1,74 @@
+{
+  "name" : "CreateLogReduce",
+  "method" : "POST",
+  "uri" : "/v{version}/bls?action=CreateLogReduce",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "3",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "action",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "bls.CreateLogReduce.action"
+  }, {
+    "name" : "project",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreateLogReduce.project"
+  }, {
+    "name" : "logstoreName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.CreateLogReduce.logstoreName"
+  }, {
+    "name" : "logStreamName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreateLogReduce.logStreamName"
+  }, {
+    "name" : "query",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreateLogReduce.query"
+  }, {
+    "name" : "sourceFields",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreateLogReduce.sourceFields"
+  }, {
+    "name" : "aggFields",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreateLogReduce.aggFields"
+  }, {
+    "name" : "from",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.CreateLogReduce.from"
+  }, {
+    "name" : "to",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.CreateLogReduce.to"
+  }, {
+    "name" : "params",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreateLogReduce.params"
+  } ],
+  "desc_key" : "bls.CreateLogReduce.desc"
+}

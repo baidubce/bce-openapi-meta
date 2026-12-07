@@ -1,0 +1,7 @@
+{
+  "BatchAddTaskHostsV3" : {
+    "taskID" : "",
+    "instances" : "",
+    "instances.instanceID" : ""
+  }
+}

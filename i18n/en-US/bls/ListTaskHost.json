@@ -1,0 +1,13 @@
+{
+  "ListTaskHost" : {
+    "taskID" : "",
+    "instanceIDPattern" : "",
+    "instanceNamePattern" : "",
+    "instanceIPPattern" : "",
+    "statusPattern" : "",
+    "groupID" : "",
+    "offset" : "",
+    "size" : "",
+    "locale" : ""
+  }
+}

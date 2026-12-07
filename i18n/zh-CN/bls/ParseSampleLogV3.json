@@ -1,0 +1,26 @@
+{
+  "ParseSampleLogV3" : {
+    "parse" : "固定动作参数，只判断是否出现，值可为空。不传返回 400",
+    "processType" : "解析类型。`json`、`regex`、`separator`、`kv` 返回字段列表；`rename`、`fieldRegexFilter`、`stringReplace`、`aesEncrypt`、`aesDecrypt` 返回预览后的样例对象",
+    "processConfig" : "解析配置，必须包含字符串类型的 `sampleLog`。其余字段随 `processType` 变化",
+    "processConfig.sampleLog" : "样例日志，所有解析类型都必填",
+    "processConfig.regex" : "正则。`processType` 为 `regex` 或 `kv` 时必填",
+    "processConfig.separator" : "分隔符。`processType` 为 `separator` 时必填",
+    "processConfig.quote" : "分隔解析使用的引号，可不传",
+    "processConfig.kvKeyIndex" : "键值解析中键的捕获组序号，从解析结果的下标取值，`kv` 时必填",
+    "processConfig.kvValueIndex" : "键值解析中值的捕获组序号，`kv` 时必填",
+    "processConfig.renames" : "字段重命名规则。`processType` 为 `rename` 时使用",
+    "processConfig.collect" : "保留规则。`processType` 为 `fieldRegexFilter` 时使用",
+    "processConfig.drop" : "丢弃规则。`processType` 为 `fieldRegexFilter` 时使用",
+    "processConfig.field" : "待处理字段。`stringReplace`、`aesEncrypt`、`aesDecrypt` 时使用",
+    "processConfig.mode" : "字符串替换或 AES 模式",
+    "processConfig.match" : "`stringReplace` 的匹配内容",
+    "processConfig.replacement" : "`stringReplace` 的替换内容",
+    "processConfig.result" : "`stringReplace` 的结果字段，不传则覆盖原字段",
+    "processConfig.key" : "AES 密钥",
+    "processConfig.iv" : "AES 初始向量",
+    "processConfig.padStyle" : "AES 填充方式",
+    "processConfig.inputFormat" : "AES 输入编码",
+    "processConfig.outputFormat" : "AES 输出编码"
+  }
+}

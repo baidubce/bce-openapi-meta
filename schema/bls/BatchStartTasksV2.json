@@ -1,0 +1,19 @@
+{
+  "name" : "BatchStartTasksV2",
+  "method" : "POST",
+  "uri" : "/v2/task/start",
+  "parameters" : [ {
+    "name" : "tasks",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.BatchStartTasksV2.tasks",
+    "sub_parameters" : [ {
+      "name" : "taskId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.BatchStartTasksV2.tasks.taskId"
+    } ]
+  } ],
+  "desc_key" : "bls.BatchStartTasksV2.desc"
+}

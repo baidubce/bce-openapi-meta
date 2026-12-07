@@ -1,0 +1,24 @@
+{
+  "CreatePipelineTask" : {
+    "name" : "",
+    "src" : "",
+    "src.project" : "",
+    "src.logStoreName" : "",
+    "src.startTime" : "",
+    "src.endTime" : "",
+    "dsl" : "",
+    "dest" : "",
+    "dest.alias" : "",
+    "dest.project" : "",
+    "dest.logStoreName" : "",
+    "dest.region" : "",
+    "dest.userId" : "",
+    "dest.ak" : "",
+    "dest.sk" : "",
+    "dest.roleName" : "",
+    "isPreprocessor" : "",
+    "postMode" : "",
+    "keepFailureLog" : "",
+    "failureLogKey" : ""
+  }
+}

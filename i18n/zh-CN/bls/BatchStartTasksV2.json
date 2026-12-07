@@ -1,0 +1,6 @@
+{
+  "BatchStartTasksV2" : {
+    "tasks" : "待启动的任务列表。列表中不存在或不属于当前租户的任务会被跳过；已经是 `Running` 的任务不重复操作",
+    "tasks.taskId" : "任务 ID"
+  }
+}

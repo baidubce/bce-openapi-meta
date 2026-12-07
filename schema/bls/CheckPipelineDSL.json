@@ -1,0 +1,117 @@
+{
+  "name" : "CheckPipelineDSL",
+  "method" : "POST",
+  "uri" : "/v1/pipeline/dsl/check",
+  "parameters" : [ {
+    "name" : "dsl",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.CheckPipelineDSL.dsl"
+  }, {
+    "name" : "dest",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CheckPipelineDSL.dest",
+    "sub_parameters" : [ {
+      "name" : "project",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.dest.project"
+    }, {
+      "name" : "logStoreName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.dest.logStoreName"
+    }, {
+      "name" : "startTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.dest.startTime"
+    }, {
+      "name" : "alias",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.dest.alias"
+    }, {
+      "name" : "region",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.dest.region"
+    }, {
+      "name" : "userId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.dest.userId"
+    }, {
+      "name" : "ak",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.dest.ak"
+    }, {
+      "name" : "sk",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.dest.sk"
+    }, {
+      "name" : "roleName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.dest.roleName"
+    } ]
+  }, {
+    "name" : "src",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CheckPipelineDSL.src",
+    "sub_parameters" : [ {
+      "name" : "project",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.src.project"
+    }, {
+      "name" : "logStoreName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.src.logStoreName"
+    }, {
+      "name" : "startTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.src.startTime"
+    }, {
+      "name" : "alias",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.src.alias"
+    }, {
+      "name" : "region",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.src.region"
+    }, {
+      "name" : "userId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.src.userId"
+    }, {
+      "name" : "ak",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.src.ak"
+    }, {
+      "name" : "sk",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.src.sk"
+    }, {
+      "name" : "roleName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CheckPipelineDSL.src.roleName"
+    } ]
+  } ],
+  "desc_key" : "bls.CheckPipelineDSL.desc"
+}

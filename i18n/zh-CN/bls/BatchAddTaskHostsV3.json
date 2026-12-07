@@ -1,0 +1,7 @@
+{
+  "BatchAddTaskHostsV3" : {
+    "taskID" : "任务 ID。任务不存在或不属于当前租户时返回 404",
+    "instances" : "待添加的主机。空列表直接返回成功。主机必须属于当前租户，且采集器版本满足任务配置要求；已绑定的主机返回 409",
+    "instances.instanceID" : "主机 ID"
+  }
+}

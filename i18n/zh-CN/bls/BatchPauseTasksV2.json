@@ -1,0 +1,6 @@
+{
+  "BatchPauseTasksV2" : {
+    "tasks" : "待暂停的任务列表。列表中不存在或不属于当前租户的任务会被跳过；已经是 `Paused` 的任务不重复操作",
+    "tasks.taskId" : "任务 ID"
+  }
+}

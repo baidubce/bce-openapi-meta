@@ -1,0 +1,124 @@
+{
+  "name" : "CreatePipelineTask",
+  "method" : "POST",
+  "uri" : "/v{version}/pipeline",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.CreatePipelineTask.name"
+  }, {
+    "name" : "src",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.CreatePipelineTask.src",
+    "sub_parameters" : [ {
+      "name" : "project",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.src.project"
+    }, {
+      "name" : "logStoreName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.src.logStoreName"
+    }, {
+      "name" : "startTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.src.startTime"
+    }, {
+      "name" : "endTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.src.endTime"
+    } ]
+  }, {
+    "name" : "dsl",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreatePipelineTask.dsl"
+  }, {
+    "name" : "dest",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreatePipelineTask.dest",
+    "sub_parameters" : [ {
+      "name" : "alias",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.dest.alias"
+    }, {
+      "name" : "project",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.dest.project"
+    }, {
+      "name" : "logStoreName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.dest.logStoreName"
+    }, {
+      "name" : "region",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.dest.region"
+    }, {
+      "name" : "userId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.dest.userId"
+    }, {
+      "name" : "ak",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.dest.ak"
+    }, {
+      "name" : "sk",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.dest.sk"
+    }, {
+      "name" : "roleName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.CreatePipelineTask.dest.roleName"
+    } ]
+  }, {
+    "name" : "isPreprocessor",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreatePipelineTask.isPreprocessor"
+  }, {
+    "name" : "postMode",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreatePipelineTask.postMode"
+  }, {
+    "name" : "keepFailureLog",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreatePipelineTask.keepFailureLog"
+  }, {
+    "name" : "failureLogKey",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.CreatePipelineTask.failureLogKey"
+  } ],
+  "desc_key" : "bls.CreatePipelineTask.desc"
+}

@@ -1,0 +1,17 @@
+{
+  "ListTask" : {
+    "taskIDPattern" : "",
+    "taskNamePattern" : "",
+    "logStoreNamePattern" : "",
+    "logStoreName" : "",
+    "project" : "",
+    "taskStatus" : "",
+    "onlyTaskStatus" : "",
+    "orderBy" : "",
+    "orderDir" : "",
+    "offset" : "",
+    "size" : "",
+    "tagKey" : "",
+    "tagValue" : ""
+  }
+}

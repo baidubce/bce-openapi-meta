@@ -1,0 +1,11 @@
+{
+  "DescribeLogReduceSample" : {
+    "action" : "固定为 `DescribeLogReduceSample`",
+    "id" : "日志聚类任务 ID，即创建接口返回的 `result.id`",
+    "pattern" : "聚类模式，对应结果中的 `patterns[].pattern`。与 `patternRegexp` 二选一，至少传一个；只传 `pattern` 时由服务端按任务参数现算正则",
+    "patternRegexp" : "反查原始日志用的正则，对应结果中的 `patterns[].pattern_regexp`。与 `pattern` 同时传时以 `patternRegexp` 为准",
+    "startDateTime" : "起始时间，UTC 时间，ISO8601 格式，例如 `2026-08-26T05:13:38Z`，包含起始时间；不传时回退到聚类任务的时间范围",
+    "endDateTime" : "结束时间，UTC 时间，ISO8601 格式，例如 `2026-08-26T05:28:38Z`，不包含结束时间；不传时回退到聚类任务的时间范围",
+    "limit" : "返回的样例条数，默认 20，最大 1000"
+  }
+}
