@@ -1,0 +1,13 @@
+{
+  "ListTaskHost" : {
+    "taskID" : "任务 ID。任务不存在或不属于当前租户时返回 404",
+    "instanceIDPattern" : "按主机 ID 模糊匹配，不传表示不过滤",
+    "instanceNamePattern" : "按主机名模糊匹配，不传表示不过滤",
+    "instanceIPPattern" : "按主机 IP 模糊匹配，不传表示不过滤",
+    "statusPattern" : "按状态精确匹配，不传表示不过滤。不传时，状态为 `Running` 或 `Registered` 的主机会改用任务映射状态",
+    "groupID" : "主机组 ID。传入且不是 `Default` 时，只返回同时属于该主机组的主机",
+    "offset" : "分页起始偏移。`offset` 与 `size` 都不传时返回全部主机；只传其中一个时必须是非负整数，否则返回 400",
+    "size" : "分页大小。与 `offset` 都不传时返回全部；传入时必须是非负整数",
+    "locale" : "错误文案语言，大小写不敏感。取值为 `en`、`en-us`、`en_us` 时 `errors` 保持原文；其他取值或不传时，能匹配到的采集错误会转换为中文"
+  }
+}

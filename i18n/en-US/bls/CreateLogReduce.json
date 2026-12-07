@@ -1,0 +1,14 @@
+{
+  "CreateLogReduce" : {
+    "action" : "",
+    "project" : "",
+    "logstoreName" : "",
+    "logStreamName" : "",
+    "query" : "",
+    "sourceFields" : "",
+    "aggFields" : "",
+    "from" : "",
+    "to" : "",
+    "params" : ""
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "DescribeLogReduceResult" : {
+    "action" : "固定为 `DescribeLogReduceResult`",
+    "id" : "日志聚类任务 ID，即创建接口返回的 `result.id`"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name" : "ListPipelineDSL",
+  "method" : "GET",
+  "uri" : "/v1/pipeline/function/list",
+  "parameters" : [ ],
+  "desc_key" : "bls.ListPipelineDSL.desc"
+}

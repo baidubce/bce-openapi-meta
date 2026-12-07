@@ -1,0 +1,19 @@
+{
+  "name" : "DebugPipelineDSL",
+  "method" : "POST",
+  "uri" : "/v1/pipeline/dsl/debug",
+  "parameters" : [ {
+    "name" : "dsl",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.DebugPipelineDSL.dsl"
+  }, {
+    "name" : "sampleLogs",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.DebugPipelineDSL.sampleLogs"
+  } ],
+  "desc_key" : "bls.DebugPipelineDSL.desc"
+}

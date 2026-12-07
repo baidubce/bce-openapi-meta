@@ -1,0 +1,7 @@
+{
+  "BatchDeleteTaskHostV3" : {
+    "taskID" : "任务 ID。任务不存在或不属于当前租户时返回 404",
+    "instances" : "待移除的主机。空列表直接返回成功。主机必须属于当前租户；主机未绑定该任务时仍返回成功",
+    "instances.instanceID" : "主机 ID"
+  }
+}

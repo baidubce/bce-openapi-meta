@@ -1,0 +1,17 @@
+{
+  "ListTask" : {
+    "taskIDPattern" : "按任务 ID 模糊匹配，默认空串表示不过滤。兼容旧参数名 `taskIdPattern`，两者同时出现时以 `taskIDPattern` 为准",
+    "taskNamePattern" : "按任务名称模糊匹配，默认空串表示不过滤",
+    "logStoreNamePattern" : "按投递日志集名称模糊匹配，默认空串表示不过滤",
+    "logStoreName" : "按投递日志集名称精确匹配，默认空串表示不过滤",
+    "project" : "按日志组名称精确匹配，默认空串表示不过滤",
+    "taskStatus" : "按任务状态精确匹配。任务本身状态取值为 `Running`、`Paused`、`Stopped`；不传表示不过滤。不传且 `onlyTaskStatus` 为 false 时，若采集器映射异常，返回的 `status` 可能为 `Abnormal`",
+    "onlyTaskStatus" : "是否只返回任务本身状态、不做采集器异常状态修正。v3 路径下默认 `true`；显式传入时以传入值为准，无法解析为布尔值时按 `false` 处理",
+    "orderBy" : "排序字段，取值 `createdat`、`updatedat`、`name`，大小写不敏感。其他取值或不传时按 `createdat` 排序",
+    "orderDir" : "排序方向，默认 `DESC`。常用取值为 `ASC`、`DESC`",
+    "offset" : "分页起始偏移，从 0 开始，默认 0。与 `size` 均不能为负数，否则返回 400",
+    "size" : "分页大小，默认 10。与 `offset` 均不能为负数，否则返回 400",
+    "tagKey" : "按标签键过滤。传入后只返回绑定了该标签键的任务；不传表示不过滤",
+    "tagValue" : "按标签值过滤，需配合 `tagKey` 使用。不传表示匹配该键下的全部标签值；显式传空串表示只匹配标签值为空的绑定"
+  }
+}

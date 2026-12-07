@@ -1,0 +1,32 @@
+{
+  "name" : "BatchDeleteTaskHostV3",
+  "method" : "DELETE",
+  "uri" : "/v{version}/task/{taskID}/instance",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "3",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "taskID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "bls.BatchDeleteTaskHostV3.taskID"
+  }, {
+    "name" : "instances",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.BatchDeleteTaskHostV3.instances",
+    "sub_parameters" : [ {
+      "name" : "instanceID",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.BatchDeleteTaskHostV3.instances.instanceID"
+    } ]
+  } ],
+  "desc_key" : "bls.BatchDeleteTaskHostV3.desc"
+}

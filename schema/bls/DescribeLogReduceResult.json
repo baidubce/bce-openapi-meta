@@ -1,0 +1,26 @@
+{
+  "name" : "DescribeLogReduceResult",
+  "method" : "POST",
+  "uri" : "/v{version}/bls?action=DescribeLogReduceResult",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "3",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "action",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "bls.DescribeLogReduceResult.action"
+  }, {
+    "name" : "id",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.DescribeLogReduceResult.id"
+  } ],
+  "desc_key" : "bls.DescribeLogReduceResult.desc"
+}

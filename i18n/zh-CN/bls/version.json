@@ -5,275 +5,468 @@
   "apis" : {
     "CreateDownloadTask" : {
       "title" : "创建下载任务CreateDownloadTask",
-      "summary" : "创建下载任务CreateDownloadTask"
+      "summary" : "创建下载任务CreateDownloadTask",
+      "product_sub_category_name" : "下载日志Download接口"
     },
     "ListLogStore" : {
       "title" : "获取日志集列表ListLogStore",
-      "summary" : "获取日志集列表ListLogStore"
+      "summary" : "获取日志集列表ListLogStore",
+      "product_sub_category_name" : "日志集LogStore接口"
     },
     "BatchGetLogStore" : {
       "title" : "批量获取日志集BatchGetLogStore",
-      "summary" : "批量获取日志集BatchGetLogStore"
+      "summary" : "批量获取日志集BatchGetLogStore",
+      "product_sub_category_name" : "日志集LogStore接口"
     },
     "UpdateProject" : {
       "title" : "更新日志组UpdateProject",
-      "summary" : "更新日志组UpdateProject"
+      "summary" : "更新日志组UpdateProject",
+      "product_sub_category_name" : "日志组Project接口"
     },
     "CreateLogStoreTemplate" : {
       "title" : "创建日志集模板CreateLogStoreTemplate",
-      "summary" : "创建日志集模板CreateLogStoreTemplate"
+      "summary" : "创建日志集模板CreateLogStoreTemplate",
+      "product_sub_category_name" : "日志集模板LogStoreTemplate接口"
     },
     "UpdateLogStoreTemplate" : {
       "title" : "更新日志集模板UpdateLogStoreTemplate",
-      "summary" : "更新日志集模板UpdateLogStoreTemplate"
+      "summary" : "更新日志集模板UpdateLogStoreTemplate",
+      "product_sub_category_name" : "日志集模板LogStoreTemplate接口"
     },
     "DeleteLogStoreTemplates" : {
       "title" : "删除日志集模板DeleteLogStoreTemplates",
-      "summary" : "删除日志集模板DeleteLogStoreTemplates"
+      "summary" : "删除日志集模板DeleteLogStoreTemplates",
+      "product_sub_category_name" : "日志集模板LogStoreTemplate接口"
     },
     "DescribeLogStoreTemplate" : {
       "title" : "获取日志集模板详情DescribeLogStoreTemplate",
-      "summary" : "获取日志集模板详情DescribeLogStoreTemplate"
+      "summary" : "获取日志集模板详情DescribeLogStoreTemplate",
+      "product_sub_category_name" : "日志集模板LogStoreTemplate接口"
     },
     "DescribeLogStoreTemplates" : {
       "title" : "获取日志集模板列表DescribeLogStoreTemplates",
-      "summary" : "获取日志集模板列表DescribeLogStoreTemplates"
+      "summary" : "获取日志集模板列表DescribeLogStoreTemplates",
+      "product_sub_category_name" : "日志集模板LogStoreTemplate接口"
     },
     "DescribeAlarmPolicy" : {
       "title" : "获取报警策略详情DescribeAlarmPolicy",
-      "summary" : "获取报警策略详情DescribeAlarmPolicy"
+      "summary" : "获取报警策略详情DescribeAlarmPolicy",
+      "product_sub_category_name" : "报警Alarm接口"
     },
     "DescribeAlarmRecord" : {
       "title" : "获取报警历史详情DescribeAlarmRecord",
-      "summary" : "获取报警历史详情DescribeAlarmRecord"
+      "summary" : "获取报警历史详情DescribeAlarmRecord",
+      "product_sub_category_name" : "报警Alarm接口"
     },
     "EnableAlarmPolicy" : {
       "title" : "启用报警策略EnableAlarmPolicy",
-      "summary" : "启用报警策略EnableAlarmPolicy"
+      "summary" : "启用报警策略EnableAlarmPolicy",
+      "product_sub_category_name" : "报警Alarm接口"
     },
     "DisableAlarmPolicy" : {
       "title" : "禁用报警策略DisableAlarmPolicy",
-      "summary" : "禁用报警策略DisableAlarmPolicy"
+      "summary" : "禁用报警策略DisableAlarmPolicy",
+      "product_sub_category_name" : "报警Alarm接口"
     },
     "DeleteAlarmPolicy" : {
       "title" : "删除报警策略DeleteAlarmPolicy",
-      "summary" : "删除报警策略DeleteAlarmPolicy"
+      "summary" : "删除报警策略DeleteAlarmPolicy",
+      "product_sub_category_name" : "报警Alarm接口"
     },
     "ListAlarmExecutionStats" : {
       "title" : "获取报警执行统计ListAlarmExecutionStats",
-      "summary" : "获取报警执行统计ListAlarmExecutionStats"
+      "summary" : "获取报警执行统计ListAlarmExecutionStats",
+      "product_sub_category_name" : "报警Alarm接口"
     },
     "CreateTask" : {
       "title" : "创建传输任务CreateTask",
-      "summary" : "创建传输任务CreateTask"
+      "summary" : "创建传输任务CreateTask",
+      "product_sub_category_name" : "传输任务Task接口"
     },
     "ListAlarmRecord" : {
       "title" : "获取报警历史列表ListAlarmRecord",
-      "summary" : "获取报警历史列表ListAlarmRecord"
+      "summary" : "获取报警历史列表ListAlarmRecord",
+      "product_sub_category_name" : "报警Alarm接口"
     },
     "PullLogRecord" : {
       "title" : "获取日志记录PullLogRecord",
-      "summary" : "获取日志记录PullLogRecord"
+      "summary" : "获取日志记录PullLogRecord",
+      "product_sub_category_name" : "日志记录LogRecord接口"
     },
     "QueryLogRecord" : {
       "title" : "检索分析日志QueryLogRecord",
-      "summary" : "检索分析日志QueryLogRecord"
+      "summary" : "检索分析日志QueryLogRecord",
+      "product_sub_category_name" : "日志记录LogRecord接口"
     },
     "QueryLogHistogram" : {
       "title" : "直方图接口QueryLogHistogram",
-      "summary" : "直方图接口QueryLogHistogram"
+      "summary" : "直方图接口QueryLogHistogram",
+      "product_sub_category_name" : "日志记录LogRecord接口"
     },
     "TermsEnum" : {
       "title" : "推荐字段取值 TermsEnum",
-      "summary" : "推荐字段取值 TermsEnum"
-    },
-    "CreateLogStore" : {
-      "title" : "创建日志集CreateLogStore",
-      "summary" : "创建日志集CreateLogStore"
-    },
-    "CreateFastQuery" : {
-      "title" : "创建快速查询CreateFastQuery",
-      "summary" : "创建快速查询CreateFastQuery"
-    },
-    "DeleteLogStore" : {
-      "title" : "删除日志集DeleteLogStore",
-      "summary" : "删除日志集DeleteLogStore"
-    },
-    "UpdateLogStore" : {
-      "title" : "修改日志集UpdateLogStore",
-      "summary" : "修改日志集UpdateLogStore"
-    },
-    "DescribeFastQuery" : {
-      "title" : "获取快速查询详情DescribeFastQuery",
-      "summary" : "获取快速查询详情DescribeFastQuery"
-    },
-    "ListFastQuery" : {
-      "title" : "获取快速查询列表ListFastQuery",
-      "summary" : "获取快速查询列表ListFastQuery"
-    },
-    "PushLogRecord" : {
-      "title" : "推送日志",
-      "summary" : "推送日志"
-    },
-    "ListLogStream" : {
-      "title" : "获取日志流列表ListLogStream",
-      "summary" : "获取日志流列表ListLogStream"
-    },
-    "CreateIndex" : {
-      "title" : "创建索引CreateIndex",
-      "summary" : "创建索引CreateIndex"
-    },
-    "UpdateIndex" : {
-      "title" : "更新索引UpdateIndex",
-      "summary" : "更新索引UpdateIndex"
-    },
-    "ListAlarmExecutions" : {
-      "title" : "获取报警执行列表ListAlarmExecutions",
-      "summary" : "获取报警执行列表ListAlarmExecutions"
-    },
-    "DeleteIndex" : {
-      "title" : "删除索引DeleteIndex",
-      "summary" : "删除索引DeleteIndex"
-    },
-    "DescribeIndex" : {
-      "title" : "获取索引详情DescribeIndex",
-      "summary" : "获取索引详情DescribeIndex"
-    },
-    "UpdateTask" : {
-      "title" : "更新传输任务UpdateTask",
-      "summary" : "更新传输任务UpdateTask"
-    },
-    "UpdateFastQuery" : {
-      "title" : "更新快速查询UpdateFastQuery",
-      "summary" : "更新快速查询UpdateFastQuery"
-    },
-    "DeleteFastQuery" : {
-      "title" : "删除快速查询DeleteFastQuery",
-      "summary" : "删除快速查询DeleteFastQuery"
-    },
-    "ListProject" : {
-      "title" : "日志组列表",
-      "summary" : "日志组列表"
-    },
-    "CreateLogShipper" : {
-      "title" : "创建日志投递CreateLogShipper",
-      "summary" : "创建日志投递CreateLogShipper"
-    },
-    "DescribeProject" : {
-      "title" : "日志组详情",
-      "summary" : "日志组详情"
-    },
-    "UpdateLogShipper" : {
-      "title" : "更新日志投递UpdateLogShipper",
-      "summary" : "更新日志投递UpdateLogShipper"
-    },
-    "DeleteSingleLogShipper" : {
-      "title" : "删除日志投递任务DeleteSingleLogShipper",
-      "summary" : "删除日志投递任务DeleteSingleLogShipper"
-    },
-    "GetLogShipper" : {
-      "title" : "获取日志投递详情GetLogShipper",
-      "summary" : "获取日志投递详情GetLogShipper"
-    },
-    "ListLogShipper" : {
-      "title" : "获取日志投递列表ListLogShipper",
-      "summary" : "获取日志投递列表ListLogShipper"
-    },
-    "ListLogShipperRecord" : {
-      "title" : "获取日志投递记录ListLogShipperRecord",
-      "summary" : "获取日志投递记录ListLogShipperRecord"
-    },
-    "BulkDeleteLogShipper" : {
-      "title" : "批量删除日志投递任务BulkDeleteLogShipper",
-      "summary" : "批量删除日志投递任务BulkDeleteLogShipper"
-    },
-    "CreateAlarmPolicy" : {
-      "title" : "创建报警策略CreateAlarmPolicy",
-      "summary" : "创建报警策略CreateAlarmPolicy"
-    },
-    "UpdateAlarmPolicy" : {
-      "title" : "更新报警策略UpdateAlarmPolicy",
-      "summary" : "更新报警策略UpdateAlarmPolicy"
-    },
-    "CreateProject" : {
-      "title" : "创建日志组",
-      "summary" : "创建日志组"
-    },
-    "ListAlarmPolicy" : {
-      "title" : "获取报警策略列表ListAlarmPolicy",
-      "summary" : "获取报警策略列表ListAlarmPolicy"
-    },
-    "ValidateAlarmPolicySQL" : {
-      "title" : "检验报警策略查询语句ValidateAlarmPolicySQL",
-      "summary" : "检验报警策略查询语句ValidateAlarmPolicySQL"
-    },
-    "ValidateAlarmCondition" : {
-      "title" : "检验报警策略执行条件ValidateAlarmCondition",
-      "summary" : "检验报警策略执行条件ValidateAlarmCondition"
+      "summary" : "推荐字段取值 TermsEnum",
+      "product_sub_category_name" : "兼容Elasticsearch接口"
     },
     "AsyncSearch" : {
       "title" : "检索和分析BLS日志 AsyncSearch",
-      "summary" : "检索和分析BLS日志 AsyncSearch"
+      "summary" : "检索和分析BLS日志 AsyncSearch",
+      "product_sub_category_name" : "兼容Elasticsearch接口"
+    },
+    "CreateLogStore" : {
+      "title" : "创建日志集CreateLogStore",
+      "summary" : "创建日志集CreateLogStore",
+      "product_sub_category_name" : "日志集LogStore接口"
+    },
+    "CreateFastQuery" : {
+      "title" : "创建快速查询CreateFastQuery",
+      "summary" : "创建快速查询CreateFastQuery",
+      "product_sub_category_name" : "快速查询FastQuery接口"
+    },
+    "DeleteLogStore" : {
+      "title" : "删除日志集DeleteLogStore",
+      "summary" : "删除日志集DeleteLogStore",
+      "product_sub_category_name" : "日志集LogStore接口"
+    },
+    "UpdateLogStore" : {
+      "title" : "修改日志集UpdateLogStore",
+      "summary" : "修改日志集UpdateLogStore",
+      "product_sub_category_name" : "日志集LogStore接口"
+    },
+    "DescribeFastQuery" : {
+      "title" : "获取快速查询详情DescribeFastQuery",
+      "summary" : "获取快速查询详情DescribeFastQuery",
+      "product_sub_category_name" : "快速查询FastQuery接口"
+    },
+    "ListFastQuery" : {
+      "title" : "获取快速查询列表ListFastQuery",
+      "summary" : "获取快速查询列表ListFastQuery",
+      "product_sub_category_name" : "快速查询FastQuery接口"
+    },
+    "PushLogRecord" : {
+      "title" : "推送日志",
+      "summary" : "推送日志",
+      "product_sub_category_name" : "日志记录LogRecord接口"
+    },
+    "ListLogStream" : {
+      "title" : "获取日志流列表ListLogStream",
+      "summary" : "获取日志流列表ListLogStream",
+      "product_sub_category_name" : "日志流LogStream接口"
+    },
+    "ListTaskHost" : {
+      "title" : "查询任务的主机列表",
+      "summary" : "查询任务的主机列表",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "CreateIndex" : {
+      "title" : "创建索引CreateIndex",
+      "summary" : "创建索引CreateIndex",
+      "product_sub_category_name" : "索引Index接口"
+    },
+    "UpdateIndex" : {
+      "title" : "更新索引UpdateIndex",
+      "summary" : "更新索引UpdateIndex",
+      "product_sub_category_name" : "索引Index接口"
+    },
+    "ListAlarmExecutions" : {
+      "title" : "获取报警执行列表ListAlarmExecutions",
+      "summary" : "获取报警执行列表ListAlarmExecutions",
+      "product_sub_category_name" : "报警Alarm接口"
+    },
+    "ListTask" : {
+      "title" : "查询任务列表",
+      "summary" : "查询任务列表",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "DeleteIndex" : {
+      "title" : "删除索引DeleteIndex",
+      "summary" : "删除索引DeleteIndex",
+      "product_sub_category_name" : "索引Index接口"
+    },
+    "DescribeIndex" : {
+      "title" : "获取索引详情DescribeIndex",
+      "summary" : "获取索引详情DescribeIndex",
+      "product_sub_category_name" : "索引Index接口"
+    },
+    "UpdateTask" : {
+      "title" : "更新传输任务UpdateTask",
+      "summary" : "更新传输任务UpdateTask",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "DescribeTask" : {
+      "title" : "查询任务详情",
+      "summary" : "查询任务详情",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "CreateLogReduce" : {
+      "title" : "创建日志聚类任务",
+      "summary" : "创建日志聚类任务",
+      "product_sub_category_name" : "日志聚类LogReduce接口"
+    },
+    "UpdateFastQuery" : {
+      "title" : "更新快速查询UpdateFastQuery",
+      "summary" : "更新快速查询UpdateFastQuery",
+      "product_sub_category_name" : "快速查询FastQuery接口"
+    },
+    "DescribeLogReduceResult" : {
+      "title" : "获取日志聚类任务结果",
+      "summary" : "获取日志聚类任务结果",
+      "product_sub_category_name" : "日志聚类LogReduce接口"
+    },
+    "DeleteFastQuery" : {
+      "title" : "删除快速查询DeleteFastQuery",
+      "summary" : "删除快速查询DeleteFastQuery",
+      "product_sub_category_name" : "快速查询FastQuery接口"
+    },
+    "DescribeLogReduceSample" : {
+      "title" : "获取日志聚类样例日志",
+      "summary" : "获取日志聚类样例日志",
+      "product_sub_category_name" : "日志聚类LogReduce接口"
+    },
+    "AnalyzeTimestampV3" : {
+      "title" : "解析时间戳",
+      "summary" : "解析时间戳",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "ListProject" : {
+      "title" : "日志组列表",
+      "summary" : "日志组列表",
+      "product_sub_category_name" : "日志组Project接口"
+    },
+    "CreateLogShipper" : {
+      "title" : "创建日志投递CreateLogShipper",
+      "summary" : "创建日志投递CreateLogShipper",
+      "product_sub_category_name" : " 日志投递LogShipper接口"
+    },
+    "BatchStartTasksV2" : {
+      "title" : "批量启动任务",
+      "summary" : "批量启动任务",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "DescribeProject" : {
+      "title" : "日志组详情",
+      "summary" : "日志组详情",
+      "product_sub_category_name" : "日志组Project接口"
+    },
+    "UpdateLogShipper" : {
+      "title" : "更新日志投递UpdateLogShipper",
+      "summary" : "更新日志投递UpdateLogShipper",
+      "product_sub_category_name" : " 日志投递LogShipper接口"
+    },
+    "BatchDeleteTasksV2" : {
+      "title" : "批量删除任务",
+      "summary" : "批量删除任务",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "DeleteSingleLogShipper" : {
+      "title" : "删除日志投递任务DeleteSingleLogShipper",
+      "summary" : "删除日志投递任务DeleteSingleLogShipper",
+      "product_sub_category_name" : " 日志投递LogShipper接口"
+    },
+    "BatchDeleteTaskHostV3" : {
+      "title" : "批量删除任务主机",
+      "summary" : "批量删除任务主机",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "GetLogShipper" : {
+      "title" : "获取日志投递详情GetLogShipper",
+      "summary" : "获取日志投递详情GetLogShipper",
+      "product_sub_category_name" : " 日志投递LogShipper接口"
+    },
+    "BatchAddTaskHostsV3" : {
+      "title" : "批量添加任务主机",
+      "summary" : "批量添加任务主机",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "ListLogShipper" : {
+      "title" : "获取日志投递列表ListLogShipper",
+      "summary" : "获取日志投递列表ListLogShipper",
+      "product_sub_category_name" : " 日志投递LogShipper接口"
+    },
+    "BatchPauseTasksV2" : {
+      "title" : "批量暂停任务",
+      "summary" : "批量暂停任务",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "ListLogShipperRecord" : {
+      "title" : "获取日志投递记录ListLogShipperRecord",
+      "summary" : "获取日志投递记录ListLogShipperRecord",
+      "product_sub_category_name" : " 日志投递LogShipper接口"
+    },
+    "ParseSampleLogV3" : {
+      "title" : "解析样例日志",
+      "summary" : "解析样例日志",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "BulkDeleteLogShipper" : {
+      "title" : "批量删除日志投递任务BulkDeleteLogShipper",
+      "summary" : "批量删除日志投递任务BulkDeleteLogShipper",
+      "product_sub_category_name" : " 日志投递LogShipper接口"
+    },
+    "CreateAlarmPolicy" : {
+      "title" : "创建报警策略CreateAlarmPolicy",
+      "summary" : "创建报警策略CreateAlarmPolicy",
+      "product_sub_category_name" : "报警Alarm接口"
+    },
+    "ModifyTaskV3" : {
+      "title" : "修改单个传输任务",
+      "summary" : "修改单个传输任务",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "UpdateAlarmPolicy" : {
+      "title" : "更新报警策略UpdateAlarmPolicy",
+      "summary" : "更新报警策略UpdateAlarmPolicy",
+      "product_sub_category_name" : "报警Alarm接口"
+    },
+    "GetTimeFormats" : {
+      "title" : "查询支持的文件名时间格式",
+      "summary" : "查询支持的文件名时间格式",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
+    "CreateProject" : {
+      "title" : "创建日志组",
+      "summary" : "创建日志组",
+      "product_sub_category_name" : "日志组Project接口"
+    },
+    "ListAlarmPolicy" : {
+      "title" : "获取报警策略列表ListAlarmPolicy",
+      "summary" : "获取报警策略列表ListAlarmPolicy",
+      "product_sub_category_name" : "报警Alarm接口"
+    },
+    "ValidateAlarmPolicySQL" : {
+      "title" : "检验报警策略查询语句ValidateAlarmPolicySQL",
+      "summary" : "检验报警策略查询语句ValidateAlarmPolicySQL",
+      "product_sub_category_name" : "报警Alarm接口"
+    },
+    "ValidateAlarmCondition" : {
+      "title" : "检验报警策略执行条件ValidateAlarmCondition",
+      "summary" : "检验报警策略执行条件ValidateAlarmCondition",
+      "product_sub_category_name" : "报警Alarm接口"
+    },
+    "DebugPipelineDSL" : {
+      "title" : "调试数据加工语句",
+      "summary" : "调试数据加工语句",
+      "product_sub_category_name" : "数据加工Pipeline接口"
+    },
+    "CheckPipelineDSL" : {
+      "title" : "检查服务端数据加工语法",
+      "summary" : "检查服务端数据加工语法",
+      "product_sub_category_name" : "数据加工Pipeline接口"
     },
     "DeleteProject" : {
       "title" : "删除日志组",
-      "summary" : "删除日志组"
+      "summary" : "删除日志组",
+      "product_sub_category_name" : "日志组Project接口"
+    },
+    "ListPipelineTask" : {
+      "title" : "查询加工任务列表",
+      "summary" : "查询加工任务列表",
+      "product_sub_category_name" : "数据加工Pipeline接口"
+    },
+    "DescribePipelineTask" : {
+      "title" : "查询加工任务详情",
+      "summary" : "查询加工任务详情",
+      "product_sub_category_name" : "数据加工Pipeline接口"
     },
     "GetDownloadTaskLink" : {
       "title" : "获取下载任务地址GetDownloadTaskLink",
-      "summary" : "获取下载任务地址GetDownloadTaskLink"
+      "summary" : "获取下载任务地址GetDownloadTaskLink",
+      "product_sub_category_name" : "下载日志Download接口"
+    },
+    "CreatePipelineTask" : {
+      "title" : "创建加工任务",
+      "summary" : "创建加工任务",
+      "product_sub_category_name" : "数据加工Pipeline接口"
     },
     "DeleteDownloadTask" : {
       "title" : "删除下载任务DeleteDownloadTask",
-      "summary" : "删除下载任务DeleteDownloadTask"
+      "summary" : "删除下载任务DeleteDownloadTask",
+      "product_sub_category_name" : "下载日志Download接口"
+    },
+    "UpdatePipelineTask" : {
+      "title" : "更新加工任务",
+      "summary" : "更新加工任务",
+      "product_sub_category_name" : "数据加工Pipeline接口"
     },
     "DescribeDownloadTask" : {
       "title" : "获取下载任务详情DescribeDownloadTask",
-      "summary" : "获取下载任务详情DescribeDownloadTask"
+      "summary" : "获取下载任务详情DescribeDownloadTask",
+      "product_sub_category_name" : "下载日志Download接口"
+    },
+    "RestartPipeline" : {
+      "title" : "批量启动加工任务",
+      "summary" : "批量启动加工任务",
+      "product_sub_category_name" : "数据加工Pipeline接口"
     },
     "ListDownloadTask" : {
       "title" : "获取下载任务列表ListDownloadTask",
-      "summary" : "获取下载任务列表ListDownloadTask"
+      "summary" : "获取下载任务列表ListDownloadTask",
+      "product_sub_category_name" : "下载日志Download接口"
+    },
+    "StopPipeline" : {
+      "title" : "批量暂停加工任务",
+      "summary" : "批量暂停加工任务",
+      "product_sub_category_name" : "数据加工Pipeline接口"
+    },
+    "DeletePipelineTask" : {
+      "title" : "删除加工任务",
+      "summary" : "删除加工任务",
+      "product_sub_category_name" : "数据加工Pipeline接口"
+    },
+    "ListPipelineDSL" : {
+      "title" : "查询数据加工函数列表",
+      "summary" : "查询数据加工函数列表",
+      "product_sub_category_name" : "数据加工Pipeline接口"
     },
     "CreateLogStoreView" : {
       "title" : "创建日志视图CreateLogStoreView",
-      "summary" : "创建日志视图CreateLogStoreView"
+      "summary" : "创建日志视图CreateLogStoreView",
+      "product_sub_category_name" : "日志视图LogStoreView接口"
     },
     "UpdateLogStoreView" : {
       "title" : "修改日志视图UpdateLogStoreView",
-      "summary" : "修改日志视图UpdateLogStoreView"
+      "summary" : "修改日志视图UpdateLogStoreView",
+      "product_sub_category_name" : "日志视图LogStoreView接口"
     },
     "DeleteLogStoreView" : {
       "title" : "删除日志视图DeleteLogStoreView",
-      "summary" : "删除日志视图DeleteLogStoreView"
+      "summary" : "删除日志视图DeleteLogStoreView",
+      "product_sub_category_name" : "日志视图LogStoreView接口"
     },
     "ListLogStoreView" : {
       "title" : "获取日志视图列表ListLogStoreView",
-      "summary" : "获取日志视图列表ListLogStoreView"
+      "summary" : "获取日志视图列表ListLogStoreView",
+      "product_sub_category_name" : "日志视图LogStoreView接口"
     },
     "DescribeLogStoreView" : {
       "title" : "获取日志视图详情DescribeLogStoreView",
-      "summary" : "获取日志视图详情DescribeLogStoreView"
+      "summary" : "获取日志视图详情DescribeLogStoreView",
+      "product_sub_category_name" : "日志视图LogStoreView接口"
     },
     "ResolveIndex" : {
       "title" : "查询索引列表 ResolveIndex",
-      "summary" : "查询索引列表 ResolveIndex"
+      "summary" : "查询索引列表 ResolveIndex",
+      "product_sub_category_name" : "兼容Elasticsearch接口"
     },
     "FieldCaps" : {
       "title" : "获取索引字段列表 FieldCaps",
-      "summary" : "获取索引字段列表 FieldCaps"
+      "summary" : "获取索引字段列表 FieldCaps",
+      "product_sub_category_name" : "兼容Elasticsearch接口"
     },
     "DescribeLogStore" : {
       "title" : "获取日志集详情DescribeLogStore",
-      "summary" : "获取日志集详情DescribeLogStore"
+      "summary" : "获取日志集详情DescribeLogStore",
+      "product_sub_category_name" : "日志集LogStore接口"
     },
     "SetSingleLogShipperStatus" : {
       "title" : "设置日志投递任务状态SetSingleLogShipperStatus",
-      "summary" : "设置日志投递任务状态SetSingleLogShipperStatus"
+      "summary" : "设置日志投递任务状态SetSingleLogShipperStatus",
+      "product_sub_category_name" : " 日志投递LogShipper接口"
     },
     "BulkSetLogShipperStatus" : {
       "title" : "批量设置日志投递任务状态BulkSetLogShipperStatus",
-      "summary" : "批量设置日志投递任务状态BulkSetLogShipperStatus"
+      "summary" : "批量设置日志投递任务状态BulkSetLogShipperStatus",
+      "product_sub_category_name" : " 日志投递LogShipper接口"
     }
   }
 }

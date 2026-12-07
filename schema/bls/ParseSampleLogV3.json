@@ -1,0 +1,161 @@
+{
+  "name" : "ParseSampleLogV3",
+  "method" : "POST",
+  "uri" : "/v{version}/log/sample?parse",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "3",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "parse",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "bls.ParseSampleLogV3.parse"
+  }, {
+    "name" : "processType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.ParseSampleLogV3.processType"
+  }, {
+    "name" : "processConfig",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.ParseSampleLogV3.processConfig",
+    "sub_parameters" : [ {
+      "name" : "sampleLog",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.sampleLog"
+    }, {
+      "name" : "regex",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.regex"
+    }, {
+      "name" : "separator",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.separator"
+    }, {
+      "name" : "quote",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.quote"
+    }, {
+      "name" : "kvKeyIndex",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.kvKeyIndex"
+    }, {
+      "name" : "kvValueIndex",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.kvValueIndex"
+    }, {
+      "name" : "renames",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.renames",
+      "sub_parameters" : [ {
+        "name" : "origin",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "bls.ParseSampleLogV3.processConfig.renames.origin"
+      }, {
+        "name" : "destination",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "bls.ParseSampleLogV3.processConfig.renames.destination"
+      } ]
+    }, {
+      "name" : "collect",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.collect",
+      "sub_parameters" : [ {
+        "name" : "field",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "bls.ParseSampleLogV3.processConfig.collect.field"
+      }, {
+        "name" : "regex",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "bls.ParseSampleLogV3.processConfig.collect.regex"
+      } ]
+    }, {
+      "name" : "drop",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.drop",
+      "sub_parameters" : [ {
+        "name" : "field",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "bls.ParseSampleLogV3.processConfig.drop.field"
+      }, {
+        "name" : "regex",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "bls.ParseSampleLogV3.processConfig.drop.regex"
+      } ]
+    }, {
+      "name" : "field",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.field"
+    }, {
+      "name" : "mode",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.mode"
+    }, {
+      "name" : "match",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.match"
+    }, {
+      "name" : "replacement",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.replacement"
+    }, {
+      "name" : "result",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.result"
+    }, {
+      "name" : "key",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.key"
+    }, {
+      "name" : "iv",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.iv"
+    }, {
+      "name" : "padStyle",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.padStyle"
+    }, {
+      "name" : "inputFormat",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.inputFormat"
+    }, {
+      "name" : "outputFormat",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.ParseSampleLogV3.processConfig.outputFormat"
+    } ]
+  } ],
+  "desc_key" : "bls.ParseSampleLogV3.desc"
+}

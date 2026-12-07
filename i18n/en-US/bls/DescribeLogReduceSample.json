@@ -1,0 +1,11 @@
+{
+  "DescribeLogReduceSample" : {
+    "action" : "",
+    "id" : "",
+    "pattern" : "",
+    "patternRegexp" : "",
+    "startDateTime" : "",
+    "endDateTime" : "",
+    "limit" : ""
+  }
+}

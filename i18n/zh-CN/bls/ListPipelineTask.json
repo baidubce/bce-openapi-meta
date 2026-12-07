@@ -1,0 +1,13 @@
+{
+  "ListPipelineTask" : {
+    "project" : "按源端日志组精确匹配。源端未填日志组时按 `default` 参与匹配。不传表示不过滤",
+    "pipelineNamePattern" : "按任务名称模糊匹配，名称包含该字符串即命中。不传表示不过滤",
+    "pipelineIdPattern" : "按任务 ID 模糊匹配，ID 包含该字符串即命中。不传表示不过滤",
+    "logStoreNamePattern" : "按源端日志集名称模糊匹配，任一源端的日志集名称包含该字符串即命中。不传表示不过滤",
+    "state" : "按任务状态精确匹配，取值与响应中的 `state` 一致，为 `SCHEDULING`、`RUNNING`、`STOPPED`、`FINISHED`。不传表示不过滤。大小写敏感，传其他值时结果为空",
+    "order" : "排序方向，只允许 `asc`、`desc`。不传时为 `desc`",
+    "orderBy" : "排序字段，只允许 `createdTime`、`updatedTime`、`name`。不传时为 `updatedTime`",
+    "pageNo" : "页码，从 1 开始。不传或小于等于 0 时为 1",
+    "pageSize" : "每页条数。不传或小于等于 0 时为 10。代码没有上限"
+  }
+}

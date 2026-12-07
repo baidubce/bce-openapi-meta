@@ -1,0 +1,7 @@
+{
+  "AnalyzeTimestampV3" : {
+    "timestampKey" : "样例日志中存放时间的字段名",
+    "dateFormat" : "时间格式，必须是服务端支持的格式，否则返回 400",
+    "sampleLog" : "样例日志"
+  }
+}

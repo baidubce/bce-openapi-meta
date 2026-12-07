@@ -1,0 +1,8 @@
+{
+  "ModifyTaskV3" : {
+    "taskID" : "任务 ID。任务不存在或不属于当前租户时返回 404",
+    "start" : "启动任务。与 `pause`、`delete` 三选一，只判断参数是否出现，值可为空。任务已经是 `Running` 时不重复操作",
+    "pause" : "暂停任务。与 `start`、`delete` 三选一，只判断参数是否出现。任务已经是 `Paused` 时不重复操作",
+    "delete" : "删除任务，任务状态置为 `Stopped` 并解绑标签。与 `start`、`pause` 三选一，只判断参数是否出现"
+  }
+}

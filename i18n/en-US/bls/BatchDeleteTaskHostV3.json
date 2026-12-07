@@ -1,0 +1,7 @@
+{
+  "BatchDeleteTaskHostV3" : {
+    "taskID" : "",
+    "instances" : "",
+    "instances.instanceID" : ""
+  }
+}

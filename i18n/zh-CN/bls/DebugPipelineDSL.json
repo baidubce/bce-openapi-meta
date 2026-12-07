@@ -1,0 +1,6 @@
+{
+  "DebugPipelineDSL" : {
+    "dsl" : "数据加工语句，不能为空。多条语句用换行分隔",
+    "sampleLogs" : "样例日志，1 到 100 条。每条必须是 JSON 对象字符串，否则该条记入 `outputs[].error`，不影响其他日志"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "BatchDeleteTasksV2" : {
+    "tasks" : "待删除的任务列表。列表中不存在或不属于当前租户的任务会被跳过",
+    "tasks.taskId" : "任务 ID"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "CheckPipelineDSL" : {
+    "dsl" : "数据加工语句，不能为空。多条语句用换行分隔",
+    "dest" : "输出目标。服务端按账号校验目标个数，非白名单账号的目标用户与当前用户不同时校验目标日志集权限；不传则跳过这两项校验",
+    "dest.project" : "日志组名称",
+    "dest.logStoreName" : "日志集名称",
+    "dest.startTime" : "加工开始时间，UTC 时间。本接口不使用",
+    "dest.alias" : "输出目标别名。本接口不使用",
+    "dest.region" : "地域。本接口不使用",
+    "dest.userId" : "目标日志集所属用户。与当前用户不同时，服务端用 `ak`、`sk` 校验权限",
+    "dest.ak" : "访问目标日志集的 Access Key，仅跨用户目标需要",
+    "dest.sk" : "访问目标日志集的 Secret Key，仅跨用户目标需要",
+    "dest.roleName" : "角色名称。本接口不使用",
+    "src" : "输入源。本接口不读取该字段，可传空数组",
+    "src.project" : "日志组名称",
+    "src.logStoreName" : "日志集名称",
+    "src.startTime" : "加工开始时间，UTC 时间。本接口不使用",
+    "src.alias" : "输出目标别名。本接口不使用",
+    "src.region" : "地域。本接口不使用",
+    "src.userId" : "目标日志集所属用户。与当前用户不同时，服务端用 `ak`、`sk` 校验权限",
+    "src.ak" : "访问目标日志集的 Access Key，仅跨用户目标需要",
+    "src.sk" : "访问目标日志集的 Secret Key，仅跨用户目标需要",
+    "src.roleName" : "角色名称。本接口不使用"
+  }
+}

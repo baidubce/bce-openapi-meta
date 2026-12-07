@@ -1,0 +1,124 @@
+{
+  "name" : "UpdatePipelineTask",
+  "method" : "PUT",
+  "uri" : "/v{version}/pipeline/{pipelineId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "pipelineId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "bls.UpdatePipelineTask.pipelineId"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.UpdatePipelineTask.name"
+  }, {
+    "name" : "src",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "bls.UpdatePipelineTask.src",
+    "sub_parameters" : [ {
+      "name" : "project",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.src.project"
+    }, {
+      "name" : "logStoreName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.src.logStoreName"
+    }, {
+      "name" : "startTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.src.startTime"
+    }, {
+      "name" : "endTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.src.endTime"
+    } ]
+  }, {
+    "name" : "dsl",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.UpdatePipelineTask.dsl"
+  }, {
+    "name" : "dest",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.UpdatePipelineTask.dest",
+    "sub_parameters" : [ {
+      "name" : "alias",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.dest.alias"
+    }, {
+      "name" : "project",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.dest.project"
+    }, {
+      "name" : "logStoreName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.dest.logStoreName"
+    }, {
+      "name" : "region",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.dest.region"
+    }, {
+      "name" : "userId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.dest.userId"
+    }, {
+      "name" : "ak",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.dest.ak"
+    }, {
+      "name" : "sk",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.dest.sk"
+    }, {
+      "name" : "roleName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "bls.UpdatePipelineTask.dest.roleName"
+    } ]
+  }, {
+    "name" : "postMode",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.UpdatePipelineTask.postMode"
+  }, {
+    "name" : "keepFailureLog",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.UpdatePipelineTask.keepFailureLog"
+  }, {
+    "name" : "failureLogKey",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "bls.UpdatePipelineTask.failureLogKey"
+  } ],
+  "desc_key" : "bls.UpdatePipelineTask.desc"
+}

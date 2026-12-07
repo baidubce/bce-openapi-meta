@@ -1,0 +1,68 @@
+{
+  "name" : "ListTaskHost",
+  "method" : "GET",
+  "uri" : "/v{version}/task/{taskID}/instance?instanceIDPattern=instanceIDPattern&instanceNamePattern=instanceNamePattern&instanceIPPattern=instanceIPPattern&statusPattern=statusPattern&groupID=groupID&offset=offset&size=size&locale=locale",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "3",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "taskID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "bls.ListTaskHost.taskID"
+  }, {
+    "name" : "instanceIDPattern",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "bls.ListTaskHost.instanceIDPattern"
+  }, {
+    "name" : "instanceNamePattern",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "bls.ListTaskHost.instanceNamePattern"
+  }, {
+    "name" : "instanceIPPattern",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "bls.ListTaskHost.instanceIPPattern"
+  }, {
+    "name" : "statusPattern",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "bls.ListTaskHost.statusPattern"
+  }, {
+    "name" : "groupID",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "bls.ListTaskHost.groupID"
+  }, {
+    "name" : "offset",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "bls.ListTaskHost.offset"
+  }, {
+    "name" : "size",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "bls.ListTaskHost.size"
+  }, {
+    "name" : "locale",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "bls.ListTaskHost.locale"
+  } ],
+  "desc_key" : "bls.ListTaskHost.desc"
+}

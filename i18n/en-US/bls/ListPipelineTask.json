@@ -1,0 +1,13 @@
+{
+  "ListPipelineTask" : {
+    "project" : "",
+    "pipelineNamePattern" : "",
+    "pipelineIdPattern" : "",
+    "logStoreNamePattern" : "",
+    "state" : "",
+    "order" : "",
+    "orderBy" : "",
+    "pageNo" : "",
+    "pageSize" : ""
+  }
+}
