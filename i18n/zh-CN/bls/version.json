@@ -28,6 +28,11 @@
       "summary" : "创建日志集模板CreateLogStoreTemplate",
       "product_sub_category_name" : "日志集模板LogStoreTemplate接口"
     },
+    "ListTask" : {
+      "title" : "查询任务列表",
+      "summary" : "查询任务列表",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
     "UpdateLogStoreTemplate" : {
       "title" : "更新日志集模板UpdateLogStoreTemplate",
       "summary" : "更新日志集模板UpdateLogStoreTemplate",
@@ -38,6 +43,11 @@
       "summary" : "删除日志集模板DeleteLogStoreTemplates",
       "product_sub_category_name" : "日志集模板LogStoreTemplate接口"
     },
+    "ListTaskHost" : {
+      "title" : "查询任务的主机列表",
+      "summary" : "查询任务的主机列表",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
     "DescribeLogStoreTemplate" : {
       "title" : "获取日志集模板详情DescribeLogStoreTemplate",
       "summary" : "获取日志集模板详情DescribeLogStoreTemplate",
@@ -47,6 +57,11 @@
       "title" : "获取日志集模板列表DescribeLogStoreTemplates",
       "summary" : "获取日志集模板列表DescribeLogStoreTemplates",
       "product_sub_category_name" : "日志集模板LogStoreTemplate接口"
+    },
+    "ModifyTaskV3" : {
+      "title" : "修改单个传输任务",
+      "summary" : "修改单个传输任务",
+      "product_sub_category_name" : "传输任务Task接口"
     },
     "DescribeAlarmPolicy" : {
       "title" : "获取报警策略详情DescribeAlarmPolicy",
@@ -77,11 +92,6 @@
       "title" : "获取报警执行统计ListAlarmExecutionStats",
       "summary" : "获取报警执行统计ListAlarmExecutionStats",
       "product_sub_category_name" : "报警Alarm接口"
-    },
-    "CreateTask" : {
-      "title" : "创建传输任务CreateTask",
-      "summary" : "创建传输任务CreateTask",
-      "product_sub_category_name" : "传输任务Task接口"
     },
     "ListAlarmRecord" : {
       "title" : "获取报警历史列表ListAlarmRecord",
@@ -153,9 +163,9 @@
       "summary" : "获取日志流列表ListLogStream",
       "product_sub_category_name" : "日志流LogStream接口"
     },
-    "ListTaskHost" : {
-      "title" : "查询任务的主机列表",
-      "summary" : "查询任务的主机列表",
+    "CreateTask" : {
+      "title" : "创建传输任务CreateTask",
+      "summary" : "创建传输任务CreateTask",
       "product_sub_category_name" : "传输任务Task接口"
     },
     "CreateIndex" : {
@@ -172,11 +182,6 @@
       "title" : "获取报警执行列表ListAlarmExecutions",
       "summary" : "获取报警执行列表ListAlarmExecutions",
       "product_sub_category_name" : "报警Alarm接口"
-    },
-    "ListTask" : {
-      "title" : "查询任务列表",
-      "summary" : "查询任务列表",
-      "product_sub_category_name" : "传输任务Task接口"
     },
     "DeleteIndex" : {
       "title" : "删除索引DeleteIndex",
@@ -307,11 +312,6 @@
       "title" : "创建报警策略CreateAlarmPolicy",
       "summary" : "创建报警策略CreateAlarmPolicy",
       "product_sub_category_name" : "报警Alarm接口"
-    },
-    "ModifyTaskV3" : {
-      "title" : "修改单个传输任务",
-      "summary" : "修改单个传输任务",
-      "product_sub_category_name" : "传输任务Task接口"
     },
     "UpdateAlarmPolicy" : {
       "title" : "更新报警策略UpdateAlarmPolicy",

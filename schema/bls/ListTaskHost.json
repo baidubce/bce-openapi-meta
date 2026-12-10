@@ -1,7 +1,7 @@
 {
   "name" : "ListTaskHost",
   "method" : "GET",
-  "uri" : "/v{version}/task/{taskID}/instance?instanceIDPattern=instanceIDPattern&instanceNamePattern=instanceNamePattern&instanceIPPattern=instanceIPPattern&statusPattern=statusPattern&groupID=groupID&offset=offset&size=size&locale=locale",
+  "uri" : "/v{version}/task/{taskID}/instance",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

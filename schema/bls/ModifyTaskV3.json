@@ -1,7 +1,7 @@
 {
   "name" : "ModifyTaskV3",
   "method" : "POST",
-  "uri" : "/v{version}/task/{taskID}?start",
+  "uri" : "/v{version}/task/{taskID}",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",
