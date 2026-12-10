@@ -1,0 +1,9 @@
+{
+  "CreateDiagnose" : {
+    "clientToken" : "",
+    "resourceInstanceId" : "",
+    "resourceType" : "",
+    "resourceRegion" : "",
+    "description" : ""
+  }
+}

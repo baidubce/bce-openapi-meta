@@ -1,0 +1,52 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "nds",
+  "apis" : {
+    "GetDiagnosisDetail" : {
+      "title" : "getDiagnosisDetail",
+      "summary" : "getDiagnosisDetail",
+      "product_sub_category_name" : "实例诊断"
+    },
+    "ListHistoryDiagnosis" : {
+      "title" : "listHistoryDiagnosis",
+      "summary" : "listHistoryDiagnosis",
+      "product_sub_category_name" : "实例诊断"
+    },
+    "ListDiagnosis" : {
+      "title" : "listDiagnosis",
+      "summary" : "listDiagnosis",
+      "product_sub_category_name" : "实例诊断"
+    },
+    "CreateDiagnose" : {
+      "title" : "createDiagnose",
+      "summary" : "createDiagnose",
+      "product_sub_category_name" : "实例诊断"
+    },
+    "CreateAnalysisPath" : {
+      "title" : "createAnalysisPath",
+      "summary" : "createAnalysisPath",
+      "product_sub_category_name" : "路径分析"
+    },
+    "DeleteAnalysisPath" : {
+      "title" : "deleteAnalysisPath",
+      "summary" : "deleteAnalysisPath",
+      "product_sub_category_name" : "路径分析"
+    },
+    "DeleteAnalysisReport" : {
+      "title" : "deleteAnalysisReport",
+      "summary" : "deleteAnalysisReport",
+      "product_sub_category_name" : "路径分析"
+    },
+    "GetAnalysisReport" : {
+      "title" : "getAnalysisReport",
+      "summary" : "getAnalysisReport",
+      "product_sub_category_name" : "路径分析"
+    },
+    "StartAnalysis" : {
+      "title" : "startAnalysis",
+      "summary" : "startAnalysis",
+      "product_sub_category_name" : "路径分析"
+    }
+  }
+}

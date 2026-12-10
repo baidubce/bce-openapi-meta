@@ -1,0 +1,5 @@
+{
+  "GetDiagnosisDetail" : {
+    "diagnosisInstanceId" : "诊断实例ID"
+  }
+}

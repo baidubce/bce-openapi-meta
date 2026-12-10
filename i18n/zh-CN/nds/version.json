@@ -1,0 +1,52 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "网络诊断服务",
+  "apis" : {
+    "GetDiagnosisDetail" : {
+      "title" : "获取诊断实例详情",
+      "summary" : "获取诊断实例详情",
+      "product_sub_category_name" : "实例诊断"
+    },
+    "ListHistoryDiagnosis" : {
+      "title" : "查看实例的诊断历史",
+      "summary" : "查看实例的诊断历史",
+      "product_sub_category_name" : "实例诊断"
+    },
+    "ListDiagnosis" : {
+      "title" : "获取诊断实例列表",
+      "summary" : "获取诊断实例列表",
+      "product_sub_category_name" : "实例诊断"
+    },
+    "CreateDiagnose" : {
+      "title" : "创建实例诊断",
+      "summary" : "创建实例诊断",
+      "product_sub_category_name" : "实例诊断"
+    },
+    "CreateAnalysisPath" : {
+      "title" : "创建路径分析",
+      "summary" : "创建路径分析",
+      "product_sub_category_name" : "路径分析"
+    },
+    "DeleteAnalysisPath" : {
+      "title" : "删除路径分析",
+      "summary" : "删除路径分析",
+      "product_sub_category_name" : "路径分析"
+    },
+    "DeleteAnalysisReport" : {
+      "title" : "删除路径分析报告",
+      "summary" : "删除路径分析报告",
+      "product_sub_category_name" : "路径分析"
+    },
+    "GetAnalysisReport" : {
+      "title" : "获取路径分析报告",
+      "summary" : "获取路径分析报告",
+      "product_sub_category_name" : "路径分析"
+    },
+    "StartAnalysis" : {
+      "title" : "发起路径分析",
+      "summary" : "发起路径分析",
+      "product_sub_category_name" : "路径分析"
+    }
+  }
+}

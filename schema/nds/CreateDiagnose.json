@@ -1,0 +1,44 @@
+{
+  "name" : "CreateDiagnose",
+  "method" : "POST",
+  "uri" : "/v1/diagnosis",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "nds.CreateDiagnose.clientToken"
+  }, {
+    "name" : "resourceInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateDiagnose.resourceInstanceId"
+  }, {
+    "name" : "resourceType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateDiagnose.resourceType"
+  }, {
+    "name" : "resourceRegion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateDiagnose.resourceRegion"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateDiagnose.description"
+  } ],
+  "desc_key" : "nds.CreateDiagnose.desc"
+}

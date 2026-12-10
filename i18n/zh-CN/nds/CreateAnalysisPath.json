@@ -1,0 +1,20 @@
+{
+  "CreateAnalysisPath" : {
+    "clientToken" : "幂等性Token，是一个长度不超过64位的ASCII字符串",
+    "name" : "路径名称，长度限制为1~65个字符",
+    "description" : "路径描述信息，长度限制为0~255个字符",
+    "sourceType" : "源资源类型，取值：BCC、BBC、SUBNET、EIP、VPN_CONN、DC",
+    "sourceRegion" : "源资源所在区域<br/>（当资源类型为EIP或者DC时，sourceRegion可以为空）",
+    "sourceVpcId" : "源资源所在VPC ID",
+    "sourceIp" : "源IP地址",
+    "sourcePort" : "源端口号",
+    "sourceId" : "源资源ID<br/>（说明：当源资源类型选择EIP时，sourceId可以为空）",
+    "destType" : "目的资源类型，取值：BCC、EIP、VPN、DC、PrivateIP",
+    "destRegion" : "目的资源所在区域",
+    "destVpcId" : "目的资源所在VPC ID",
+    "destIp" : "目的IP地址<br/>（说明：当目的资源类型为EIP或PrivateIP时，目的IP地址不能为空）",
+    "destPort" : "目的端口号",
+    "destId" : "目的资源ID<br/>（说明：当目的资源类型为EIP或PrivateIP时，目的资源ID可以为空）",
+    "protocol" : "协议类型，取值：TCP、UDP、ICMP"
+  }
+}

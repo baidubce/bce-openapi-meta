@@ -1,0 +1,110 @@
+{
+  "name" : "CreateAnalysisPath",
+  "method" : "POST",
+  "uri" : "/v{version}/analysisPath",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "nds.CreateAnalysisPath.clientToken"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.description"
+  }, {
+    "name" : "sourceType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.sourceType"
+  }, {
+    "name" : "sourceRegion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.sourceRegion"
+  }, {
+    "name" : "sourceVpcId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.sourceVpcId"
+  }, {
+    "name" : "sourceIp",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.sourceIp"
+  }, {
+    "name" : "sourcePort",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.sourcePort"
+  }, {
+    "name" : "sourceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.sourceId"
+  }, {
+    "name" : "destType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.destType"
+  }, {
+    "name" : "destRegion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.destRegion"
+  }, {
+    "name" : "destVpcId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.destVpcId"
+  }, {
+    "name" : "destIp",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.destIp"
+  }, {
+    "name" : "destPort",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.destPort"
+  }, {
+    "name" : "destId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.destId"
+  }, {
+    "name" : "protocol",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateAnalysisPath.protocol"
+  } ],
+  "desc_key" : "nds.CreateAnalysisPath.desc"
+}
