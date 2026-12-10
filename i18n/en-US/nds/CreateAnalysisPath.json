@@ -1,0 +1,20 @@
+{
+  "CreateAnalysisPath" : {
+    "clientToken" : "",
+    "name" : "",
+    "description" : "",
+    "sourceType" : "",
+    "sourceRegion" : "",
+    "sourceVpcId" : "",
+    "sourceIp" : "",
+    "sourcePort" : "",
+    "sourceId" : "",
+    "destType" : "",
+    "destRegion" : "",
+    "destVpcId" : "",
+    "destIp" : "",
+    "destPort" : "",
+    "destId" : "",
+    "protocol" : ""
+  }
+}

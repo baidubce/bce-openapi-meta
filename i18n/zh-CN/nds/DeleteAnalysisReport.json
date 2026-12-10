@@ -1,0 +1,6 @@
+{
+  "DeleteAnalysisReport" : {
+    "reportId" : "分析报告ID",
+    "clientToken" : "幂等性Token，是一个长度不超过64位的ASCII字符串"
+  }
+}

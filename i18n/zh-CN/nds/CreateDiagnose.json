@@ -1,0 +1,9 @@
+{
+  "CreateDiagnose" : {
+    "clientToken" : "幂等性Token，是一个长度不超过64位的ASCII字符串，详见[ClientToken幂等性支持](通用说明.md#幂等性)。",
+    "resourceInstanceId" : "待诊断的实例ID",
+    "resourceType" : "资源类型，取值范围：csn（云智能网）、eip（弹性公网IP）、nat（NAT网关）、etChannel（专线通道）、vpn（VPN网关）、peerconn（对等连接）",
+    "resourceRegion" : "资源所属地域，取值范围：global（全局）、bj（北京）、gz（广州）、su（苏州）、fsh（上海）、hkg（香港）、bd（保定）、fwh（武汉）、nj（南京）、yq（阳泉）、cd（成都）<br/>（当资源类型取csn时，资源所属地域只能填global）",
+    "description" : "诊断任务描述信息，长度不超过256个字符"
+  }
+}

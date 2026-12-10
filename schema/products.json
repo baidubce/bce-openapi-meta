@@ -365,5 +365,11 @@
       "su" : "rds.su.baidubce.com",
       "yq" : "rds.yq.baidubce.com"
     }
+  }, {
+    "code" : "nds",
+    "protocol" : "HTTP",
+    "endpoint" : {
+      "global" : "nds.baidubce.com"
+    }
   } ]
 }

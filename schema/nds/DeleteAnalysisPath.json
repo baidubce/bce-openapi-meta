@@ -1,0 +1,26 @@
+{
+  "name" : "DeleteAnalysisPath",
+  "method" : "DELETE",
+  "uri" : "/v{version}/analysisPath/{pathId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "pathId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "nds.DeleteAnalysisPath.pathId"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "nds.DeleteAnalysisPath.clientToken"
+  } ],
+  "desc_key" : "nds.DeleteAnalysisPath.desc"
+}
