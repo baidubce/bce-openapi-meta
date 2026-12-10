@@ -1,7 +1,7 @@
 {
   "name" : "ListTask",
   "method" : "GET",
-  "uri" : "/v{version}/task?taskIDPattern=taskIDPattern&taskNamePattern=taskNamePattern&logStoreNamePattern=logStoreNamePattern&logStoreName=logStoreName&project=project&taskStatus=taskStatus&onlyTaskStatus=onlyTaskStatus&orderBy=orderBy&orderDir=orderDir&offset=offset&size=size&tagKey=tagKey&tagValue=tagValue",
+  "uri" : "/v{version}/task",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

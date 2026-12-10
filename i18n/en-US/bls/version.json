@@ -28,6 +28,11 @@
       "summary" : "createLogStoreTemplate",
       "product_sub_category_name" : "日志集模板LogStoreTemplate接口"
     },
+    "ListTask" : {
+      "title" : "listTask",
+      "summary" : "listTask",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
     "UpdateLogStoreTemplate" : {
       "title" : "updateLogStoreTemplate",
       "summary" : "updateLogStoreTemplate",
@@ -38,6 +43,11 @@
       "summary" : "deleteLogStoreTemplates",
       "product_sub_category_name" : "日志集模板LogStoreTemplate接口"
     },
+    "ListTaskHost" : {
+      "title" : "listTaskHost",
+      "summary" : "listTaskHost",
+      "product_sub_category_name" : "传输任务Task接口"
+    },
     "DescribeLogStoreTemplate" : {
       "title" : "describeLogStoreTemplate",
       "summary" : "describeLogStoreTemplate",
@@ -47,6 +57,11 @@
       "title" : "describeLogStoreTemplates",
       "summary" : "describeLogStoreTemplates",
       "product_sub_category_name" : "日志集模板LogStoreTemplate接口"
+    },
+    "ModifyTaskV3" : {
+      "title" : "modifyTaskV3",
+      "summary" : "modifyTaskV3",
+      "product_sub_category_name" : "传输任务Task接口"
     },
     "DescribeAlarmPolicy" : {
       "title" : "describeAlarmPolicy",
@@ -77,11 +92,6 @@
       "title" : "listAlarmExecutionStats",
       "summary" : "listAlarmExecutionStats",
       "product_sub_category_name" : "报警Alarm接口"
-    },
-    "CreateTask" : {
-      "title" : "createTask",
-      "summary" : "createTask",
-      "product_sub_category_name" : "传输任务Task接口"
     },
     "ListAlarmRecord" : {
       "title" : "listAlarmRecord",
@@ -153,9 +163,9 @@
       "summary" : "listLogStream",
       "product_sub_category_name" : "日志流LogStream接口"
     },
-    "ListTaskHost" : {
-      "title" : "listTaskHost",
-      "summary" : "listTaskHost",
+    "CreateTask" : {
+      "title" : "createTask",
+      "summary" : "createTask",
       "product_sub_category_name" : "传输任务Task接口"
     },
     "CreateIndex" : {
@@ -172,11 +182,6 @@
       "title" : "listAlarmExecutions",
       "summary" : "listAlarmExecutions",
       "product_sub_category_name" : "报警Alarm接口"
-    },
-    "ListTask" : {
-      "title" : "listTask",
-      "summary" : "listTask",
-      "product_sub_category_name" : "传输任务Task接口"
     },
     "DeleteIndex" : {
       "title" : "deleteIndex",
@@ -307,11 +312,6 @@
       "title" : "createAlarmPolicy",
       "summary" : "createAlarmPolicy",
       "product_sub_category_name" : "报警Alarm接口"
-    },
-    "ModifyTaskV3" : {
-      "title" : "modifyTaskV3",
-      "summary" : "modifyTaskV3",
-      "product_sub_category_name" : "传输任务Task接口"
     },
     "UpdateAlarmPolicy" : {
       "title" : "updateAlarmPolicy",
