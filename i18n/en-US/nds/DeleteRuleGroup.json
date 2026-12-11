@@ -1,0 +1,6 @@
+{
+  "DeleteRuleGroup" : {
+    "clientToken" : "",
+    "trafficMirrorRuleGroupId" : ""
+  }
+}

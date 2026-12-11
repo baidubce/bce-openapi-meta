@@ -1,0 +1,15 @@
+{
+  "CreateMirrorSession" : {
+    "clientToken" : "",
+    "name" : "",
+    "description" : "",
+    "sourceType" : "",
+    "sourceId" : "",
+    "sourceRootId" : "",
+    "destType" : "",
+    "destId" : "",
+    "trafficMirrorRuleGroupId" : "",
+    "vni" : "",
+    "packetLength" : ""
+  }
+}

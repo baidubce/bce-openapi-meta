@@ -1,0 +1,16 @@
+{
+  "CreateRule" : {
+    "clientToken" : "幂等性Token，是一个长度不超过64位的ASCII字符串",
+    "trafficMirrorRuleGroupId" : "流量镜像筛选条件ID",
+    "strategy" : "规则的采集策略，取值：<br>**allow**：采集网络流量<br>**deny**：不采集网络流量",
+    "description" : "流量镜像筛选条件规则的描述，长度1-200",
+    "direction" : "规则方向，取值：<br>**in**：入向<br>**out**：出向",
+    "ipVersion" : "网络类型，目前只支持取值4，表示IPv4",
+    "priority" : "规则优先级，取值范围1-1000，数值越小，优先级越高，规则匹配顺序按优先级从高到低匹配；若两条规则其他都相同只有策略不同，则拒绝生效，允许不生效",
+    "protocol" : "规则协议类型，取值tcp、udp、icmp、all",
+    "srcIp" : "规则网络流量的源地址网段，IP或者CIDR格式",
+    "srcPortRange" : "规则网络流量的源端口范围；端口范围为 1~65535；使用“-”隔开起始端口和终止端口，比如80-8080；或使用单端口，比如80；当protocol为all或者icmp时，srcPortRange只能为1-65535",
+    "destIp" : "规则网络流量的目的地址网段，IP或者CIDR格式",
+    "destPortRange" : "规则网络流量的目的端口范围；端口范围为 1~65535；使用“-”隔开起始端口和终止端口，比如80-8080；或使用单端口，比如80；当protocol为all或者icmp时，destPortRange只能为1-65535"
+  }
+}

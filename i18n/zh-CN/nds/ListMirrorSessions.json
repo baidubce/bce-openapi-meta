@@ -1,0 +1,7 @@
+{
+  "ListMirrorSessions" : {
+    "sourceType" : "流量镜像会话源类型，取值：<br>**eip**：弹性公网IP<br>**nat**：增强型nat网关<br>**peerconn**：对等连接<br>**dcgw**：专线网关<br>**csn**：云智能网",
+    "marker" : "批量获取列表的查询的起始位置，是一个由系统生成的字符串",
+    "maxKeys" : "每页包含的最大数量，最大数量不超过1000，缺省值为1000"
+  }
+}

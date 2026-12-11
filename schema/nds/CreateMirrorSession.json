@@ -1,0 +1,80 @@
+{
+  "name" : "CreateMirrorSession",
+  "method" : "POST",
+  "uri" : "/v{version}/traffic/mirror/session",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "nds.CreateMirrorSession.clientToken"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateMirrorSession.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateMirrorSession.description"
+  }, {
+    "name" : "sourceType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateMirrorSession.sourceType"
+  }, {
+    "name" : "sourceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateMirrorSession.sourceId"
+  }, {
+    "name" : "sourceRootId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateMirrorSession.sourceRootId"
+  }, {
+    "name" : "destType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateMirrorSession.destType"
+  }, {
+    "name" : "destId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateMirrorSession.destId"
+  }, {
+    "name" : "trafficMirrorRuleGroupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateMirrorSession.trafficMirrorRuleGroupId"
+  }, {
+    "name" : "vni",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateMirrorSession.vni"
+  }, {
+    "name" : "packetLength",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateMirrorSession.packetLength"
+  } ],
+  "desc_key" : "nds.CreateMirrorSession.desc"
+}

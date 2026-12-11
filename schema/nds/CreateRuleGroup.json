@@ -1,0 +1,99 @@
+{
+  "name" : "CreateRuleGroup",
+  "method" : "POST",
+  "uri" : "/v{version}/traffic/mirror/ruleGroup",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "nds.CreateRuleGroup.clientToken"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateRuleGroup.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateRuleGroup.description"
+  }, {
+    "name" : "rules",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.CreateRuleGroup.rules",
+    "sub_parameters" : [ {
+      "name" : "trafficMirrorRuleId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.trafficMirrorRuleId"
+    }, {
+      "name" : "strategy",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.strategy"
+    }, {
+      "name" : "description",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.description"
+    }, {
+      "name" : "direction",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.direction"
+    }, {
+      "name" : "ipVersion",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.ipVersion"
+    }, {
+      "name" : "priority",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.priority"
+    }, {
+      "name" : "protocol",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.protocol"
+    }, {
+      "name" : "srcIp",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.srcIp"
+    }, {
+      "name" : "srcPortRange",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.srcPortRange"
+    }, {
+      "name" : "destIp",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.destIp"
+    }, {
+      "name" : "destPortRange",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.destPortRange"
+    }, {
+      "name" : "createdTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "nds.CreateRuleGroup.rules.createdTime"
+    } ]
+  } ],
+  "desc_key" : "nds.CreateRuleGroup.desc"
+}

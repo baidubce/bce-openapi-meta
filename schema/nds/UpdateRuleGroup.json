@@ -1,0 +1,44 @@
+{
+  "name" : "UpdateRuleGroup",
+  "method" : "PUT",
+  "uri" : "/v{version}/traffic/mirror/ruleGroup/{trafficMirrorRuleGroupId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "nds.UpdateRuleGroup.clientToken"
+  }, {
+    "name" : "trafficMirrorRuleGroupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "nds.UpdateRuleGroup.trafficMirrorRuleGroupId"
+  }, {
+    "name" : "action",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "nds.UpdateRuleGroup.action"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateRuleGroup.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateRuleGroup.description"
+  } ],
+  "desc_key" : "nds.UpdateRuleGroup.desc"
+}

@@ -1,0 +1,12 @@
+{
+  "UpdateTrafficImageSession" : {
+    "clientToken" : "",
+    "trafficMirrorSessionId" : "",
+    "action" : "",
+    "name" : "",
+    "description" : "",
+    "trafficMirrorRuleGroupId" : "",
+    "vni" : "",
+    "packetLength" : ""
+  }
+}

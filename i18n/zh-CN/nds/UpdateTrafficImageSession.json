@@ -1,0 +1,12 @@
+{
+  "UpdateTrafficImageSession" : {
+    "clientToken" : "幂等性Token，是一个长度不超过64位的ASCII字符串",
+    "trafficMirrorSessionId" : "流量镜像会话实例ID",
+    "action" : "本接口该值为modifyAttribute",
+    "name" : "流量镜像会话的名称，限制：大小写字母、数字，中文以及-_/.特殊字符，必须以字母、中文开头，长度1-65",
+    "description" : "流量镜像会话的描述，长度1-200",
+    "trafficMirrorRuleGroupId" : "筛选条件ID",
+    "vni" : "VXLAN Network Identifier，用来区分不同的镜像流量，取值范围1~16777215",
+    "packetLength" : "数据包长度，镜像的每个数据包中的字节数，取值范围0或者100~1500，0代表镜像这个会话"
+  }
+}

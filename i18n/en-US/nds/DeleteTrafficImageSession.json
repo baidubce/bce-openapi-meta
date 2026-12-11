@@ -1,0 +1,6 @@
+{
+  "DeleteTrafficImageSession" : {
+    "clientToken" : "",
+    "trafficMirrorSessionId" : ""
+  }
+}

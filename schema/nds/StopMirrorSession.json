@@ -1,0 +1,32 @@
+{
+  "name" : "StopMirrorSession",
+  "method" : "PUT",
+  "uri" : "/v{version}/traffic/mirror/session/{trafficMirrorSessionId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "nds.StopMirrorSession.clientToken"
+  }, {
+    "name" : "trafficMirrorSessionId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "nds.StopMirrorSession.trafficMirrorSessionId"
+  }, {
+    "name" : "action",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "nds.StopMirrorSession.action"
+  } ],
+  "desc_key" : "nds.StopMirrorSession.desc"
+}

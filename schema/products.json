@@ -370,6 +370,20 @@
     "protocol" : "HTTP",
     "endpoint" : {
       "global" : "nds.baidubce.com"
-    }
+    },
+    "product_sub_category_endpoint" : [ {
+      "name" : "流量镜像",
+      "endpoint" : {
+        "bd" : "nds.bd.baidubce.com",
+        "bj" : "nds.bj.baidubce.com",
+        "cd" : "nds.cd.baidubce.com",
+        "fwh" : "nds.fwh.baidubce.com",
+        "gz" : "nds.gz.baidubce.com",
+        "hkg" : "nds.hkg.baidubce.com",
+        "nj" : "nds.nj.baidubce.com",
+        "su" : "nds.su.baidubce.com",
+        "yq" : "nds.yq.baidubce.com"
+      }
+    } ]
   } ]
 }
