@@ -3,35 +3,95 @@
   "style" : "rpc",
   "description" : "网络诊断服务",
   "apis" : {
+    "UpdateTrafficImageSession" : {
+      "title" : "更新流量镜像会话",
+      "summary" : "更新流量镜像会话",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "DeleteTrafficImageSession" : {
+      "title" : "删除流量镜像会话",
+      "summary" : "删除流量镜像会话",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "CreateMirrorSession" : {
+      "title" : "创建流量镜像会话",
+      "summary" : "创建流量镜像会话",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "StopMirrorSession" : {
+      "title" : "暂停流量镜像会话",
+      "summary" : "暂停流量镜像会话",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "CreateRule" : {
+      "title" : "创建流量镜像筛选条件规则",
+      "summary" : "创建流量镜像筛选条件规则",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "CreateRuleGroup" : {
+      "title" : "创建流量镜像筛选条件",
+      "summary" : "创建流量镜像筛选条件",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "DeleteRule" : {
+      "title" : "删除流量镜像筛选条件规则",
+      "summary" : "删除流量镜像筛选条件规则",
+      "product_sub_category_name" : "流量镜像"
+    },
     "GetDiagnosisDetail" : {
       "title" : "获取诊断实例详情",
       "summary" : "获取诊断实例详情",
       "product_sub_category_name" : "实例诊断"
+    },
+    "DeleteRuleGroup" : {
+      "title" : "删除流量镜像筛选条件",
+      "summary" : "删除流量镜像筛选条件",
+      "product_sub_category_name" : "流量镜像"
     },
     "ListHistoryDiagnosis" : {
       "title" : "查看实例的诊断历史",
       "summary" : "查看实例的诊断历史",
       "product_sub_category_name" : "实例诊断"
     },
+    "UpdateRule" : {
+      "title" : "更新流量镜像筛选条件规则",
+      "summary" : "更新流量镜像筛选条件规则",
+      "product_sub_category_name" : "流量镜像"
+    },
     "ListDiagnosis" : {
       "title" : "获取诊断实例列表",
       "summary" : "获取诊断实例列表",
       "product_sub_category_name" : "实例诊断"
     },
-    "CreateDiagnose" : {
-      "title" : "创建实例诊断",
-      "summary" : "创建实例诊断",
-      "product_sub_category_name" : "实例诊断"
+    "UpdateRuleGroup" : {
+      "title" : "更新流量镜像筛选条件",
+      "summary" : "更新流量镜像筛选条件",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "ListMirrorSessions" : {
+      "title" : "查询流量镜像会话列表",
+      "summary" : "查询流量镜像会话列表",
+      "product_sub_category_name" : "流量镜像"
     },
     "CreateAnalysisPath" : {
       "title" : "创建路径分析",
       "summary" : "创建路径分析",
       "product_sub_category_name" : "路径分析"
     },
+    "ListRuleGroups" : {
+      "title" : "查询流量镜像筛选条件列表",
+      "summary" : "查询流量镜像筛选条件列表",
+      "product_sub_category_name" : "流量镜像"
+    },
     "DeleteAnalysisPath" : {
       "title" : "删除路径分析",
       "summary" : "删除路径分析",
       "product_sub_category_name" : "路径分析"
+    },
+    "StartMirrorSession" : {
+      "title" : "启用流量镜像会话",
+      "summary" : "启用流量镜像会话",
+      "product_sub_category_name" : "流量镜像"
     },
     "DeleteAnalysisReport" : {
       "title" : "删除路径分析报告",
@@ -42,6 +102,11 @@
       "title" : "获取路径分析报告",
       "summary" : "获取路径分析报告",
       "product_sub_category_name" : "路径分析"
+    },
+    "CreateDiagnose" : {
+      "title" : "创建实例诊断",
+      "summary" : "创建实例诊断",
+      "product_sub_category_name" : "实例诊断"
     },
     "StartAnalysis" : {
       "title" : "发起路径分析",

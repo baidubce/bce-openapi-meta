@@ -1,0 +1,86 @@
+{
+  "name" : "UpdateRule",
+  "method" : "PUT",
+  "uri" : "/v{version}/traffic/mirror/rule/{trafficMirrorRuleId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "nds.UpdateRule.clientToken"
+  }, {
+    "name" : "trafficMirrorRuleId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "nds.UpdateRule.trafficMirrorRuleId"
+  }, {
+    "name" : "action",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "nds.UpdateRule.action"
+  }, {
+    "name" : "strategy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateRule.strategy"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateRule.description"
+  }, {
+    "name" : "direction",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateRule.direction"
+  }, {
+    "name" : "priority",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateRule.priority"
+  }, {
+    "name" : "protocol",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateRule.protocol"
+  }, {
+    "name" : "srcIp",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateRule.srcIp"
+  }, {
+    "name" : "srcPortRange",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateRule.srcPortRange"
+  }, {
+    "name" : "destIp",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateRule.destIp"
+  }, {
+    "name" : "destPortRange",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateRule.destPortRange"
+  } ],
+  "desc_key" : "nds.UpdateRule.desc"
+}

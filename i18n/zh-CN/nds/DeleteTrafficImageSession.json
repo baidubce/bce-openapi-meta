@@ -1,0 +1,6 @@
+{
+  "DeleteTrafficImageSession" : {
+    "clientToken" : "幂等性Token，是一个长度不超过64位的ASCII字符串",
+    "trafficMirrorSessionId" : "流量镜像会话实例ID"
+  }
+}

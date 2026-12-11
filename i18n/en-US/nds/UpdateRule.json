@@ -1,0 +1,16 @@
+{
+  "UpdateRule" : {
+    "clientToken" : "",
+    "trafficMirrorRuleId" : "",
+    "action" : "",
+    "strategy" : "",
+    "description" : "",
+    "direction" : "",
+    "priority" : "",
+    "protocol" : "",
+    "srcIp" : "",
+    "srcPortRange" : "",
+    "destIp" : "",
+    "destPortRange" : ""
+  }
+}

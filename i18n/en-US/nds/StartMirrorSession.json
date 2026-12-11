@@ -1,0 +1,7 @@
+{
+  "StartMirrorSession" : {
+    "clientToken" : "",
+    "trafficMirrorSessionId" : "",
+    "action" : ""
+  }
+}

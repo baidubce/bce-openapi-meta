@@ -1,0 +1,6 @@
+{
+  "DeleteRuleGroup" : {
+    "clientToken" : "幂等性Token，是一个长度不超过64位的ASCII字符串",
+    "trafficMirrorRuleGroupId" : "流量镜像筛选条件ID"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "CreateRule" : {
+    "clientToken" : "",
+    "trafficMirrorRuleGroupId" : "",
+    "strategy" : "",
+    "description" : "",
+    "direction" : "",
+    "ipVersion" : "",
+    "priority" : "",
+    "protocol" : "",
+    "srcIp" : "",
+    "srcPortRange" : "",
+    "destIp" : "",
+    "destPortRange" : ""
+  }
+}

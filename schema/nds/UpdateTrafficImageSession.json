@@ -1,0 +1,62 @@
+{
+  "name" : "UpdateTrafficImageSession",
+  "method" : "PUT",
+  "uri" : "/v{version}/traffic/mirror/session/{trafficMirrorSessionId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "nds.UpdateTrafficImageSession.clientToken"
+  }, {
+    "name" : "trafficMirrorSessionId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "nds.UpdateTrafficImageSession.trafficMirrorSessionId"
+  }, {
+    "name" : "action",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "nds.UpdateTrafficImageSession.action"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateTrafficImageSession.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateTrafficImageSession.description"
+  }, {
+    "name" : "trafficMirrorRuleGroupId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateTrafficImageSession.trafficMirrorRuleGroupId"
+  }, {
+    "name" : "vni",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateTrafficImageSession.vni"
+  }, {
+    "name" : "packetLength",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "nds.UpdateTrafficImageSession.packetLength"
+  } ],
+  "desc_key" : "nds.UpdateTrafficImageSession.desc"
+}

@@ -1,0 +1,9 @@
+{
+  "UpdateRuleGroup" : {
+    "clientToken" : "",
+    "trafficMirrorRuleGroupId" : "",
+    "action" : "",
+    "name" : "",
+    "description" : ""
+  }
+}

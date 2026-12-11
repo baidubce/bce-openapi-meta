@@ -1,0 +1,26 @@
+{
+  "name" : "DeleteTrafficImageSession",
+  "method" : "DELETE",
+  "uri" : "/v{version}/traffic/mirror/session/{trafficMirrorSessionId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "nds.DeleteTrafficImageSession.clientToken"
+  }, {
+    "name" : "trafficMirrorSessionId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "nds.DeleteTrafficImageSession.trafficMirrorSessionId"
+  } ],
+  "desc_key" : "nds.DeleteTrafficImageSession.desc"
+}

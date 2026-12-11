@@ -3,35 +3,95 @@
   "style" : "rpc",
   "description" : "nds",
   "apis" : {
+    "UpdateTrafficImageSession" : {
+      "title" : "updateTrafficImageSession",
+      "summary" : "updateTrafficImageSession",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "DeleteTrafficImageSession" : {
+      "title" : "deleteTrafficImageSession",
+      "summary" : "deleteTrafficImageSession",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "CreateMirrorSession" : {
+      "title" : "createMirrorSession",
+      "summary" : "createMirrorSession",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "StopMirrorSession" : {
+      "title" : "stopMirrorSession",
+      "summary" : "stopMirrorSession",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "CreateRule" : {
+      "title" : "createRule",
+      "summary" : "createRule",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "CreateRuleGroup" : {
+      "title" : "createRuleGroup",
+      "summary" : "createRuleGroup",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "DeleteRule" : {
+      "title" : "deleteRule",
+      "summary" : "deleteRule",
+      "product_sub_category_name" : "流量镜像"
+    },
     "GetDiagnosisDetail" : {
       "title" : "getDiagnosisDetail",
       "summary" : "getDiagnosisDetail",
       "product_sub_category_name" : "实例诊断"
+    },
+    "DeleteRuleGroup" : {
+      "title" : "deleteRuleGroup",
+      "summary" : "deleteRuleGroup",
+      "product_sub_category_name" : "流量镜像"
     },
     "ListHistoryDiagnosis" : {
       "title" : "listHistoryDiagnosis",
       "summary" : "listHistoryDiagnosis",
       "product_sub_category_name" : "实例诊断"
     },
+    "UpdateRule" : {
+      "title" : "updateRule",
+      "summary" : "updateRule",
+      "product_sub_category_name" : "流量镜像"
+    },
     "ListDiagnosis" : {
       "title" : "listDiagnosis",
       "summary" : "listDiagnosis",
       "product_sub_category_name" : "实例诊断"
     },
-    "CreateDiagnose" : {
-      "title" : "createDiagnose",
-      "summary" : "createDiagnose",
-      "product_sub_category_name" : "实例诊断"
+    "UpdateRuleGroup" : {
+      "title" : "updateRuleGroup",
+      "summary" : "updateRuleGroup",
+      "product_sub_category_name" : "流量镜像"
+    },
+    "ListMirrorSessions" : {
+      "title" : "listMirrorSessions",
+      "summary" : "listMirrorSessions",
+      "product_sub_category_name" : "流量镜像"
     },
     "CreateAnalysisPath" : {
       "title" : "createAnalysisPath",
       "summary" : "createAnalysisPath",
       "product_sub_category_name" : "路径分析"
     },
+    "ListRuleGroups" : {
+      "title" : "listRuleGroups",
+      "summary" : "listRuleGroups",
+      "product_sub_category_name" : "流量镜像"
+    },
     "DeleteAnalysisPath" : {
       "title" : "deleteAnalysisPath",
       "summary" : "deleteAnalysisPath",
       "product_sub_category_name" : "路径分析"
+    },
+    "StartMirrorSession" : {
+      "title" : "startMirrorSession",
+      "summary" : "startMirrorSession",
+      "product_sub_category_name" : "流量镜像"
     },
     "DeleteAnalysisReport" : {
       "title" : "deleteAnalysisReport",
@@ -42,6 +102,11 @@
       "title" : "getAnalysisReport",
       "summary" : "getAnalysisReport",
       "product_sub_category_name" : "路径分析"
+    },
+    "CreateDiagnose" : {
+      "title" : "createDiagnose",
+      "summary" : "createDiagnose",
+      "product_sub_category_name" : "实例诊断"
     },
     "StartAnalysis" : {
       "title" : "startAnalysis",

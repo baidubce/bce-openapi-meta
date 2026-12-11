@@ -1,0 +1,9 @@
+{
+  "UpdateRuleGroup" : {
+    "clientToken" : "幂等性Token，是一个长度不超过64位的ASCII字符串",
+    "trafficMirrorRuleGroupId" : "流量镜像筛选条件ID",
+    "action" : "本接口该值为modifyAttribute",
+    "name" : "流量镜像筛选条件的名称，限制：大小写字母、数字，中文以及-_/.特殊字符，必须以字母、中文开头，长度1-65",
+    "description" : "流量镜像筛选条件的描述，长度1-200"
+  }
+}
