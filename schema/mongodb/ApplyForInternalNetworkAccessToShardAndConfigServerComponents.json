@@ -1,0 +1,31 @@
+{
+  "name" : "ApplyForInternalNetworkAccessToShardAndConfigServerComponents",
+  "method" : "PUT",
+  "uri" : "/v1/instance/{instanceId}/allocateNodePrivateAccess?allocateNodePrivateAccess",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.ApplyForInternalNetworkAccessToShardAndConfigServerComponents.instanceId"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ApplyForInternalNetworkAccessToShardAndConfigServerComponents.dbInstanceId"
+  }, {
+    "name" : "nodeIds",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ApplyForInternalNetworkAccessToShardAndConfigServerComponents.nodeIds"
+  }, {
+    "name" : "accountPassword",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ApplyForInternalNetworkAccessToShardAndConfigServerComponents.accountPassword"
+  } ],
+  "desc_key" : "mongodb.ApplyForInternalNetworkAccessToShardAndConfigServerComponents.desc"
+}

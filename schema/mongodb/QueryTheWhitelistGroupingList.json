@@ -1,0 +1,13 @@
+{
+  "name" : "QueryTheWhitelistGroupingList",
+  "method" : "GET",
+  "uri" : "/v1/api/mongo/instance/{instanceId}/securityIpGroup",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.QueryTheWhitelistGroupingList.instanceId"
+  } ],
+  "desc_key" : "mongodb.QueryTheWhitelistGroupingList.desc"
+}

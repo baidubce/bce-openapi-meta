@@ -1,0 +1,31 @@
+{
+  "name" : "ShutDownTheAuditLogService",
+  "method" : "PUT",
+  "uri" : "/v1/instance/{instanceId}?stopLogging",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.ShutDownTheAuditLogService.instanceId"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.ShutDownTheAuditLogService.type"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ShutDownTheAuditLogService.dbInstanceId"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ShutDownTheAuditLogService.type"
+  } ],
+  "desc_key" : "mongodb.ShutDownTheAuditLogService.desc"
+}

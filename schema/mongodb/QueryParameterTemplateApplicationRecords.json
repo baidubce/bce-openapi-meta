@@ -1,0 +1,32 @@
+{
+  "name" : "QueryParameterTemplateApplicationRecords",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/parameterTemplate/{templateId}/applyRecord",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "templateId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.QueryParameterTemplateApplicationRecords.templateId"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryParameterTemplateApplicationRecords.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryParameterTemplateApplicationRecords.pageSize"
+  } ],
+  "desc_key" : "mongodb.QueryParameterTemplateApplicationRecords.desc"
+}

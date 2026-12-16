@@ -1,0 +1,49 @@
+{
+  "name" : "QueryErrorLogs",
+  "method" : "GET",
+  "uri" : "/v1/instance/{instanceId}/queryErrorLogRecords?queryErrorLogRecords",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.QueryErrorLogs.instanceId"
+  }, {
+    "name" : "queryErrorLogRecords",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryErrorLogs.queryErrorLogRecords"
+  }, {
+    "name" : "memberId",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryErrorLogs.memberId"
+  }, {
+    "name" : "startTime",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryErrorLogs.startTime"
+  }, {
+    "name" : "endTime",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryErrorLogs.endTime"
+  }, {
+    "name" : "limit",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryErrorLogs.limit"
+  }, {
+    "name" : "marker",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryErrorLogs.marker"
+  } ],
+  "desc_key" : "mongodb.QueryErrorLogs.desc"
+}

@@ -1,0 +1,6 @@
+{
+  "EnableAuditLogService" : {
+    "instanceId" : "Instance ID. The framework uses this value to override `dbInstanceId` in the request body.",
+    "type" : "Log type (e.g. `running`, `audit`), consistent with the `type` query parameter."
+  }
+}

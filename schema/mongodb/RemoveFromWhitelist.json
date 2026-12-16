@@ -1,0 +1,26 @@
+{
+  "name" : "RemoveFromWhitelist",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{dbInstanceId}?deleteSecurityIps",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.RemoveFromWhitelist.dbInstanceId"
+  }, {
+    "name" : "securityIps",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.RemoveFromWhitelist.securityIps"
+  } ],
+  "desc_key" : "mongodb.RemoveFromWhitelist.desc"
+}

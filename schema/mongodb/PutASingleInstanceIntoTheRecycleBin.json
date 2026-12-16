@@ -1,0 +1,20 @@
+{
+  "name" : "PutASingleInstanceIntoTheRecycleBin",
+  "method" : "DELETE",
+  "uri" : "/v{version}/instance/{dbInstanceId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.PutASingleInstanceIntoTheRecycleBin.dbInstanceId"
+  } ],
+  "desc_key" : "mongodb.PutASingleInstanceIntoTheRecycleBin.desc"
+}

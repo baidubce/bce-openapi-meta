@@ -1,0 +1,80 @@
+{
+  "name" : "RestoreTheDatabaseTableToANewInstance",
+  "method" : "POST",
+  "uri" : "/v1/instance?from=api",
+  "parameters" : [ {
+    "name" : "srcDbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.srcDbInstanceId"
+  }, {
+    "name" : "srcRegion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.srcRegion"
+  }, {
+    "name" : "restoreTime",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.restoreTime"
+  }, {
+    "name" : "backupId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.backupId"
+  }, {
+    "name" : "tableRestore",
+    "type" : "Boolean",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.tableRestore"
+  }, {
+    "name" : "tableRestoreParams",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.tableRestoreParams",
+    "sub_parameters" : [ {
+      "name" : "type",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.tableRestoreParams.type"
+    }, {
+      "name" : "name",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.tableRestoreParams.name"
+    }, {
+      "name" : "newName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.tableRestoreParams.newName"
+    }, {
+      "name" : "subObjects",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.tableRestoreParams.subObjects",
+      "sub_parameters" : [ {
+        "name" : "type",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.tableRestoreParams.subObjects.type"
+      }, {
+        "name" : "name",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.tableRestoreParams.subObjects.name"
+      }, {
+        "name" : "newName",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.tableRestoreParams.subObjects.newName"
+      } ]
+    } ]
+  } ],
+  "desc_key" : "mongodb.RestoreTheDatabaseTableToANewInstance.desc"
+}

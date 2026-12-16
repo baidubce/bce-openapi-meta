@@ -1,0 +1,7 @@
+{
+  "ShutDownTheAuditLogService" : {
+    "instanceId" : "实例 ID。",
+    "type" : "日志类型。",
+    "dbInstanceId" : "数据库实例 ID。"
+  }
+}

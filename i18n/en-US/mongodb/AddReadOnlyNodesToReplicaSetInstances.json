@@ -1,0 +1,10 @@
+{
+  "AddReadOnlyNodesToReplicaSetInstances" : {
+    "clientToken" : "Idempotency token, an ASCII string no longer than 64 characters.",
+    "dbInstanceId" : "The specified instance ID.",
+    "readonlyNodeNum" : "Number of read-only nodes to add. The sum of the read-only nodes to add and the existing read-only nodes of the instance must not exceed 5.",
+    "subnet" : "Specifies another zone in the current VPC for the new nodes. If not provided, the zone is automatically assigned according to the allocation rules. You can call the \"Query Zone List\" API to query the zone list.",
+    "subnet.zoneName" : "",
+    "subnet.subnetId" : ""
+  }
+}

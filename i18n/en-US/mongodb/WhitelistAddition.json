@@ -1,0 +1,6 @@
+{
+  "WhitelistAddition" : {
+    "dbInstanceId" : "Specifies the instance ID",
+    "securityIps" : "List of whitelist IPs to be added"
+  }
+}

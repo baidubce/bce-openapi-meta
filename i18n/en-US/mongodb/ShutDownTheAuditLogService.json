@@ -1,0 +1,7 @@
+{
+  "ShutDownTheAuditLogService" : {
+    "instanceId" : "Instance ID.",
+    "type" : "Log type.",
+    "dbInstanceId" : "Database instance ID."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "CreateBackup" : {
+    "dbInstanceId" : "指定实例ID",
+    "backupMethod" : "备份方式。[取值参考](/doc/MONGODB/s/7jwvy6oxh#backupmethod)",
+    "backupDescription" : "备份备注信息"
+  }
+}

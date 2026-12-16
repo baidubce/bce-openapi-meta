@@ -1,0 +1,8 @@
+{
+  "CreateUserDatabase" : {
+    "instanceId" : "Specifies the instance ID",
+    "name" : "Database name",
+    "collectionName" : "Collection name. To ensure the database is created successfully, a collection must be created when creating the database",
+    "description" : "Database remark information"
+  }
+}

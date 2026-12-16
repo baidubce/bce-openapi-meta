@@ -1,0 +1,68 @@
+{
+  "name" : "QueryAuditLogRecords",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/{instanceId}/auditLogs",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.QueryAuditLogRecords.instanceId"
+  }, {
+    "name" : "startTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryAuditLogRecords.startTime"
+  }, {
+    "name" : "endTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryAuditLogRecords.endTime"
+  }, {
+    "name" : "limit",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryAuditLogRecords.limit"
+  }, {
+    "name" : "opType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryAuditLogRecords.opType"
+  }, {
+    "name" : "database",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryAuditLogRecords.database"
+  }, {
+    "name" : "collection",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryAuditLogRecords.collection"
+  }, {
+    "name" : "user",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryAuditLogRecords.user"
+  }, {
+    "name" : "remoteIp",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryAuditLogRecords.remoteIp"
+  } ],
+  "desc_key" : "mongodb.QueryAuditLogRecords.desc"
+}

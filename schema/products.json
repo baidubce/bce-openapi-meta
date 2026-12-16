@@ -385,5 +385,16 @@
         "yq" : "nds.yq.baidubce.com"
       }
     } ]
+  }, {
+    "code" : "mongodb",
+    "protocol" : "HTTP",
+    "endpoint" : {
+      "bd" : "mongodb.bd.baidubce.com",
+      "bj" : "mongodb.bj.baidubce.com",
+      "cd" : "mongodb.cd.baidubce.com",
+      "fwh" : "mongodb.fwh.baidubce.com",
+      "gz" : "mongodb.gz.baidubce.com",
+      "su" : "mongodb.su.baidubce.com"
+    }
   } ]
 }

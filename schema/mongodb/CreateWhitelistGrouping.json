@@ -1,0 +1,25 @@
+{
+  "name" : "CreateWhitelistGrouping",
+  "method" : "POST",
+  "uri" : "/v1/api/mongo/instance/{instanceId}/securityIpGroup",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.CreateWhitelistGrouping.instanceId"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateWhitelistGrouping.name"
+  }, {
+    "name" : "ips",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateWhitelistGrouping.ips"
+  } ],
+  "desc_key" : "mongodb.CreateWhitelistGrouping.desc"
+}

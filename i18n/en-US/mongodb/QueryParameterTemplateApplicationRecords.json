@@ -1,0 +1,7 @@
+{
+  "QueryParameterTemplateApplicationRecords" : {
+    "templateId" : "Parameter template ID.",
+    "pageNo" : "Page number.",
+    "pageSize" : "Number of records per page."
+  }
+}

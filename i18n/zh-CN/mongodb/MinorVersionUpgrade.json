@@ -1,0 +1,6 @@
+{
+  "MinorVersionUpgrade" : {
+    "instanceId" : "实例 ID。",
+    "executionMode" : "执行方式。`duringMaintenance`：在维护时间窗口执行；不传：立即执行。"
+  }
+}

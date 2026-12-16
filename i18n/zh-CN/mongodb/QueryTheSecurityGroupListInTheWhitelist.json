@@ -1,0 +1,6 @@
+{
+  "QueryTheSecurityGroupListInTheWhitelist" : {
+    "instanceId" : "实例 ID。",
+    "listSecurityGroupsInWhitelist" : "固定查询标识，取值为`listSecurityGroupsInWhitelist`。"
+  }
+}

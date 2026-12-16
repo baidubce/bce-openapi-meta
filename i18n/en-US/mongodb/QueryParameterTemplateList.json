@@ -1,0 +1,7 @@
+{
+  "QueryParameterTemplateList" : {
+    "type" : "Parameter template type. Values: `system`: system default template; `custom`: custom template.",
+    "clusterType" : "Instance type. Values: `replica`: replica set; `sharding`: sharding set.",
+    "engineVersion" : "Database engine version."
+  }
+}

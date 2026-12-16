@@ -1,0 +1,6 @@
+{
+  "QueryBackupDetails" : {
+    "dbInstanceId" : "指定实例ID",
+    "backupId" : "指定备份ID"
+  }
+}

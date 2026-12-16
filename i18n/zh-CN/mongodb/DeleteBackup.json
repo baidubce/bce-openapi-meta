@@ -1,0 +1,6 @@
+{
+  "DeleteBackup" : {
+    "dbInstanceId" : "实例ID",
+    "backupId" : "备份ID"
+  }
+}

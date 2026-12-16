@@ -1,0 +1,7 @@
+{
+  "ModifySecurityGroupBindOrUnbind" : {
+    "instanceId" : "Instance ID.",
+    "action" : "Operation type: `bind` for binding, `unbind` for unbinding.",
+    "securityGroupIds" : "List of security group IDs, which cannot be empty."
+  }
+}

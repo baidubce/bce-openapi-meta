@@ -1,0 +1,9 @@
+{
+  "UpdateUserPermissions" : {
+    "instanceId" : "Specifies the instance ID",
+    "name" : "User name",
+    "roles" : "List of user permissions",
+    "roles.dbName" : "Database name",
+    "roles.role" : "The user's permission on this database. Valid values: [read, readWrite]"
+  }
+}

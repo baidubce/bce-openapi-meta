@@ -1,0 +1,7 @@
+{
+  "ChangeTheInstanceComponentNameOfTheShardSet" : {
+    "dbInstanceId" : "Instance ID",
+    "nodeId" : "Component ID",
+    "nodeName" : "Instance name. Requirements: 1) Supports uppercase and lowercase letters, digits, Chinese characters, and special characters such as -_ /.; must start with a letter; 2) Length limit: 1-65."
+  }
+}

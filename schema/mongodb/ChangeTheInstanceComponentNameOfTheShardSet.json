@@ -1,0 +1,32 @@
+{
+  "name" : "ChangeTheInstanceComponentNameOfTheShardSet",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{dbInstanceId}/node/{nodeId}?modifyName",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.ChangeTheInstanceComponentNameOfTheShardSet.dbInstanceId"
+  }, {
+    "name" : "nodeId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.ChangeTheInstanceComponentNameOfTheShardSet.nodeId"
+  }, {
+    "name" : "nodeName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeTheInstanceComponentNameOfTheShardSet.nodeName"
+  } ],
+  "desc_key" : "mongodb.ChangeTheInstanceComponentNameOfTheShardSet.desc"
+}

@@ -1,0 +1,185 @@
+{
+  "name" : "CreateShardSetInstance",
+  "method" : "POST",
+  "uri" : "/v{version}/instance",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.CreateShardSetInstance.clientToken"
+  }, {
+    "name" : "billing",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.billing",
+    "sub_parameters" : [ {
+      "name" : "paymentTiming",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.CreateShardSetInstance.billing.paymentTiming"
+    }, {
+      "name" : "reservation",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.CreateShardSetInstance.billing.reservation"
+    } ]
+  }, {
+    "name" : "purchaseCount",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.purchaseCount"
+  }, {
+    "name" : "dbInstanceName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.dbInstanceName"
+  }, {
+    "name" : "storageEngine",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.storageEngine"
+  }, {
+    "name" : "engineVersion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.engineVersion"
+  }, {
+    "name" : "dbInstanceType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.dbInstanceType"
+  }, {
+    "name" : "mongosCount",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.mongosCount"
+  }, {
+    "name" : "mongosCpuCount",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.mongosCpuCount"
+  }, {
+    "name" : "mongosMemoryCapacity",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.mongosMemoryCapacity"
+  }, {
+    "name" : "shardCount",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.shardCount"
+  }, {
+    "name" : "shardCpuCount",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.shardCpuCount"
+  }, {
+    "name" : "shardMemoryCapacity",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.shardMemoryCapacity"
+  }, {
+    "name" : "shardStorage",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.shardStorage"
+  }, {
+    "name" : "shardStorageType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.shardStorageType"
+  }, {
+    "name" : "accountPassword",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.accountPassword"
+  }, {
+    "name" : "srcDbInstanceId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.srcDbInstanceId"
+  }, {
+    "name" : "backupId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.backupId"
+  }, {
+    "name" : "vpcId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.vpcId"
+  }, {
+    "name" : "subnets",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.subnets",
+    "sub_parameters" : [ {
+      "name" : "zoneName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.CreateShardSetInstance.subnets.zoneName"
+    }, {
+      "name" : "subnetId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.CreateShardSetInstance.subnets.subnetId"
+    } ]
+  }, {
+    "name" : "restoreTime",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.restoreTime"
+  }, {
+    "name" : "resGroupId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.resGroupId"
+  }, {
+    "name" : "tags",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateShardSetInstance.tags",
+    "sub_parameters" : [ {
+      "name" : "tagKey",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.CreateShardSetInstance.tags.tagKey"
+    }, {
+      "name" : "tagValue",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.CreateShardSetInstance.tags.tagValue"
+    } ]
+  } ],
+  "desc_key" : "mongodb.CreateShardSetInstance.desc"
+}

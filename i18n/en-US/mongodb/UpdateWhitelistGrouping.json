@@ -1,0 +1,8 @@
+{
+  "UpdateWhitelistGrouping" : {
+    "instanceId" : "Instance ID.",
+    "uuid" : "Unique identifier of the whitelist group.",
+    "name" : "Updated group name.",
+    "ips" : "Updated complete IP list; pass an empty array to clear the group's IPs."
+  }
+}

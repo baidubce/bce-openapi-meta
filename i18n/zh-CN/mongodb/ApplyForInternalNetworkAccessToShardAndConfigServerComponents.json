@@ -1,0 +1,8 @@
+{
+  "ApplyForInternalNetworkAccessToShardAndConfigServerComponents" : {
+    "instanceId" : "分片集实例 ID。框架会使用该值覆盖请求体中的`dbInstanceId`。",
+    "dbInstanceId" : "数据库实例 ID，建议与 Path 中的`instanceId` 保持一致。",
+    "nodeIds" : "需要申请内网访问的 Shard 或 Config Server 组件短 ID 列表。",
+    "accountPassword" : "组件账号密码。申请 Config Server 内网访问时可传入；传入后后端会解密并校验密码格式。"
+  }
+}

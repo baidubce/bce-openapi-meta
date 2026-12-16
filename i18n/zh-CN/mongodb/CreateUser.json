@@ -1,0 +1,11 @@
+{
+  "CreateUser" : {
+    "instanceId" : "指定实例Id",
+    "name" : "用户名称",
+    "password" : "MongoDB账号的密码，8-32位字符，英文，数字和符号必须同时存在，符号仅限!#$%^\\*()。 密码需要加密传输，密码一律采用AES 128位加密算法进行加密，用SK作为密钥，加密后生成的二进制字节流需要转成十六进制，并以字符串的形式传到服务端。步骤如下： byte[] bCiphertext= AES(明文,SK) String strHex = HexStr(bCiphertext)",
+    "description" : "用户备注信息",
+    "roles" : "用户权限列表",
+    "roles.dbName" : "数据库名称",
+    "roles.role" : "此用户在该数据库的权限。取值范围：[read,readWrite]"
+  }
+}

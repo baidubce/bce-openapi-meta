@@ -1,0 +1,26 @@
+{
+  "name" : "WhitelistAddition",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{dbInstanceId}?addSecurityIps",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.WhitelistAddition.dbInstanceId"
+  }, {
+    "name" : "securityIps",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.WhitelistAddition.securityIps"
+  } ],
+  "desc_key" : "mongodb.WhitelistAddition.desc"
+}

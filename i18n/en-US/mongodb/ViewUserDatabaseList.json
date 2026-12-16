@@ -1,0 +1,7 @@
+{
+  "ViewUserDatabaseList" : {
+    "instanceId" : "Specifies the instance ID",
+    "marker" : "The starting position of the query for batch retrieval of the list",
+    "maxKeys" : "The maximum number of items per page; usually no more than 1000, defaulting to 10"
+  }
+}

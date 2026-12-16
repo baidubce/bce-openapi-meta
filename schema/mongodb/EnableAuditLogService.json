@@ -1,0 +1,25 @@
+{
+  "name" : "EnableAuditLogService",
+  "method" : "PUT",
+  "uri" : "/v1/instance/{instanceId}?startLogging",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.EnableAuditLogService.instanceId"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.EnableAuditLogService.type"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.EnableAuditLogService.type"
+  } ],
+  "desc_key" : "mongodb.EnableAuditLogService.desc"
+}

@@ -1,0 +1,7 @@
+{
+  "CreateWhitelistGrouping" : {
+    "instanceId" : "实例 ID。",
+    "name" : "分组名称，例如“测试分组”“生产分组”。",
+    "ips" : "IP 地址列表，支持 IPv4 和 CIDR 网段。"
+  }
+}

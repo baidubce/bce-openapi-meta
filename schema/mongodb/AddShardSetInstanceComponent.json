@@ -1,0 +1,56 @@
+{
+  "name" : "AddShardSetInstanceComponent",
+  "method" : "POST",
+  "uri" : "/v{version}/instance/{dbInstanceId}/node",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.AddShardSetInstanceComponent.clientToken"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.AddShardSetInstanceComponent.dbInstanceId"
+  }, {
+    "name" : "nodeCpuCount",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.AddShardSetInstanceComponent.nodeCpuCount"
+  }, {
+    "name" : "nodeMemoryCapacity",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.AddShardSetInstanceComponent.nodeMemoryCapacity"
+  }, {
+    "name" : "nodeStorage",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.AddShardSetInstanceComponent.nodeStorage"
+  }, {
+    "name" : "nodeType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.AddShardSetInstanceComponent.nodeType"
+  }, {
+    "name" : "purchaseCount",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.AddShardSetInstanceComponent.purchaseCount"
+  } ],
+  "desc_key" : "mongodb.AddShardSetInstanceComponent.desc"
+}

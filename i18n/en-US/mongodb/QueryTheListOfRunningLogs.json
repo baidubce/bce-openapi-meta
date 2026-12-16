@@ -1,0 +1,9 @@
+{
+  "QueryTheListOfRunningLogs" : {
+    "dbInstanceId" : "The instance ID",
+    "memberId" : "The node ID",
+    "type" : "The log service type. Defaults to \"running\", i.e., running logs",
+    "startTime" : "The query start time. Format: yyyy-MM-ddTHH:mm:ssZ (UTC time)",
+    "endTime" : "The query end time. Format: yyyy-MM-ddTHH:mm:ssZ (UTC time); must be later than the query start time"
+  }
+}

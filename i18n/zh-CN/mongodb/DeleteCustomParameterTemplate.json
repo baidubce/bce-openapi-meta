@@ -1,0 +1,5 @@
+{
+  "DeleteCustomParameterTemplate" : {
+    "templateId" : "参数模板 ID。"
+  }
+}

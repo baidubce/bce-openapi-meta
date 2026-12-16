@@ -1,0 +1,19 @@
+{
+  "name" : "MinorVersionUpgrade",
+  "method" : "PUT",
+  "uri" : "/v1/instance/{instanceId}?upgradeMinorEngineVersion",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.MinorVersionUpgrade.instanceId"
+  }, {
+    "name" : "executionMode",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.MinorVersionUpgrade.executionMode"
+  } ],
+  "desc_key" : "mongodb.MinorVersionUpgrade.desc"
+}

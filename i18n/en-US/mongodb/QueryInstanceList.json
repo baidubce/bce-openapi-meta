@@ -1,0 +1,10 @@
+{
+  "QueryInstanceList" : {
+    "marker" : "The starting position for batch query of the list.",
+    "maxKeys" : "The maximum number of items per page, typically no more than 1000. Default is 10.",
+    "engineVersion" : "The database version. [See values](/doc/MONGODB/s/7jwvy6oxh#engineversion)",
+    "storageEngine" : "The storage engine. [See values](/doc/MONGODB/s/7jwvy6oxh#storageengine)",
+    "dbInstanceType" : "The instance type. [See values](/doc/MONGODB/s/7jwvy6oxh#instancetype)",
+    "ip" : "The intranet access IP. Empty by default, meaning no filtering by IP."
+  }
+}

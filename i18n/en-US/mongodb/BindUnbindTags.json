@@ -1,0 +1,9 @@
+{
+  "BindUnbindTags" : {
+    "action" : "The type of operation to perform. Supported values: bind (bind tags), unbind (unbind tags).",
+    "dbInstanceId" : "MongoDB instance ID",
+    "tags" : "Tag information to bind or unbind",
+    "tags.tagKey" : "Tag key",
+    "tags.tagValue" : "Tag value"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "QueryParameterTemplateApplicationRecords" : {
+    "templateId" : "参数模板 ID。",
+    "pageNo" : "页码。",
+    "pageSize" : "每页返回的记录数。"
+  }
+}

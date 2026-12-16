@@ -1,0 +1,347 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "云数据库 DocDB for MongoDB",
+  "apis" : {
+    "QueryBackupList" : {
+      "title" : "查询备份列表",
+      "summary" : "查询备份列表",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "DeleteUser" : {
+      "title" : "删除用户",
+      "summary" : "删除用户",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "QueryBackupDetails" : {
+      "title" : "查询备份详情",
+      "summary" : "查询备份详情",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "DeleteBackup" : {
+      "title" : "删除备份",
+      "summary" : "删除备份",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "ChangeBackupStrategy" : {
+      "title" : "更改备份策略",
+      "summary" : "更改备份策略",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "QueryBackupStrategy" : {
+      "title" : "查询备份策略",
+      "summary" : "查询备份策略",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "CheckTheWhitelist" : {
+      "title" : "查询白名单",
+      "summary" : "查询白名单",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "WhitelistAddition" : {
+      "title" : "添加白名单",
+      "summary" : "添加白名单",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "OpenOperationLog" : {
+      "title" : "开通运行日志",
+      "summary" : "开通运行日志",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "QueryTheListOfRunningLogs" : {
+      "title" : "查询运行日志列表",
+      "summary" : "查询运行日志列表",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "CreateUserDatabase" : {
+      "title" : "创建用户数据库",
+      "summary" : "创建用户数据库",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "DeleteUserDatabase" : {
+      "title" : "删除用户数据库",
+      "summary" : "删除用户数据库",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "ObtainRecoverableTimeIntervals" : {
+      "title" : "获取可恢复的时间区间",
+      "summary" : "获取可恢复的时间区间",
+      "product_sub_category_name" : "恢复相关接口"
+    },
+    "RestartTheShardInstanceComponent" : {
+      "title" : "重启分片集实例组件",
+      "summary" : "重启分片集实例组件",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "CreateBackup" : {
+      "title" : "创建备份",
+      "summary" : "创建备份",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "ChangeTheInstanceComponentNameOfTheShardSet" : {
+      "title" : "更改分片集实例组件名称",
+      "summary" : "更改分片集实例组件名称",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ChangeInstanceName" : {
+      "title" : "更改实例名称",
+      "summary" : "更改实例名称",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "GetReadOnlyNodeList" : {
+      "title" : "获取只读节点列表",
+      "summary" : "获取只读节点列表",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "QueryParameterTemplateDetails" : {
+      "title" : "查询参数模板详情",
+      "summary" : "查询参数模板详情",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "DeleteCustomParameterTemplate" : {
+      "title" : "删除自定义参数模板",
+      "summary" : "删除自定义参数模板",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "QueryParameterTemplateApplicationRecords" : {
+      "title" : "查询参数模板应用记录",
+      "summary" : "查询参数模板应用记录",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ApplyParameterTemplatesToInstances" : {
+      "title" : "应用参数模板到实例",
+      "summary" : "应用参数模板到实例",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ChangeShardInstanceConfiguration" : {
+      "title" : "变更分片集实例配置",
+      "summary" : "变更分片集实例配置",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ChangeTheInstanceConfigurationOfTheReplicaSet" : {
+      "title" : "变更副本集实例配置",
+      "summary" : "变更副本集实例配置",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RestoreTheDatabaseTableToTheOriginalInstance" : {
+      "title" : "库表恢复到原实例",
+      "summary" : "库表恢复到原实例",
+      "product_sub_category_name" : "恢复相关接口"
+    },
+    "QueryErrorLogs" : {
+      "title" : "查询错误日志",
+      "summary" : "查询错误日志",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "ViewUserDatabaseList" : {
+      "title" : "查看用户数据库列表",
+      "summary" : "查看用户数据库列表",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "MasterSlaveSwitchingOfReplicaSetInstances" : {
+      "title" : "副本集实例主从切换",
+      "summary" : "副本集实例主从切换",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "QueryInstanceList" : {
+      "title" : "查询实例列表",
+      "summary" : "查询实例列表",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "AddReadOnlyNodesToReplicaSetInstances" : {
+      "title" : "副本集实例添加只读节点",
+      "summary" : "副本集实例添加只读节点",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "QueryParameterTemplateList" : {
+      "title" : "查询参数模板列表",
+      "summary" : "查询参数模板列表",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "UpdateCustomParameterTemplate" : {
+      "title" : "更新自定义参数模板",
+      "summary" : "更新自定义参数模板",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "CreateShardSetInstance" : {
+      "title" : "创建分片集实例",
+      "summary" : "创建分片集实例",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RemoveFromRecycleBin" : {
+      "title" : "从回收站删除",
+      "summary" : "从回收站删除",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "PutMultipleInstancesIntoTheRecycleBin" : {
+      "title" : "多个实例放入回收站",
+      "summary" : "多个实例放入回收站",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RestoreFromRecycleBin" : {
+      "title" : "从回收站恢复",
+      "summary" : "从回收站恢复",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "PutASingleInstanceIntoTheRecycleBin" : {
+      "title" : "单个实例放入回收站",
+      "summary" : "单个实例放入回收站",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "BillingServiceSuspension" : {
+      "title" : "计费停服",
+      "summary" : "计费停服",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "StartServiceAfterBillingShutdown" : {
+      "title" : "计费停服后启动服务",
+      "summary" : "计费停服后启动服务",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RestoreTheDatabaseTableToANewInstance" : {
+      "title" : "库表恢复到新实例",
+      "summary" : "库表恢复到新实例",
+      "product_sub_category_name" : "恢复相关接口"
+    },
+    "CreateUser" : {
+      "title" : "创建用户",
+      "summary" : "创建用户",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "RestartASingleInstance" : {
+      "title" : "重启单个实例",
+      "summary" : "重启单个实例",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ViewUserList" : {
+      "title" : "查看用户列表",
+      "summary" : "查看用户列表",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "ChangeAccountPassword" : {
+      "title" : "修改账号密码",
+      "summary" : "修改账号密码",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RestartMultipleInstances" : {
+      "title" : "重启多个实例",
+      "summary" : "重启多个实例",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "MigrationOfAvailabilityZone" : {
+      "title" : "迁移可用区",
+      "summary" : "迁移可用区",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ModifySecurityGroupBindOrUnbind" : {
+      "title" : "修改安全组（绑定或解绑）",
+      "summary" : "修改安全组（绑定或解绑）",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "CreateWhitelistGrouping" : {
+      "title" : "创建白名单分组",
+      "summary" : "创建白名单分组",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "CreateAReplicaSetInstance" : {
+      "title" : "创建副本集实例",
+      "summary" : "创建副本集实例",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "UpdateWhitelistGrouping" : {
+      "title" : "更新白名单分组",
+      "summary" : "更新白名单分组",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "DeleteWhitelistGrouping" : {
+      "title" : "删除白名单分组",
+      "summary" : "删除白名单分组",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "QueryTheSecurityGroupListInTheWhitelist" : {
+      "title" : "查询白名单中的安全组列表",
+      "summary" : "查询白名单中的安全组列表",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "ShutDownTheAuditLogService" : {
+      "title" : "关闭审计日志服务",
+      "summary" : "关闭审计日志服务",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "QueryTheWhitelistGroupingList" : {
+      "title" : "查询白名单分组列表",
+      "summary" : "查询白名单分组列表",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "UpdateTagBindingRelationship" : {
+      "title" : "更新标签绑定关系",
+      "summary" : "更新标签绑定关系",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "CreateCustomParameterTemplate" : {
+      "title" : "创建自定义参数模板",
+      "summary" : "创建自定义参数模板",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "EnableAuditLogService" : {
+      "title" : "开启审计日志服务",
+      "summary" : "开启审计日志服务",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "QueryRegion" : {
+      "title" : "查询地域",
+      "summary" : "查询地域",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "BindUnbindTags" : {
+      "title" : "绑定/解绑标签",
+      "summary" : "绑定/解绑标签",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "MinorVersionUpgrade" : {
+      "title" : "小版本升级",
+      "summary" : "小版本升级",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "AddShardSetInstanceComponent" : {
+      "title" : "新增分片集实例组件",
+      "summary" : "新增分片集实例组件",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "QueryAuditLogRecords" : {
+      "title" : "查询审计日志记录",
+      "summary" : "查询审计日志记录",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "ApplyForInternalNetworkAccessToShardAndConfigServerComponents" : {
+      "title" : "申请 Shard、Config Server 组件内网访问",
+      "summary" : "申请 Shard、Config Server 组件内网访问",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "UpdateUserPermissions" : {
+      "title" : "更新用户权限",
+      "summary" : "更新用户权限",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "MasterSlaveSwitchingOfShardInstanceComponents" : {
+      "title" : "分片集实例组件主从切换",
+      "summary" : "分片集实例组件主从切换",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RemoveFromWhitelist" : {
+      "title" : "删除白名单",
+      "summary" : "删除白名单",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "ChangeBackupNotes" : {
+      "title" : "更改备份备注",
+      "summary" : "更改备份备注",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "QueryInstanceDetails" : {
+      "title" : "查询实例详情",
+      "summary" : "查询实例详情",
+      "product_sub_category_name" : "实例相关接口"
+    }
+  }
+}

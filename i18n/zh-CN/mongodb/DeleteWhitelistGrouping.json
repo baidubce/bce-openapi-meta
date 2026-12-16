@@ -1,0 +1,6 @@
+{
+  "DeleteWhitelistGrouping" : {
+    "instanceId" : "实例 ID。",
+    "uuid" : "白名单分组唯一标识。"
+  }
+}

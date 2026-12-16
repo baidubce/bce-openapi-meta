@@ -1,0 +1,6 @@
+{
+  "MinorVersionUpgrade" : {
+    "instanceId" : "Instance ID.",
+    "executionMode" : "Execution mode. `duringMaintenance`: execute during the maintenance window; if not specified: execute immediately."
+  }
+}

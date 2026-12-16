@@ -1,0 +1,10 @@
+{
+  "ChangeTheInstanceConfigurationOfTheReplicaSet" : {
+    "clientToken" : "幂等性Token，是一个长度不超过64位的ASCII字符串。",
+    "dbInstanceId" : "指定实例Id",
+    "dbInstanceCpuCount" : "cpu规格。[取值参考](/doc/MONGODB/s/7jwvy6oxh#%E5%89%AF%E6%9C%AC%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "dbInstanceMemoryCapacity" : "内存规格，单位GB。[取值参考](/doc/MONGODB/s/7jwvy6oxh#%E5%89%AF%E6%9C%AC%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "dbInstanceStorage" : "存储规格，单位GB。[取值参考](/doc/MONGODB/s/7jwvy6oxh#%E5%89%AF%E6%9C%AC%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "votingMemberNum" : "节点数，如您希望转换节点架构，可按需设置值为2或3。更多信息请参考[帮助文档](https://cloud.baidu.com/doc/MONGODB/s/Zkdqu45ej)"
+  }
+}

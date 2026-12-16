@@ -1,0 +1,9 @@
+{
+  "QueryTheListOfRunningLogs" : {
+    "dbInstanceId" : "指定实例Id",
+    "memberId" : "指定节点Id",
+    "type" : "日志服务类型。默认为“running”, 即运行日志",
+    "startTime" : "查询起始时间。格式为yyyy-MM-ddTHH:mm:ssZ（UTC时间）",
+    "endTime" : "查询结束时间。格式为yyyy-MM-ddTHH:mm:ssZ（UTC时间），必须晚于查询起始时间"
+  }
+}

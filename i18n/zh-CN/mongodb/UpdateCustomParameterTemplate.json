@@ -1,0 +1,14 @@
+{
+  "UpdateCustomParameterTemplate" : {
+    "templateId" : "参数模板 ID。",
+    "name" : "参数模板名称。",
+    "clusterType" : "实例类型。创建后不可修改。",
+    "engineVersion" : "数据库引擎版本。创建后不可修改。",
+    "description" : "参数模板描述。UTF-8 编码长度不超过 256 字节。",
+    "parameters" : "参数列表。",
+    "parameters.name" : "参数名称。",
+    "parameters.value" : "参数值。",
+    "parameters[].name" : "参数名称。",
+    "parameters[].value" : "参数值。"
+  }
+}

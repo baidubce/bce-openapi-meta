@@ -1,0 +1,7 @@
+{
+  "ChangeTheInstanceComponentNameOfTheShardSet" : {
+    "dbInstanceId" : "实例ID",
+    "nodeId" : "组件ID",
+    "nodeName" : "实例名，要求： 1）支持大小写字母、数字、汉字以及-\\_ /.等特殊字符，必须以字母开头； 2）长度限制为1~65。"
+  }
+}

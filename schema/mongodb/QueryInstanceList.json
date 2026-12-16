@@ -1,0 +1,56 @@
+{
+  "name" : "QueryInstanceList",
+  "method" : "GET",
+  "uri" : "/v{version}/instance",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "marker",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryInstanceList.marker"
+  }, {
+    "name" : "maxKeys",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryInstanceList.maxKeys"
+  }, {
+    "name" : "engineVersion",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryInstanceList.engineVersion"
+  }, {
+    "name" : "storageEngine",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryInstanceList.storageEngine"
+  }, {
+    "name" : "dbInstanceType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryInstanceList.dbInstanceType"
+  }, {
+    "name" : "ip",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryInstanceList.ip"
+  } ],
+  "paginator" : {
+    "input_token" : "marker",
+    "output_token" : "nextMarker",
+    "limit_key" : "maxKeys",
+    "more_results" : "isTruncated"
+  },
+  "desc_key" : "mongodb.QueryInstanceList.desc"
+}

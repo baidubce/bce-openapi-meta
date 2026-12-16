@@ -1,0 +1,14 @@
+{
+  "MigrationOfAvailabilityZone" : {
+    "dbInstanceId" : "Specifies the instance ID",
+    "subnets" : "Subnets",
+    "subnets.subnetId" : "Short subnet ID",
+    "subnets.zoneName" : "Availability zone",
+    "subnetId" : "Short subnet ID",
+    "zoneName" : "Availability zone",
+    "members" : "Role distribution information",
+    "members.subnetId" : "Short subnet ID",
+    "members.role" : "Role",
+    "role" : "Role"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "QueryAuditLogRecords" : {
+    "instanceId" : "实例 ID。",
+    "startTime" : "开始时间，参考值 `2026-08-07T07:38:07Z`；原文默认值列为 `\"\"`。",
+    "endTime" : "结束时间；原文默认值列为 `\"\"`。",
+    "limit" : "返回记录数上限，默认值为 BLS 默认最大值。",
+    "opType" : "操作类型过滤（`insert`、`update`、`delete`、`query` 等），默认值为 `\"\"`。",
+    "database" : "数据库名称过滤，默认值为 `\"\"`。",
+    "collection" : "集合名称过滤，默认值为 `\"\"`。",
+    "user" : "用户名过滤，默认值为 `\"\"`。",
+    "remoteIp" : "来源 IP 过滤，默认值为 `\"\"`。"
+  }
+}

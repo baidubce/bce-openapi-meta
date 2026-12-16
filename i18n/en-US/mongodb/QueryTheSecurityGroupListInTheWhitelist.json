@@ -1,0 +1,6 @@
+{
+  "QueryTheSecurityGroupListInTheWhitelist" : {
+    "instanceId" : "Instance ID.",
+    "listSecurityGroupsInWhitelist" : "Fixed query identifier, with the value `listSecurityGroupsInWhitelist`."
+  }
+}

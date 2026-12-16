@@ -1,0 +1,6 @@
+{
+  "DeleteUser" : {
+    "instanceId" : "指定实例Id",
+    "name" : "用户名称"
+  }
+}

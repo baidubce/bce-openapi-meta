@@ -1,0 +1,37 @@
+{
+  "name" : "UpdateTagBindingRelationship",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/tags",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.UpdateTagBindingRelationship.dbInstanceId"
+  }, {
+    "name" : "tags",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.UpdateTagBindingRelationship.tags",
+    "sub_parameters" : [ {
+      "name" : "tagKey",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.UpdateTagBindingRelationship.tags.tagKey"
+    }, {
+      "name" : "tagValue",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.UpdateTagBindingRelationship.tags.tagValue"
+    } ]
+  } ],
+  "desc_key" : "mongodb.UpdateTagBindingRelationship.desc"
+}

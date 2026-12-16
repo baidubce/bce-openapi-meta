@@ -1,0 +1,6 @@
+{
+  "MasterSlaveSwitchingOfShardInstanceComponents" : {
+    "dbInstanceId" : "Specified instance ID",
+    "nodeId" : "Specified shard component ID"
+  }
+}

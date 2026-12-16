@@ -1,0 +1,14 @@
+{
+  "RestoreTheDatabaseTableToANewInstance" : {
+    "srcDbInstanceId" : "源实例 ID。",
+    "srcRegion" : "源实例所在地域。",
+    "restoreTime" : "恢复时间点，与 **backupId** 二选一。",
+    "backupId" : "备份集 ID，与 **restoreTime** 二选一。",
+    "tableRestore" : "是否开启库表恢复，固定为 **true**。",
+    "tableRestoreParams" : "待恢复的数据库或集合信息。",
+    "tableRestoreParams.type" : "对象类型，固定为 **database**。",
+    "tableRestoreParams.name" : "数据库名称。",
+    "tableRestoreParams.newName" : "恢复后的数据库名称。",
+    "tableRestoreParams.subObjects" : "数据库包含的集合列表。为空时表示恢复整个数据库。"
+  }
+}

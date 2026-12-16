@@ -1,0 +1,31 @@
+{
+  "name" : "UpdateWhitelistGrouping",
+  "method" : "PUT",
+  "uri" : "/v1/api/mongo/instance/{instanceId}/securityIpGroup/{uuid}",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.UpdateWhitelistGrouping.instanceId"
+  }, {
+    "name" : "uuid",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.UpdateWhitelistGrouping.uuid"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.UpdateWhitelistGrouping.name"
+  }, {
+    "name" : "ips",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.UpdateWhitelistGrouping.ips"
+  } ],
+  "desc_key" : "mongodb.UpdateWhitelistGrouping.desc"
+}

@@ -1,0 +1,14 @@
+{
+  "CreateCustomParameterTemplate" : {
+    "name" : "The parameter template name. 1-64 characters long. The first character must be a letter or a Chinese character. Only Chinese characters, letters, digits, and `-`, `_`, `.` are supported. It cannot start with `system_`.",
+    "clusterType" : "Instance type. Valid values: `replica`: replica set; `sharding`: sharded cluster.",
+    "engineVersion" : "Database engine version.",
+    "description" : "Parameter template description. UTF-8 encoded, no more than 256 bytes.",
+    "sourceTemplateId" : "Source template ID. Passed in when creating a custom template based on an existing template.",
+    "parameters" : "Parameter list. The system validates parameter names and values for legality.",
+    "parameters.name" : "Parameter name.",
+    "parameters.value" : "Parameter value.",
+    "parameters[].name" : "Parameter name.",
+    "parameters[].value" : "Parameter value."
+  }
+}

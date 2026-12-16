@@ -1,0 +1,8 @@
+{
+  "UpdateTagBindingRelationship" : {
+    "dbInstanceId" : "MongoDB 实例 ID",
+    "tags" : "要操作的标签信息",
+    "tags.tagKey" : "标签键信息",
+    "tags.tagValue" : "标签值信息"
+  }
+}

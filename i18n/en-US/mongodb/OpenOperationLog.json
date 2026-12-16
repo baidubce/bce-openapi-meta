@@ -1,0 +1,6 @@
+{
+  "OpenOperationLog" : {
+    "dbInstanceId" : "Specifies the instance ID.",
+    "type" : "Log service type. Defaults to \"running\", i.e. runtime logs."
+  }
+}

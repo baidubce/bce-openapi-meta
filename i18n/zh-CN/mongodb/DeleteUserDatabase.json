@@ -1,0 +1,6 @@
+{
+  "DeleteUserDatabase" : {
+    "instanceId" : "指定实例Id",
+    "name" : "数据库名称"
+  }
+}

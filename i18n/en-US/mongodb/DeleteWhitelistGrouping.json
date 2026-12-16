@@ -1,0 +1,6 @@
+{
+  "DeleteWhitelistGrouping" : {
+    "instanceId" : "Instance ID.",
+    "uuid" : "Unique identifier of the whitelist group."
+  }
+}

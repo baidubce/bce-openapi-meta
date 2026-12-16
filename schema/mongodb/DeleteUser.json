@@ -1,0 +1,26 @@
+{
+  "name" : "DeleteUser",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{instanceId}?dropUser",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.DeleteUser.instanceId"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.DeleteUser.name"
+  } ],
+  "desc_key" : "mongodb.DeleteUser.desc"
+}

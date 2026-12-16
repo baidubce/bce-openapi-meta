@@ -1,0 +1,44 @@
+{
+  "name" : "QueryTheListOfRunningLogs",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/{dbInstanceId}/log?listLogFiles",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.QueryTheListOfRunningLogs.dbInstanceId"
+  }, {
+    "name" : "memberId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.QueryTheListOfRunningLogs.memberId"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.QueryTheListOfRunningLogs.type"
+  }, {
+    "name" : "startTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.QueryTheListOfRunningLogs.startTime"
+  }, {
+    "name" : "endTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.QueryTheListOfRunningLogs.endTime"
+  } ],
+  "desc_key" : "mongodb.QueryTheListOfRunningLogs.desc"
+}

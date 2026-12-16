@@ -1,0 +1,11 @@
+{
+  "QueryErrorLogs" : {
+    "instanceId" : "Short ID of the MongoDB instance, used to locate the instance and perform ID-based permission validation.",
+    "queryErrorLogRecords" : "Route identifier parameter; simply including this parameter targets this API.",
+    "memberId" : "Node ID, e.g. mongos, shard, or replica set node ID.",
+    "startTime" : "Query start time, ISO 8601 recommended (e.g. 2026-07-03T00:00:00Z). The string is passed through to the backend log service as-is.",
+    "endTime" : "Query end time, ISO 8601 recommended (e.g. 2026-07-03T01:00:00Z). The string is passed through to the backend log service as-is.",
+    "limit" : "Maximum number of records returned per request, default 1000.",
+    "marker" : "Pagination cursor; optional for the first query, pass the nextMarker returned previously to fetch subsequent pages."
+  }
+}
