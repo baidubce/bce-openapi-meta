@@ -1,7 +1,7 @@
 {
   "InstanceAvailableVersions" : {
-    "action" : "",
-    "instanceType" : "",
-    "vpcId" : ""
+    "action" : "This API is fixed to InstanceAvailableVersions",
+    "instanceType" : "Instance type",
+    "vpcId" : "The ID of the VPC where the instance resides, supporting short ID or long ID"
   }
 }
