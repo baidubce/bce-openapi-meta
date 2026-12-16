@@ -33,11 +33,6 @@
       "summary" : "deleteL3AccessRule",
       "product_sub_category_name" : "权限组（极速型L3）相关接口"
     },
-    "InstanceAvailableVersions" : {
-      "title" : "instanceAvailableVersions",
-      "summary" : "instanceAvailableVersions",
-      "product_sub_category_name" : "实例管理相关接口"
-    },
     "DeleteL2BucketLink" : {
       "title" : "deleteL2BucketLink",
       "summary" : "deleteL2BucketLink",
@@ -113,25 +108,40 @@
       "summary" : "descL2Policy",
       "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
-    "InstanceListClients" : {
-      "title" : "instanceListClients",
-      "summary" : "instanceListClients",
-      "product_sub_category_name" : "实例管理相关接口"
-    },
     "UpdateL2Policy" : {
       "title" : "updateL2Policy",
       "summary" : "updateL2Policy",
       "product_sub_category_name" : "生命周期（极速型L2）相关接口"
+    },
+    "InstanceAvailableVersions" : {
+      "title" : "instanceAvailableVersions",
+      "summary" : "instanceAvailableVersions",
+      "product_sub_category_name" : "实例管理相关接口"
     },
     "DeleteL2Policy" : {
       "title" : "deleteL2Policy",
       "summary" : "deleteL2Policy",
       "product_sub_category_name" : "生命周期（极速型L2）相关接口"
     },
+    "InstanceListClients" : {
+      "title" : "instanceListClients",
+      "summary" : "instanceListClients",
+      "product_sub_category_name" : "实例管理相关接口"
+    },
+    "CreatePfs" : {
+      "title" : "createPfs",
+      "summary" : "createPfs",
+      "product_sub_category_name" : "实例管理相关接口"
+    },
     "QryL2PolExecLog" : {
       "title" : "qryL2PolExecLog",
       "summary" : "qryL2PolExecLog",
       "product_sub_category_name" : "生命周期（极速型L2）相关接口"
+    },
+    "ListPfs" : {
+      "title" : "listPfs",
+      "summary" : "listPfs",
+      "product_sub_category_name" : "实例管理相关接口"
     },
     "QryL2PolExecDetail" : {
       "title" : "qryL2PolExecDetail",
@@ -196,16 +206,6 @@
     "UpdatePFSTag" : {
       "title" : "updatePFSTag",
       "summary" : "updatePFSTag",
-      "product_sub_category_name" : "实例管理相关接口"
-    },
-    "CreatePfs" : {
-      "title" : "createPfs",
-      "summary" : "createPfs",
-      "product_sub_category_name" : "实例管理相关接口"
-    },
-    "ListPfs" : {
-      "title" : "listPfs",
-      "summary" : "listPfs",
       "product_sub_category_name" : "实例管理相关接口"
     },
     "UpdPerL2BktLnkInfo" : {
