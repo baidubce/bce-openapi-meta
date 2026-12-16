@@ -1,0 +1,7 @@
+{
+  "ChangeBackupNotes" : {
+    "dbInstanceId" : "Instance ID",
+    "backupId" : "Backup ID",
+    "backupDescription" : "Backup description"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "name" : "CreateCustomParameterTemplate",
+  "method" : "POST",
+  "uri" : "/v{version}/instance/parameterTemplate",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateCustomParameterTemplate.name"
+  }, {
+    "name" : "clusterType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateCustomParameterTemplate.clusterType"
+  }, {
+    "name" : "engineVersion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateCustomParameterTemplate.engineVersion"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateCustomParameterTemplate.description"
+  }, {
+    "name" : "sourceTemplateId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateCustomParameterTemplate.sourceTemplateId"
+  }, {
+    "name" : "parameters",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateCustomParameterTemplate.parameters",
+    "sub_parameters" : [ {
+      "name" : "name",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.CreateCustomParameterTemplate.parameters.name"
+    }, {
+      "name" : "value",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.CreateCustomParameterTemplate.parameters.value"
+    } ]
+  }, {
+    "name" : "parameters[].name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateCustomParameterTemplate.parameters[].name"
+  }, {
+    "name" : "parameters[].value",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateCustomParameterTemplate.parameters[].value"
+  } ],
+  "desc_key" : "mongodb.CreateCustomParameterTemplate.desc"
+}

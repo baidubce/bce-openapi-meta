@@ -1,0 +1,5 @@
+{
+  "ObtainRecoverableTimeIntervals" : {
+    "dbInstanceId" : "数据库实例名"
+  }
+}

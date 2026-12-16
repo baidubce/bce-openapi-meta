@@ -1,0 +1,26 @@
+{
+  "name" : "OpenOperationLog",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{dbInstanceId}?startLogging",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.OpenOperationLog.dbInstanceId"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.OpenOperationLog.type"
+  } ],
+  "desc_key" : "mongodb.OpenOperationLog.desc"
+}

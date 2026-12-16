@@ -1,0 +1,32 @@
+{
+  "name" : "CreateBackup",
+  "method" : "POST",
+  "uri" : "/v{version}/instance/{dbInstanceId}/backup",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.CreateBackup.dbInstanceId"
+  }, {
+    "name" : "backupMethod",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateBackup.backupMethod"
+  }, {
+    "name" : "backupDescription",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateBackup.backupDescription"
+  } ],
+  "desc_key" : "mongodb.CreateBackup.desc"
+}

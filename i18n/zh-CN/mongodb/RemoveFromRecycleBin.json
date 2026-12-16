@@ -1,0 +1,5 @@
+{
+  "RemoveFromRecycleBin" : {
+    "dbInstanceIds" : "实例ID。多个实例之间用英文逗号','分割"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "ModifySecurityGroupBindOrUnbind" : {
+    "instanceId" : "实例 ID。",
+    "action" : "操作类型：`bind` 表示绑定，`unbind` 表示解绑。",
+    "securityGroupIds" : "安全组 ID 列表，不能为空。"
+  }
+}

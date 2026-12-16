@@ -1,0 +1,14 @@
+{
+  "CreateCustomParameterTemplate" : {
+    "name" : "参数模板名称。长度为 1～64 个字符，首字符必须为字母或中文，仅支持中文、字母、数字以及 `-`、`_`、`.` 等字符，且不能以 `system_` 开头。",
+    "clusterType" : "实例类型。取值：`replica`：副本集；`sharding`：分片集。",
+    "engineVersion" : "数据库引擎版本。",
+    "description" : "参数模板描述。UTF-8 编码长度不超过 256 字节。",
+    "sourceTemplateId" : "源模板 ID。基于已有模板创建自定义模板时传入。",
+    "parameters" : "参数列表。系统将对参数名称及参数值进行合法性校验。",
+    "parameters.name" : "参数名称。",
+    "parameters.value" : "参数值。",
+    "parameters[].name" : "参数名称。",
+    "parameters[].value" : "参数值。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name" : "ApplyParameterTemplatesToInstances",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{instanceId}?applyParameterTemplate",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.ApplyParameterTemplatesToInstances.instanceId"
+  }, {
+    "name" : "templateId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ApplyParameterTemplatesToInstances.templateId"
+  }, {
+    "name" : "executionMode",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ApplyParameterTemplatesToInstances.executionMode"
+  } ],
+  "desc_key" : "mongodb.ApplyParameterTemplatesToInstances.desc"
+}

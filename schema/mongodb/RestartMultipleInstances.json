@@ -1,0 +1,20 @@
+{
+  "name" : "RestartMultipleInstances",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance?restart",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceIds",
+    "type" : "List",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.RestartMultipleInstances.dbInstanceIds"
+  } ],
+  "desc_key" : "mongodb.RestartMultipleInstances.desc"
+}

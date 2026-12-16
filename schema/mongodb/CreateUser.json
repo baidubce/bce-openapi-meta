@@ -1,0 +1,55 @@
+{
+  "name" : "CreateUser",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{instanceId}?createUser",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.CreateUser.instanceId"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateUser.name"
+  }, {
+    "name" : "password",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateUser.password"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateUser.description"
+  }, {
+    "name" : "roles",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateUser.roles",
+    "sub_parameters" : [ {
+      "name" : "dbName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.CreateUser.roles.dbName"
+    }, {
+      "name" : "role",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.CreateUser.roles.role"
+    } ]
+  } ],
+  "desc_key" : "mongodb.CreateUser.desc"
+}

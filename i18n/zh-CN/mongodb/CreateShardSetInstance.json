@@ -1,0 +1,33 @@
+{
+  "CreateShardSetInstance" : {
+    "clientToken" : "幂等性Token，是一个长度不超过64位的ASCII字符串。",
+    "billing" : "订单、计费相关参数。[结构及取值参考](/doc/MONGODB/s/7jwvy6oxh#%E8%AE%A2%E5%8D%95%E7%9B%B8%E5%85%B3)",
+    "billing.paymentTiming" : "",
+    "billing.reservation" : "",
+    "purchaseCount" : "批量创建实例个数, 目前仅支持一次创建一个；默认1。",
+    "dbInstanceName" : "用户自定义实例名，要求： 1）支持大小写字母、数字、汉字以及-\\_ /.等特殊字符，必须以字母开头； 2）长度限制为1~65； 3) 默认不指定。如果没有指定，则自动随机生成。",
+    "storageEngine" : "存储引擎。[取值参考](/doc/MONGODB/s/7jwvy6oxh#storageengine)",
+    "engineVersion" : "数据库版本。[取值参考](/doc/MONGODB/s/7jwvy6oxh#engineversion)",
+    "dbInstanceType" : "实例类型。默认值replica。[取值参考](/doc/MONGODB/s/7jwvy6oxh#instancetype)",
+    "mongosCount" : "Mongos组件数量。创建分片集实例该参数必填。取值范围[2,32]",
+    "mongosCpuCount" : "Mongos组件CPU规格。创建分片集实例该参数必填。[取值参考](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "mongosMemoryCapacity" : "Mongos组件内存规格。创建分片集实例该参数必填。[取值参考](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "shardCount" : "Shard组件数量。创建分片集实例该参数必填。取值范围[2,32]",
+    "shardCpuCount" : "Shard组件CPU规格。创建分片集实例该参数必填。[取值参考](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "shardMemoryCapacity" : "Shard组件内存规格。创建分片集实例该参数必填。[取值参考](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "shardStorage" : "Shard组件存储规格。创建分片集实例该参数必填。[取值参考](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "shardStorageType" : "shard组件存储类型。默认值CDS\\_PREMIUM\\_SSD。[取值参考](/doc/MONGODB/s/7jwvy6oxh#storagetype)",
+    "accountPassword" : "root账号的密码，为空则产生随机密码。密码须满足8～32位字符，英文、数字和符号必须同时存在，符号仅限!#$%^\\*()。密码需要加密传输，密码一律采用AES 128位加密算法进行加密，用SK作为密钥，加密后生成的二进制字节流需要转成十六进制，并以字符串的形式传到服务端。步骤如下： byte[] bCiphertext= AES(明文,SK) String strHex = HexStr(bCiphertext)。",
+    "srcDbInstanceId" : "源实例ID。只有调用本接口用于备份恢复实例时需要配置该参数，同时配置backupId参数。",
+    "backupId" : "备份ID。只支持从物理备份创建实例。只有调用本接口用于备份恢复实例时需要配置该参数，同时需要配置srcDbInstanceId参数",
+    "vpcId" : "如果不提供，则选择默认vpc。可通过调用[查询VPC列表](/doc/VPC/s/wjwvyub23)接口查询可用的VPC。",
+    "subnets" : "如果不提供，则选择默认子网。当需要创建多可用区分片集实例时，需填写3个可用区子网信息。可通过调用[查询可用区列表](/doc/MONGODB/s/6jwvy6ngq#%E8%8E%B7%E5%8F%96%E5%8F%AF%E7%94%A8%E5%8C%BA%E5%88%97%E8%A1%A8)接口查询可用区列表。",
+    "subnets.zoneName" : "",
+    "subnets.subnetId" : "",
+    "restoreTime" : "将实例恢复到该时间点，格式为GMT类型字符串\"yyyy-MM-ddTHH:mm:ssZ\"，该可恢复时间的范围可以通过getRecovableTimeRange接口获取，该参数在srcDbInstanceId存在的时候才可用（此时不需要backupId参数）",
+    "resGroupId" : "资源组ID",
+    "tags" : "指定新创建实例的标签",
+    "tags.tagKey" : "",
+    "tags.tagValue" : ""
+  }
+}

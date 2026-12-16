@@ -1,0 +1,38 @@
+{
+  "name" : "CreateUserDatabase",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{instanceId}?createDatabase",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.CreateUserDatabase.instanceId"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.CreateUserDatabase.name"
+  }, {
+    "name" : "collectionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateUserDatabase.collectionName"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.CreateUserDatabase.description"
+  } ],
+  "desc_key" : "mongodb.CreateUserDatabase.desc"
+}

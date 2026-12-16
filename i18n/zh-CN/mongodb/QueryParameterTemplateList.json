@@ -1,0 +1,7 @@
+{
+  "QueryParameterTemplateList" : {
+    "type" : "参数模板类型。取值：`system`：系统默认模板；`custom`：自定义模板。",
+    "clusterType" : "实例类型。取值：`replica`：副本集；`sharding`：分片集。",
+    "engineVersion" : "数据库引擎版本。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "CreateWhitelistGrouping" : {
+    "instanceId" : "Instance ID.",
+    "name" : "Group name, e.g. \"test group\" and \"production group\".",
+    "ips" : "List of IP addresses, supporting IPv4 and CIDR segments."
+  }
+}

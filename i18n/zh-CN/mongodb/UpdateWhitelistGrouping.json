@@ -1,0 +1,8 @@
+{
+  "UpdateWhitelistGrouping" : {
+    "instanceId" : "实例 ID。",
+    "uuid" : "白名单分组唯一标识。",
+    "name" : "更新后的分组名称。",
+    "ips" : "更新后的完整 IP 列表；传空数组表示清空分组 IP。"
+  }
+}

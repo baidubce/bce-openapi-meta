@@ -1,0 +1,6 @@
+{
+  "WhitelistAddition" : {
+    "dbInstanceId" : "指定实例Id",
+    "securityIps" : "待添加的白名单IP列表。"
+  }
+}

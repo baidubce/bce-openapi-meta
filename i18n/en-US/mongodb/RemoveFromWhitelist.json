@@ -1,0 +1,6 @@
+{
+  "RemoveFromWhitelist" : {
+    "dbInstanceId" : "The ID of the specified instance",
+    "securityIps" : "The list of whitelist IPs to be removed"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "QueryErrorLogs" : {
+    "instanceId" : "MongoDB 实例短 ID，用于定位实例并进行 ID 权限校验。",
+    "queryErrorLogRecords" : "路由标识参数；只需要带上该参数即可命中本接口。",
+    "memberId" : "节点 ID，例如 mongos、shard 或副本集节点ID",
+    "startTime" : "查询开始时间，推荐 ISO 8601 格式（如 2026-07-03T00:00:00Z）。字符串格式透传后端日志服务。",
+    "endTime" : "查询结束时间，推荐 ISO 8601 格式（如 2026-07-03T01:00:00Z）。字符串格式透传后端日志服务。",
+    "limit" : "单次返回记录数量上限，默认 1000。",
+    "marker" : "分页游标；首次查询可不传，继续翻页时传上一次返回的 nextMarker。"
+  }
+}

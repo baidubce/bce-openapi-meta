@@ -1,0 +1,62 @@
+{
+  "name" : "ChangeBackupStrategy",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{dbInstanceId}/backupPolicy",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.ChangeBackupStrategy.dbInstanceId"
+  }, {
+    "name" : "autoBackupEnable",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeBackupStrategy.autoBackupEnable"
+  }, {
+    "name" : "preferredBackupPeriod",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeBackupStrategy.preferredBackupPeriod"
+  }, {
+    "name" : "preferredBackupTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeBackupStrategy.preferredBackupTime"
+  }, {
+    "name" : "backupMethod",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeBackupStrategy.backupMethod"
+  }, {
+    "name" : "enableIncrementBackup",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeBackupStrategy.enableIncrementBackup"
+  }, {
+    "name" : "backupRetentionPeriod",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeBackupStrategy.backupRetentionPeriod"
+  }, {
+    "name" : "incrBackupRetentionPeriod",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeBackupStrategy.incrBackupRetentionPeriod"
+  } ],
+  "desc_key" : "mongodb.ChangeBackupStrategy.desc"
+}

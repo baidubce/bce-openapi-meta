@@ -1,0 +1,12 @@
+{
+  "ChangeBackupStrategy" : {
+    "dbInstanceId" : "指定实例ID",
+    "autoBackupEnable" : "自动备份状态。 [取值参考](/doc/MONGODB/s/7jwvy6oxh#autobackupenable)",
+    "preferredBackupPeriod" : "备份周期。 [取值参考](/doc/MONGODB/s/7jwvy6oxh#preferredbackupperiod)如需传入多个值，多个值用英文逗号（,）隔开",
+    "preferredBackupTime" : "备份时间。格式为HH:mmZ-HH:mmZ，时间范围限制为1小时",
+    "backupMethod" : "备份生成方式。可以为\"Physical\"或\"Snapshot\"。",
+    "enableIncrementBackup" : "是否开启增量备份。0：关闭、1：开启,若要开启增量备份，必须开启自动备份（存量），即autoBackupEnable为“ON”",
+    "backupRetentionPeriod" : "表示用于设置备份文件保留天数，默认7天；取值范围7~30",
+    "incrBackupRetentionPeriod" : "表示用于设置增量备份文件保留天数，默认7天；取值范围7~30"
+  }
+}

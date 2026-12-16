@@ -1,0 +1,7 @@
+{
+  "ViewUserList" : {
+    "instanceId" : "Specifies the instance ID",
+    "marker" : "The start position for batch-fetching the list",
+    "maxKeys" : "The maximum number of items per page, typically no more than 1000, default 10"
+  }
+}

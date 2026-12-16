@@ -1,0 +1,8 @@
+{
+  "UpdateTagBindingRelationship" : {
+    "dbInstanceId" : "MongoDB instance ID",
+    "tags" : "Tag information to be operated",
+    "tags.tagKey" : "Tag key",
+    "tags.tagValue" : "Tag value"
+  }
+}

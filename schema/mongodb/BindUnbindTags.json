@@ -1,0 +1,43 @@
+{
+  "name" : "BindUnbindTags",
+  "method" : "POST",
+  "uri" : "/v{version}/instance/tags",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "action",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.BindUnbindTags.action"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.BindUnbindTags.dbInstanceId"
+  }, {
+    "name" : "tags",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.BindUnbindTags.tags",
+    "sub_parameters" : [ {
+      "name" : "tagKey",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.BindUnbindTags.tags.tagKey"
+    }, {
+      "name" : "tagValue",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.BindUnbindTags.tags.tagValue"
+    } ]
+  } ],
+  "desc_key" : "mongodb.BindUnbindTags.desc"
+}

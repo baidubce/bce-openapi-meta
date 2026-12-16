@@ -1,0 +1,13 @@
+{
+  "QueryAuditLogRecords" : {
+    "instanceId" : "Instance ID.",
+    "startTime" : "Start time, e.g. `2026-08-07T07:38:07Z`; default value listed as `\"\"` in the source.",
+    "endTime" : "End time; default value listed as `\"\"` in the source.",
+    "limit" : "Maximum number of records to return, defaults to the BLS default maximum.",
+    "opType" : "Operation type filter (`insert`, `update`, `delete`, `query`, etc.), defaults to `\"\"`.",
+    "database" : "Database name filter, defaults to `\"\"`.",
+    "collection" : "Collection name filter, defaults to `\"\"`.",
+    "user" : "Username filter, defaults to `\"\"`.",
+    "remoteIp" : "Source IP filter, defaults to `\"\"`."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "ApplyForInternalNetworkAccessToShardAndConfigServerComponents" : {
+    "instanceId" : "Shard cluster instance ID. The framework uses this value to override `dbInstanceId` in the request body.",
+    "dbInstanceId" : "Database instance ID. It is recommended to keep it consistent with the `instanceId` in the path.",
+    "nodeIds" : "List of short IDs of the Shard or Config Server components for which internal network access is requested.",
+    "accountPassword" : "Component account password. It can be passed when applying for Config Server internal network access; after being passed, the backend will decrypt and validate the password format."
+  }
+}

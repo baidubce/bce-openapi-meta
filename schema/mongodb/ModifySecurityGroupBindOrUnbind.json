@@ -1,0 +1,25 @@
+{
+  "name" : "ModifySecurityGroupBindOrUnbind",
+  "method" : "PUT",
+  "uri" : "/v1/instance/{instanceId}?modifySecurityGroup",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.ModifySecurityGroupBindOrUnbind.instanceId"
+  }, {
+    "name" : "action",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ModifySecurityGroupBindOrUnbind.action"
+  }, {
+    "name" : "securityGroupIds",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ModifySecurityGroupBindOrUnbind.securityGroupIds"
+  } ],
+  "desc_key" : "mongodb.ModifySecurityGroupBindOrUnbind.desc"
+}

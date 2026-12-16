@@ -1,0 +1,5 @@
+{
+  "QueryBackupStrategy" : {
+    "dbInstanceId" : "Specifies the instance ID"
+  }
+}

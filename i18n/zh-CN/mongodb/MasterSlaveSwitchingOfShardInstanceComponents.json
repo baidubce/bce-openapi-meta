@@ -1,0 +1,6 @@
+{
+  "MasterSlaveSwitchingOfShardInstanceComponents" : {
+    "dbInstanceId" : "指定实例ID",
+    "nodeId" : "指定Shard组件ID"
+  }
+}

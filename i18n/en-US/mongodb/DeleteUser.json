@@ -1,0 +1,6 @@
+{
+  "DeleteUser" : {
+    "instanceId" : "Specifies the instance ID",
+    "name" : "User name"
+  }
+}

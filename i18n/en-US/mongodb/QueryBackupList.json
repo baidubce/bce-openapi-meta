@@ -1,0 +1,7 @@
+{
+  "QueryBackupList" : {
+    "dbInstanceId" : "The ID of the specified instance",
+    "marker" : "The starting position for batch fetching the list",
+    "maxKeys" : "The maximum number of items per page, typically not exceeding 1000, with a default value of 10"
+  }
+}

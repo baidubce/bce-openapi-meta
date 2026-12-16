@@ -1,0 +1,7 @@
+{
+  "ApplyParameterTemplatesToInstances" : {
+    "instanceId" : "Instance ID.",
+    "templateId" : "Parameter template ID.",
+    "executionMode" : "Execution mode. `atOnce`: execute immediately; `duringMaintenance`: execute during maintenance window."
+  }
+}

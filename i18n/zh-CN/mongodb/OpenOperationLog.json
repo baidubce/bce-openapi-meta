@@ -1,0 +1,6 @@
+{
+  "OpenOperationLog" : {
+    "dbInstanceId" : "指定实例Id",
+    "type" : "日志服务类型。默认为“running”, 即运行日志"
+  }
+}

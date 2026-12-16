@@ -1,0 +1,9 @@
+{
+  "UpdateUserPermissions" : {
+    "instanceId" : "指定实例Id",
+    "name" : "用户名称",
+    "roles" : "用户权限列表",
+    "roles.dbName" : "数据库名称",
+    "roles.role" : "此用户在该数据库的权限。取值范围：[read,readWrite]"
+  }
+}

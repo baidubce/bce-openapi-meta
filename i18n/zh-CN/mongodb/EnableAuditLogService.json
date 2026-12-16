@@ -1,0 +1,6 @@
+{
+  "EnableAuditLogService" : {
+    "instanceId" : "实例 ID。框架会用该值覆盖请求体中的 `dbInstanceId`。",
+    "type" : "日志类型（如 `running`、`audit`），与查询参数 `type` 含义一致。"
+  }
+}

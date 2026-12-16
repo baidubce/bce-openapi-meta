@@ -1,0 +1,31 @@
+{
+  "CreateAReplicaSetInstance" : {
+    "clientToken" : "Idempotency token, an ASCII string no longer than 64 characters.",
+    "billing" : "Order and billing related parameters. [Structure and values](/doc/MONGODB/s/7jwvy6oxh#%E8%AE%A2%E5%8D%95%E7%9B%B8%E5%85%B3)",
+    "billing.paymentTiming" : "",
+    "billing.reservation" : "",
+    "purchaseCount" : "Number of instances to create in batch; currently only one per call is supported. Default: 1.",
+    "dbInstanceName" : "Custom instance name. Requirements: 1) supports uppercase/lowercase letters, digits, Chinese characters, and special characters such as -_ /. etc., and must start with a letter; 2) length 1-65; 3) not specified by default. If not specified, randomly generated.",
+    "storageEngine" : "Storage engine. [Values](/doc/MONGODB/s/7jwvy6oxh#storageengine)",
+    "engineVersion" : "Database version. [Values](/doc/MONGODB/s/7jwvy6oxh#engineversion)",
+    "dbInstanceType" : "Instance type. Default: replica. [Values](/doc/MONGODB/s/7jwvy6oxh#instancetype)",
+    "dbInstanceCpuCount" : "CPU specification of the replica set instance. [Values](/doc/MONGODB/s/7jwvy6oxh#%E5%89%AF%E6%9C%AC%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "dbInstanceMemoryCapacity" : "Memory specification of the replica set instance, in GB. [Values](/doc/MONGODB/s/7jwvy6oxh#%E5%89%AF%E6%9C%AC%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "dbInstanceStorage" : "Storage specification of the replica set instance, in GB. [Values](/doc/MONGODB/s/7jwvy6oxh#%E5%89%AF%E6%9C%AC%E9%9B%86%E5%AE%9E%E4%98%BE%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "accountPassword" : "Password for the root account; if empty, a random password is generated. The password must be 8-32 characters and contain letters, digits, and symbols simultaneously; symbols are limited to !#$%^*(). The password must be transmitted encrypted using AES 128-bit encryption with the SK as the key; the encrypted binary byte stream must be converted to hex and passed to the server as a string. Steps: byte[] bCiphertext= AES(plaintext, SK); String strHex = HexStr(bCiphertext).",
+    "dbInstanceStorageType" : "Instance storage type. Default: CDS\\_PREMIUM\\_SSD. [Values](/doc/MONGODB/s/7jwvy6oxh#storagetype)",
+    "votingMemberNum" : "Number of voting nodes of the replica set instance. Values: 1, 2, 3, 5, 7. Default: 3. A value of 1 indicates a single-node instance without high availability.",
+    "readonlyNodeNum" : "Number of read-only nodes of the replica set instance. Default: 0; up to 5 read-only nodes. Valid for three-node replica sets.",
+    "srcDbInstanceId" : "Source instance ID. Configure this parameter together with the backupId parameter only when calling this API for backup-based instance recovery.",
+    "backupId" : "Backup ID. Only supports creating instances from physical backups. Configure this parameter together with the srcDbInstanceId parameter only when calling this API for backup-based instance recovery.",
+    "vpcId" : "If not provided, the default VPC is selected. Query available VPCs via the [Query VPC List](/doc/VPC/s/wjwvyub23) API.",
+    "subnets" : "If not provided, the default subnet is selected. When creating a multi-AZ replica set instance, specify the subnet information of 3 AZs. Query available zones via the [Query Availability Zone List](/doc/MONGODB/s/6jwvy6ngq#%E8%8E%B7%E5%8F%96%E5%8F%AF%E7%94%A8%E5%8C%BA%E5%88%97%E8%A1%A8) API.",
+    "subnets.zoneName" : "",
+    "subnets.subnetId" : "",
+    "restoreTime" : "Restore the instance to this point in time, in GMT format \"yyyy-MM-ddTHH:mm:ssZ\". The recoverable time range can be obtained via the getRecovableTimeRange API. Only available when the srcDbInstanceId parameter is present (in which case the backupId parameter is not required).",
+    "resGroupId" : "Resource group ID.",
+    "tags" : "Tags for the newly created instance.",
+    "tags.tagKey" : "",
+    "tags.tagValue" : ""
+  }
+}

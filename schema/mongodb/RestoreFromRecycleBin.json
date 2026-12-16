@@ -1,0 +1,20 @@
+{
+  "name" : "RestoreFromRecycleBin",
+  "method" : "POST",
+  "uri" : "/v{version}/instance/recover",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceIds",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.RestoreFromRecycleBin.dbInstanceIds"
+  } ],
+  "desc_key" : "mongodb.RestoreFromRecycleBin.desc"
+}

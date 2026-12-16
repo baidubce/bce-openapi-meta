@@ -1,0 +1,6 @@
+{
+  "DeleteBackup" : {
+    "dbInstanceId" : "Instance ID",
+    "backupId" : "Backup ID"
+  }
+}

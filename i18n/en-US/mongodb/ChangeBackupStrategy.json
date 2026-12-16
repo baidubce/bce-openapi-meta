@@ -1,0 +1,12 @@
+{
+  "ChangeBackupStrategy" : {
+    "dbInstanceId" : "Specifies the instance ID.",
+    "autoBackupEnable" : "Auto backup status. [See values](/doc/MONGODB/s/7jwvy6oxh#autobackupenable)",
+    "preferredBackupPeriod" : "Backup period. [See values](/doc/MONGODB/s/7jwvy6oxh#preferredbackupperiod) To pass multiple values, separate them with commas (,).",
+    "preferredBackupTime" : "Backup time. Format: HH:mmZ-HH:mmZ, limited to a 1-hour range.",
+    "backupMethod" : "Backup generation method. Can be \"Physical\" or \"Snapshot\".",
+    "enableIncrementBackup" : "Whether to enable incremental backup. 0: disabled, 1: enabled. To enable incremental backup, auto backup (existing) must be enabled, i.e. autoBackupEnable is \"ON\".",
+    "backupRetentionPeriod" : "Sets the retention days for backup files, default 7 days; range 7–30.",
+    "incrBackupRetentionPeriod" : "Sets the retention days for incremental backup files, default 7 days; range 7–30."
+  }
+}

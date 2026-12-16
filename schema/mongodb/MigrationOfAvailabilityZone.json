@@ -1,0 +1,72 @@
+{
+  "name" : "MigrationOfAvailabilityZone",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{dbInstanceId}?migrateAzone",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.MigrationOfAvailabilityZone.dbInstanceId"
+  }, {
+    "name" : "subnets",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.MigrationOfAvailabilityZone.subnets",
+    "sub_parameters" : [ {
+      "name" : "subnetId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.MigrationOfAvailabilityZone.subnets.subnetId"
+    }, {
+      "name" : "zoneName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.MigrationOfAvailabilityZone.subnets.zoneName"
+    } ]
+  }, {
+    "name" : "subnetId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.MigrationOfAvailabilityZone.subnetId"
+  }, {
+    "name" : "zoneName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.MigrationOfAvailabilityZone.zoneName"
+  }, {
+    "name" : "members",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.MigrationOfAvailabilityZone.members",
+    "sub_parameters" : [ {
+      "name" : "subnetId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.MigrationOfAvailabilityZone.members.subnetId"
+    }, {
+      "name" : "role",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "mongodb.MigrationOfAvailabilityZone.members.role"
+    } ]
+  }, {
+    "name" : "role",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.MigrationOfAvailabilityZone.role"
+  } ],
+  "desc_key" : "mongodb.MigrationOfAvailabilityZone.desc"
+}

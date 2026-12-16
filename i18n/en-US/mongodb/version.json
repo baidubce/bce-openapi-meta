@@ -1,0 +1,347 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "mongodb",
+  "apis" : {
+    "QueryBackupList" : {
+      "title" : "queryBackupList",
+      "summary" : "queryBackupList",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "DeleteUser" : {
+      "title" : "deleteUser",
+      "summary" : "deleteUser",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "QueryBackupDetails" : {
+      "title" : "queryBackupDetails",
+      "summary" : "queryBackupDetails",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "DeleteBackup" : {
+      "title" : "deleteBackup",
+      "summary" : "deleteBackup",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "ChangeBackupStrategy" : {
+      "title" : "changeBackupStrategy",
+      "summary" : "changeBackupStrategy",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "QueryBackupStrategy" : {
+      "title" : "queryBackupStrategy",
+      "summary" : "queryBackupStrategy",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "CheckTheWhitelist" : {
+      "title" : "checkTheWhitelist",
+      "summary" : "checkTheWhitelist",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "WhitelistAddition" : {
+      "title" : "whitelistAddition",
+      "summary" : "whitelistAddition",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "OpenOperationLog" : {
+      "title" : "openOperationLog",
+      "summary" : "openOperationLog",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "QueryTheListOfRunningLogs" : {
+      "title" : "queryTheListOfRunningLogs",
+      "summary" : "queryTheListOfRunningLogs",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "CreateUserDatabase" : {
+      "title" : "createUserDatabase",
+      "summary" : "createUserDatabase",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "DeleteUserDatabase" : {
+      "title" : "deleteUserDatabase",
+      "summary" : "deleteUserDatabase",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "ObtainRecoverableTimeIntervals" : {
+      "title" : "obtainRecoverableTimeIntervals",
+      "summary" : "obtainRecoverableTimeIntervals",
+      "product_sub_category_name" : "恢复相关接口"
+    },
+    "RestartTheShardInstanceComponent" : {
+      "title" : "restartTheShardInstanceComponent",
+      "summary" : "restartTheShardInstanceComponent",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "CreateBackup" : {
+      "title" : "createBackup",
+      "summary" : "createBackup",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "ChangeTheInstanceComponentNameOfTheShardSet" : {
+      "title" : "changeTheInstanceComponentNameOfTheShardSet",
+      "summary" : "changeTheInstanceComponentNameOfTheShardSet",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ChangeInstanceName" : {
+      "title" : "changeInstanceName",
+      "summary" : "changeInstanceName",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "GetReadOnlyNodeList" : {
+      "title" : "getReadOnlyNodeList",
+      "summary" : "getReadOnlyNodeList",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "QueryParameterTemplateDetails" : {
+      "title" : "queryParameterTemplateDetails",
+      "summary" : "queryParameterTemplateDetails",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "DeleteCustomParameterTemplate" : {
+      "title" : "deleteCustomParameterTemplate",
+      "summary" : "deleteCustomParameterTemplate",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "QueryParameterTemplateApplicationRecords" : {
+      "title" : "queryParameterTemplateApplicationRecords",
+      "summary" : "queryParameterTemplateApplicationRecords",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ApplyParameterTemplatesToInstances" : {
+      "title" : "applyParameterTemplatesToInstances",
+      "summary" : "applyParameterTemplatesToInstances",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ChangeShardInstanceConfiguration" : {
+      "title" : "changeShardInstanceConfiguration",
+      "summary" : "changeShardInstanceConfiguration",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ChangeTheInstanceConfigurationOfTheReplicaSet" : {
+      "title" : "changeTheInstanceConfigurationOfTheReplicaSet",
+      "summary" : "changeTheInstanceConfigurationOfTheReplicaSet",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RestoreTheDatabaseTableToTheOriginalInstance" : {
+      "title" : "restoreTheDatabaseTableToTheOriginalInstance",
+      "summary" : "restoreTheDatabaseTableToTheOriginalInstance",
+      "product_sub_category_name" : "恢复相关接口"
+    },
+    "QueryErrorLogs" : {
+      "title" : "queryErrorLogs",
+      "summary" : "queryErrorLogs",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "ViewUserDatabaseList" : {
+      "title" : "viewUserDatabaseList",
+      "summary" : "viewUserDatabaseList",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "MasterSlaveSwitchingOfReplicaSetInstances" : {
+      "title" : "masterSlaveSwitchingOfReplicaSetInstances",
+      "summary" : "masterSlaveSwitchingOfReplicaSetInstances",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "QueryInstanceList" : {
+      "title" : "queryInstanceList",
+      "summary" : "queryInstanceList",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "AddReadOnlyNodesToReplicaSetInstances" : {
+      "title" : "addReadOnlyNodesToReplicaSetInstances",
+      "summary" : "addReadOnlyNodesToReplicaSetInstances",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "QueryParameterTemplateList" : {
+      "title" : "queryParameterTemplateList",
+      "summary" : "queryParameterTemplateList",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "UpdateCustomParameterTemplate" : {
+      "title" : "updateCustomParameterTemplate",
+      "summary" : "updateCustomParameterTemplate",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "CreateShardSetInstance" : {
+      "title" : "createShardSetInstance",
+      "summary" : "createShardSetInstance",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RemoveFromRecycleBin" : {
+      "title" : "removeFromRecycleBin",
+      "summary" : "removeFromRecycleBin",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "PutMultipleInstancesIntoTheRecycleBin" : {
+      "title" : "putMultipleInstancesIntoTheRecycleBin",
+      "summary" : "putMultipleInstancesIntoTheRecycleBin",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RestoreFromRecycleBin" : {
+      "title" : "restoreFromRecycleBin",
+      "summary" : "restoreFromRecycleBin",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "PutASingleInstanceIntoTheRecycleBin" : {
+      "title" : "putASingleInstanceIntoTheRecycleBin",
+      "summary" : "putASingleInstanceIntoTheRecycleBin",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "BillingServiceSuspension" : {
+      "title" : "billingServiceSuspension",
+      "summary" : "billingServiceSuspension",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "StartServiceAfterBillingShutdown" : {
+      "title" : "startServiceAfterBillingShutdown",
+      "summary" : "startServiceAfterBillingShutdown",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RestoreTheDatabaseTableToANewInstance" : {
+      "title" : "restoreTheDatabaseTableToANewInstance",
+      "summary" : "restoreTheDatabaseTableToANewInstance",
+      "product_sub_category_name" : "恢复相关接口"
+    },
+    "CreateUser" : {
+      "title" : "createUser",
+      "summary" : "createUser",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "RestartASingleInstance" : {
+      "title" : "restartASingleInstance",
+      "summary" : "restartASingleInstance",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ViewUserList" : {
+      "title" : "viewUserList",
+      "summary" : "viewUserList",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "ChangeAccountPassword" : {
+      "title" : "changeAccountPassword",
+      "summary" : "changeAccountPassword",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RestartMultipleInstances" : {
+      "title" : "restartMultipleInstances",
+      "summary" : "restartMultipleInstances",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "MigrationOfAvailabilityZone" : {
+      "title" : "migrationOfAvailabilityZone",
+      "summary" : "migrationOfAvailabilityZone",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ModifySecurityGroupBindOrUnbind" : {
+      "title" : "modifySecurityGroupBindOrUnbind",
+      "summary" : "modifySecurityGroupBindOrUnbind",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "CreateWhitelistGrouping" : {
+      "title" : "createWhitelistGrouping",
+      "summary" : "createWhitelistGrouping",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "CreateAReplicaSetInstance" : {
+      "title" : "createAReplicaSetInstance",
+      "summary" : "createAReplicaSetInstance",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "UpdateWhitelistGrouping" : {
+      "title" : "updateWhitelistGrouping",
+      "summary" : "updateWhitelistGrouping",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "DeleteWhitelistGrouping" : {
+      "title" : "deleteWhitelistGrouping",
+      "summary" : "deleteWhitelistGrouping",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "QueryTheSecurityGroupListInTheWhitelist" : {
+      "title" : "queryTheSecurityGroupListInTheWhitelist",
+      "summary" : "queryTheSecurityGroupListInTheWhitelist",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "ShutDownTheAuditLogService" : {
+      "title" : "shutDownTheAuditLogService",
+      "summary" : "shutDownTheAuditLogService",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "QueryTheWhitelistGroupingList" : {
+      "title" : "queryTheWhitelistGroupingList",
+      "summary" : "queryTheWhitelistGroupingList",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "UpdateTagBindingRelationship" : {
+      "title" : "updateTagBindingRelationship",
+      "summary" : "updateTagBindingRelationship",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "CreateCustomParameterTemplate" : {
+      "title" : "createCustomParameterTemplate",
+      "summary" : "createCustomParameterTemplate",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "EnableAuditLogService" : {
+      "title" : "enableAuditLogService",
+      "summary" : "enableAuditLogService",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "QueryRegion" : {
+      "title" : "queryRegion",
+      "summary" : "queryRegion",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "BindUnbindTags" : {
+      "title" : "bindUnbindTags",
+      "summary" : "bindUnbindTags",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "MinorVersionUpgrade" : {
+      "title" : "minorVersionUpgrade",
+      "summary" : "minorVersionUpgrade",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "AddShardSetInstanceComponent" : {
+      "title" : "addShardSetInstanceComponent",
+      "summary" : "addShardSetInstanceComponent",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "QueryAuditLogRecords" : {
+      "title" : "queryAuditLogRecords",
+      "summary" : "queryAuditLogRecords",
+      "product_sub_category_name" : "日志管理相关接口"
+    },
+    "ApplyForInternalNetworkAccessToShardAndConfigServerComponents" : {
+      "title" : "applyForInternalNetworkAccessToShardAndConfigServerComponents",
+      "summary" : "applyForInternalNetworkAccessToShardAndConfigServerComponents",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "UpdateUserPermissions" : {
+      "title" : "updateUserPermissions",
+      "summary" : "updateUserPermissions",
+      "product_sub_category_name" : "权限管理相关接口"
+    },
+    "MasterSlaveSwitchingOfShardInstanceComponents" : {
+      "title" : "masterSlaveSwitchingOfShardInstanceComponents",
+      "summary" : "masterSlaveSwitchingOfShardInstanceComponents",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "RemoveFromWhitelist" : {
+      "title" : "removeFromWhitelist",
+      "summary" : "removeFromWhitelist",
+      "product_sub_category_name" : "白名单相关接口"
+    },
+    "ChangeBackupNotes" : {
+      "title" : "changeBackupNotes",
+      "summary" : "changeBackupNotes",
+      "product_sub_category_name" : "备份相关接口"
+    },
+    "QueryInstanceDetails" : {
+      "title" : "queryInstanceDetails",
+      "summary" : "queryInstanceDetails",
+      "product_sub_category_name" : "实例相关接口"
+    }
+  }
+}

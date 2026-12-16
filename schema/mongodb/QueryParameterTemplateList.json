@@ -1,0 +1,32 @@
+{
+  "name" : "QueryParameterTemplateList",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/parameterTemplate/list",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryParameterTemplateList.type"
+  }, {
+    "name" : "clusterType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryParameterTemplateList.clusterType"
+  }, {
+    "name" : "engineVersion",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryParameterTemplateList.engineVersion"
+  } ],
+  "desc_key" : "mongodb.QueryParameterTemplateList.desc"
+}

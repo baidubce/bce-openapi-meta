@@ -1,0 +1,7 @@
+{
+  "ApplyParameterTemplatesToInstances" : {
+    "instanceId" : "实例 ID。",
+    "templateId" : "参数模板 ID。",
+    "executionMode" : "执行方式。`atOnce`：立即执行；`duringMaintenance`：维护窗口执行。"
+  }
+}

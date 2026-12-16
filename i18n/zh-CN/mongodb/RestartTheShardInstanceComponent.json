@@ -1,0 +1,6 @@
+{
+  "RestartTheShardInstanceComponent" : {
+    "dbInstanceId" : "指定分片集实例ID",
+    "nodeId" : "指定组件ID"
+  }
+}

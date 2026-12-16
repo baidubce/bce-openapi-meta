@@ -1,0 +1,6 @@
+{
+  "RemoveFromWhitelist" : {
+    "dbInstanceId" : "指定实例Id",
+    "securityIps" : "待删除的白名单IP列表"
+  }
+}

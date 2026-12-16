@@ -1,0 +1,6 @@
+{
+  "RestartTheShardInstanceComponent" : {
+    "dbInstanceId" : "Specifies the sharded cluster instance ID",
+    "nodeId" : "Specifies the component ID"
+  }
+}

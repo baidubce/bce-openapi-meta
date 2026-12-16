@@ -1,0 +1,26 @@
+{
+  "name" : "MasterSlaveSwitchingOfShardInstanceComponents",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{dbInstanceId}/node/{nodeId}?switchHA",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.MasterSlaveSwitchingOfShardInstanceComponents.dbInstanceId"
+  }, {
+    "name" : "nodeId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.MasterSlaveSwitchingOfShardInstanceComponents.nodeId"
+  } ],
+  "desc_key" : "mongodb.MasterSlaveSwitchingOfShardInstanceComponents.desc"
+}

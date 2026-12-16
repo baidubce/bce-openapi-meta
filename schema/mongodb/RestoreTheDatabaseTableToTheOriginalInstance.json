@@ -1,0 +1,7 @@
+{
+  "name" : "RestoreTheDatabaseTableToTheOriginalInstance",
+  "method" : "PUT",
+  "uri" : "/v1/instance/m-OTNFIS?restoreToSrc",
+  "parameters" : [ ],
+  "desc_key" : "mongodb.RestoreTheDatabaseTableToTheOriginalInstance.desc"
+}

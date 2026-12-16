@@ -1,0 +1,8 @@
+{
+  "CreateUserDatabase" : {
+    "instanceId" : "指定实例Id",
+    "name" : "数据库名称",
+    "collectionName" : "集合名称。为确保数据库成功创建，需在创建数据库时必须创建一个collection",
+    "description" : "数据库备注信息"
+  }
+}

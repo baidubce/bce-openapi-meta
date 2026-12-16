@@ -1,0 +1,14 @@
+{
+  "name" : "QueryRegion",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/flavor/availableRegionList",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  } ],
+  "desc_key" : "mongodb.QueryRegion.desc"
+}

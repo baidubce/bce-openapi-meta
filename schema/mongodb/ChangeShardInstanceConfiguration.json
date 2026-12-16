@@ -1,0 +1,50 @@
+{
+  "name" : "ChangeShardInstanceConfiguration",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{dbInstanceId}/node/{nodeId}?resize",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.ChangeShardInstanceConfiguration.clientToken"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.ChangeShardInstanceConfiguration.dbInstanceId"
+  }, {
+    "name" : "nodeId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.ChangeShardInstanceConfiguration.nodeId"
+  }, {
+    "name" : "nodeCpuCount",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeShardInstanceConfiguration.nodeCpuCount"
+  }, {
+    "name" : "nodeMemoryCapacity",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeShardInstanceConfiguration.nodeMemoryCapacity"
+  }, {
+    "name" : "nodeStorage",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeShardInstanceConfiguration.nodeStorage"
+  } ],
+  "desc_key" : "mongodb.ChangeShardInstanceConfiguration.desc"
+}

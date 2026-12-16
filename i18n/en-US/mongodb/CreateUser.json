@@ -1,0 +1,11 @@
+{
+  "CreateUser" : {
+    "instanceId" : "Instance ID",
+    "name" : "User name",
+    "password" : "Password of the MongoDB account, 8-32 characters, must contain letters, digits, and symbols simultaneously; symbols limited to !#$%^\\*(). The password must be transmitted encrypted using AES-128 with the SK as the key, and the encrypted binary bytes converted to hexadecimal and sent to the server as a string. Steps: byte[] bCiphertext=AES(plaintext,SK); String strHex=HexStr(bCiphertext)",
+    "description" : "User remarks",
+    "roles" : "User permission list",
+    "roles.dbName" : "Database name",
+    "roles.role" : "The user's permission on this database. Valid values: [read,readWrite]"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "ChangeShardInstanceConfiguration" : {
+    "clientToken" : "Idempotency token, an ASCII string no longer than 64 characters.",
+    "dbInstanceId" : "Specifies the instance ID.",
+    "nodeId" : "Specifies the component ID.",
+    "nodeCpuCount" : "Number of CPU cores. [Refer to values](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "nodeMemoryCapacity" : "Memory size in GB. [Refer to values](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "nodeStorage" : "Disk size in GB, incremented by 1 GB. Required when the component type is Shard. Not required when the component type is Mongos. [Refer to values](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)"
+  }
+}

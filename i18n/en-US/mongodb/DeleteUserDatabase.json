@@ -1,0 +1,6 @@
+{
+  "DeleteUserDatabase" : {
+    "instanceId" : "Specify the instance ID",
+    "name" : "Database name"
+  }
+}

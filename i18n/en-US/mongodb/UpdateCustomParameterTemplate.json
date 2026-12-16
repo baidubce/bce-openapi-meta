@@ -1,0 +1,14 @@
+{
+  "UpdateCustomParameterTemplate" : {
+    "templateId" : "Parameter template ID.",
+    "name" : "Parameter template name.",
+    "clusterType" : "Instance type. Cannot be modified after creation.",
+    "engineVersion" : "Database engine version. Cannot be modified after creation.",
+    "description" : "Parameter template description. UTF-8 encoded length must not exceed 256 bytes.",
+    "parameters" : "Parameter list.",
+    "parameters.name" : "Parameter name.",
+    "parameters.value" : "Parameter value.",
+    "parameters[].name" : "Parameter name.",
+    "parameters[].value" : "Parameter value."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "MigrationOfAvailabilityZone" : {
+    "dbInstanceId" : "指定实例Id",
+    "subnets" : "子网",
+    "subnets.subnetId" : "子网短id",
+    "subnets.zoneName" : "可用区",
+    "subnetId" : "子网短id",
+    "zoneName" : "可用区",
+    "members" : "角色分布信息",
+    "members.subnetId" : "子网短id",
+    "members.role" : "角色",
+    "role" : "角色"
+  }
+}

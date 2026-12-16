@@ -1,0 +1,6 @@
+{
+  "ChangeInstanceName" : {
+    "dbInstanceId" : "The specified instance ID",
+    "dbInstanceName" : "The instance name. Requirements: 1) Supports uppercase/lowercase letters, digits, Chinese characters, and special characters such as - _ / .; must start with a letter. 2) Length limit: 1 to 65 characters."
+  }
+}

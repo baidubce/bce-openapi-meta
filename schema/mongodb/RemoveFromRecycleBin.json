@@ -1,0 +1,20 @@
+{
+  "name" : "RemoveFromRecycleBin",
+  "method" : "POST",
+  "uri" : "/v{version}/instance/deletePermanent",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceIds",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.RemoveFromRecycleBin.dbInstanceIds"
+  } ],
+  "desc_key" : "mongodb.RemoveFromRecycleBin.desc"
+}

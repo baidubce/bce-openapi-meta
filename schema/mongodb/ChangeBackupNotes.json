@@ -1,0 +1,32 @@
+{
+  "name" : "ChangeBackupNotes",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{dbInstanceId}/backup/{backupId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.ChangeBackupNotes.dbInstanceId"
+  }, {
+    "name" : "backupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.ChangeBackupNotes.backupId"
+  }, {
+    "name" : "backupDescription",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "mongodb.ChangeBackupNotes.backupDescription"
+  } ],
+  "desc_key" : "mongodb.ChangeBackupNotes.desc"
+}

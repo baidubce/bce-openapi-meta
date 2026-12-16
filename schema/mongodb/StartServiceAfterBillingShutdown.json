@@ -1,0 +1,20 @@
+{
+  "name" : "StartServiceAfterBillingShutdown",
+  "method" : "PUT",
+  "uri" : "/{version}/instance/{dbInstanceId}?startService",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.StartServiceAfterBillingShutdown.dbInstanceId"
+  } ],
+  "desc_key" : "mongodb.StartServiceAfterBillingShutdown.desc"
+}

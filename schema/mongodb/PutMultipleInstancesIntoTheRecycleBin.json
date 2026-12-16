@@ -1,0 +1,20 @@
+{
+  "name" : "PutMultipleInstancesIntoTheRecycleBin",
+  "method" : "DELETE",
+  "uri" : "/v{version}/instance",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "dbInstanceIds",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.PutMultipleInstancesIntoTheRecycleBin.dbInstanceIds"
+  } ],
+  "desc_key" : "mongodb.PutMultipleInstancesIntoTheRecycleBin.desc"
+}

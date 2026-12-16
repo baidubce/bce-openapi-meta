@@ -1,0 +1,33 @@
+{
+  "CreateShardSetInstance" : {
+    "clientToken" : "Idempotency token, an ASCII string no longer than 64 characters.",
+    "billing" : "Order and billing related parameters. [See structure and values](/doc/MONGODB/s/7jwvy6oxh#%E8%AE%A2%E5%8D%95%E7%9B%B8%E5%85%B3)",
+    "billing.paymentTiming" : "",
+    "billing.reservation" : "",
+    "purchaseCount" : "Number of instances to create in a batch. Currently only one instance can be created at a time; default is 1.",
+    "dbInstanceName" : "User-defined instance name. Requirements: 1) Supports uppercase and lowercase letters, digits, Chinese characters, and special characters such as -_ /. It must start with a letter; 2) Length is limited to 1~65 characters; 3) Not specified by default. If not specified, a random name is generated automatically.",
+    "storageEngine" : "Storage engine. [See values](/doc/MONGODB/s/7jwvy6oxh#storageengine)",
+    "engineVersion" : "Database version. [See values](/doc/MONGODB/s/7jwvy6oxh#engineversion)",
+    "dbInstanceType" : "Instance type. Default value is replica. [See values](/doc/MONGODB/s/7jwvy6oxh#instancetype)",
+    "mongosCount" : "Number of Mongos components. Required when creating a sharded cluster instance. Value range [2,32].",
+    "mongosCpuCount" : "CPU specification of the Mongos component. Required when creating a sharded cluster instance. [See values](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "mongosMemoryCapacity" : "Memory specification of the Mongos component. Required when creating a sharded cluster instance. [See values](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "shardCount" : "Number of Shard components. Required when creating a sharded cluster instance. Value range [2,32].",
+    "shardCpuCount" : "CPU specification of the Shard component. Required when creating a sharded cluster instance. [See values](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "shardMemoryCapacity" : "Memory specification of the Shard component. Required when creating a sharded cluster instance. [See values](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "shardStorage" : "Storage specification of the Shard component. Required when creating a sharded cluster instance. [See values](/doc/MONGODB/s/7jwvy6oxh#%E5%88%86%E7%89%87%E9%9B%86%E5%AE%9E%E4%BE%8B%E5%8F%AF%E9%80%89%E5%A5%97%E9%A4%90)",
+    "shardStorageType" : "Storage type of the shard component. Default value is CDS_PREMIUM_SSD. [See values](/doc/MONGODB/s/7jwvy6oxh#storagetype)",
+    "accountPassword" : "Password of the root account. If empty, a random password is generated. The password must be 8~32 characters and contain letters, digits, and symbols simultaneously; symbols are limited to !#$%^*(). The password must be transmitted encrypted using AES 128-bit encryption with SK as the key. The encrypted binary byte stream must be converted to hexadecimal and sent to the server as a string. Steps: byte[] bCiphertext= AES(plaintext,SK) String strHex = HexStr(bCiphertext).",
+    "srcDbInstanceId" : "Source instance ID. This parameter only needs to be configured when calling this API for backup recovery, along with the backupId parameter.",
+    "backupId" : "Backup ID. Only supports creating an instance from a physical backup. This parameter only needs to be configured when calling this API for backup recovery, along with the srcDbInstanceId parameter.",
+    "vpcId" : "If not provided, the default VPC is selected. You can query available VPCs by calling the [Query VPC List](/doc/VPC/s/wjwvyub23) API.",
+    "subnets" : "If not provided, the default subnet is selected. When creating a multi-availability-zone sharded cluster instance, subnet information of 3 availability zones must be provided. You can query the availability zone list by calling the [Query Availability Zone List](/doc/MONGODB/s/6jwvy6ngq#%E8%8E%B7%E5%8F%96%E5%8F%AF%E7%94%A8%E5%8C%BA%E5%88%97%E8%A1%A8) API.",
+    "subnets.zoneName" : "",
+    "subnets.subnetId" : "",
+    "restoreTime" : "Restore the instance to this point in time. Format is a GMT string \"yyyy-MM-ddTHH:mm:ssZ\". The recoverable time range can be obtained via the getRecovableTimeRange API. This parameter is available only when srcDbInstanceId exists (in which case the backupId parameter is not required).",
+    "resGroupId" : "Resource group ID.",
+    "tags" : "Tags to be assigned to the newly created instance.",
+    "tags.tagKey" : "",
+    "tags.tagValue" : ""
+  }
+}

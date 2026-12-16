@@ -1,0 +1,14 @@
+{
+  "RestoreTheDatabaseTableToANewInstance" : {
+    "srcDbInstanceId" : "Source instance ID.",
+    "srcRegion" : "Region of the source instance.",
+    "restoreTime" : "Point-in-time to restore to, alternative to **backupId**.",
+    "backupId" : "Backup set ID, alternative to **restoreTime**.",
+    "tableRestore" : "Whether to enable table restore, fixed as **true**.",
+    "tableRestoreParams" : "Information of the databases or collections to restore.",
+    "tableRestoreParams.type" : "Object type, fixed as **database**.",
+    "tableRestoreParams.name" : "Database name.",
+    "tableRestoreParams.newName" : "Restored database name.",
+    "tableRestoreParams.subObjects" : "List of collections contained in the database. When empty, the entire database is restored."
+  }
+}

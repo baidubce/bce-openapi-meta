@@ -1,0 +1,19 @@
+{
+  "name" : "QueryTheSecurityGroupListInTheWhitelist",
+  "method" : "GET",
+  "uri" : "/v1/instance/{instanceId}/listSecurityGroupsInWhitelist?listSecurityGroupsInWhitelist",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "mongodb.QueryTheSecurityGroupListInTheWhitelist.instanceId"
+  }, {
+    "name" : "listSecurityGroupsInWhitelist",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "mongodb.QueryTheSecurityGroupListInTheWhitelist.listSecurityGroupsInWhitelist"
+  } ],
+  "desc_key" : "mongodb.QueryTheSecurityGroupListInTheWhitelist.desc"
+}
