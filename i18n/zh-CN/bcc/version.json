@@ -5,751 +5,938 @@
   "apis" : {
     "PurchaseReservedInstance" : {
       "title" : "实例续费",
-      "summary" : "实例续费"
+      "summary" : "实例续费",
+      "product_sub_category_name" : "实例相关接口"
     },
     "ListInstanceByIds" : {
       "title" : "根据实例id查询实例列表",
-      "summary" : "根据实例id查询实例列表"
+      "summary" : "根据实例id查询实例列表",
+      "product_sub_category_name" : "实例相关接口"
     },
     "ReleaseInstanceByPost" : {
       "title" : "释放后付费实例(POST请求的释放)",
-      "summary" : "释放后付费实例(POST请求的释放)"
+      "summary" : "释放后付费实例(POST请求的释放)",
+      "product_sub_category_name" : "实例相关接口"
     },
     "AutoReleaseInstance" : {
       "title" : "后付费设置自动释放",
-      "summary" : "后付费设置自动释放"
+      "summary" : "后付费设置自动释放",
+      "product_sub_category_name" : "实例相关接口"
     },
     "GetInstanceNoChargeList" : {
       "title" : "查询可关机不计费的实例列表",
-      "summary" : "查询可关机不计费的实例列表"
+      "summary" : "查询可关机不计费的实例列表",
+      "product_sub_category_name" : "实例相关接口"
     },
     "ListInstanceEnis" : {
       "title" : "获取实例网卡信息",
-      "summary" : "获取实例网卡信息"
+      "summary" : "获取实例网卡信息",
+      "product_sub_category_name" : "实例相关接口"
     },
     "ChangeVpc" : {
       "title" : "实例变更VPC",
-      "summary" : "实例变更VPC"
+      "summary" : "实例变更VPC",
+      "product_sub_category_name" : "实例相关接口"
     },
     "InstanceRecovery" : {
       "title" : "回收站内BCC恢复计费",
-      "summary" : "回收站内BCC恢复计费"
+      "summary" : "回收站内BCC恢复计费",
+      "product_sub_category_name" : "实例相关接口"
     },
     "BindTagVolume" : {
       "title" : "磁盘绑定标签",
-      "summary" : "磁盘绑定标签"
+      "summary" : "磁盘绑定标签",
+      "product_sub_category_name" : "磁盘相关接口"
     },
     "ListRecycleInstance" : {
       "title" : "查询回收站实例列表",
-      "summary" : "查询回收站实例列表"
+      "summary" : "查询回收站实例列表",
+      "product_sub_category_name" : "实例相关接口"
     },
     "ResizeInstanceBySpec" : {
       "title" : "实例变配（通过指定实例套餐规格）",
-      "summary" : "实例变配（通过指定实例套餐规格）"
+      "summary" : "实例变配（通过指定实例套餐规格）",
+      "product_sub_category_name" : "实例相关接口"
     },
     "EnterRescueMode" : {
       "title" : "进入救援模式",
-      "summary" : "进入救援模式"
+      "summary" : "进入救援模式",
+      "product_sub_category_name" : "实例相关接口"
     },
     "GetVolumeResizeProgress" : {
       "title" : "查询磁盘变配进度",
-      "summary" : "查询磁盘变配进度"
+      "summary" : "查询磁盘变配进度",
+      "product_sub_category_name" : "磁盘相关接口"
     },
     "ExitRescueMode" : {
       "title" : "退出救援模式",
-      "summary" : "退出救援模式"
+      "summary" : "退出救援模式",
+      "product_sub_category_name" : "实例相关接口"
     },
     "GetZoneBySpec" : {
       "title" : "通过套餐规格查询可用区",
-      "summary" : "通过套餐规格查询可用区"
+      "summary" : "通过套餐规格查询可用区",
+      "product_sub_category_name" : "其他接口"
     },
     "ListImages" : {
       "title" : "查询镜像列表",
-      "summary" : "查询镜像列表"
+      "summary" : "查询镜像列表",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "GetImage" : {
       "title" : "查询镜像详情",
-      "summary" : "查询镜像详情"
+      "summary" : "查询镜像详情",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "DeleteImage" : {
       "title" : "删除自定义镜像",
-      "summary" : "删除自定义镜像"
+      "summary" : "删除自定义镜像",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "ShareImage" : {
       "title" : "共享自定义镜像",
-      "summary" : "共享自定义镜像"
+      "summary" : "共享自定义镜像",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "UnShareImage" : {
       "title" : "取消共享自定义镜像",
-      "summary" : "取消共享自定义镜像"
+      "summary" : "取消共享自定义镜像",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "ListSharedUser" : {
       "title" : "查询镜像已共享的用户列表",
-      "summary" : "查询镜像已共享的用户列表"
+      "summary" : "查询镜像已共享的用户列表",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "ListOs" : {
       "title" : "根据实例ID批量查询OS信息",
-      "summary" : "根据实例ID批量查询OS信息"
+      "summary" : "根据实例ID批量查询OS信息",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "GetAvailableImagesBySpec" : {
       "title" : "根据实例规格查询可用公共镜像",
-      "summary" : "根据实例规格查询可用公共镜像"
+      "summary" : "根据实例规格查询可用公共镜像",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "ModifyEhcCluster" : {
       "title" : "EHC集群修改",
-      "summary" : "EHC集群修改"
+      "summary" : "EHC集群修改",
+      "product_sub_category_name" : "集群管理相关接口"
     },
     "CancelRemoteCopyImage" : {
       "title" : "取消跨地域复制自定义镜像",
-      "summary" : "取消跨地域复制自定义镜像"
+      "summary" : "取消跨地域复制自定义镜像",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "DeleteEhcCluster" : {
       "title" : "EHC集群删除",
-      "summary" : "EHC集群删除"
+      "summary" : "EHC集群删除",
+      "product_sub_category_name" : "集群管理相关接口"
     },
     "BindTagImage" : {
       "title" : "镜像绑定标签",
-      "summary" : "镜像绑定标签"
+      "summary" : "镜像绑定标签",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "UnbindTagImage" : {
       "title" : "镜像解绑标签",
-      "summary" : "镜像解绑标签"
+      "summary" : "镜像解绑标签",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "CreateEhcCluster" : {
       "title" : "EHC集群创建",
-      "summary" : "EHC集群创建"
+      "summary" : "EHC集群创建",
+      "product_sub_category_name" : "集群管理相关接口"
     },
     "ImportImage" : {
       "title" : "导入镜像",
-      "summary" : "导入镜像"
+      "summary" : "导入镜像",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "RemoteCopyImage" : {
       "title" : "跨地域复制自定义镜像",
-      "summary" : "跨地域复制自定义镜像"
+      "summary" : "跨地域复制自定义镜像",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "ListSnapshots" : {
       "title" : "查询快照列表",
-      "summary" : "查询快照列表"
+      "summary" : "查询快照列表",
+      "product_sub_category_name" : "快照相关接口"
     },
     "GetSnapshot" : {
       "title" : "查询快照详情",
-      "summary" : "查询快照详情"
+      "summary" : "查询快照详情",
+      "product_sub_category_name" : "快照相关接口"
     },
     "ResizeVolumeCluster" : {
       "title" : "变配专属集群",
-      "summary" : "变配专属集群"
+      "summary" : "变配专属集群",
+      "product_sub_category_name" : "专属集群相关接口"
     },
     "ListSnapchain" : {
       "title" : "查询快照链列表",
-      "summary" : "查询快照链列表"
+      "summary" : "查询快照链列表",
+      "product_sub_category_name" : "快照相关接口"
     },
     "UnbindTagSnapchain" : {
       "title" : "快照链解绑标签",
-      "summary" : "快照链解绑标签"
+      "summary" : "快照链解绑标签",
+      "product_sub_category_name" : "快照相关接口"
     },
     "BindTagSnapchain" : {
       "title" : "快照链绑定标签",
-      "summary" : "快照链绑定标签"
+      "summary" : "快照链绑定标签",
+      "product_sub_category_name" : "快照相关接口"
     },
     "CancelSnapshotShare" : {
       "title" : "取消快照共享",
-      "summary" : "取消快照共享"
+      "summary" : "取消快照共享",
+      "product_sub_category_name" : "快照相关接口"
     },
     "CreateSnapshotShare" : {
       "title" : "共享快照",
-      "summary" : "共享快照"
+      "summary" : "共享快照",
+      "product_sub_category_name" : "快照相关接口"
     },
     "AttachAsp" : {
       "title" : "绑定自动快照策略",
-      "summary" : "绑定自动快照策略"
+      "summary" : "绑定自动快照策略",
+      "product_sub_category_name" : "自动快照策略相关接口"
     },
     "ModifySnapshotAttribute" : {
       "title" : "修改快照信息",
-      "summary" : "修改快照信息"
+      "summary" : "修改快照信息",
+      "product_sub_category_name" : "快照相关接口"
     },
     "DeleteSnapshot" : {
       "title" : "删除快照",
-      "summary" : "删除快照"
+      "summary" : "删除快照",
+      "product_sub_category_name" : "快照相关接口"
     },
     "DeleteAsp" : {
       "title" : "删除自动快照策略",
-      "summary" : "删除自动快照策略"
+      "summary" : "删除自动快照策略",
+      "product_sub_category_name" : "自动快照策略相关接口"
     },
     "ListAsps" : {
       "title" : "查询自动快照策略列表",
-      "summary" : "查询自动快照策略列表"
+      "summary" : "查询自动快照策略列表",
+      "product_sub_category_name" : "自动快照策略相关接口"
     },
     "GetAsp" : {
       "title" : "查询自动快照策略详情",
-      "summary" : "查询自动快照策略详情"
+      "summary" : "查询自动快照策略详情",
+      "product_sub_category_name" : "自动快照策略相关接口"
     },
     "ListSecurityGroups" : {
       "title" : "查询安全组列表",
-      "summary" : "查询安全组列表"
+      "summary" : "查询安全组列表",
+      "product_sub_category_name" : "安全组相关接口"
     },
     "DeleteSecurityGroup" : {
       "title" : "删除安全组",
-      "summary" : "删除安全组"
+      "summary" : "删除安全组",
+      "product_sub_category_name" : "安全组相关接口"
     },
     "ListFlavorSpec" : {
       "title" : "查询实例套餐规格（新）",
-      "summary" : "查询实例套餐规格（新）"
+      "summary" : "查询实例套餐规格（新）",
+      "product_sub_category_name" : "其他接口"
     },
     "DeleteSecurityGroupRule" : {
       "title" : "删除安全组规则",
-      "summary" : "删除安全组规则"
+      "summary" : "删除安全组规则",
+      "product_sub_category_name" : "安全组相关接口"
     },
     "UnbindTagVolumeCluster" : {
       "title" : "专属集群解绑标签",
-      "summary" : "专属集群解绑标签"
+      "summary" : "专属集群解绑标签",
+      "product_sub_category_name" : "专属集群相关接口"
     },
     "UpdateSecurityGroupRule" : {
       "title" : "更新安全组规则",
-      "summary" : "更新安全组规则"
+      "summary" : "更新安全组规则",
+      "product_sub_category_name" : "安全组相关接口"
     },
     "BindTagVolumeCluster" : {
       "title" : "专属集群绑定标签",
-      "summary" : "专属集群绑定标签"
+      "summary" : "专属集群绑定标签",
+      "product_sub_category_name" : "专属集群相关接口"
     },
     "EhcClusterList" : {
       "title" : "EHC集群列表",
-      "summary" : "EHC集群列表"
+      "summary" : "EHC集群列表",
+      "product_sub_category_name" : "集群管理相关接口"
     },
     "GetReservedInstancePrice" : {
       "title" : "查询实例券价格",
-      "summary" : "查询实例券价格"
+      "summary" : "查询实例券价格",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "BatchStartInstance" : {
       "title" : "启动实例（批量启动）",
-      "summary" : "启动实例（批量启动）"
+      "summary" : "启动实例（批量启动）",
+      "product_sub_category_name" : "实例相关接口"
     },
     "CancelBidOrder" : {
       "title" : "取消抢占实例订单",
-      "summary" : "取消抢占实例订单"
+      "summary" : "取消抢占实例订单",
+      "product_sub_category_name" : "抢占实例相关接口"
     },
     "AttachKeypair" : {
       "title" : "绑定密钥对",
-      "summary" : "绑定密钥对"
+      "summary" : "绑定密钥对",
+      "product_sub_category_name" : "密钥对相关接口"
     },
     "RenameKeypair" : {
       "title" : "重命名密钥对",
-      "summary" : "重命名密钥对"
+      "summary" : "重命名密钥对",
+      "product_sub_category_name" : "密钥对相关接口"
     },
     "DetachKeypair" : {
       "title" : "解绑密钥对",
-      "summary" : "解绑密钥对"
+      "summary" : "解绑密钥对",
+      "product_sub_category_name" : "密钥对相关接口"
     },
     "DescribeSnapshotsUsage" : {
       "title" : "查询快照用量",
-      "summary" : "查询快照用量"
+      "summary" : "查询快照用量",
+      "product_sub_category_name" : "快照相关接口"
     },
     "StopInstance" : {
       "title" : "停止实例",
-      "summary" : "停止实例"
+      "summary" : "停止实例",
+      "product_sub_category_name" : "实例相关接口"
     },
     "UpdateDeploySet" : {
       "title" : "修改部署集",
-      "summary" : "修改部署集"
+      "summary" : "修改部署集",
+      "product_sub_category_name" : "部署集相关接口"
     },
     "DeleteDeploySet" : {
       "title" : "删除部署集",
-      "summary" : "删除部署集"
+      "summary" : "删除部署集",
+      "product_sub_category_name" : "部署集相关接口"
     },
     "GetDeploySet" : {
       "title" : "获取部署集详情",
-      "summary" : "获取部署集详情"
+      "summary" : "获取部署集详情",
+      "product_sub_category_name" : "部署集相关接口"
     },
     "UpdateDeploySetRelation" : {
       "title" : "调整部署集",
-      "summary" : "调整部署集"
+      "summary" : "调整部署集",
+      "product_sub_category_name" : "部署集相关接口"
     },
     "BatchStopInstance" : {
       "title" : "停止实例（批量停止）",
-      "summary" : "停止实例（批量停止）"
+      "summary" : "停止实例（批量停止）",
+      "product_sub_category_name" : "实例相关接口"
     },
     "DeletesInstanceDeploySet" : {
       "title" : "部署集移出实例",
-      "summary" : "部署集移出实例"
+      "summary" : "部署集移出实例",
+      "product_sub_category_name" : "部署集相关接口"
     },
     "GetPriceBySpec" : {
       "title" : "查询实例套餐价格",
-      "summary" : "查询实例套餐价格"
+      "summary" : "查询实例套餐价格",
+      "product_sub_category_name" : "其他接口"
     },
     "CreateVolumeCluster" : {
       "title" : "创建专属集群",
-      "summary" : "创建专属集群"
+      "summary" : "创建专属集群",
+      "product_sub_category_name" : "专属集群相关接口"
     },
     "ListVolumeClusters" : {
       "title" : "查询专属集群列表",
-      "summary" : "查询专属集群列表"
+      "summary" : "查询专属集群列表",
+      "product_sub_category_name" : "专属集群相关接口"
     },
     "GetVolumeCluster" : {
       "title" : "查询专属集群详情",
-      "summary" : "查询专属集群详情"
+      "summary" : "查询专属集群详情",
+      "product_sub_category_name" : "专属集群相关接口"
     },
     "RebootInstance" : {
       "title" : "重启实例",
-      "summary" : "重启实例"
+      "summary" : "重启实例",
+      "product_sub_category_name" : "实例相关接口"
     },
     "GetReservedInstance" : {
       "title" : "查询预留实例券",
-      "summary" : "查询预留实例券"
+      "summary" : "查询预留实例券",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "ListReservedInstanceTransferOut" : {
       "title" : "预留实例券转出列表",
-      "summary" : "预留实例券转出列表"
+      "summary" : "预留实例券转出列表",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "CancelAutoRenewVolumeCluster" : {
       "title" : "取消专属集群自动续费",
-      "summary" : "取消专属集群自动续费"
+      "summary" : "取消专属集群自动续费",
+      "product_sub_category_name" : "专属集群相关接口"
     },
     "ModifyInstancePassword" : {
       "title" : "修改实例密码",
-      "summary" : "修改实例密码"
+      "summary" : "修改实例密码",
+      "product_sub_category_name" : "实例相关接口"
     },
     "ListReservedInstanceTransferIn" : {
       "title" : "预留实例券转入列表",
-      "summary" : "预留实例券转入列表"
+      "summary" : "预留实例券转入列表",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "UnbindReservedInstanceFromTags" : {
       "title" : "预留实例券解绑标签",
-      "summary" : "预留实例券解绑标签"
+      "summary" : "预留实例券解绑标签",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "ModifyInstanceAttributes" : {
       "title" : "修改实例属性",
-      "summary" : "修改实例属性"
+      "summary" : "修改实例属性",
+      "product_sub_category_name" : "实例相关接口"
     },
     "BindReservedInstanceToTags" : {
       "title" : "预留实例券绑定标签",
-      "summary" : "预留实例券绑定标签"
+      "summary" : "预留实例券绑定标签",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "CreateReservedInstances" : {
       "title" : "创建预留实例券",
-      "summary" : "创建预留实例券"
+      "summary" : "创建预留实例券",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "RebuildInstance" : {
       "title" : "重装实例",
-      "summary" : "重装实例"
+      "summary" : "重装实例",
+      "product_sub_category_name" : "实例相关接口"
     },
     "RebuildBatchInstance" : {
       "title" : "重装实例（批量重装）",
-      "summary" : "重装实例（批量重装）"
+      "summary" : "重装实例（批量重装）",
+      "product_sub_category_name" : "实例相关接口"
     },
     "ModifyReservedInstances" : {
       "title" : "调整预留实例券",
-      "summary" : "调整预留实例券"
+      "summary" : "调整预留实例券",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "RenewReservedInstance" : {
       "title" : "续费预留实例券",
-      "summary" : "续费预留实例券"
+      "summary" : "续费预留实例券",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "BindInstanceToSecurityGroup" : {
       "title" : "将实例加入安全组",
-      "summary" : "将实例加入安全组"
+      "summary" : "将实例加入安全组",
+      "product_sub_category_name" : "实例相关接口"
     },
     "AutoRenewReservedInstance" : {
       "title" : "预留实例券创建自动续费规则",
-      "summary" : "预留实例券创建自动续费规则"
+      "summary" : "预留实例券创建自动续费规则",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "CancelAutoRenewReservedInstance" : {
       "title" : "预留实例券关闭自动续费规则",
-      "summary" : "预留实例券关闭自动续费规则"
+      "summary" : "预留实例券关闭自动续费规则",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "UnbindInstanceFromSecurityGroup" : {
       "title" : "将实例移除安全组",
-      "summary" : "将实例移除安全组"
+      "summary" : "将实例移除安全组",
+      "product_sub_category_name" : "实例相关接口"
     },
     "RevokeReservedInstanceTransfer" : {
       "title" : "撤销预留实例券转移",
-      "summary" : "撤销预留实例券转移"
+      "summary" : "撤销预留实例券转移",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "GetInstanceVnc" : {
       "title" : "查询实例VNC地址",
-      "summary" : "查询实例VNC地址"
+      "summary" : "查询实例VNC地址",
+      "product_sub_category_name" : "实例相关接口"
     },
     "ListZones" : {
       "title" : "查询可用区列表",
-      "summary" : "查询可用区列表"
+      "summary" : "查询可用区列表",
+      "product_sub_category_name" : "地域及可用区相关接口"
     },
     "UpdateInstanceSubnet" : {
       "title" : "实例变更子网",
-      "summary" : "实例变更子网"
+      "summary" : "实例变更子网",
+      "product_sub_category_name" : "实例相关接口"
     },
     "RefuseReservedInstanceTransfer" : {
       "title" : "拒绝预留实例券转移",
-      "summary" : "拒绝预留实例券转移"
+      "summary" : "拒绝预留实例券转移",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "CreateReservedInstanceTransfer" : {
       "title" : "发起预留实例券转移",
-      "summary" : "发起预留实例券转移"
+      "summary" : "发起预留实例券转移",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "AcceptReservedInstanceTransfer" : {
       "title" : "接受预留实例券转移",
-      "summary" : "接受预留实例券转移"
+      "summary" : "接受预留实例券转移",
+      "product_sub_category_name" : "预留实例券相关接口"
     },
     "ModifyInstanceDesc" : {
       "title" : "修改实例描述",
-      "summary" : "修改实例描述"
+      "summary" : "修改实例描述",
+      "product_sub_category_name" : "实例相关接口"
     },
     "ChangeToPrepaid" : {
       "title" : "计费变更-转包年包月",
-      "summary" : "计费变更-转包年包月"
+      "summary" : "计费变更-转包年包月",
+      "product_sub_category_name" : "实例相关接口"
     },
     "ListTask" : {
       "title" : "查询任务列表",
-      "summary" : "查询任务列表"
+      "summary" : "查询任务列表",
+      "product_sub_category_name" : "其他接口"
     },
     "GetTask" : {
       "title" : "查询任务详情",
-      "summary" : "查询任务详情"
+      "summary" : "查询任务详情",
+      "product_sub_category_name" : "其他接口"
     },
     "UnbindInstanceFromTags" : {
       "title" : "实例解绑标签",
-      "summary" : "实例解绑标签"
+      "summary" : "实例解绑标签",
+      "product_sub_category_name" : "实例相关接口"
     },
     "BindInstanceToTags" : {
       "title" : "实例绑定标签",
-      "summary" : "实例绑定标签"
+      "summary" : "实例绑定标签",
+      "product_sub_category_name" : "实例相关接口"
     },
     "DetachAsp" : {
       "title" : "解绑自动快照策略",
-      "summary" : "解绑自动快照策略"
+      "summary" : "解绑自动快照策略",
+      "product_sub_category_name" : "自动快照策略相关接口"
     },
     "RemoteCopySnapshot" : {
       "title" : "跨地域复制快照",
-      "summary" : "跨地域复制快照"
+      "summary" : "跨地域复制快照",
+      "product_sub_category_name" : "快照相关接口"
     },
     "ListSnapshotShare" : {
       "title" : "查询共享快照列表",
-      "summary" : "查询共享快照列表"
+      "summary" : "查询共享快照列表",
+      "product_sub_category_name" : "快照相关接口"
     },
     "GetRoleList" : {
       "title" : "获取实例角色列表",
-      "summary" : "获取实例角色列表"
+      "summary" : "获取实例角色列表",
+      "product_sub_category_name" : "实例相关接口"
     },
     "BindRole" : {
       "title" : "绑定角色",
-      "summary" : "绑定角色"
+      "summary" : "绑定角色",
+      "product_sub_category_name" : "实例相关接口"
     },
     "RenameImage" : {
       "title" : "修改自定义镜像名称",
-      "summary" : "修改自定义镜像名称"
+      "summary" : "修改自定义镜像名称",
+      "product_sub_category_name" : "镜像相关接口"
     },
     "UnbindRole" : {
       "title" : "解绑角色",
-      "summary" : "解绑角色"
-    },
-    "ModifyInstanceHostname" : {
-      "title" : "修改实例主机名",
-      "summary" : "修改实例主机名"
-    },
-    "CreateVolume" : {
-      "title" : "创建CDS磁盘",
-      "summary" : "创建CDS磁盘"
-    },
-    "DelIpv6" : {
-      "title" : "释放ipv6",
-      "summary" : "释放ipv6"
-    },
-    "AddIpv6" : {
-      "title" : "添加ipv6",
-      "summary" : "添加ipv6"
-    },
-    "DeleteInstanceDeploySet" : {
-      "title" : "删除实例与部署集之间的关系",
-      "summary" : "删除实例与部署集之间的关系"
-    },
-    "GetVolume" : {
-      "title" : "查询磁盘详情",
-      "summary" : "查询磁盘详情"
-    },
-    "ListVolumes" : {
-      "title" : "查询磁盘列表",
-      "summary" : "查询磁盘列表"
-    },
-    "GetCdsPrice" : {
-      "title" : "查询CDS价格",
-      "summary" : "查询CDS价格"
-    },
-    "UnbindTagVolume" : {
-      "title" : "磁盘解绑标签",
-      "summary" : "磁盘解绑标签"
-    },
-    "ResizeVolume" : {
-      "title" : "磁盘扩容及类型变更",
-      "summary" : "磁盘扩容及类型变更"
-    },
-    "GetDiskQuota" : {
-      "title" : "获取可购买磁盘信息（新）",
-      "summary" : "获取可购买磁盘信息（新）"
-    },
-    "UpdateKeypairDescription" : {
-      "title" : "更改密钥对描述",
-      "summary" : "更改密钥对描述"
-    },
-    "ListBidFlavor" : {
-      "title" : "查询抢占实例套餐",
-      "summary" : "查询抢占实例套餐"
-    },
-    "BatchAddIp" : {
-      "title" : "批量增加主网卡辅助IP",
-      "summary" : "批量增加主网卡辅助IP"
-    },
-    "BatchDeleteIp" : {
-      "title" : "批量删除主网卡辅助IP",
-      "summary" : "批量删除主网卡辅助IP"
-    },
-    "AuthorizeSecurityGroupRule" : {
-      "title" : "授权安全组规则",
-      "summary" : "授权安全组规则"
-    },
-    "RevokeSecurityGroupRule" : {
-      "title" : "撤销安全组规则",
-      "summary" : "撤销安全组规则"
-    },
-    "ListKeypair" : {
-      "title" : "查询密钥对列表",
-      "summary" : "查询密钥对列表"
-    },
-    "CreateKeypair" : {
-      "title" : "创建密钥对",
-      "summary" : "创建密钥对"
-    },
-    "ImportKeypair" : {
-      "title" : "导入密钥对",
-      "summary" : "导入密钥对"
-    },
-    "KeypairDetail" : {
-      "title" : "查询密钥对详情",
-      "summary" : "查询密钥对详情"
-    },
-    "PurchaseReservedVolumeCluster" : {
-      "title" : "专属集群续费",
-      "summary" : "专属集群续费"
-    },
-    "DeleteKeypair" : {
-      "title" : "删除密钥对",
-      "summary" : "删除密钥对"
-    },
-    "StartInstance" : {
-      "title" : "启动实例",
-      "summary" : "启动实例"
-    },
-    "AutoRenewVolumeCluster" : {
-      "title" : "开通专属集群自动续费",
-      "summary" : "开通专属集群自动续费"
-    },
-    "RollbackVolume" : {
-      "title" : "回滚磁盘",
-      "summary" : "回滚磁盘"
-    },
-    "PurchaseReservedVolume" : {
-      "title" : "磁盘续费",
-      "summary" : "磁盘续费"
-    },
-    "CreateImage" : {
-      "title" : "创建自定义镜像",
-      "summary" : "创建自定义镜像"
-    },
-    "CreateSnapshot" : {
-      "title" : "创建快照",
-      "summary" : "创建快照"
-    },
-    "CreateAsp" : {
-      "title" : "创建自动快照策略",
-      "summary" : "创建自动快照策略"
-    },
-    "UpdateAsp" : {
-      "title" : "自动快照策略变更",
-      "summary" : "自动快照策略变更"
-    },
-    "CreateSecurityGroup" : {
-      "title" : "创建安全组",
-      "summary" : "创建安全组"
-    },
-    "ListDeploySet" : {
-      "title" : "查询部署集列表",
-      "summary" : "查询部署集列表"
-    },
-    "BindInstanceSecurityGroup" : {
-      "title" : "实例关联安全组",
-      "summary" : "实例关联安全组"
-    },
-    "UnbindInstanceSecurityGroup" : {
-      "title" : "实例解绑安全组",
-      "summary" : "实例解绑安全组"
-    },
-    "ReplaceInstanceSecurityGroup" : {
-      "title" : "实例替换安全组",
-      "summary" : "实例替换安全组"
-    },
-    "CreateBidInstance" : {
-      "title" : "创建抢占实例",
-      "summary" : "创建抢占实例"
-    },
-    "CreateDeploySet" : {
-      "title" : "创建部署集",
-      "summary" : "创建部署集"
-    },
-    "DescribeRegions" : {
-      "title" : "获取域名列表",
-      "summary" : "获取域名列表"
-    },
-    "InstanceDeletionProtection" : {
-      "title" : "设置实例删除保护",
-      "summary" : "设置实例删除保护"
-    },
-    "BatchChangeToPostpaid" : {
-      "title" : "批量转按量付费",
-      "summary" : "批量转按量付费"
-    },
-    "GetBidInstancePrice" : {
-      "title" : "查询抢占实例市场价",
-      "summary" : "查询抢占实例市场价"
-    },
-    "BatchChangeToPrepaid" : {
-      "title" : "批量转包年包月",
-      "summary" : "批量转包年包月"
-    },
-    "ListAvailableResizeSpec" : {
-      "title" : "查询可变配规格",
-      "summary" : "查询可变配规格"
-    },
-    "ReleaseMultipleInstanceByPost" : {
-      "title" : "批量释放实例",
-      "summary" : "批量释放实例"
-    },
-    "InstanceBatchResizeBySpec" : {
-      "title" : "批量变配实例",
-      "summary" : "批量变配实例"
-    },
-    "DeleteRecycledInstance" : {
-      "title" : "释放回收站实例",
-      "summary" : "释放回收站实例"
-    },
-    "CreateAutoRenewRule" : {
-      "title" : "创建自动续费规则",
-      "summary" : "创建自动续费规则"
-    },
-    "DeleteAutoRenewRule" : {
-      "title" : "删除自动续费规则",
-      "summary" : "删除自动续费规则"
-    },
-    "DeletePrepayInstance" : {
-      "title" : "预付费实例提前释放",
-      "summary" : "预付费实例提前释放"
-    },
-    "DeleteElasticityAssurance" : {
-      "title" : "退订弹性保障",
-      "summary" : "退订弹性保障"
-    },
-    "CreateElasticityAssurance" : {
-      "title" : "创建弹性保障",
-      "summary" : "创建弹性保障"
-    },
-    "ModifyElasticityAssurance" : {
-      "title" : "修改弹性保障自动续费属性",
-      "summary" : "修改弹性保障自动续费属性"
-    },
-    "RenewElasticityAssurance" : {
-      "title" : "续费弹性保障",
-      "summary" : "续费弹性保障"
-    },
-    "AttachVolume" : {
-      "title" : "挂载CDS磁盘",
-      "summary" : "挂载CDS磁盘"
-    },
-    "DescribeUnplannedEvents" : {
-      "title" : "非预期事件列表",
-      "summary" : "非预期事件列表"
-    },
-    "BatchRefundResource" : {
-      "title" : "批量退订预付费实例",
-      "summary" : "批量退订预付费实例"
-    },
-    "DescribeUnplannedEventRecords" : {
-      "title" : "非预期事件记录列表",
-      "summary" : "非预期事件记录列表"
-    },
-    "DetachVolume" : {
-      "title" : "卸载CDS磁盘",
-      "summary" : "卸载CDS磁盘"
-    },
-    "ModifyRelatedDeletePolicy" : {
-      "title" : "设置按量付费EIP关联自动释放",
-      "summary" : "设置按量付费EIP关联自动释放"
-    },
-    "QueryElasticityAssurance" : {
-      "title" : "查询弹性保障",
-      "summary" : "查询弹性保障"
-    },
-    "AuthorizeServerEvent" : {
-      "title" : "授权事件",
-      "summary" : "授权事件"
-    },
-    "ReleaseVolume" : {
-      "title" : "释放CDS磁盘（新）",
-      "summary" : "释放CDS磁盘（新）"
-    },
-    "CheckServerEvent" : {
-      "title" : "验收事件",
-      "summary" : "验收事件"
-    },
-    "DescribeAuthorizeRules" : {
-      "title" : "获取授权规则列表",
-      "summary" : "获取授权规则列表"
-    },
-    "DeleteInstUserOpAuthorizeRule" : {
-      "title" : "删除预授权规则",
-      "summary" : "删除预授权规则"
-    },
-    "ModifyInstUserOpAuthorizeRuleAttribute" : {
-      "title" : "修改预授权规则",
-      "summary" : "修改预授权规则"
-    },
-    "RenameVolume" : {
-      "title" : "磁盘重命名",
-      "summary" : "磁盘重命名"
-    },
-    "DescribePlannedEventRecords" : {
-      "title" : "查询预期事件记录列表",
-      "summary" : "查询预期事件记录列表"
-    },
-    "CreateAuthorizationRule" : {
-      "title" : "创建预授权规则",
-      "summary" : "创建预授权规则"
-    },
-    "ModifyCdsAttribute" : {
-      "title" : "修改磁盘属性",
-      "summary" : "修改磁盘属性"
-    },
-    "DescribePlannedEvents" : {
-      "title" : "查询预期事件列表",
-      "summary" : "查询预期事件列表"
-    },
-    "GetInstanceUserDataInfo" : {
-      "title" : "查询实例自定义数据",
-      "summary" : "查询实例自定义数据"
-    },
-    "ListInstances" : {
-      "title" : "查询实例列表",
-      "summary" : "查询实例列表"
-    },
-    "ModifyVolumeDeleteProtectionV2" : {
-      "title" : "配置磁盘释放保护",
-      "summary" : "配置磁盘释放保护"
-    },
-    "ModifyVolumeChargeType" : {
-      "title" : "磁盘计费变更",
-      "summary" : "磁盘计费变更"
-    },
-    "GetInstance" : {
-      "title" : "查询指定实例详情",
-      "summary" : "查询指定实例详情"
+      "summary" : "解绑角色",
+      "product_sub_category_name" : "实例相关接口"
     },
     "CreateInstanceBySpec" : {
       "title" : "创建实例（通过指定实例套餐规格）",
-      "summary" : "创建实例（通过指定实例套餐规格）"
+      "summary" : "创建实例（通过指定实例套餐规格）",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ModifyInstanceHostname" : {
+      "title" : "修改实例主机名",
+      "summary" : "修改实例主机名",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "CreateVolume" : {
+      "title" : "创建CDS磁盘",
+      "summary" : "创建CDS磁盘",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "DelIpv6" : {
+      "title" : "释放ipv6",
+      "summary" : "释放ipv6",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "AddIpv6" : {
+      "title" : "添加ipv6",
+      "summary" : "添加ipv6",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "DeleteInstanceDeploySet" : {
+      "title" : "删除实例与部署集之间的关系",
+      "summary" : "删除实例与部署集之间的关系",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "GetVolume" : {
+      "title" : "查询磁盘详情",
+      "summary" : "查询磁盘详情",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "ListVolumes" : {
+      "title" : "查询磁盘列表",
+      "summary" : "查询磁盘列表",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "GetCdsPrice" : {
+      "title" : "查询CDS价格",
+      "summary" : "查询CDS价格",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "UnbindTagVolume" : {
+      "title" : "磁盘解绑标签",
+      "summary" : "磁盘解绑标签",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "ResizeVolume" : {
+      "title" : "磁盘扩容及类型变更",
+      "summary" : "磁盘扩容及类型变更",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "GetDiskQuota" : {
+      "title" : "获取可购买磁盘信息（新）",
+      "summary" : "获取可购买磁盘信息（新）",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "UpdateKeypairDescription" : {
+      "title" : "更改密钥对描述",
+      "summary" : "更改密钥对描述",
+      "product_sub_category_name" : "密钥对相关接口"
+    },
+    "ListBidFlavor" : {
+      "title" : "查询抢占实例套餐",
+      "summary" : "查询抢占实例套餐",
+      "product_sub_category_name" : "抢占实例相关接口"
+    },
+    "BatchAddIp" : {
+      "title" : "批量增加主网卡辅助IP",
+      "summary" : "批量增加主网卡辅助IP",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "BatchDeleteIp" : {
+      "title" : "批量删除主网卡辅助IP",
+      "summary" : "批量删除主网卡辅助IP",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "AuthorizeSecurityGroupRule" : {
+      "title" : "授权安全组规则",
+      "summary" : "授权安全组规则",
+      "product_sub_category_name" : "安全组相关接口"
+    },
+    "RevokeSecurityGroupRule" : {
+      "title" : "撤销安全组规则",
+      "summary" : "撤销安全组规则",
+      "product_sub_category_name" : "安全组相关接口"
+    },
+    "ListKeypair" : {
+      "title" : "查询密钥对列表",
+      "summary" : "查询密钥对列表",
+      "product_sub_category_name" : "密钥对相关接口"
+    },
+    "CreateKeypair" : {
+      "title" : "创建密钥对",
+      "summary" : "创建密钥对",
+      "product_sub_category_name" : "密钥对相关接口"
+    },
+    "ImportKeypair" : {
+      "title" : "导入密钥对",
+      "summary" : "导入密钥对",
+      "product_sub_category_name" : "密钥对相关接口"
+    },
+    "KeypairDetail" : {
+      "title" : "查询密钥对详情",
+      "summary" : "查询密钥对详情",
+      "product_sub_category_name" : "密钥对相关接口"
+    },
+    "PurchaseReservedVolumeCluster" : {
+      "title" : "专属集群续费",
+      "summary" : "专属集群续费",
+      "product_sub_category_name" : "专属集群相关接口"
+    },
+    "DeleteKeypair" : {
+      "title" : "删除密钥对",
+      "summary" : "删除密钥对",
+      "product_sub_category_name" : "密钥对相关接口"
+    },
+    "StartInstance" : {
+      "title" : "启动实例",
+      "summary" : "启动实例",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "AutoRenewVolumeCluster" : {
+      "title" : "开通专属集群自动续费",
+      "summary" : "开通专属集群自动续费",
+      "product_sub_category_name" : "专属集群相关接口"
+    },
+    "RollbackVolume" : {
+      "title" : "回滚磁盘",
+      "summary" : "回滚磁盘",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "PurchaseReservedVolume" : {
+      "title" : "磁盘续费",
+      "summary" : "磁盘续费",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "CreateImage" : {
+      "title" : "创建自定义镜像",
+      "summary" : "创建自定义镜像",
+      "product_sub_category_name" : "镜像相关接口"
+    },
+    "CreateSnapshot" : {
+      "title" : "创建快照",
+      "summary" : "创建快照",
+      "product_sub_category_name" : "快照相关接口"
+    },
+    "CreateAsp" : {
+      "title" : "创建自动快照策略",
+      "summary" : "创建自动快照策略",
+      "product_sub_category_name" : "自动快照策略相关接口"
+    },
+    "UpdateAsp" : {
+      "title" : "自动快照策略变更",
+      "summary" : "自动快照策略变更",
+      "product_sub_category_name" : "自动快照策略相关接口"
+    },
+    "CreateSecurityGroup" : {
+      "title" : "创建安全组",
+      "summary" : "创建安全组",
+      "product_sub_category_name" : "安全组相关接口"
+    },
+    "ListDeploySet" : {
+      "title" : "查询部署集列表",
+      "summary" : "查询部署集列表",
+      "product_sub_category_name" : "部署集相关接口"
+    },
+    "BindInstanceSecurityGroup" : {
+      "title" : "实例关联安全组",
+      "summary" : "实例关联安全组",
+      "product_sub_category_name" : "安全组相关接口"
+    },
+    "UnbindInstanceSecurityGroup" : {
+      "title" : "实例解绑安全组",
+      "summary" : "实例解绑安全组",
+      "product_sub_category_name" : "安全组相关接口"
+    },
+    "ReplaceInstanceSecurityGroup" : {
+      "title" : "实例替换安全组",
+      "summary" : "实例替换安全组",
+      "product_sub_category_name" : "安全组相关接口"
+    },
+    "CreateBidInstance" : {
+      "title" : "创建抢占实例",
+      "summary" : "创建抢占实例",
+      "product_sub_category_name" : "抢占实例相关接口"
+    },
+    "CreateDeploySet" : {
+      "title" : "创建部署集",
+      "summary" : "创建部署集",
+      "product_sub_category_name" : "部署集相关接口"
+    },
+    "DescribeRegions" : {
+      "title" : "获取域名列表",
+      "summary" : "获取域名列表",
+      "product_sub_category_name" : "地域及可用区相关接口"
+    },
+    "InstanceDeletionProtection" : {
+      "title" : "设置实例删除保护",
+      "summary" : "设置实例删除保护",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "BatchChangeToPostpaid" : {
+      "title" : "批量转按量付费",
+      "summary" : "批量转按量付费",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "GetBidInstancePrice" : {
+      "title" : "查询抢占实例市场价",
+      "summary" : "查询抢占实例市场价",
+      "product_sub_category_name" : "抢占实例相关接口"
+    },
+    "BatchChangeToPrepaid" : {
+      "title" : "批量转包年包月",
+      "summary" : "批量转包年包月",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ListAvailableResizeSpec" : {
+      "title" : "查询可变配规格",
+      "summary" : "查询可变配规格",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ReleaseMultipleInstanceByPost" : {
+      "title" : "批量释放实例",
+      "summary" : "批量释放实例",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "InstanceBatchResizeBySpec" : {
+      "title" : "批量变配实例",
+      "summary" : "批量变配实例",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "DeleteRecycledInstance" : {
+      "title" : "释放回收站实例",
+      "summary" : "释放回收站实例",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "CreateAutoRenewRule" : {
+      "title" : "创建自动续费规则",
+      "summary" : "创建自动续费规则",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "DeleteAutoRenewRule" : {
+      "title" : "删除自动续费规则",
+      "summary" : "删除自动续费规则",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "DeletePrepayInstance" : {
+      "title" : "预付费实例提前释放",
+      "summary" : "预付费实例提前释放",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "DeleteElasticityAssurance" : {
+      "title" : "退订弹性保障",
+      "summary" : "退订弹性保障",
+      "product_sub_category_name" : "弹性保障相关接口"
+    },
+    "CreateElasticityAssurance" : {
+      "title" : "创建弹性保障",
+      "summary" : "创建弹性保障",
+      "product_sub_category_name" : "弹性保障相关接口"
+    },
+    "ModifyElasticityAssurance" : {
+      "title" : "修改弹性保障自动续费属性",
+      "summary" : "修改弹性保障自动续费属性",
+      "product_sub_category_name" : "弹性保障相关接口"
+    },
+    "RenewElasticityAssurance" : {
+      "title" : "续费弹性保障",
+      "summary" : "续费弹性保障",
+      "product_sub_category_name" : "弹性保障相关接口"
+    },
+    "AttachVolume" : {
+      "title" : "挂载CDS磁盘",
+      "summary" : "挂载CDS磁盘",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "DescribeUnplannedEvents" : {
+      "title" : "非预期事件列表",
+      "summary" : "非预期事件列表",
+      "product_sub_category_name" : "云服务器事件中心"
+    },
+    "BatchRefundResource" : {
+      "title" : "批量退订预付费实例",
+      "summary" : "批量退订预付费实例",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "DescribeUnplannedEventRecords" : {
+      "title" : "非预期事件记录列表",
+      "summary" : "非预期事件记录列表",
+      "product_sub_category_name" : "云服务器事件中心"
+    },
+    "DetachVolume" : {
+      "title" : "卸载CDS磁盘",
+      "summary" : "卸载CDS磁盘",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "ModifyRelatedDeletePolicy" : {
+      "title" : "设置按量付费EIP关联自动释放",
+      "summary" : "设置按量付费EIP关联自动释放",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "QueryElasticityAssurance" : {
+      "title" : "查询弹性保障",
+      "summary" : "查询弹性保障",
+      "product_sub_category_name" : "弹性保障相关接口"
+    },
+    "AuthorizeServerEvent" : {
+      "title" : "授权事件",
+      "summary" : "授权事件",
+      "product_sub_category_name" : "云服务器事件中心"
+    },
+    "ReleaseVolume" : {
+      "title" : "释放CDS磁盘（新）",
+      "summary" : "释放CDS磁盘（新）",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "CheckServerEvent" : {
+      "title" : "验收事件",
+      "summary" : "验收事件",
+      "product_sub_category_name" : "云服务器事件中心"
+    },
+    "DescribeAuthorizeRules" : {
+      "title" : "获取授权规则列表",
+      "summary" : "获取授权规则列表",
+      "product_sub_category_name" : "云服务器事件中心"
+    },
+    "DeleteInstUserOpAuthorizeRule" : {
+      "title" : "删除预授权规则",
+      "summary" : "删除预授权规则",
+      "product_sub_category_name" : "云服务器事件中心"
+    },
+    "ModifyInstUserOpAuthorizeRuleAttribute" : {
+      "title" : "修改预授权规则",
+      "summary" : "修改预授权规则",
+      "product_sub_category_name" : "云服务器事件中心"
+    },
+    "RenameVolume" : {
+      "title" : "磁盘重命名",
+      "summary" : "磁盘重命名",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "DescribePlannedEventRecords" : {
+      "title" : "查询预期事件记录列表",
+      "summary" : "查询预期事件记录列表",
+      "product_sub_category_name" : "云服务器事件中心"
+    },
+    "CreateAuthorizationRule" : {
+      "title" : "创建预授权规则",
+      "summary" : "创建预授权规则",
+      "product_sub_category_name" : "云服务器事件中心"
+    },
+    "ModifyCdsAttribute" : {
+      "title" : "修改磁盘属性",
+      "summary" : "修改磁盘属性",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "DescribePlannedEvents" : {
+      "title" : "查询预期事件列表",
+      "summary" : "查询预期事件列表",
+      "product_sub_category_name" : "云服务器事件中心"
+    },
+    "GetInstanceUserDataInfo" : {
+      "title" : "查询实例自定义数据",
+      "summary" : "查询实例自定义数据",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ListInstances" : {
+      "title" : "查询实例列表",
+      "summary" : "查询实例列表",
+      "product_sub_category_name" : "实例相关接口"
+    },
+    "ModifyVolumeDeleteProtectionV2" : {
+      "title" : "配置磁盘释放保护",
+      "summary" : "配置磁盘释放保护",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "ModifyVolumeChargeType" : {
+      "title" : "磁盘计费变更",
+      "summary" : "磁盘计费变更",
+      "product_sub_category_name" : "磁盘相关接口"
+    },
+    "GetInstance" : {
+      "title" : "查询指定实例详情",
+      "summary" : "查询指定实例详情",
+      "product_sub_category_name" : "实例相关接口"
     }
   }
 }
