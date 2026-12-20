@@ -1,0 +1,72 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "rabbitmq",
+  "apis" : {
+    "StopCluster" : {
+      "title" : "stopCluster",
+      "summary" : "stopCluster",
+      "product_sub_category_name" : "集群管理"
+    },
+    "SwitchEip" : {
+      "title" : "switchEip",
+      "summary" : "switchEip",
+      "product_sub_category_name" : "集群管理"
+    },
+    "DeleteCluster" : {
+      "title" : "deleteCluster",
+      "summary" : "deleteCluster",
+      "product_sub_category_name" : "集群管理"
+    },
+    "UpdateBrokerNodeType" : {
+      "title" : "updateBrokerNodeType",
+      "summary" : "updateBrokerNodeType",
+      "product_sub_category_name" : "集群管理"
+    },
+    "StartCluster" : {
+      "title" : "startCluster",
+      "summary" : "startCluster",
+      "product_sub_category_name" : "集群管理"
+    },
+    "UpdateBrokerCount" : {
+      "title" : "updateBrokerCount",
+      "summary" : "updateBrokerCount",
+      "product_sub_category_name" : "集群管理"
+    },
+    "UpdatebrokerDiskCapacity" : {
+      "title" : "updatebrokerDiskCapacity",
+      "summary" : "updatebrokerDiskCapacity",
+      "product_sub_category_name" : "集群管理"
+    },
+    "UpdateSecurityGroups" : {
+      "title" : "updateSecurityGroups",
+      "summary" : "updateSecurityGroups",
+      "product_sub_category_name" : "集群管理"
+    },
+    "GetNodesByCluster" : {
+      "title" : "getNodesByCluster",
+      "summary" : "getNodesByCluster",
+      "product_sub_category_name" : "集群管理"
+    },
+    "GetClusterDetail" : {
+      "title" : "getClusterDetail",
+      "summary" : "getClusterDetail",
+      "product_sub_category_name" : "集群管理"
+    },
+    "CreateCluster" : {
+      "title" : "createCluster",
+      "summary" : "createCluster",
+      "product_sub_category_name" : "集群管理"
+    },
+    "QueryClusterList" : {
+      "title" : "queryClusterList",
+      "summary" : "queryClusterList",
+      "product_sub_category_name" : "集群管理"
+    },
+    "GetAccessEndpointsByClusterId" : {
+      "title" : "getAccessEndpointsByClusterId",
+      "summary" : "getAccessEndpointsByClusterId",
+      "product_sub_category_name" : "集群管理"
+    }
+  }
+}

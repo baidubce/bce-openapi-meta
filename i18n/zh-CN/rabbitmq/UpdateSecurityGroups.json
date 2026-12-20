@@ -1,0 +1,6 @@
+{
+  "UpdateSecurityGroups" : {
+    "clusterId" : "集群 ID，可通过[查询集群列表](查询集群列表.md)获取。",
+    "securityGroupIds" : "变更后的完整安全组 ID 列表。每个 ID 由 `g-` 和 12 位英文字母或数字组成。列表不能为空，不能有空值或重复 ID，且安全组集合需要与当前集合不同。"
+  }
+}

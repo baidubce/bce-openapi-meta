@@ -1,0 +1,62 @@
+{
+  "name" : "CreateCluster",
+  "method" : "POST",
+  "uri" : "/v{version}/clusters",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.CreateCluster.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.CreateCluster.description"
+  }, {
+    "name" : "mode",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.CreateCluster.mode"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.CreateCluster.type"
+  }, {
+    "name" : "provisioned",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.CreateCluster.provisioned"
+  }, {
+    "name" : "tags",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.CreateCluster.tags"
+  }, {
+    "name" : "tags[].tagKey",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.CreateCluster.tags[].tagKey"
+  }, {
+    "name" : "tags[].tagValue",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.CreateCluster.tags[].tagValue"
+  } ],
+  "desc_key" : "rabbitmq.CreateCluster.desc"
+}

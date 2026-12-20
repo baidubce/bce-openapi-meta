@@ -1,0 +1,12 @@
+{
+  "CreateCluster" : {
+    "name" : "Cluster name, unique within the current account and region. 1 to 65 characters, starting with an English letter; remaining characters may be English letters, digits, hyphens (`-`), underscores (`_`), slashes (`/`), and periods (`.`).",
+    "description" : "Cluster description.",
+    "mode" : "Deployment mode. Defaults to `HP`, using 1 subnet. `HA` uses 2 to 3 different subnets, recommended across different availability zones.",
+    "type" : "Cluster type. Currently only `PROVISIONED` is supported; the default value is `PROVISIONED`.",
+    "provisioned" : "Cluster configuration. See the table below.",
+    "tags" : "List of tags bound to the cluster.",
+    "tags[].tagKey" : "Tag key, which cannot be empty or contain only whitespace characters.",
+    "tags[].tagValue" : "Tag value, which cannot be `null`."
+  }
+}

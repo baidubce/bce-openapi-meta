@@ -1,0 +1,75 @@
+{
+  "name" : "QueryClusterList",
+  "method" : "GET",
+  "uri" : "/v{version}/clusters",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "marker",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rabbitmq.QueryClusterList.marker"
+  }, {
+    "name" : "maxKeys",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rabbitmq.QueryClusterList.maxKeys"
+  }, {
+    "name" : "clusterName",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rabbitmq.QueryClusterList.clusterName"
+  }, {
+    "name" : "state",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rabbitmq.QueryClusterList.state"
+  }, {
+    "name" : "mode",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rabbitmq.QueryClusterList.mode"
+  }, {
+    "name" : "rabbitmqVersion",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rabbitmq.QueryClusterList.rabbitmqVersion"
+  }, {
+    "name" : "payment",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rabbitmq.QueryClusterList.payment"
+  }, {
+    "name" : "tagKey",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rabbitmq.QueryClusterList.tagKey"
+  }, {
+    "name" : "tagValue",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rabbitmq.QueryClusterList.tagValue"
+  } ],
+  "paginator" : {
+    "input_token" : "marker",
+    "output_token" : "nextMarker",
+    "limit_key" : "maxKeys",
+    "more_results" : "isTruncated",
+    "result_key" : "clusters"
+  },
+  "desc_key" : "rabbitmq.QueryClusterList.desc"
+}

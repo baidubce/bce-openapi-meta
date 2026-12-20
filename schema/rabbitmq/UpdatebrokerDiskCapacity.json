@@ -1,0 +1,38 @@
+{
+  "name" : "UpdatebrokerDiskCapacity",
+  "method" : "PUT",
+  "uri" : "/v{version}/clusters/{clusterId}/expand-broker-disk-capacity",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clusterId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rabbitmq.UpdatebrokerDiskCapacity.clusterId"
+  }, {
+    "name" : "storageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.UpdatebrokerDiskCapacity.storageSize"
+  }, {
+    "name" : "couponIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.UpdatebrokerDiskCapacity.couponIds"
+  }, {
+    "name" : "isAutoPay",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.UpdatebrokerDiskCapacity.isAutoPay"
+  } ],
+  "desc_key" : "rabbitmq.UpdatebrokerDiskCapacity.desc"
+}

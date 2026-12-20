@@ -1,0 +1,38 @@
+{
+  "name" : "UpdateBrokerNodeType",
+  "method" : "PUT",
+  "uri" : "/v{version}/clusters/{clusterId}/update-broker-node-type",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clusterId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rabbitmq.UpdateBrokerNodeType.clusterId"
+  }, {
+    "name" : "nodeType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.UpdateBrokerNodeType.nodeType"
+  }, {
+    "name" : "couponIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.UpdateBrokerNodeType.couponIds"
+  }, {
+    "name" : "isAutoPay",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.UpdateBrokerNodeType.isAutoPay"
+  } ],
+  "desc_key" : "rabbitmq.UpdateBrokerNodeType.desc"
+}

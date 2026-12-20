@@ -1,0 +1,5 @@
+{
+  "GetAccessEndpointsByClusterId" : {
+    "clusterId" : "Cluster ID, which can be obtained via [Query Cluster List](查询集群列表.md)."
+  }
+}

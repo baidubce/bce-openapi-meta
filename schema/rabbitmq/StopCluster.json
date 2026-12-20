@@ -1,0 +1,20 @@
+{
+  "name" : "StopCluster",
+  "method" : "PUT",
+  "uri" : "/v{version}/clusters/{clusterId}/stop",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clusterId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rabbitmq.StopCluster.clusterId"
+  } ],
+  "desc_key" : "rabbitmq.StopCluster.desc"
+}

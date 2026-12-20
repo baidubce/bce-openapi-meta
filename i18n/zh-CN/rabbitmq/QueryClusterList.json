@@ -1,0 +1,13 @@
+{
+  "QueryClusterList" : {
+    "marker" : "本页第一条记录的集群 ID。首次查询请省略，后续传入上一页返回的 `nextMarker`。传空字符串或当前筛选结果中不存在的 ID 将返回 400。",
+    "maxKeys" : "每页最多返回的集群数。范围为 1～1000，默认值为 1000。",
+    "clusterName" : "按名称包含的片段模糊查询。片段长度为 1～65 个字符，须以英文字母开头，其余字符可使用英文字母、数字、连字符（`-`）、下划线（`_`）、斜杠（`/`）和英文句点（`.`）。",
+    "state" : "集群状态，区分大小写。常用值有 `DEPLOYING`（部署中）、`ACTIVE`（服务中）、`SUSPENDED`（已停服）、`UPDATING`（变更中）和 `RELEASING`（释放中）。仅查询未标记删除的集群，不支持 `DELETED`。",
+    "mode" : "部署模式，可选 `HP` 或 `HA`。",
+    "rabbitmqVersion" : "精确匹配 RabbitMQ 版本，格式为由英文句点分隔的 3 段或 4 段数字，例如 `3.12.14`。支持查询低于当前新购最低版本的存量集群。",
+    "payment" : "付费方式，区分大小写。`Postpaid` 表示后付费，`Prepaid` 表示预付费。查询所有付费方式时请省略该参数。显式传入 `payment=` 会返回空列表。",
+    "tagKey" : "标签键，不能为空字符串或仅包含空白字符。传入 tagValue 时必需。",
+    "tagValue" : "标签值，允许空字符串。按标签查询时同时传入 `tagKey` 和 `tagValue`，例如 `tagKey=stage&tagValue=test`。"
+  }
+}

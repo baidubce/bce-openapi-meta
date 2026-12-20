@@ -1,0 +1,5 @@
+{
+  "StartCluster" : {
+    "clusterId" : "集群 ID，可通过[查询集群列表](查询集群列表.md)获取。"
+  }
+}

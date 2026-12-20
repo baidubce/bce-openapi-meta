@@ -1,0 +1,20 @@
+{
+  "name" : "StartCluster",
+  "method" : "PUT",
+  "uri" : "/v{version}/clusters/{clusterId}/start",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clusterId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rabbitmq.StartCluster.clusterId"
+  } ],
+  "desc_key" : "rabbitmq.StartCluster.desc"
+}

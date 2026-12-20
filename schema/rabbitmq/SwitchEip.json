@@ -1,0 +1,26 @@
+{
+  "name" : "SwitchEip",
+  "method" : "PUT",
+  "uri" : "/v{version}/clusters/{clusterId}/eips/switch",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clusterId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rabbitmq.SwitchEip.clusterId"
+  }, {
+    "name" : "publicIpEnabled",
+    "type" : "Boolean",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.SwitchEip.publicIpEnabled"
+  } ],
+  "desc_key" : "rabbitmq.SwitchEip.desc"
+}

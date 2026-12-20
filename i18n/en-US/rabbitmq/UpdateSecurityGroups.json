@@ -1,0 +1,6 @@
+{
+  "UpdateSecurityGroups" : {
+    "clusterId" : "Cluster ID, which can be obtained through [Query Cluster List](查询集群列表.md).",
+    "securityGroupIds" : "The complete list of security group IDs after the change. Each ID consists of `g-` followed by 12 English letters or digits. The list cannot be empty, cannot contain null values or duplicate IDs, and the security group set must be different from the current set."
+  }
+}

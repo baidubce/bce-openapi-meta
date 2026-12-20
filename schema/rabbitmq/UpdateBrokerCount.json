@@ -1,0 +1,38 @@
+{
+  "name" : "UpdateBrokerCount",
+  "method" : "PUT",
+  "uri" : "/v{version}/clusters/{clusterId}/increase-broker-count",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clusterId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rabbitmq.UpdateBrokerCount.clusterId"
+  }, {
+    "name" : "numberOfBrokerNodes",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.UpdateBrokerCount.numberOfBrokerNodes"
+  }, {
+    "name" : "couponIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.UpdateBrokerCount.couponIds"
+  }, {
+    "name" : "isAutoPay",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.UpdateBrokerCount.isAutoPay"
+  } ],
+  "desc_key" : "rabbitmq.UpdateBrokerCount.desc"
+}

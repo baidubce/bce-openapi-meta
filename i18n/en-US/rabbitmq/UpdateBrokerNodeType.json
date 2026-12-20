@@ -1,0 +1,8 @@
+{
+  "UpdateBrokerNodeType" : {
+    "clusterId" : "Cluster ID, which can be obtained via [Query Cluster List](查询集群列表.md).",
+    "nodeType" : "Full name of the target node type, e.g. `rabbitmq.c4.c4m8`. The name consists of three segments of letters or digits separated by periods. The target type must be on sale in the current region, within the account's available range, compatible with the current instance type, and different from the current type.",
+    "couponIds" : "List of coupon IDs. If coupons are used, specify the coupons that can be applied to this change.",
+    "isAutoPay" : "Whether to pay automatically. Defaults to `false`. For manual payment, complete the order payment in time."
+  }
+}

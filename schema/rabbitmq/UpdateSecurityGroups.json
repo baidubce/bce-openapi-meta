@@ -1,0 +1,26 @@
+{
+  "name" : "UpdateSecurityGroups",
+  "method" : "PUT",
+  "uri" : "/v{version}/clusters/{clusterId}/security-groups",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "clusterId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rabbitmq.UpdateSecurityGroups.clusterId"
+  }, {
+    "name" : "securityGroupIds",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rabbitmq.UpdateSecurityGroups.securityGroupIds"
+  } ],
+  "desc_key" : "rabbitmq.UpdateSecurityGroups.desc"
+}
