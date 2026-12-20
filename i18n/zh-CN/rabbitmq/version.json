@@ -1,11 +1,16 @@
 {
-  "version" : "v1",
+  "version" : "v2",
   "style" : "rpc",
   "description" : "消息服务 for RabbitMQ",
   "apis" : {
     "StopCluster" : {
       "title" : "停止集群",
       "summary" : "停止集群",
+      "product_sub_category_name" : "集群管理"
+    },
+    "QueryClusterList" : {
+      "title" : "获取集群列表",
+      "summary" : "获取集群列表",
       "product_sub_category_name" : "集群管理"
     },
     "SwitchEip" : {
@@ -48,24 +53,34 @@
       "summary" : "查询集群节点列表",
       "product_sub_category_name" : "集群管理"
     },
+    "GetAccessEndpointsByClusterId" : {
+      "title" : "获取集群接入点",
+      "summary" : "获取集群接入点",
+      "product_sub_category_name" : "集群管理"
+    },
     "GetClusterDetail" : {
       "title" : "获取集群详情",
       "summary" : "获取集群详情",
       "product_sub_category_name" : "集群管理"
     },
+    "QueryTaskList" : {
+      "title" : "查询任务列表",
+      "summary" : "查询任务列表",
+      "product_sub_category_name" : "任务管理"
+    },
+    "QueryTaskDetail" : {
+      "title" : "获取任务详情",
+      "summary" : "获取任务详情",
+      "product_sub_category_name" : "任务管理"
+    },
+    "GetOperationsDetail" : {
+      "title" : "获取操作详情",
+      "summary" : "获取操作详情",
+      "product_sub_category_name" : "任务管理"
+    },
     "CreateCluster" : {
       "title" : "创建集群",
       "summary" : "创建集群",
-      "product_sub_category_name" : "集群管理"
-    },
-    "QueryClusterList" : {
-      "title" : "获取集群列表",
-      "summary" : "获取集群列表",
-      "product_sub_category_name" : "集群管理"
-    },
-    "GetAccessEndpointsByClusterId" : {
-      "title" : "获取集群接入点",
-      "summary" : "获取集群接入点",
       "product_sub_category_name" : "集群管理"
     }
   }
