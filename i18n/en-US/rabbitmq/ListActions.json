@@ -1,0 +1,8 @@
+{
+  "ListActions" : {
+    "clusterId" : "Cluster ID, which can be obtained via [Query Cluster List](../集群管理/查询集群列表.md).",
+    "marker" : "The task ID (`actionId`) of the first record on this page. Omit for the first query; for subsequent pages, pass the `nextMarker` returned by the previous page and keep the filter conditions unchanged.",
+    "maxKeys" : "The maximum number of tasks returned per page, ranging from 1 to 1000, defaulting to 1000.",
+    "name" : "Exact match on the task name, case-sensitive. Omit this parameter to query all tasks; passing an empty string returns 400. For example, `RESUME_CLUSTER` means starting the cluster, and `SUSPEND_CLUSTER` means stopping the cluster."
+  }
+}

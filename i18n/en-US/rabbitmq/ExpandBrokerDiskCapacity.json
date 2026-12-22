@@ -1,0 +1,8 @@
+{
+  "ExpandBrokerDiskCapacity" : {
+    "clusterId" : "Cluster ID, which can be obtained through [Query Cluster List](查询集群列表.md).",
+    "storageSize" : "The single-disk capacity of each node after expansion, in GB. It must be greater than the current capacity, ranging from 100 to 32000 GB, and cannot exceed the available upper limit of the region.",
+    "couponIds" : "List of coupon IDs. If using coupons, specify the coupons applicable to this change.",
+    "isAutoPay" : "Whether to pay automatically. Defaults to `false`. For manual payment, please complete the order payment in time."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ListClusters" : {
+    "marker" : "The cluster ID of the first record on this page. Omit for the first query, then pass the `nextMarker` returned by the previous page. Passing an empty string or an ID that does not exist in the current filter results returns 400.",
+    "maxKeys" : "The maximum number of clusters returned per page. Range is 1 to 1000, default is 1000.",
+    "clusterName" : "Fuzzy query by a name substring. The substring is 1 to 65 characters long, must start with an English letter, and the remaining characters may be English letters, digits, hyphens (`-`), underscores (`_`), slashes (`/`), and periods (`.`).",
+    "state" : "Cluster state, case-sensitive. Common values are `DEPLOYING`, `ACTIVE`, `SUSPENDED`, `UPDATING`, and `RELEASING`. Only queries clusters not marked for deletion; `DELETED` is not supported.",
+    "mode" : "Deployment mode, either `HP` or `HA`.",
+    "rabbitmqVersion" : "Exact match of the RabbitMQ version, formatted as 3 or 4 dot-separated numeric segments, for example `3.12.14`. Supports querying existing clusters whose version is lower than the current minimum purchasable version.",
+    "payment" : "Payment method, case-sensitive. `Postpaid` means postpaid, `Prepaid` means prepaid. Omit this parameter to query all payment methods. Explicitly passing `payment=` returns an empty list.",
+    "tagKey" : "Tag key, which cannot be an empty string or contain only whitespace. Required when tagValue is passed.",
+    "tagValue" : "Tag value, which may be an empty string. Pass both `tagKey` and `tagValue` when querying by tag, for example `tagKey=stage&tagValue=test`."
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "name" : "GetOperationsDetail",
+  "name" : "GetOperation",
   "method" : "GET",
-  "uri" : "/v{version}/clusters/{clusterId}/jobs/{actionId}/operations/{operationId}",
+  "uri" : "/v{version}/clusters/{clusterId}/actions/{actionId}/operations/{operationId}",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",
@@ -14,19 +14,19 @@
     "type" : "String",
     "required" : true,
     "position" : "URL",
-    "desc_key" : "rabbitmq.GetOperationsDetail.clusterId"
+    "desc_key" : "rabbitmq.GetOperation.clusterId"
   }, {
     "name" : "actionId",
     "type" : "String",
     "required" : true,
     "position" : "URL",
-    "desc_key" : "rabbitmq.GetOperationsDetail.actionId"
+    "desc_key" : "rabbitmq.GetOperation.actionId"
   }, {
     "name" : "operationId",
     "type" : "String",
     "required" : true,
     "position" : "URL",
-    "desc_key" : "rabbitmq.GetOperationsDetail.operationId"
+    "desc_key" : "rabbitmq.GetOperation.operationId"
   } ],
-  "desc_key" : "rabbitmq.GetOperationsDetail.desc"
+  "desc_key" : "rabbitmq.GetOperation.desc"
 }

@@ -1,5 +1,5 @@
 {
-  "name" : "QueryClusterList",
+  "name" : "ListClusters",
   "method" : "GET",
   "uri" : "/v{version}/clusters",
   "parameters" : [ {
@@ -14,55 +14,55 @@
     "type" : "String",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.QueryClusterList.marker"
+    "desc_key" : "rabbitmq.ListClusters.marker"
   }, {
     "name" : "maxKeys",
     "type" : "Integer",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.QueryClusterList.maxKeys"
+    "desc_key" : "rabbitmq.ListClusters.maxKeys"
   }, {
     "name" : "clusterName",
     "type" : "String",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.QueryClusterList.clusterName"
+    "desc_key" : "rabbitmq.ListClusters.clusterName"
   }, {
     "name" : "state",
     "type" : "String",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.QueryClusterList.state"
+    "desc_key" : "rabbitmq.ListClusters.state"
   }, {
     "name" : "mode",
     "type" : "String",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.QueryClusterList.mode"
+    "desc_key" : "rabbitmq.ListClusters.mode"
   }, {
     "name" : "rabbitmqVersion",
     "type" : "String",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.QueryClusterList.rabbitmqVersion"
+    "desc_key" : "rabbitmq.ListClusters.rabbitmqVersion"
   }, {
     "name" : "payment",
     "type" : "String",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.QueryClusterList.payment"
+    "desc_key" : "rabbitmq.ListClusters.payment"
   }, {
     "name" : "tagKey",
     "type" : "String",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.QueryClusterList.tagKey"
+    "desc_key" : "rabbitmq.ListClusters.tagKey"
   }, {
     "name" : "tagValue",
     "type" : "String",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.QueryClusterList.tagValue"
+    "desc_key" : "rabbitmq.ListClusters.tagValue"
   } ],
   "paginator" : {
     "input_token" : "marker",
@@ -71,5 +71,5 @@
     "more_results" : "isTruncated",
     "result_key" : "clusters"
   },
-  "desc_key" : "rabbitmq.QueryClusterList.desc"
+  "desc_key" : "rabbitmq.ListClusters.desc"
 }

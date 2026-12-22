@@ -1,8 +1,0 @@
-{
-  "UpdateBrokerCount" : {
-    "clusterId" : "Cluster ID, which can be obtained via [Query Cluster List](查询集群列表.md).",
-    "numberOfBrokerNodes" : "Total number of broker nodes after scaling. Must be an odd number greater than the current node count; the valid range depends on the current region's configuration.",
-    "couponIds" : "List of coupon IDs. If using coupons, specify the coupons available for this change.",
-    "isAutoPay" : "Whether to pay automatically. Defaults to `false`. If manual payment is selected, complete the order payment promptly."
-  }
-}

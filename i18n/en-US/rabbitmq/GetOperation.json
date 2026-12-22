@@ -1,0 +1,7 @@
+{
+  "GetOperation" : {
+    "clusterId" : "Cluster ID, which can be obtained via [List Clusters](../集群管理/查询集群列表.md).",
+    "actionId" : "Task ID, consisting of `action-` and 20 English letters or digits. It can be obtained from `actions[].actionId` of [List Tasks](查询任务列表.md), or from the `actionId` returned by cluster change APIs.",
+    "operationId" : "Operation ID, pass the original value. Obtained from `action.operations[].operationId` of [Get Task Details](获取任务详情.md); it must belong to the specified task."
+  }
+}

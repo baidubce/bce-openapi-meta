@@ -1,5 +1,5 @@
 {
-  "name" : "SwitchEip",
+  "name" : "SwitchClusterPublicAccess",
   "method" : "PUT",
   "uri" : "/v{version}/clusters/{clusterId}/eips/switch",
   "parameters" : [ {
@@ -14,13 +14,13 @@
     "type" : "String",
     "required" : true,
     "position" : "URL",
-    "desc_key" : "rabbitmq.SwitchEip.clusterId"
+    "desc_key" : "rabbitmq.SwitchClusterPublicAccess.clusterId"
   }, {
     "name" : "publicIpEnabled",
     "type" : "Boolean",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "rabbitmq.SwitchEip.publicIpEnabled"
+    "desc_key" : "rabbitmq.SwitchClusterPublicAccess.publicIpEnabled"
   } ],
-  "desc_key" : "rabbitmq.SwitchEip.desc"
+  "desc_key" : "rabbitmq.SwitchClusterPublicAccess.desc"
 }

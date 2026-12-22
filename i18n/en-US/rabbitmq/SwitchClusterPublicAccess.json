@@ -1,0 +1,6 @@
+{
+  "SwitchClusterPublicAccess" : {
+    "clusterId" : "Cluster ID, which can be obtained through [Query Cluster List](Query Cluster List.md).",
+    "publicIpEnabled" : "`true` means to enable public access, and `false` means to disable it."
+  }
+}

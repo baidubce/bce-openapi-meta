@@ -1,7 +1,7 @@
 {
-  "name" : "QueryTaskDetail",
+  "name" : "GetAction",
   "method" : "GET",
-  "uri" : "/v{version}/clusters/{clusterId}/jobs/{actionId}",
+  "uri" : "/v{version}/clusters/{clusterId}/actions/{actionId}",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",
@@ -14,13 +14,13 @@
     "type" : "String",
     "required" : true,
     "position" : "URL",
-    "desc_key" : "rabbitmq.QueryTaskDetail.clusterId"
+    "desc_key" : "rabbitmq.GetAction.clusterId"
   }, {
     "name" : "actionId",
     "type" : "String",
     "required" : true,
     "position" : "URL",
-    "desc_key" : "rabbitmq.QueryTaskDetail.actionId"
+    "desc_key" : "rabbitmq.GetAction.actionId"
   } ],
-  "desc_key" : "rabbitmq.QueryTaskDetail.desc"
+  "desc_key" : "rabbitmq.GetAction.desc"
 }

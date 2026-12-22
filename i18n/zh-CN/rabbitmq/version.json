@@ -3,29 +3,29 @@
   "style" : "rpc",
   "description" : "消息服务 for RabbitMQ",
   "apis" : {
-    "StopCluster" : {
-      "title" : "停止集群",
-      "summary" : "停止集群",
-      "product_sub_category_name" : "集群管理"
-    },
-    "QueryClusterList" : {
-      "title" : "获取集群列表",
-      "summary" : "获取集群列表",
-      "product_sub_category_name" : "集群管理"
-    },
-    "SwitchEip" : {
-      "title" : "切换公网访问",
-      "summary" : "切换公网访问",
-      "product_sub_category_name" : "集群管理"
+    "ListActions" : {
+      "title" : "查询任务列表",
+      "summary" : "查询任务列表",
+      "product_sub_category_name" : "任务管理"
     },
     "DeleteCluster" : {
       "title" : "删除集群",
       "summary" : "删除集群",
       "product_sub_category_name" : "集群管理"
     },
+    "GetAction" : {
+      "title" : "获取任务详情",
+      "summary" : "获取任务详情",
+      "product_sub_category_name" : "任务管理"
+    },
     "UpdateBrokerNodeType" : {
       "title" : "节点规格变更",
       "summary" : "节点规格变更",
+      "product_sub_category_name" : "集群管理"
+    },
+    "StopCluster" : {
+      "title" : "停止集群",
+      "summary" : "停止集群",
       "product_sub_category_name" : "集群管理"
     },
     "StartCluster" : {
@@ -33,29 +33,14 @@
       "summary" : "启动集群",
       "product_sub_category_name" : "集群管理"
     },
-    "UpdateBrokerCount" : {
-      "title" : "更新broker节点数",
-      "summary" : "更新broker节点数",
-      "product_sub_category_name" : "集群管理"
-    },
-    "UpdatebrokerDiskCapacity" : {
-      "title" : "更新节点容量",
-      "summary" : "更新节点容量",
-      "product_sub_category_name" : "集群管理"
+    "GetOperation" : {
+      "title" : "获取操作详情",
+      "summary" : "获取操作详情",
+      "product_sub_category_name" : "任务管理"
     },
     "UpdateSecurityGroups" : {
       "title" : "更新安全组",
       "summary" : "更新安全组",
-      "product_sub_category_name" : "集群管理"
-    },
-    "GetNodesByCluster" : {
-      "title" : "查询集群节点列表",
-      "summary" : "查询集群节点列表",
-      "product_sub_category_name" : "集群管理"
-    },
-    "GetAccessEndpointsByClusterId" : {
-      "title" : "获取集群接入点",
-      "summary" : "获取集群接入点",
       "product_sub_category_name" : "集群管理"
     },
     "GetClusterDetail" : {
@@ -63,20 +48,35 @@
       "summary" : "获取集群详情",
       "product_sub_category_name" : "集群管理"
     },
-    "QueryTaskList" : {
-      "title" : "查询任务列表",
-      "summary" : "查询任务列表",
-      "product_sub_category_name" : "任务管理"
+    "ListClusters" : {
+      "title" : "获取集群列表",
+      "summary" : "获取集群列表",
+      "product_sub_category_name" : "集群管理"
     },
-    "QueryTaskDetail" : {
-      "title" : "获取任务详情",
-      "summary" : "获取任务详情",
-      "product_sub_category_name" : "任务管理"
+    "GetClusterAccessEndpoints" : {
+      "title" : "获取集群接入点",
+      "summary" : "获取集群接入点",
+      "product_sub_category_name" : "集群管理"
     },
-    "GetOperationsDetail" : {
-      "title" : "获取操作详情",
-      "summary" : "获取操作详情",
-      "product_sub_category_name" : "任务管理"
+    "IncreaseBrokerCount" : {
+      "title" : "增加节点数量",
+      "summary" : "增加节点数量",
+      "product_sub_category_name" : "集群管理"
+    },
+    "ExpandBrokerDiskCapacity" : {
+      "title" : "扩容磁盘容量",
+      "summary" : "扩容磁盘容量",
+      "product_sub_category_name" : "集群管理"
+    },
+    "GetClusterNodes" : {
+      "title" : "查询集群节点列表",
+      "summary" : "查询集群节点列表",
+      "product_sub_category_name" : "集群管理"
+    },
+    "SwitchClusterPublicAccess" : {
+      "title" : "集群公网开关",
+      "summary" : "集群公网开关",
+      "product_sub_category_name" : "集群管理"
     },
     "CreateCluster" : {
       "title" : "创建集群",

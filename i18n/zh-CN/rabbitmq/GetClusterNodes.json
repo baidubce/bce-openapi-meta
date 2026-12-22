@@ -1,5 +1,5 @@
 {
-  "GetNodesByCluster" : {
+  "GetClusterNodes" : {
     "clusterId" : "集群 ID，可通过[查询集群列表](查询集群列表.md)获取。",
     "marker" : "本页第一条记录的节点 ID（`nodeId`）。首次查询请省略，后续传入上一页返回的 `nextMarker` 并保持筛选条件不变。空字符串或不在筛选结果中的 ID 会返回 400。",
     "maxKeys" : "每页最多返回的节点数，范围为 1～1000，默认值为 1000。",

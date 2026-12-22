@@ -1,5 +1,5 @@
 {
-  "QueryTaskList" : {
+  "ListActions" : {
     "clusterId" : "集群 ID，可通过[查询集群列表](../集群管理/查询集群列表.md)获取。",
     "marker" : "本页第一条记录的任务 ID（`actionId`）。首次查询请省略，后续传入上一页返回的 `nextMarker` 并保持筛选条件不变。",
     "maxKeys" : "每页最多返回的任务数，范围为 1～1000，默认值为 1000。",

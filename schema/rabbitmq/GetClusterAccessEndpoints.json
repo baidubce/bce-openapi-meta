@@ -1,5 +1,5 @@
 {
-  "name" : "GetAccessEndpointsByClusterId",
+  "name" : "GetClusterAccessEndpoints",
   "method" : "GET",
   "uri" : "/v{version}/clusters/{clusterId}/access-endpoints",
   "parameters" : [ {
@@ -14,7 +14,7 @@
     "type" : "String",
     "required" : true,
     "position" : "URL",
-    "desc_key" : "rabbitmq.GetAccessEndpointsByClusterId.clusterId"
+    "desc_key" : "rabbitmq.GetClusterAccessEndpoints.clusterId"
   } ],
-  "desc_key" : "rabbitmq.GetAccessEndpointsByClusterId.desc"
+  "desc_key" : "rabbitmq.GetClusterAccessEndpoints.desc"
 }

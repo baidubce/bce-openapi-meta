@@ -1,7 +1,7 @@
 {
-  "name" : "UpdatebrokerDiskCapacity",
+  "name" : "IncreaseBrokerCount",
   "method" : "PUT",
-  "uri" : "/v{version}/clusters/{clusterId}/expand-broker-disk-capacity",
+  "uri" : "/v{version}/clusters/{clusterId}/increase-broker-count",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",
@@ -14,25 +14,25 @@
     "type" : "String",
     "required" : true,
     "position" : "URL",
-    "desc_key" : "rabbitmq.UpdatebrokerDiskCapacity.clusterId"
+    "desc_key" : "rabbitmq.IncreaseBrokerCount.clusterId"
   }, {
-    "name" : "storageSize",
+    "name" : "numberOfBrokerNodes",
     "type" : "Integer",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "rabbitmq.UpdatebrokerDiskCapacity.storageSize"
+    "desc_key" : "rabbitmq.IncreaseBrokerCount.numberOfBrokerNodes"
   }, {
     "name" : "couponIds",
     "type" : "List",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "rabbitmq.UpdatebrokerDiskCapacity.couponIds"
+    "desc_key" : "rabbitmq.IncreaseBrokerCount.couponIds"
   }, {
     "name" : "isAutoPay",
     "type" : "Boolean",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "rabbitmq.UpdatebrokerDiskCapacity.isAutoPay"
+    "desc_key" : "rabbitmq.IncreaseBrokerCount.isAutoPay"
   } ],
-  "desc_key" : "rabbitmq.UpdatebrokerDiskCapacity.desc"
+  "desc_key" : "rabbitmq.IncreaseBrokerCount.desc"
 }

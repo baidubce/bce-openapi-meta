@@ -1,7 +1,7 @@
 {
-  "name" : "GetNodesByCluster",
+  "name" : "ListActions",
   "method" : "GET",
-  "uri" : "/v{version}/clusters/{clusterId}/nodes",
+  "uri" : "/v{version}/clusters/{clusterId}/actions",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",
@@ -14,32 +14,32 @@
     "type" : "String",
     "required" : true,
     "position" : "URL",
-    "desc_key" : "rabbitmq.GetNodesByCluster.clusterId"
+    "desc_key" : "rabbitmq.ListActions.clusterId"
   }, {
     "name" : "marker",
     "type" : "String",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.GetNodesByCluster.marker"
+    "desc_key" : "rabbitmq.ListActions.marker"
   }, {
     "name" : "maxKeys",
     "type" : "Integer",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.GetNodesByCluster.maxKeys"
+    "desc_key" : "rabbitmq.ListActions.maxKeys"
   }, {
-    "name" : "state",
+    "name" : "name",
     "type" : "String",
     "required" : false,
     "position" : "QUERY",
-    "desc_key" : "rabbitmq.GetNodesByCluster.state"
+    "desc_key" : "rabbitmq.ListActions.name"
   } ],
   "paginator" : {
     "input_token" : "marker",
     "output_token" : "nextMarker",
     "limit_key" : "maxKeys",
     "more_results" : "isTruncated",
-    "result_key" : "nodes"
+    "result_key" : "actions"
   },
-  "desc_key" : "rabbitmq.GetNodesByCluster.desc"
+  "desc_key" : "rabbitmq.ListActions.desc"
 }

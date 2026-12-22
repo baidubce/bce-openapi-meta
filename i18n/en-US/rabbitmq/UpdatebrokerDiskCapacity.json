@@ -1,8 +1,0 @@
-{
-  "UpdatebrokerDiskCapacity" : {
-    "clusterId" : "Cluster ID, which can be obtained from [Query Cluster List](Query Cluster List.md).",
-    "storageSize" : "Capacity of a single disk on each node after expansion, in GB. It must be greater than the current capacity, range from 100 to 32000 GB, and cannot exceed the available upper limit of the region.",
-    "couponIds" : "List of coupon IDs. If using coupons, specify the coupons that can be used for this change.",
-    "isAutoPay" : "Whether to pay automatically. Default is `false`. If manual payment is needed, please complete the order payment in time."
-  }
-}

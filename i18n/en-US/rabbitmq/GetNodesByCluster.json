@@ -1,8 +1,0 @@
-{
-  "GetNodesByCluster" : {
-    "clusterId" : "Cluster ID, which can be obtained via [Query Cluster List](查询集群列表.md).",
-    "marker" : "The node ID (`nodeId`) of the first record on this page. Omit it on the first query; for subsequent queries, pass the `nextMarker` returned on the previous page while keeping filter conditions unchanged. An empty string or an ID not in the filtered results returns 400.",
-    "maxKeys" : "The maximum number of nodes returned per page, ranging from 1 to 1000, with a default of 1000.",
-    "state" : "The node state, case-sensitive. When omitted or blank, no state filter is applied. Valid values are `NEW`, `ALIVE`, `DEAD`, and `LOST`."
-  }
-}
