@@ -1,0 +1,9 @@
+{
+  "QueryAgentList" : {
+    "agentNamePrefix" : "名称最左前缀匹配。% 与 _ 会先被转义，传 % 时匹配字面字符，通常命中 0 条。",
+    "harnessType" : "等值过滤。不校验是否为已注册内核，传不存在的类型返回空列表。",
+    "status" : "按状态过滤：creating、created、failed、deleting；空即不过滤。未知值返回空列表。",
+    "pageNo" : "页码，默认 1；负数返回 400。",
+    "pageSize" : "每页条数，默认 20，上限 100；负数或超限返回 400。"
+  }
+}

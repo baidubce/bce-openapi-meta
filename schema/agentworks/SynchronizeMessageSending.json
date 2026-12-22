@@ -1,0 +1,32 @@
+{
+  "name" : "SynchronizeMessageSending",
+  "method" : "POST",
+  "uri" : "/v1/agents/sessions/message",
+  "parameters" : [ {
+    "name" : "sessionId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.SynchronizeMessageSending.sessionId"
+  }, {
+    "name" : "text",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.SynchronizeMessageSending.text"
+  }, {
+    "name" : "envVars",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.SynchronizeMessageSending.envVars",
+    "sub_parameters" : [ ]
+  }, {
+    "name" : "fileIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.SynchronizeMessageSending.fileIds"
+  } ],
+  "desc_key" : "agentworks.SynchronizeMessageSending.desc"
+}

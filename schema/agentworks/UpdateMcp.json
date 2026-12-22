@@ -1,0 +1,97 @@
+{
+  "name" : "UpdateMcp",
+  "method" : "POST",
+  "uri" : "/v1/agents/mcps/update",
+  "parameters" : [ {
+    "name" : "mcpId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateMcp.mcpId"
+  }, {
+    "name" : "version",
+    "type" : "Long",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateMcp.version"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateMcp.description"
+  }, {
+    "name" : "enabled",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateMcp.enabled"
+  }, {
+    "name" : "remote",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateMcp.remote",
+    "sub_parameters" : [ {
+      "name" : "transport",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateMcp.remote.transport"
+    }, {
+      "name" : "url",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateMcp.remote.url"
+    }, {
+      "name" : "headers",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateMcp.remote.headers",
+      "sub_parameters" : [ {
+        "name" : "name",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateMcp.remote.headers.name"
+      }, {
+        "name" : "value",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateMcp.remote.headers.value"
+      } ]
+    } ]
+  }, {
+    "name" : "local",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateMcp.local",
+    "sub_parameters" : [ {
+      "name" : "command",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateMcp.local.command"
+    }, {
+      "name" : "args",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateMcp.local.args"
+    }, {
+      "name" : "env",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateMcp.local.env",
+      "sub_parameters" : [ {
+        "name" : "name",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateMcp.local.env.name"
+      }, {
+        "name" : "value",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateMcp.local.env.value"
+      } ]
+    } ]
+  } ],
+  "desc_key" : "agentworks.UpdateMcp.desc"
+}

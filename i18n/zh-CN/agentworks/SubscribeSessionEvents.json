@@ -1,0 +1,8 @@
+{
+  "SubscribeSessionEvents" : {
+    "sessionId" : "会话 ID。",
+    "text" : "用户输入，驱动一轮对话并流式返回。",
+    "envVars" : "仅用于恢复时重新注入的环境变量，RUNNING 时忽略。",
+    "fileIds" : "随本轮消息附带的上传文件。"
+  }
+}

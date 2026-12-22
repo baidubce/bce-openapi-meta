@@ -1,0 +1,11 @@
+{
+  "QueryFileList" : {
+    "source" : "来源：agent_output 或 user_upload；空表示全部。",
+    "agentId" : "按 Agent 过滤。",
+    "sessionId" : "按会话过滤。",
+    "fileId" : "按文件 ID 精确匹配。",
+    "name" : "按文件名最左前缀匹配，不超过 255 字符。",
+    "pageNo" : "页码，默认 1；负数返回 400。",
+    "pageSize" : "每页条数，默认 20，上限 100；负数或超限返回 400。"
+  }
+}

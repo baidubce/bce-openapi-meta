@@ -1,0 +1,46 @@
+{
+  "name" : "QueryMcpToolList",
+  "method" : "POST",
+  "uri" : "/v1/agents/mcps/tools/list",
+  "parameters" : [ {
+    "name" : "mcpId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryMcpToolList.mcpId"
+  }, {
+    "name" : "remote",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryMcpToolList.remote",
+    "sub_parameters" : [ {
+      "name" : "transport",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.QueryMcpToolList.remote.transport"
+    }, {
+      "name" : "url",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.QueryMcpToolList.remote.url"
+    }, {
+      "name" : "headers",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "agentworks.QueryMcpToolList.remote.headers",
+      "sub_parameters" : [ {
+        "name" : "name",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.QueryMcpToolList.remote.headers.name"
+      }, {
+        "name" : "value",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.QueryMcpToolList.remote.headers.value"
+      } ]
+    } ]
+  } ],
+  "desc_key" : "agentworks.QueryMcpToolList.desc"
+}

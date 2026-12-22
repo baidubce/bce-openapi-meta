@@ -1,0 +1,21 @@
+{
+  "UpdateAgent" : {
+    "agentId" : "Optional locator assertion (ag- prefix), combined with metadata.name by conjunction. When both are provided they must reference the same definition; a mismatch returns 404. If the definition is found by agentId but metadata.name differs from the current value, return 400 InvalidArgument with details[].field set to metadata.name.",
+    "metadata" : "Agent metadata, same structure as \"CreateAgent\".",
+    "metadata.name" : "Agent name, up to 128 characters. Reserved names plan, build, general, explore, title, summary, compaction are unavailable. Immutable after creation.",
+    "metadata.description" : "Agent description, up to 512 characters.",
+    "spec" : "Agent business definition; field structure and value constraints are identical to \"CreateAgent\", except spec.network does not accept crossVpc.",
+    "spec.harnessType" : "Kernel type; allowed values: opencode, codex.",
+    "spec.harnessVersion" : "Kernel version, up to 64 characters, limited to letters, digits, dots, underscores and hyphens. When omitted, the platform default version is used; the stored value is always a concrete version. If no default version is configured for this kernel in the current environment, omission returns 400 InvalidArgument.",
+    "spec.model" : "Model configuration; see Model.",
+    "spec.systemPrompt" : "Custom system prompt, supporting {{name}} to reference the Agent name.",
+    "spec.skills" : "Skill reference list; see Skills. Omitted or empty array means no skills configured.",
+    "spec.setupScript" : "Initialization script bound to the Agent. Executed as work user in /workspace inside the sandbox before kernel startup on session creation; re-executed on instance rebuild. The script can read envVars and write environment variables to /workspace/.harness-user-env. Non-zero exit causes session creation to fail.",
+    "spec.capabilities" : "Declarative capability extensions; see Capabilities. Omitted means no extension capabilities declared.",
+    "spec.limits" : "Session-level limits; see Limits.",
+    "spec.network" : "Sandbox egress policy; see Network.",
+    "spec.memorySpaces" : "Bound long-term memory spaces; see MemorySpaceBinding. Omitted means no memory.",
+    "spec.mcpServers" : "List of bound MCP resource IDs (mcp- prefix). Referencing a nonexistent or disabled MCP returns 400.",
+    "spec.harnessConfig" : "Kernel-specific configuration; see HarnessConfig. Defaults to an empty object."
+  }
+}

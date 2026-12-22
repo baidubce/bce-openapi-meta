@@ -1,0 +1,8 @@
+{
+  "QueryModelList" : {
+    "source" : "Filter by source: STARPOINT or CUSTOM_ENDPOINT; invalid value returns 400.",
+    "modelNamePrefix" : "Matches the model name by leftmost prefix.",
+    "pageNo" : "Page number, default 1; negative value returns 400.",
+    "pageSize" : "Number of items per page, default 20, maximum 100; negative or over-limit value returns 400."
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "CancelTurn" : {
+    "sessionId" : "Session ID. Returns 400 InvalidArgument if missing or empty."
+  }
+}

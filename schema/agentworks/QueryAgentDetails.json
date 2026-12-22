@@ -1,0 +1,19 @@
+{
+  "name" : "QueryAgentDetails",
+  "method" : "POST",
+  "uri" : "/v1/agents/get",
+  "parameters" : [ {
+    "name" : "agentName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryAgentDetails.agentName"
+  }, {
+    "name" : "agentId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryAgentDetails.agentId"
+  } ],
+  "desc_key" : "agentworks.QueryAgentDetails.desc"
+}

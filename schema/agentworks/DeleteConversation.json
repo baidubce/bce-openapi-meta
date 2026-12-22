@@ -1,0 +1,13 @@
+{
+  "name" : "DeleteConversation",
+  "method" : "POST",
+  "uri" : "/v1/agents/sessions/delete",
+  "parameters" : [ {
+    "name" : "sessionId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.DeleteConversation.sessionId"
+  } ],
+  "desc_key" : "agentworks.DeleteConversation.desc"
+}

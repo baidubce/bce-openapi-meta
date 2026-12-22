@@ -1,0 +1,8 @@
+{
+  "QueryMcpList" : {
+    "namePrefix" : "Leftmost prefix match on the name.",
+    "serverType" : "Filter by type: REMOTE or LOCAL.",
+    "pageNo" : "Page number, default 1; negative values return 400.",
+    "pageSize" : "Page size, default 20, max 100; negative or exceeding values return 400."
+  }
+}

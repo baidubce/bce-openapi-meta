@@ -1,0 +1,9 @@
+{
+  "QueryMcpToolList" : {
+    "mcpId" : "Query saved MCPs. Mutually exclusive with remote.",
+    "remote" : "Temporary remote config for previewing tools before creation; not persisted.",
+    "remote.transport" : "STREAMABLE_HTTP or SSE.",
+    "remote.url" : "Remote MCP service URL.",
+    "remote.headers" : "Request header list; see KeyValue for structure. Values are encrypted and only masked values are returned."
+  }
+}

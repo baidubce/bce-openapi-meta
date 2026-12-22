@@ -404,5 +404,11 @@
       "gz" : "rocketmq.gz.baidubce.com",
       "su" : "rocketmq.su.baidubce.com"
     }
+  }, {
+    "code" : "agentworks",
+    "protocol" : "HTTP",
+    "endpoint" : {
+      "bj" : "aw-harness.bj.baidubce.com"
+    }
   } ]
 }

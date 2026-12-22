@@ -1,0 +1,37 @@
+{
+  "name" : "QueryChatHistoryList",
+  "method" : "POST",
+  "uri" : "/v1/agents/sessions/messages/list",
+  "parameters" : [ {
+    "name" : "sessionId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryChatHistoryList.sessionId"
+  }, {
+    "name" : "marker",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryChatHistoryList.marker"
+  }, {
+    "name" : "maxKeys",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryChatHistoryList.maxKeys"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryChatHistoryList.order"
+  }, {
+    "name" : "kinds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryChatHistoryList.kinds"
+  } ],
+  "desc_key" : "agentworks.QueryChatHistoryList.desc"
+}

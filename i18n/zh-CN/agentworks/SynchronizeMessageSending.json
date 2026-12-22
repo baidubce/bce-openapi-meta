@@ -1,0 +1,8 @@
+{
+  "SynchronizeMessageSending" : {
+    "sessionId" : "会话 ID。",
+    "text" : "用户输入，不能为空。",
+    "envVars" : "仅用于唤醒时重新注入的环境变量，RUNNING 时忽略。",
+    "fileIds" : "随本条消息附带的上传文件，发给 Agent 前挂进 /workspace/inputs/。会话内挂载文件合计最多 20 个。"
+  }
+}

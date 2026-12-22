@@ -1,0 +1,210 @@
+{
+  "name" : "UpdateAgent",
+  "method" : "POST",
+  "uri" : "/v1/agents/update",
+  "parameters" : [ {
+    "name" : "agentId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateAgent.agentId"
+  }, {
+    "name" : "metadata",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateAgent.metadata",
+    "sub_parameters" : [ {
+      "name" : "name",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.metadata.name"
+    }, {
+      "name" : "description",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.metadata.description"
+    } ]
+  }, {
+    "name" : "spec",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateAgent.spec",
+    "sub_parameters" : [ {
+      "name" : "harnessType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.harnessType"
+    }, {
+      "name" : "harnessVersion",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.harnessVersion"
+    }, {
+      "name" : "model",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.model",
+      "sub_parameters" : [ {
+        "name" : "modelId",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.model.modelId"
+      }, {
+        "name" : "params",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.model.params",
+        "sub_parameters" : [ {
+          "name" : "temperature",
+          "type" : "Double",
+          "required" : false,
+          "desc_key" : "agentworks.UpdateAgent.spec.model.params.temperature"
+        }, {
+          "name" : "topP",
+          "type" : "Double",
+          "required" : false,
+          "desc_key" : "agentworks.UpdateAgent.spec.model.params.topP"
+        } ]
+      } ]
+    }, {
+      "name" : "systemPrompt",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.systemPrompt"
+    }, {
+      "name" : "skills",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.skills"
+    }, {
+      "name" : "setupScript",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.setupScript"
+    }, {
+      "name" : "capabilities",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.capabilities"
+    }, {
+      "name" : "limits",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.limits",
+      "sub_parameters" : [ {
+        "name" : "maxLifetime",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.limits.maxLifetime"
+      }, {
+        "name" : "idleTimeout",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.limits.idleTimeout"
+      }, {
+        "name" : "maxTurns",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.limits.maxTurns"
+      } ]
+    }, {
+      "name" : "network",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.network",
+      "sub_parameters" : [ {
+        "name" : "allowInternetAccess",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.network.allowInternetAccess"
+      }, {
+        "name" : "allowOut",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.network.allowOut"
+      }, {
+        "name" : "denyOut",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.network.denyOut"
+      }, {
+        "name" : "crossVpc",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.network.crossVpc",
+        "sub_parameters" : [ {
+          "name" : "vpcId",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "agentworks.UpdateAgent.spec.network.crossVpc.vpcId"
+        }, {
+          "name" : "subnetId",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "agentworks.UpdateAgent.spec.network.crossVpc.subnetId"
+        }, {
+          "name" : "securityGroupId",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "agentworks.UpdateAgent.spec.network.crossVpc.securityGroupId"
+        }, {
+          "name" : "routeAllTraffic",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "agentworks.UpdateAgent.spec.network.crossVpc.routeAllTraffic"
+        } ]
+      } ]
+    }, {
+      "name" : "memorySpaces",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.memorySpaces",
+      "sub_parameters" : [ {
+        "name" : "memorySpaceId",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.memorySpaces.memorySpaceId"
+      }, {
+        "name" : "accessMode",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.memorySpaces.accessMode"
+      } ]
+    }, {
+      "name" : "mcpServers",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.mcpServers"
+    }, {
+      "name" : "harnessConfig",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "agentworks.UpdateAgent.spec.harnessConfig",
+      "sub_parameters" : [ {
+        "name" : "tools",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "agentworks.UpdateAgent.spec.harnessConfig.tools",
+        "sub_parameters" : [ {
+          "name" : "builtin",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "agentworks.UpdateAgent.spec.harnessConfig.tools.builtin"
+        }, {
+          "name" : "deny",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "agentworks.UpdateAgent.spec.harnessConfig.tools.deny"
+        }, {
+          "name" : "bash",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "agentworks.UpdateAgent.spec.harnessConfig.tools.bash"
+        } ]
+      } ]
+    } ]
+  } ],
+  "desc_key" : "agentworks.UpdateAgent.desc"
+}

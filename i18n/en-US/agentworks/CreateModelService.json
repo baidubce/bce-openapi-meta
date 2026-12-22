@@ -1,0 +1,11 @@
+{
+  "CreateModelService" : {
+    "source" : "Only CUSTOM_ENDPOINT is supported; other values return 400.",
+    "modelName" : "Model name, 1-40 characters, unique within the account, and must not conflict with a StarPoint model. Cannot be modified after creation.",
+    "downstreamModelId" : "The model parameter sent to the downstream at runtime, up to 128 characters; defaults to modelName at runtime when empty.",
+    "baseURL" : "Model service URL, must be a public HTTPS address, up to 512 characters. Loopback, private, and link-local addresses are rejected.",
+    "apiKey" : "Model service credential, up to 512 bytes, stored encrypted and never echoed in responses or listings.",
+    "contextWindow" : "Context window token count, must be a positive integer.",
+    "maxOutput" : "Maximum output tokens per response, must be a positive integer not exceeding contextWindow."
+  }
+}

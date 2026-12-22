@@ -1,0 +1,7 @@
+{
+  "CreateSession" : {
+    "agentName" : "Agent Def name.",
+    "envVars" : "Custom environment variables injected into the Harness runtime environment. Keys and values are strings, e.g. {\"FOO\": \"bar\"}. Primarily for the Agent's setupScript to read. Platform credentials take precedence on key conflicts with platform-injected model credentials. Not persisted.",
+    "fileIds" : "IDs of uploaded files mounted to this session, placed at /workspace/inputs/&lt;filename&gt; inside the sandbox. Up to 20 files, total no more than 1GiB. Files must be uploaded by the user and belong to the caller."
+  }
+}

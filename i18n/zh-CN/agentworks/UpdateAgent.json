@@ -1,0 +1,21 @@
+{
+  "UpdateAgent" : {
+    "agentId" : "可选定位断言（ag- 前缀），与 metadata.name 合取。同时提供时二者必须指向同一条定义，对不上返回 404；按 agentId 能找到但 metadata.name 与当前不一致时返回 400 InvalidArgument，details[].field 为 metadata.name。",
+    "metadata" : "Agent 元数据，结构同「创建Agent」。",
+    "metadata.name" : "Agent 名称，不超过 128 字符。保留名 plan、build、general、explore、title、summary、compaction 不可用。创建后不可修改。",
+    "metadata.description" : "Agent 描述，不超过 512 字符。",
+    "spec" : "Agent 业务定义，字段结构、取值约束与「创建Agent」完全一致，仅 spec.network 不接受 crossVpc。",
+    "spec.harnessType" : "内核类型，可选值：opencode、codex。",
+    "spec.harnessVersion" : "内核版本，不超过 64 字符，取值限于字母、数字、点、下划线和中划线。省略时使用平台默认版本，落库值始终是具体版本。若该内核在当前环境未配置默认版本，省略会返回 400 InvalidArgument。",
+    "spec.model" : "模型配置，结构见 Model。",
+    "spec.systemPrompt" : "自定义系统提示词，支持 {{name}} 引用 Agent 名称。",
+    "spec.skills" : "技能引用列表，格式见 Skills。省略或传空数组表示不配置技能。",
+    "spec.setupScript" : "与 Agent 绑定的初始化脚本。建会话时在沙盒内、内核启动前以 work 身份于 /workspace 执行；重建实例时再次执行。脚本可读取 envVars，并把环境变量写入 /workspace/.harness-user-env。非零退出会导致会话创建失败。",
+    "spec.capabilities" : "声明式能力扩展，取值见 Capabilities。省略表示不声明任何扩展能力。",
+    "spec.limits" : "会话级限额，结构见 Limits。",
+    "spec.network" : "沙盒出网策略，结构见 Network。",
+    "spec.memorySpaces" : "绑定的长期记忆空间，结构见 MemorySpaceBinding。省略表示没有记忆。",
+    "spec.mcpServers" : "绑定的 MCP 资源 ID 列表（mcp- 前缀）。引用不存在或已禁用的 MCP 返回 400。",
+    "spec.harnessConfig" : "内核特有配置，结构见 HarnessConfig。缺省按空对象处理。"
+  }
+}

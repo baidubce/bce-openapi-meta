@@ -1,0 +1,5 @@
+{
+  "DeleteConversation" : {
+    "sessionId" : "会话 ID。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "QueryAgentDetails" : {
+    "agentName" : "Address by Agent name; pass at least one of agentName and agentId.",
+    "agentId" : "Address by resource ID (ag- prefix); pass at least one of agentName and agentId."
+  }
+}

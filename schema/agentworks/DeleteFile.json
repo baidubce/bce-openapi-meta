@@ -1,0 +1,13 @@
+{
+  "name" : "DeleteFile",
+  "method" : "POST",
+  "uri" : "/v1/agents/files/delete",
+  "parameters" : [ {
+    "name" : "fileId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.DeleteFile.fileId"
+  } ],
+  "desc_key" : "agentworks.DeleteFile.desc"
+}

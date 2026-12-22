@@ -1,0 +1,20 @@
+{
+  "CreateAgent" : {
+    "metadata" : "Agent metadata.",
+    "metadata.name" : "Agent name, up to 128 characters. The reserved names plan, build, general, explore, title, summary, and compaction are unavailable. Cannot be modified after creation.",
+    "metadata.description" : "Agent description, up to 512 characters.",
+    "spec" : "Agent business definition.",
+    "spec.harnessType" : "Harness type. Valid values: opencode, codex.",
+    "spec.harnessVersion" : "Harness version, up to 64 characters, limited to letters, digits, dots, underscores, and hyphens. When omitted, the platform default version is used, and the stored value is always a specific version. If no default version is configured for this harness in the current environment, omitting it returns 400 InvalidArgument.",
+    "spec.model" : "Model configuration. See Model for structure.",
+    "spec.systemPrompt" : "Custom system prompt. Supports {{name}} to reference the Agent name.",
+    "spec.skills" : "List of skill references. See Skills for format. Omit or pass an empty array to configure no skills.",
+    "spec.setupScript" : "Initialization script bound to the Agent. On session creation, it runs as the work user in /workspace inside the sandbox before the harness starts; it runs again when the instance is rebuilt. The script can read envVars and write environment variables to /workspace/.harness-user-env. A non-zero exit causes session creation to fail.",
+    "spec.capabilities" : "Declarative capability extensions. See Capabilities for values. Omit to declare no extension capabilities.",
+    "spec.limits" : "Session-level limits. See Limits for structure.",
+    "spec.network" : "Sandbox egress policy. See Network for structure.",
+    "spec.memorySpaces" : "Bound long-term memory spaces. See MemorySpaceBinding for structure. Omit to have no memory.",
+    "spec.mcpServers" : "List of bound MCP resource IDs (mcp- prefix). Referencing a nonexistent or disabled MCP returns 400.",
+    "spec.harnessConfig" : "Harness-specific configuration. See HarnessConfig for structure. Defaults to an empty object when omitted."
+  }
+}

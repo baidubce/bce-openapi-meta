@@ -1,0 +1,16 @@
+{
+  "CreateMcp" : {
+    "name" : "MCP 名称，1~32 字符，以字母或数字开头，只含小写字母、数字与中划线（不允许下划线），创建后不可修改。名称会拼进工具名 mcp__&lt;name&gt;__&lt;tool&gt;。部分名称为平台保留，不可使用。",
+    "description" : "描述，不超过 512 字符。",
+    "serverType" : "REMOTE 或 LOCAL，创建后不可修改。",
+    "enabled" : "是否启用。",
+    "remote" : "远程配置，serverType 为 REMOTE 时填写。",
+    "remote.transport" : "STREAMABLE_HTTP 或 SSE。",
+    "remote.url" : "远程 MCP 服务地址。",
+    "remote.headers" : "请求头列表，结构见 KeyValue。值加密存储，只返回脱敏值。",
+    "local" : "本地配置，serverType 为 LOCAL 时填写。",
+    "local.command" : "启动命令，如 npx、uvx。",
+    "local.args" : "命令参数数组。",
+    "local.env" : "环境变量列表，结构见 KeyValue。值加密存储，只返回脱敏值。"
+  }
+}

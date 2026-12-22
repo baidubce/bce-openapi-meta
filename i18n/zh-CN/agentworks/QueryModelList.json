@@ -1,0 +1,8 @@
+{
+  "QueryModelList" : {
+    "source" : "按来源过滤：STARPOINT 或 CUSTOM_ENDPOINT；非法值返回 400。",
+    "modelNamePrefix" : "模型名称最左前缀匹配。",
+    "pageNo" : "页码，默认 1；负数返回 400。",
+    "pageSize" : "每页条数，默认 20，上限 100；负数或超限返回 400。"
+  }
+}

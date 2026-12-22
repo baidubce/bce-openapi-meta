@@ -1,0 +1,5 @@
+{
+  "DeleteMcp" : {
+    "mcpId" : "MCP resource ID (with the mcp- prefix)."
+  }
+}

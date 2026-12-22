@@ -1,0 +1,13 @@
+{
+  "name" : "DeleteMcp",
+  "method" : "POST",
+  "uri" : "/v1/agents/mcps/delete",
+  "parameters" : [ {
+    "name" : "mcpId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.DeleteMcp.mcpId"
+  } ],
+  "desc_key" : "agentworks.DeleteMcp.desc"
+}

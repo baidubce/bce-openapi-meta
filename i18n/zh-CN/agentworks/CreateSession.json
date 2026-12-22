@@ -1,0 +1,7 @@
+{
+  "CreateSession" : {
+    "agentName" : "Agent Def 名称。",
+    "envVars" : "注入 Harness 运行环境的自定义环境变量，键和值均为字符串，格式如 {\"FOO\": \"bar\"}。主要用于给 Agent 的 setupScript 读取。与平台注入的模型凭据键冲突时以平台凭据为准。不落库。",
+    "fileIds" : "挂载到本会话的上传文件 ID，沙箱内放在 /workspace/inputs/&lt;文件名&gt;。最多 20 个，合计不超过 1GiB，文件须为用户上传且属于调用方。"
+  }
+}

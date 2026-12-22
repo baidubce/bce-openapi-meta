@@ -1,0 +1,147 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "agentworks",
+  "apis" : {
+    "SubscribeSessionEvents" : {
+      "title" : "subscribeSessionEvents",
+      "summary" : "subscribeSessionEvents",
+      "product_sub_category_name" : "会话管理"
+    },
+    "CheckModelConnectivity" : {
+      "title" : "checkModelConnectivity",
+      "summary" : "checkModelConnectivity",
+      "product_sub_category_name" : "模型服务"
+    },
+    "CreateModelService" : {
+      "title" : "createModelService",
+      "summary" : "createModelService",
+      "product_sub_category_name" : "模型服务"
+    },
+    "DeleteModelService" : {
+      "title" : "deleteModelService",
+      "summary" : "deleteModelService",
+      "product_sub_category_name" : "模型服务"
+    },
+    "UpdateModelService" : {
+      "title" : "updateModelService",
+      "summary" : "updateModelService",
+      "product_sub_category_name" : "模型服务"
+    },
+    "CancelTurn" : {
+      "title" : "cancelTurn",
+      "summary" : "cancelTurn",
+      "product_sub_category_name" : "会话管理"
+    },
+    "CreateAgent" : {
+      "title" : "createAgent",
+      "summary" : "createAgent",
+      "product_sub_category_name" : "Agent管理"
+    },
+    "DeleteAgent" : {
+      "title" : "deleteAgent",
+      "summary" : "deleteAgent",
+      "product_sub_category_name" : "Agent管理"
+    },
+    "UpdateAgent" : {
+      "title" : "updateAgent",
+      "summary" : "updateAgent",
+      "product_sub_category_name" : "Agent管理"
+    },
+    "QueryAgentDetails" : {
+      "title" : "queryAgentDetails",
+      "summary" : "queryAgentDetails",
+      "product_sub_category_name" : "Agent管理"
+    },
+    "QueryAgentList" : {
+      "title" : "queryAgentList",
+      "summary" : "queryAgentList",
+      "product_sub_category_name" : "Agent管理"
+    },
+    "QueryModelList" : {
+      "title" : "queryModelList",
+      "summary" : "queryModelList",
+      "product_sub_category_name" : "模型服务"
+    },
+    "CreateMcp" : {
+      "title" : "createMcp",
+      "summary" : "createMcp",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "UpdateMcp" : {
+      "title" : "updateMcp",
+      "summary" : "updateMcp",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "QueryMcpToolList" : {
+      "title" : "queryMcpToolList",
+      "summary" : "queryMcpToolList",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "DeleteMcp" : {
+      "title" : "deleteMcp",
+      "summary" : "deleteMcp",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "QueryMcpList" : {
+      "title" : "queryMcpList",
+      "summary" : "queryMcpList",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "QueryMcpDetails" : {
+      "title" : "queryMcpDetails",
+      "summary" : "queryMcpDetails",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "SynchronizeMessageSending" : {
+      "title" : "synchronizeMessageSending",
+      "summary" : "synchronizeMessageSending",
+      "product_sub_category_name" : "会话管理"
+    },
+    "DownloadFile" : {
+      "title" : "downloadFile",
+      "summary" : "downloadFile",
+      "product_sub_category_name" : "文件管理"
+    },
+    "CreateSession" : {
+      "title" : "createSession",
+      "summary" : "createSession",
+      "product_sub_category_name" : "会话管理"
+    },
+    "DeleteConversation" : {
+      "title" : "deleteConversation",
+      "summary" : "deleteConversation",
+      "product_sub_category_name" : "会话管理"
+    },
+    "DeleteFile" : {
+      "title" : "deleteFile",
+      "summary" : "deleteFile",
+      "product_sub_category_name" : "文件管理"
+    },
+    "QuerySessionList" : {
+      "title" : "querySessionList",
+      "summary" : "querySessionList",
+      "product_sub_category_name" : "会话管理"
+    },
+    "QueryASingleSession" : {
+      "title" : "queryASingleSession",
+      "summary" : "queryASingleSession",
+      "product_sub_category_name" : "会话管理"
+    },
+    "QueryASingleChatRecord" : {
+      "title" : "queryASingleChatRecord",
+      "summary" : "queryASingleChatRecord",
+      "product_sub_category_name" : "聊天记录管理"
+    },
+    "QueryFileList" : {
+      "title" : "queryFileList",
+      "summary" : "queryFileList",
+      "product_sub_category_name" : "文件管理"
+    },
+    "QueryChatHistoryList" : {
+      "title" : "queryChatHistoryList",
+      "summary" : "queryChatHistoryList",
+      "product_sub_category_name" : "聊天记录管理"
+    }
+  }
+}

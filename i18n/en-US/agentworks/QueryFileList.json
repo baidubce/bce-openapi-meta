@@ -1,0 +1,11 @@
+{
+  "QueryFileList" : {
+    "source" : "Source: agent_output or user_upload; empty means all.",
+    "agentId" : "Filter by agent.",
+    "sessionId" : "Filter by session.",
+    "fileId" : "Exact match by file ID.",
+    "name" : "Leftmost prefix match on file name, up to 255 characters.",
+    "pageNo" : "Page number, default 1; negative returns 400.",
+    "pageSize" : "Items per page, default 20, max 100; negative or over limit returns 400."
+  }
+}

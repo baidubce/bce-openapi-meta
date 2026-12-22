@@ -1,0 +1,16 @@
+{
+  "CreateMcp" : {
+    "name" : "MCP name, 1~32 characters, starting with a letter or number, containing only lowercase letters, numbers, and hyphens (underscores not allowed), immutable after creation. The name is concatenated into the tool name mcp__&lt;name&gt;__&lt;tool&gt;. Some names are reserved by the platform and cannot be used.",
+    "description" : "Description, up to 512 characters.",
+    "serverType" : "REMOTE or LOCAL, immutable after creation.",
+    "enabled" : "Whether it is enabled.",
+    "remote" : "Remote configuration, required when serverType is REMOTE.",
+    "remote.transport" : "STREAMABLE_HTTP or SSE.",
+    "remote.url" : "Remote MCP service address.",
+    "remote.headers" : "List of request headers, structured as KeyValue. Values are encrypted at rest and only masked values are returned.",
+    "local" : "Local configuration, required when serverType is LOCAL.",
+    "local.command" : "Startup command, such as npx or uvx.",
+    "local.args" : "Array of command arguments.",
+    "local.env" : "List of environment variables, structured as KeyValue. Values are encrypted at rest and only masked values are returned."
+  }
+}

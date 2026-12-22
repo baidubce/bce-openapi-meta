@@ -1,0 +1,49 @@
+{
+  "name" : "QueryFileList",
+  "method" : "POST",
+  "uri" : "/v1/agents/files/list",
+  "parameters" : [ {
+    "name" : "source",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryFileList.source"
+  }, {
+    "name" : "agentId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryFileList.agentId"
+  }, {
+    "name" : "sessionId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryFileList.sessionId"
+  }, {
+    "name" : "fileId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryFileList.fileId"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryFileList.name"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryFileList.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryFileList.pageSize"
+  } ],
+  "desc_key" : "agentworks.QueryFileList.desc"
+}

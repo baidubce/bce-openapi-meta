@@ -1,0 +1,8 @@
+{
+  "QueryMcpList" : {
+    "namePrefix" : "名称最左前缀匹配。",
+    "serverType" : "按类型过滤：REMOTE 或 LOCAL。",
+    "pageNo" : "页码，默认 1；负数返回 400。",
+    "pageSize" : "每页条数，默认 20，上限 100；负数或超限返回 400。"
+  }
+}

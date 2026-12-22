@@ -1,0 +1,8 @@
+{
+  "SubscribeSessionEvents" : {
+    "sessionId" : "Session ID.",
+    "text" : "User input that drives a conversation turn and streams the response back.",
+    "envVars" : "Environment variables re-injected only on resume; ignored while RUNNING.",
+    "fileIds" : "Uploaded files attached to this message."
+  }
+}

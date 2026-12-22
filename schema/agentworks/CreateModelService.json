@@ -1,0 +1,49 @@
+{
+  "name" : "CreateModelService",
+  "method" : "POST",
+  "uri" : "/v1/agents/createModelService",
+  "parameters" : [ {
+    "name" : "source",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateModelService.source"
+  }, {
+    "name" : "modelName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateModelService.modelName"
+  }, {
+    "name" : "downstreamModelId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateModelService.downstreamModelId"
+  }, {
+    "name" : "baseURL",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateModelService.baseURL"
+  }, {
+    "name" : "apiKey",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateModelService.apiKey"
+  }, {
+    "name" : "contextWindow",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateModelService.contextWindow"
+  }, {
+    "name" : "maxOutput",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateModelService.maxOutput"
+  } ],
+  "desc_key" : "agentworks.CreateModelService.desc"
+}

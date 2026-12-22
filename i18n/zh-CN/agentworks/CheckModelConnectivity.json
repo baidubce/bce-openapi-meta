@@ -1,0 +1,7 @@
+{
+  "CheckModelConnectivity" : {
+    "serviceId" : "检测已保存的模型服务，并回写检测结果。与 baseURL、apiKey 二选一。",
+    "baseURL" : "未传 serviceId 时按临时参数即时探测，不落库。",
+    "apiKey" : "同上，与 baseURL 配套传入。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "DeleteAgent" : {
+    "agentName" : "Agent 名称寻址，与 agentId 至少传一个。",
+    "agentId" : "资源 ID 寻址（ag- 前缀），与 agentName 至少传一个。"
+  }
+}

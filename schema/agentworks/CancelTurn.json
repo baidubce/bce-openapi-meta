@@ -1,0 +1,13 @@
+{
+  "name" : "CancelTurn",
+  "method" : "POST",
+  "uri" : "/v1/agents/sessions/turn/cancel",
+  "parameters" : [ {
+    "name" : "sessionId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CancelTurn.sessionId"
+  } ],
+  "desc_key" : "agentworks.CancelTurn.desc"
+}

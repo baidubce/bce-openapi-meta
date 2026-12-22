@@ -1,0 +1,5 @@
+{
+  "CancelTurn" : {
+    "sessionId" : "会话 ID。缺失或为空返回 400 InvalidArgument。"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name" : "QueryAgentList",
+  "method" : "POST",
+  "uri" : "/v1/agents/list",
+  "parameters" : [ {
+    "name" : "agentNamePrefix",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryAgentList.agentNamePrefix"
+  }, {
+    "name" : "harnessType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryAgentList.harnessType"
+  }, {
+    "name" : "status",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryAgentList.status"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryAgentList.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryAgentList.pageSize"
+  } ],
+  "desc_key" : "agentworks.QueryAgentList.desc"
+}

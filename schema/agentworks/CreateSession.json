@@ -1,0 +1,26 @@
+{
+  "name" : "CreateSession",
+  "method" : "POST",
+  "uri" : "/v1/agents/sessions",
+  "parameters" : [ {
+    "name" : "agentName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateSession.agentName"
+  }, {
+    "name" : "envVars",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateSession.envVars",
+    "sub_parameters" : [ ]
+  }, {
+    "name" : "fileIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateSession.fileIds"
+  } ],
+  "desc_key" : "agentworks.CreateSession.desc"
+}

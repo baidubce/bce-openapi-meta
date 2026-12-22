@@ -1,0 +1,19 @@
+{
+  "name" : "QueryASingleChatRecord",
+  "method" : "POST",
+  "uri" : "/v1/agents/sessions/messages/get",
+  "parameters" : [ {
+    "name" : "sessionId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryASingleChatRecord.sessionId"
+  }, {
+    "name" : "messageId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryASingleChatRecord.messageId"
+  } ],
+  "desc_key" : "agentworks.QueryASingleChatRecord.desc"
+}

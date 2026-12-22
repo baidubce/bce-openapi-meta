@@ -1,0 +1,43 @@
+{
+  "name" : "UpdateModelService",
+  "method" : "POST",
+  "uri" : "/v1/agents/updateModelService",
+  "parameters" : [ {
+    "name" : "serviceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateModelService.serviceId"
+  }, {
+    "name" : "downstreamModelId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateModelService.downstreamModelId"
+  }, {
+    "name" : "baseURL",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateModelService.baseURL"
+  }, {
+    "name" : "apiKey",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateModelService.apiKey"
+  }, {
+    "name" : "contextWindow",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateModelService.contextWindow"
+  }, {
+    "name" : "maxOutput",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.UpdateModelService.maxOutput"
+  } ],
+  "desc_key" : "agentworks.UpdateModelService.desc"
+}

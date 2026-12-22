@@ -1,0 +1,19 @@
+{
+  "name" : "DeleteAgent",
+  "method" : "POST",
+  "uri" : "/v1/agents/delete",
+  "parameters" : [ {
+    "name" : "agentName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.DeleteAgent.agentName"
+  }, {
+    "name" : "agentId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.DeleteAgent.agentId"
+  } ],
+  "desc_key" : "agentworks.DeleteAgent.desc"
+}

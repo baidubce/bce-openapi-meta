@@ -1,0 +1,147 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "AgentWorks",
+  "apis" : {
+    "SubscribeSessionEvents" : {
+      "title" : "订阅会话事件流",
+      "summary" : "订阅会话事件流",
+      "product_sub_category_name" : "会话管理"
+    },
+    "CheckModelConnectivity" : {
+      "title" : "检测模型接入点连通性",
+      "summary" : "检测模型接入点连通性",
+      "product_sub_category_name" : "模型服务"
+    },
+    "CreateModelService" : {
+      "title" : "新建自定义模型接入点",
+      "summary" : "新建自定义模型接入点",
+      "product_sub_category_name" : "模型服务"
+    },
+    "DeleteModelService" : {
+      "title" : "删除自定义模型接入点",
+      "summary" : "删除自定义模型接入点",
+      "product_sub_category_name" : "模型服务"
+    },
+    "UpdateModelService" : {
+      "title" : "编辑自定义模型接入点",
+      "summary" : "编辑自定义模型接入点",
+      "product_sub_category_name" : "模型服务"
+    },
+    "CancelTurn" : {
+      "title" : "取消当前轮次",
+      "summary" : "取消当前轮次",
+      "product_sub_category_name" : "会话管理"
+    },
+    "CreateAgent" : {
+      "title" : "创建Agent",
+      "summary" : "创建Agent",
+      "product_sub_category_name" : "Agent管理"
+    },
+    "DeleteAgent" : {
+      "title" : "删除Agent",
+      "summary" : "删除Agent",
+      "product_sub_category_name" : "Agent管理"
+    },
+    "UpdateAgent" : {
+      "title" : "更新Agent",
+      "summary" : "更新Agent",
+      "product_sub_category_name" : "Agent管理"
+    },
+    "QueryAgentDetails" : {
+      "title" : "查询Agent详情",
+      "summary" : "查询Agent详情",
+      "product_sub_category_name" : "Agent管理"
+    },
+    "QueryAgentList" : {
+      "title" : "查询Agent列表",
+      "summary" : "查询Agent列表",
+      "product_sub_category_name" : "Agent管理"
+    },
+    "QueryModelList" : {
+      "title" : "查询模型列表",
+      "summary" : "查询模型列表",
+      "product_sub_category_name" : "模型服务"
+    },
+    "CreateMcp" : {
+      "title" : "创建MCP",
+      "summary" : "创建MCP",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "UpdateMcp" : {
+      "title" : "更新MCP",
+      "summary" : "更新MCP",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "QueryMcpToolList" : {
+      "title" : "查询MCP工具列表",
+      "summary" : "查询MCP工具列表",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "DeleteMcp" : {
+      "title" : "删除MCP",
+      "summary" : "删除MCP",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "QueryMcpList" : {
+      "title" : "查询MCP列表",
+      "summary" : "查询MCP列表",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "QueryMcpDetails" : {
+      "title" : "查询MCP详情",
+      "summary" : "查询MCP详情",
+      "product_sub_category_name" : "MCP管理"
+    },
+    "SynchronizeMessageSending" : {
+      "title" : "同步发消息",
+      "summary" : "同步发消息",
+      "product_sub_category_name" : "会话管理"
+    },
+    "DownloadFile" : {
+      "title" : "下载文件",
+      "summary" : "下载文件",
+      "product_sub_category_name" : "文件管理"
+    },
+    "CreateSession" : {
+      "title" : "创建会话",
+      "summary" : "创建会话",
+      "product_sub_category_name" : "会话管理"
+    },
+    "DeleteConversation" : {
+      "title" : "删除会话",
+      "summary" : "删除会话",
+      "product_sub_category_name" : "会话管理"
+    },
+    "DeleteFile" : {
+      "title" : "删除文件",
+      "summary" : "删除文件",
+      "product_sub_category_name" : "文件管理"
+    },
+    "QuerySessionList" : {
+      "title" : "查询会话列表",
+      "summary" : "查询会话列表",
+      "product_sub_category_name" : "会话管理"
+    },
+    "QueryASingleSession" : {
+      "title" : "查询单个会话",
+      "summary" : "查询单个会话",
+      "product_sub_category_name" : "会话管理"
+    },
+    "QueryASingleChatRecord" : {
+      "title" : "查询单条聊天记录",
+      "summary" : "查询单条聊天记录",
+      "product_sub_category_name" : "聊天记录管理"
+    },
+    "QueryFileList" : {
+      "title" : "查询文件列表",
+      "summary" : "查询文件列表",
+      "product_sub_category_name" : "文件管理"
+    },
+    "QueryChatHistoryList" : {
+      "title" : "查询聊天记录列表",
+      "summary" : "查询聊天记录列表",
+      "product_sub_category_name" : "聊天记录管理"
+    }
+  }
+}

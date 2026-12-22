@@ -1,0 +1,7 @@
+{
+  "CheckModelConnectivity" : {
+    "serviceId" : "Detect a saved model service and write back the result. Use either this or baseURL/apiKey.",
+    "baseURL" : "When serviceId is not provided, probe immediately with temporary parameters without persisting.",
+    "apiKey" : "Same as above; passed together with baseURL."
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "DeleteModelService" : {
+    "serviceId" : "Self-built model resource ID (ms- prefix)."
+  }
+}

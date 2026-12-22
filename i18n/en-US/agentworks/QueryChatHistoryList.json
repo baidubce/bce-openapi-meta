@@ -1,0 +1,9 @@
+{
+  "QueryChatHistoryList" : {
+    "sessionId" : "Session ID.",
+    "marker" : "The nextMarker returned on the previous page. Omit on the first page.",
+    "maxKeys" : "Number of entries per page, 1–200, default 50.",
+    "order" : "asc or desc, default desc (starting from the latest).",
+    "kinds" : "Only return the specified types; omit to return all. See the record type table below for allowed values."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "UpdateModelService" : {
+    "serviceId" : "自建模型资源 ID（ms- 前缀）。",
+    "downstreamModelId" : "运行期发给下游的 model 参数，不超过 128 字符。",
+    "baseURL" : "模型服务地址，必须为 https 公网地址，不超过 512 字符。",
+    "apiKey" : "模型服务凭据，不超过 512 字节。传空或省略表示保留原值。",
+    "contextWindow" : "上下文窗口 token 数，必须为正整数。",
+    "maxOutput" : "单次回复最大输出 token 数，必须为正整数且不超过 contextWindow。"
+  }
+}

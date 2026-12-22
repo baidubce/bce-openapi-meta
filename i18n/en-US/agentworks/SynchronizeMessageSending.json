@@ -1,0 +1,8 @@
+{
+  "SynchronizeMessageSending" : {
+    "sessionId" : "Session ID.",
+    "text" : "User input; cannot be empty.",
+    "envVars" : "Environment variables re-injected only on wakeup; ignored while RUNNING.",
+    "fileIds" : "Uploaded files attached to this message, mounted into /workspace/inputs/ before being sent to the Agent. Up to 20 files total mounted per session."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name" : "QuerySessionList",
+  "method" : "POST",
+  "uri" : "/v1/agents/sessions/list",
+  "parameters" : [ {
+    "name" : "sessionId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QuerySessionList.sessionId"
+  }, {
+    "name" : "agentId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QuerySessionList.agentId"
+  }, {
+    "name" : "actorId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QuerySessionList.actorId"
+  }, {
+    "name" : "status",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QuerySessionList.status"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QuerySessionList.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QuerySessionList.pageSize"
+  } ],
+  "desc_key" : "agentworks.QuerySessionList.desc"
+}

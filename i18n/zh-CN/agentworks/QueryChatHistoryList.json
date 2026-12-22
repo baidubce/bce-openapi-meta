@@ -1,0 +1,9 @@
+{
+  "QueryChatHistoryList" : {
+    "sessionId" : "会话 ID。",
+    "marker" : "上一页返回的 nextMarker，首页不传。",
+    "maxKeys" : "单页条数，1~200，默认 50。",
+    "order" : "asc 或 desc，默认 desc（从最新开始）。",
+    "kinds" : "只返回指定类型，不传表示全部。可选值见下方记录类型表。"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "QueryAgentList" : {
+    "agentNamePrefix" : "Prefix match on the leftmost part of the name. % and _ are escaped first, so passing % matches the literal character and typically returns 0 results.",
+    "harnessType" : "Equality filter. Does not validate whether it is a registered kernel; passing a non-existent type returns an empty list.",
+    "status" : "Filter by status: creating, created, failed, deleting; empty means no filtering. Unknown values return an empty list.",
+    "pageNo" : "Page number, default 1; negative values return 400.",
+    "pageSize" : "Number of items per page, default 20, max 100; negative or exceeding values return 400."
+  }
+}

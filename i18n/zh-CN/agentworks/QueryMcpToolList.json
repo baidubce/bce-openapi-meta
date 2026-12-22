@@ -1,0 +1,9 @@
+{
+  "QueryMcpToolList" : {
+    "mcpId" : "查询已保存的 MCP。与 remote 二选一。",
+    "remote" : "临时远程配置，用于创建前预览工具，不落库。",
+    "remote.transport" : "STREAMABLE_HTTP 或 SSE。",
+    "remote.url" : "远程 MCP 服务地址。",
+    "remote.headers" : "请求头列表，结构见 KeyValue。值加密存储，只返回脱敏值。"
+  }
+}

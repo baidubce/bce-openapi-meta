@@ -1,0 +1,10 @@
+{
+  "UpdateModelService" : {
+    "serviceId" : "ID of the self-built model resource (ms- prefix).",
+    "downstreamModelId" : "The model parameter sent downstream at runtime, up to 128 characters.",
+    "baseURL" : "Model service URL, must be a public HTTPS address, up to 512 characters.",
+    "apiKey" : "Model service credential, up to 512 bytes. Pass empty or omit to keep the original value.",
+    "contextWindow" : "Context window token count, must be a positive integer.",
+    "maxOutput" : "Maximum output tokens per response, must be a positive integer and no greater than contextWindow."
+  }
+}

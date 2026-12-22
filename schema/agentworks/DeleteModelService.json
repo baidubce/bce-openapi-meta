@@ -1,0 +1,13 @@
+{
+  "name" : "DeleteModelService",
+  "method" : "POST",
+  "uri" : "/v1/agents/deleteModelService",
+  "parameters" : [ {
+    "name" : "serviceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.DeleteModelService.serviceId"
+  } ],
+  "desc_key" : "agentworks.DeleteModelService.desc"
+}

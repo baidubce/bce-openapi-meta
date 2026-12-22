@@ -1,0 +1,10 @@
+{
+  "QuerySessionList" : {
+    "sessionId" : "按会话 ID 精确筛选；省略或空串表示不按 ID 筛选。",
+    "agentId" : "按 Agent 精确过滤（ag- 前缀）。",
+    "actorId" : "按会话归属的员工过滤，仅管理员可用。携带 Actor 头的调用方此字段被忽略，恒按头里的身份过滤。",
+    "status" : "按会话状态筛选：CREATING、RUNNING、PAUSED、HIBERNATED、PROVISIONING、FAILED、ENDED；多个取值之间为或关系，不传或传空数组表示全部，任一非法值返回 400。",
+    "pageNo" : "页码，默认 1；负数返回 400。",
+    "pageSize" : "每页条数，默认 20，上限 100；负数或超限返回 400。"
+  }
+}

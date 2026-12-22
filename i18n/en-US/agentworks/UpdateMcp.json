@@ -1,0 +1,16 @@
+{
+  "UpdateMcp" : {
+    "mcpId" : "MCP resource ID (with \"mcp-\" prefix).",
+    "version" : "Optimistic lock version; pass the version that was read. Returns 409 McpVersionConflict if it differs from the current version.",
+    "description" : "Description, up to 512 characters.",
+    "enabled" : "Whether enabled.",
+    "remote" : "Remote configuration; same structure as \"remote\" in Create MCP.",
+    "remote.transport" : "STREAMABLE_HTTP or SSE.",
+    "remote.url" : "Remote MCP service URL.",
+    "remote.headers" : "Request header list; see KeyValue for structure. Values are stored encrypted and only masked values are returned.",
+    "local" : "Local configuration; same structure as \"local\" in Create MCP.",
+    "local.command" : "Startup command, e.g. npx, uvx.",
+    "local.args" : "Array of command arguments.",
+    "local.env" : "Environment variable list; see KeyValue for structure. Values are stored encrypted and only masked values are returned."
+  }
+}

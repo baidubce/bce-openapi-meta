@@ -1,0 +1,6 @@
+{
+  "DeleteAgent" : {
+    "agentName" : "Agent name addressing; at least one of agentName and agentId is required.",
+    "agentId" : "Resource ID addressing (ag- prefix); at least one of agentName and agentId is required."
+  }
+}

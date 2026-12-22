@@ -1,0 +1,25 @@
+{
+  "name" : "CheckModelConnectivity",
+  "method" : "POST",
+  "uri" : "/v1/agents/checkModelConnectivity",
+  "parameters" : [ {
+    "name" : "serviceId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CheckModelConnectivity.serviceId"
+  }, {
+    "name" : "baseURL",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CheckModelConnectivity.baseURL"
+  }, {
+    "name" : "apiKey",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CheckModelConnectivity.apiKey"
+  } ],
+  "desc_key" : "agentworks.CheckModelConnectivity.desc"
+}

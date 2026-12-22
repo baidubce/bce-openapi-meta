@@ -1,0 +1,16 @@
+{
+  "UpdateMcp" : {
+    "mcpId" : "MCP 资源 ID（mcp- 前缀）。",
+    "version" : "乐观锁版本号，传入读取到的版本。与当前版本不一致时返回 409 McpVersionConflict。",
+    "description" : "描述，不超过 512 字符。",
+    "enabled" : "是否启用。",
+    "remote" : "远程配置，结构同「创建MCP」的 remote。",
+    "remote.transport" : "STREAMABLE_HTTP 或 SSE。",
+    "remote.url" : "远程 MCP 服务地址。",
+    "remote.headers" : "请求头列表，结构见 KeyValue。值加密存储，只返回脱敏值。",
+    "local" : "本地配置，结构同「创建MCP」的 local。",
+    "local.command" : "启动命令，如 npx、uvx。",
+    "local.args" : "命令参数数组。",
+    "local.env" : "环境变量列表，结构见 KeyValue。值加密存储，只返回脱敏值。"
+  }
+}

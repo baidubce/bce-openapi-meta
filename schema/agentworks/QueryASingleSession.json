@@ -1,0 +1,13 @@
+{
+  "name" : "QueryASingleSession",
+  "method" : "POST",
+  "uri" : "/v1/agents/sessions/get",
+  "parameters" : [ {
+    "name" : "sessionId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryASingleSession.sessionId"
+  } ],
+  "desc_key" : "agentworks.QueryASingleSession.desc"
+}

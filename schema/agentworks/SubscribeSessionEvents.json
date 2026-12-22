@@ -1,0 +1,32 @@
+{
+  "name" : "SubscribeSessionEvents",
+  "method" : "POST",
+  "uri" : "/v1/agents/sessions/events",
+  "parameters" : [ {
+    "name" : "sessionId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.SubscribeSessionEvents.sessionId"
+  }, {
+    "name" : "text",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.SubscribeSessionEvents.text"
+  }, {
+    "name" : "envVars",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.SubscribeSessionEvents.envVars",
+    "sub_parameters" : [ ]
+  }, {
+    "name" : "fileIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.SubscribeSessionEvents.fileIds"
+  } ],
+  "desc_key" : "agentworks.SubscribeSessionEvents.desc"
+}

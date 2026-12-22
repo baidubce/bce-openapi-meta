@@ -1,0 +1,31 @@
+{
+  "name" : "QueryModelList",
+  "method" : "POST",
+  "uri" : "/v1/agents/models/list",
+  "parameters" : [ {
+    "name" : "source",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryModelList.source"
+  }, {
+    "name" : "modelNamePrefix",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryModelList.modelNamePrefix"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryModelList.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.QueryModelList.pageSize"
+  } ],
+  "desc_key" : "agentworks.QueryModelList.desc"
+}

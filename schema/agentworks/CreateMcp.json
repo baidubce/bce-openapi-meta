@@ -1,0 +1,97 @@
+{
+  "name" : "CreateMcp",
+  "method" : "POST",
+  "uri" : "/v1/agents/mcps/create",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateMcp.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateMcp.description"
+  }, {
+    "name" : "serverType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateMcp.serverType"
+  }, {
+    "name" : "enabled",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateMcp.enabled"
+  }, {
+    "name" : "remote",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateMcp.remote",
+    "sub_parameters" : [ {
+      "name" : "transport",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.CreateMcp.remote.transport"
+    }, {
+      "name" : "url",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.CreateMcp.remote.url"
+    }, {
+      "name" : "headers",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "agentworks.CreateMcp.remote.headers",
+      "sub_parameters" : [ {
+        "name" : "name",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.CreateMcp.remote.headers.name"
+      }, {
+        "name" : "value",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.CreateMcp.remote.headers.value"
+      } ]
+    } ]
+  }, {
+    "name" : "local",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "agentworks.CreateMcp.local",
+    "sub_parameters" : [ {
+      "name" : "command",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "agentworks.CreateMcp.local.command"
+    }, {
+      "name" : "args",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "agentworks.CreateMcp.local.args"
+    }, {
+      "name" : "env",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "agentworks.CreateMcp.local.env",
+      "sub_parameters" : [ {
+        "name" : "name",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.CreateMcp.local.env.name"
+      }, {
+        "name" : "value",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "agentworks.CreateMcp.local.env.value"
+      } ]
+    } ]
+  } ],
+  "desc_key" : "agentworks.CreateMcp.desc"
+}

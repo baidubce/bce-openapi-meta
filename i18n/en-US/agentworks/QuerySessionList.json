@@ -1,0 +1,10 @@
+{
+  "QuerySessionList" : {
+    "sessionId" : "Filters by session ID for exact match; omit or empty string means no ID filtering.",
+    "agentId" : "Filters by Agent exactly (ag- prefix).",
+    "actorId" : "Filters by the employee who owns the session; admin only. Ignored when the caller carries an Actor header, always filtering by the identity in the header.",
+    "status" : "Filters by session status: CREATING, RUNNING, PAUSED, HIBERNATED, PROVISIONING, FAILED, ENDED; multiple values are OR-ed, omit or empty array means all, any invalid value returns 400.",
+    "pageNo" : "Page number, default 1; negative returns 400.",
+    "pageSize" : "Page size, default 20, max 100; negative or exceeding limit returns 400."
+  }
+}

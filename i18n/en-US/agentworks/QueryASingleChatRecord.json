@@ -1,0 +1,6 @@
+{
+  "QueryASingleChatRecord" : {
+    "sessionId" : "Session ID.",
+    "messageId" : "Record ID."
+  }
+}

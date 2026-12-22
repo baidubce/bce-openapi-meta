@@ -1,0 +1,6 @@
+{
+  "QueryASingleChatRecord" : {
+    "sessionId" : "会话 ID。",
+    "messageId" : "记录 ID。"
+  }
+}
