@@ -400,9 +400,10 @@
     "code" : "rabbitmq",
     "protocol" : "HTTP",
     "endpoint" : {
-      "bj" : "rocketmq.bj.baidubce.com",
-      "gz" : "rocketmq.gz.baidubce.com",
-      "su" : "rocketmq.su.baidubce.com"
+      "bd" : "rabbitmq.bd.baidubce.com",
+      "bj" : "rabbitmq.bj.baidubce.com",
+      "gz" : "rabbitmq.gz.baidubce.com",
+      "su" : "rabbitmq.su.baidubce.com"
     }
   }, {
     "code" : "agentworks",
