@@ -3,13 +3,40 @@
   "style" : "rpc",
   "description" : "财务相关",
   "apis" : {
-    "GetRenewResourceList" : {
-      "title" : "自动续费资源列表查询",
-      "summary" : "自动续费资源列表查询"
+    "QueryCostShareBill" : {
+      "title" : "成本分摊账单",
+      "summary" : "成本分摊账单",
+      "product_sub_category_name" : "账单相关接口"
+    },
+    "QueryChargeItemBill" : {
+      "title" : "计费项账单",
+      "summary" : "计费项账单",
+      "product_sub_category_name" : "账单相关接口"
     },
     "CreateRenewResourceRule" : {
-      "title" : "为预付费资源配置自动续费",
-      "summary" : "为预付费资源配置自动续费"
+      "title" : "CreateRenewResourceRule",
+      "summary" : "CreateRenewResourceRule",
+      "product_sub_category_name" : "订单"
+    },
+    "QueryMonthlyProductBill" : {
+      "title" : "产品月度账单",
+      "summary" : "产品月度账单",
+      "product_sub_category_name" : "账单相关接口"
+    },
+    "GetRenewResourceList" : {
+      "title" : "GetRenewResourceList",
+      "summary" : "GetRenewResourceList",
+      "product_sub_category_name" : "订单"
+    },
+    "QueryResourceMonthBill" : {
+      "title" : "资源月账单",
+      "summary" : "资源月账单",
+      "product_sub_category_name" : "账单相关接口"
+    },
+    "QueryCostSplitBill" : {
+      "title" : "成本拆分账单",
+      "summary" : "成本拆分账单",
+      "product_sub_category_name" : "账单相关接口"
     }
   }
 }

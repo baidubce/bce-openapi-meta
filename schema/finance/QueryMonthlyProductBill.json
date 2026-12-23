@@ -1,0 +1,50 @@
+{
+  "name" : "QueryMonthlyProductBill",
+  "method" : "GET",
+  "uri" : "/v{version}/bill/month/summary",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "billMonth",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryMonthlyProductBill.billMonth"
+  }, {
+    "name" : "startDay",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryMonthlyProductBill.startDay"
+  }, {
+    "name" : "endDay",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryMonthlyProductBill.endDay"
+  }, {
+    "name" : "serviceType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryMonthlyProductBill.serviceType"
+  }, {
+    "name" : "productType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryMonthlyProductBill.productType"
+  }, {
+    "name" : "queryAccountId",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryMonthlyProductBill.queryAccountId"
+  } ],
+  "desc_key" : "finance.QueryMonthlyProductBill.desc"
+}

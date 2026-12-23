@@ -1,0 +1,16 @@
+{
+  "QueryResourceMonthBill" : {
+    "month" : "The month the bill belongs to, format yyyy-MM, e.g. 2019-02. For the current month, only bills up to yesterday are supported.",
+    "beginTime" : "The earliest time of the time range for daily bill queries, format yyyy-MM-dd, e.g. 2019-02-01",
+    "endTime" : "The latest time of the time range for daily bill queries, format yyyy-MM-dd, e.g. 2019-02-18. If daily query parameters are non-empty, daily query results are returned first; the daily query time range cannot span months; daily queries can query bills up to today; to query yesterday's bill, query after 10:00 AM to ensure data is fully processed.",
+    "granularity" : "Bill aggregation period, values: null/day. If not passed, defaults to empty (null). day: within the specified query time, aggregate bill details by day; bills spanning multiple days are split into multiple entries by day. Empty or null: aggregate the bill by the query time; bills spanning multiple days are summarized into one entry.",
+    "productType" : "Billing type: prepay/postpay, representing prepaid/postpaid respectively",
+    "serviceType" : "Product type, e.g. BCC, BOS, etc.",
+    "instanceId" : "The long ID or short ID of the resource to query, e.g. i-NF06VjgG",
+    "queryAccountId" : "The account ID to query. Only the primary account of an enterprise organization (or virtual operator) can query the bills of sub-accounts in its financial circle (or virtual operator organization); otherwise AccessDenied is returned.",
+    "showControversial" : "Whether to display disputed bill information. true displays disputed bill information, i.e. the disputed flag, time, confirmation time and other fields; false does not display disputed bill information (default).",
+    "displaySystemUnit" : "The base unit for displaying unit conversion of bps/bytes billing items. Optional values B/M/G; if not passed or empty, the system's automatic base is used by default.",
+    "pageNo" : "The page number for paginated queries, default 1",
+    "pageSize" : "The maximum number of items per page, usually no more than 100, default 20."
+  }
+}

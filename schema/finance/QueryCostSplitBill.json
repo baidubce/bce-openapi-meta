@@ -1,0 +1,68 @@
+{
+  "name" : "QueryCostSplitBill",
+  "method" : "GET",
+  "uri" : "/v{version}/bill/cost/split/bill/list",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "month",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryCostSplitBill.month"
+  }, {
+    "name" : "startDay",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryCostSplitBill.startDay"
+  }, {
+    "name" : "endDay",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryCostSplitBill.endDay"
+  }, {
+    "name" : "queryAccountId",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryCostSplitBill.queryAccountId"
+  }, {
+    "name" : "productType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryCostSplitBill.productType"
+  }, {
+    "name" : "serviceType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryCostSplitBill.serviceType"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryCostSplitBill.instanceId"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryCostSplitBill.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryCostSplitBill.pageSize"
+  } ],
+  "desc_key" : "finance.QueryCostSplitBill.desc"
+}

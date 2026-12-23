@@ -1,0 +1,86 @@
+{
+  "name" : "QueryResourceMonthBill",
+  "method" : "GET",
+  "uri" : "/v{version}/bill/resource/month",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "month",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.month"
+  }, {
+    "name" : "beginTime",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.beginTime"
+  }, {
+    "name" : "endTime",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.endTime"
+  }, {
+    "name" : "granularity",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.granularity"
+  }, {
+    "name" : "productType",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.productType"
+  }, {
+    "name" : "serviceType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.serviceType"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.instanceId"
+  }, {
+    "name" : "queryAccountId",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.queryAccountId"
+  }, {
+    "name" : "showControversial",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.showControversial"
+  }, {
+    "name" : "displaySystemUnit",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.displaySystemUnit"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "finance.QueryResourceMonthBill.pageSize"
+  } ],
+  "desc_key" : "finance.QueryResourceMonthBill.desc"
+}

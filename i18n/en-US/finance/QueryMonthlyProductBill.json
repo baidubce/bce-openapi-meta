@@ -1,0 +1,10 @@
+{
+  "QueryMonthlyProductBill" : {
+    "billMonth" : "Query month, format yyyy-MM, e.g. 2026-08. Required when no date range is specified.",
+    "startDay" : "Start date, format yyyy-MM-dd. Passed together with endDay; earliest is 2019-02-01.",
+    "endDay" : "End date, format yyyy-MM-dd. Not earlier than startDay, not later than today, and in the same month as startDay.",
+    "serviceType" : "Product name.",
+    "productType" : "Billing type: prepay for prepaid, postpay for postpaid. If not passed, all are queried.",
+    "queryAccountId" : "Target account ID. A master account can query bills of its sub-accounts."
+  }
+}

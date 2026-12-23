@@ -3,13 +3,40 @@
   "style" : "rpc",
   "description" : "finance",
   "apis" : {
-    "GetRenewResourceList" : {
-      "title" : "getRenewResourceList",
-      "summary" : "getRenewResourceList"
+    "QueryCostShareBill" : {
+      "title" : "queryCostShareBill",
+      "summary" : "queryCostShareBill",
+      "product_sub_category_name" : "账单相关接口"
+    },
+    "QueryChargeItemBill" : {
+      "title" : "queryChargeItemBill",
+      "summary" : "queryChargeItemBill",
+      "product_sub_category_name" : "账单相关接口"
     },
     "CreateRenewResourceRule" : {
       "title" : "createRenewResourceRule",
-      "summary" : "createRenewResourceRule"
+      "summary" : "createRenewResourceRule",
+      "product_sub_category_name" : "订单"
+    },
+    "QueryMonthlyProductBill" : {
+      "title" : "queryMonthlyProductBill",
+      "summary" : "queryMonthlyProductBill",
+      "product_sub_category_name" : "账单相关接口"
+    },
+    "GetRenewResourceList" : {
+      "title" : "getRenewResourceList",
+      "summary" : "getRenewResourceList",
+      "product_sub_category_name" : "订单"
+    },
+    "QueryResourceMonthBill" : {
+      "title" : "queryResourceMonthBill",
+      "summary" : "queryResourceMonthBill",
+      "product_sub_category_name" : "账单相关接口"
+    },
+    "QueryCostSplitBill" : {
+      "title" : "queryCostSplitBill",
+      "summary" : "queryCostSplitBill",
+      "product_sub_category_name" : "账单相关接口"
     }
   }
 }

@@ -1,0 +1,10 @@
+{
+  "QueryMonthlyProductBill" : {
+    "billMonth" : "查询月份，格式为 yyyy-MM，例如 2026-08。未指定日期区间时必填。",
+    "startDay" : "起始日，格式为 yyyy-MM-dd。与 endDay 成对传入，最早为 2019-02-01。",
+    "endDay" : "结束日，格式为 yyyy-MM-dd。不早于 startDay，不晚于当天，与 startDay 同月。",
+    "serviceType" : "产品名称。",
+    "productType" : "计费类型：prepay 为预付费，postpay 为后付费。不传则查询全部。",
+    "queryAccountId" : "目标账户 ID。主账户可以查询所属子账户的账单。"
+  }
+}

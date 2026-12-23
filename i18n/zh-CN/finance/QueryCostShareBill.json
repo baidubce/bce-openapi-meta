@@ -1,0 +1,15 @@
+{
+  "QueryCostShareBill" : {
+    "month" : "账单月份，格式为 yyyy-MM，最早为 2020-04。未传日期区间时必填。",
+    "startDay" : "按天查询的起始日期，格式为 yyyy-MM-dd，最早为 2020-04-01。与 endDay 成对传入。",
+    "endDay" : "按天查询的结束日期，格式为 yyyy-MM-dd，须晚于 startDay 且与其同月。",
+    "queryAccountId" : "目标账户 ID。不传则查询当前账户，仅主账户可代查所属财务圈子账户。",
+    "productType" : "计费类型：all 为全部，prepay 为预付费，postpay 为后付费。默认为 all。",
+    "serviceType" : "产品代码，例如 BCC、BOS。不传则查询所有产品。",
+    "showDeductPrice" : "是否单列特殊调减金额。true 表示拆分展示，false 表示按应付金额返回，不单列调减，默认为 false。",
+    "showControversial" : "是否返回争议标记、操作时间和确认时间。默认为 false。",
+    "displaySystemUnit" : "bps 或 bytes 计费项的展示单位，可选 B、M、G。不传或传空时自动选择。",
+    "pageNo" : "页码，从 1 开始，默认为 1。",
+    "pageSize" : "每页最大条数，默认为 100，最多返回 1000 条。"
+  }
+}

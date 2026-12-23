@@ -1,0 +1,11 @@
+{
+  "QueryChargeItemBill" : {
+    "billMonth" : "The month of the bill for monthly queries, format yyyy-MM, e.g., 2019-02",
+    "beginTime" : "The earliest time of the bill range for daily queries, format yyyy-MM-dd, e.g., 2019-02-01",
+    "endTime" : "The latest time of the bill range for daily queries, format yyyy-MM-dd, e.g., 2019-02-18. If the daily query parameters are non-empty, daily query results take precedence; the daily query time range does not support crossing months; daily queries can return bills up to the previous hour of the current day",
+    "serviceType" : "Product type, e.g., BCC, BOS, etc.",
+    "queryAccountId" : "Query account ID. The master account of an enterprise organization or virtual operator can query the bills of sub-accounts joined to its financial circle; other query scenarios will return AccessDenied",
+    "pageNo" : "Page number for paginated queries, default is 1",
+    "pageSize" : "Maximum number of items per page, not exceeding 100, default is 100"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "QueryCostSplitBill" : {
+    "month" : "查询月份，格式为 yyyy-MM，最早为 2024-04。未传日期区间时必填。",
+    "startDay" : "按天查询的起始日期，格式为 yyyy-MM-dd，最早为 2024-06-01，与 endDay 成对传入。",
+    "endDay" : "按天查询的结束日期，格式为 yyyy-MM-dd，须晚于 startDay 且与其同月。",
+    "queryAccountId" : "目标账户 ID。为空时查询当前账户；仅主账户可代查所属财务圈的子账户。",
+    "productType" : "计费类型：prepay 为预付费，postpay 为后付费。",
+    "serviceType" : "产品代码，例如 BOS、BLB。不传则查询所有产品。",
+    "instanceId" : "按实例长 ID 或短 ID 筛选。",
+    "pageNo" : "页码，从 1 开始。",
+    "pageSize" : "每页最大条数，默认为 100，最多返回 1000 条。"
+  }
+}

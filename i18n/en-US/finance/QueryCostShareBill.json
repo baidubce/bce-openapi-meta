@@ -1,0 +1,15 @@
+{
+  "QueryCostShareBill" : {
+    "month" : "Billing month, format yyyy-MM, earliest 2020-04. Required when no date range is provided.",
+    "startDay" : "Start date for daily query, format yyyy-MM-dd, earliest 2020-04-01. Passed together with endDay.",
+    "endDay" : "End date for daily query, format yyyy-MM-dd, must be later than startDay and in the same month.",
+    "queryAccountId" : "Target account ID. If not passed, queries the current account; only the master account can query on behalf of member accounts in its finance circle.",
+    "productType" : "Billing type: all for all, prepay for prepaid, postpay for postpaid. Defaults to all.",
+    "serviceType" : "Product code, e.g. BCC, BOS. Queries all products if not passed.",
+    "showDeductPrice" : "Whether to list special adjustment amounts separately. true splits them out; false returns payable amount without listing adjustments separately. Defaults to false.",
+    "showControversial" : "Whether to return dispute flags, operation time and confirmation time. Defaults to false.",
+    "displaySystemUnit" : "Display unit for bps or bytes billing items, options B, M, G. Auto-selected if not passed or empty.",
+    "pageNo" : "Page number, starting from 1, defaults to 1.",
+    "pageSize" : "Maximum entries per page, defaults to 100, up to 1000 entries returned."
+  }
+}
