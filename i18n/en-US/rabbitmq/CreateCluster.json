@@ -5,8 +5,8 @@
     "mode" : "Deployment mode. Defaults to `HP`, using 1 subnet. `HA` uses 2 to 3 different subnets, recommended across different availability zones.",
     "type" : "Cluster type. Currently only `PROVISIONED` is supported; the default value is `PROVISIONED`.",
     "provisioned" : "Cluster configuration. See the table below.",
-    "tags" : "List of tags bound to the cluster.",
-    "tags[].tagKey" : "Tag key, which cannot be empty or contain only whitespace characters.",
-    "tags[].tagValue" : "Tag value, which cannot be `null`."
+    "tags" : "The list of tags bound to the cluster. Each tag must include both `tagKey` and `tagValue`.",
+    "tags[].tagKey" : "Tag key. Required when a tag is provided; cannot be an empty string or contain only whitespace characters.",
+    "tags[].tagValue" : "Tag value. Required when a tag is provided; empty string is allowed, but cannot be `null`."
   }
 }

@@ -33,29 +33,29 @@
       "summary" : "启动集群",
       "product_sub_category_name" : "集群管理"
     },
-    "GetOperation" : {
-      "title" : "获取操作详情",
-      "summary" : "获取操作详情",
-      "product_sub_category_name" : "任务管理"
-    },
     "UpdateSecurityGroups" : {
       "title" : "更新安全组",
       "summary" : "更新安全组",
       "product_sub_category_name" : "集群管理"
     },
-    "GetClusterDetail" : {
-      "title" : "获取集群详情",
-      "summary" : "获取集群详情",
-      "product_sub_category_name" : "集群管理"
+    "GetOperation" : {
+      "title" : "获取操作详情",
+      "summary" : "获取操作详情",
+      "product_sub_category_name" : "任务管理"
     },
-    "ListClusters" : {
-      "title" : "获取集群列表",
-      "summary" : "获取集群列表",
+    "SwitchClusterPublicAccess" : {
+      "title" : "集群公网开关",
+      "summary" : "集群公网开关",
       "product_sub_category_name" : "集群管理"
     },
     "GetClusterAccessEndpoints" : {
       "title" : "获取集群接入点",
       "summary" : "获取集群接入点",
+      "product_sub_category_name" : "集群管理"
+    },
+    "GetClusterDetail" : {
+      "title" : "获取集群详情",
+      "summary" : "获取集群详情",
       "product_sub_category_name" : "集群管理"
     },
     "IncreaseBrokerCount" : {
@@ -68,19 +68,19 @@
       "summary" : "扩容磁盘容量",
       "product_sub_category_name" : "集群管理"
     },
+    "CreateCluster" : {
+      "title" : "创建集群",
+      "summary" : "创建集群",
+      "product_sub_category_name" : "集群管理"
+    },
     "GetClusterNodes" : {
       "title" : "查询集群节点列表",
       "summary" : "查询集群节点列表",
       "product_sub_category_name" : "集群管理"
     },
-    "SwitchClusterPublicAccess" : {
-      "title" : "集群公网开关",
-      "summary" : "集群公网开关",
-      "product_sub_category_name" : "集群管理"
-    },
-    "CreateCluster" : {
-      "title" : "创建集群",
-      "summary" : "创建集群",
+    "ListClusters" : {
+      "title" : "获取集群列表",
+      "summary" : "获取集群列表",
       "product_sub_category_name" : "集群管理"
     }
   }

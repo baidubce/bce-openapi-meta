@@ -7,7 +7,7 @@
     "mode" : "Deployment mode, either `HP` or `HA`.",
     "rabbitmqVersion" : "Exact match of the RabbitMQ version, formatted as 3 or 4 dot-separated numeric segments, for example `3.12.14`. Supports querying existing clusters whose version is lower than the current minimum purchasable version.",
     "payment" : "Payment method, case-sensitive. `Postpaid` means postpaid, `Prepaid` means prepaid. Omit this parameter to query all payment methods. Explicitly passing `payment=` returns an empty list.",
-    "tagKey" : "Tag key, which cannot be an empty string or contain only whitespace. Required when tagValue is passed.",
-    "tagValue" : "Tag value, which may be an empty string. Pass both `tagKey` and `tagValue` when querying by tag, for example `tagKey=stage&tagValue=test`."
+    "tagKey" : "Tag key. Required when `tagValue` is provided; cannot be empty or contain only whitespace.",
+    "tagValue" : "Tag value. Required when `tagKey` is provided; empty string is allowed. For example, `tagKey=stage&tagValue=test`."
   }
 }

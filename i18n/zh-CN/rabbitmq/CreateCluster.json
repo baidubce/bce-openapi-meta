@@ -5,8 +5,8 @@
     "mode" : "部署模式。默认 `HP`，使用 1 个子网。`HA` 使用 2～3 个不同子网，建议分布在不同可用区。",
     "type" : "集群类型。当前仅支持 `PROVISIONED`，默认值为 `PROVISIONED`。",
     "provisioned" : "集群配置，详见下表。",
-    "tags" : "绑定到集群的标签列表。",
-    "tags[].tagKey" : "标签键，不能为空或仅包含空白字符。",
-    "tags[].tagValue" : "标签值，不能为 `null`。"
+    "tags" : "绑定到集群的标签列表。每个标签必须同时包含 `tagKey` 和 `tagValue`。",
+    "tags[].tagKey" : "标签键。传入标签时必填，不能为空字符串或仅包含空白字符。",
+    "tags[].tagValue" : "标签值。传入标签时必填，允许空字符串，不能为 `null`。"
   }
 }

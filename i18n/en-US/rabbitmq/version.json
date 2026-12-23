@@ -33,29 +33,29 @@
       "summary" : "startCluster",
       "product_sub_category_name" : "集群管理"
     },
-    "GetOperation" : {
-      "title" : "getOperation",
-      "summary" : "getOperation",
-      "product_sub_category_name" : "任务管理"
-    },
     "UpdateSecurityGroups" : {
       "title" : "updateSecurityGroups",
       "summary" : "updateSecurityGroups",
       "product_sub_category_name" : "集群管理"
     },
-    "GetClusterDetail" : {
-      "title" : "getClusterDetail",
-      "summary" : "getClusterDetail",
-      "product_sub_category_name" : "集群管理"
+    "GetOperation" : {
+      "title" : "getOperation",
+      "summary" : "getOperation",
+      "product_sub_category_name" : "任务管理"
     },
-    "ListClusters" : {
-      "title" : "listClusters",
-      "summary" : "listClusters",
+    "SwitchClusterPublicAccess" : {
+      "title" : "switchClusterPublicAccess",
+      "summary" : "switchClusterPublicAccess",
       "product_sub_category_name" : "集群管理"
     },
     "GetClusterAccessEndpoints" : {
       "title" : "getClusterAccessEndpoints",
       "summary" : "getClusterAccessEndpoints",
+      "product_sub_category_name" : "集群管理"
+    },
+    "GetClusterDetail" : {
+      "title" : "getClusterDetail",
+      "summary" : "getClusterDetail",
       "product_sub_category_name" : "集群管理"
     },
     "IncreaseBrokerCount" : {
@@ -68,19 +68,19 @@
       "summary" : "expandBrokerDiskCapacity",
       "product_sub_category_name" : "集群管理"
     },
+    "CreateCluster" : {
+      "title" : "createCluster",
+      "summary" : "createCluster",
+      "product_sub_category_name" : "集群管理"
+    },
     "GetClusterNodes" : {
       "title" : "getClusterNodes",
       "summary" : "getClusterNodes",
       "product_sub_category_name" : "集群管理"
     },
-    "SwitchClusterPublicAccess" : {
-      "title" : "switchClusterPublicAccess",
-      "summary" : "switchClusterPublicAccess",
-      "product_sub_category_name" : "集群管理"
-    },
-    "CreateCluster" : {
-      "title" : "createCluster",
-      "summary" : "createCluster",
+    "ListClusters" : {
+      "title" : "listClusters",
+      "summary" : "listClusters",
       "product_sub_category_name" : "集群管理"
     }
   }

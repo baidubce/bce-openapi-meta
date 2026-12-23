@@ -7,7 +7,7 @@
     "mode" : "部署模式，可选 `HP` 或 `HA`。",
     "rabbitmqVersion" : "精确匹配 RabbitMQ 版本，格式为由英文句点分隔的 3 段或 4 段数字，例如 `3.12.14`。支持查询低于当前新购最低版本的存量集群。",
     "payment" : "付费方式，区分大小写。`Postpaid` 表示后付费，`Prepaid` 表示预付费。查询所有付费方式时请省略该参数。显式传入 `payment=` 会返回空列表。",
-    "tagKey" : "标签键，不能为空字符串或仅包含空白字符。传入 tagValue 时必需。",
-    "tagValue" : "标签值，允许空字符串。按标签查询时同时传入 `tagKey` 和 `tagValue`，例如 `tagKey=stage&tagValue=test`。"
+    "tagKey" : "标签键。传入 `tagValue` 时必填，不能为空字符串或仅包含空白字符。",
+    "tagValue" : "标签值。传入 `tagKey` 时必填，允许空字符串。例如 `tagKey=stage&tagValue=test`。"
   }
 }

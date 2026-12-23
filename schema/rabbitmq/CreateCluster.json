@@ -48,13 +48,13 @@
   }, {
     "name" : "tags[].tagKey",
     "type" : "String",
-    "required" : true,
+    "required" : false,
     "position" : "BODY",
     "desc_key" : "rabbitmq.CreateCluster.tags[].tagKey"
   }, {
     "name" : "tags[].tagValue",
     "type" : "String",
-    "required" : true,
+    "required" : false,
     "position" : "BODY",
     "desc_key" : "rabbitmq.CreateCluster.tags[].tagValue"
   } ],
