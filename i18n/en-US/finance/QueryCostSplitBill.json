@@ -8,6 +8,6 @@
     "serviceType" : "Product code, e.g. BOS, BLB. If not provided, queries all products.",
     "instanceId" : "Filter by instance long ID or short ID.",
     "pageNo" : "Page number, starting from 1.",
-    "pageSize" : "Maximum number of items per page, default 100, up to 1000."
+    "pageSize" : "Maximum number of entries per page, up to 1000."
   }
 }

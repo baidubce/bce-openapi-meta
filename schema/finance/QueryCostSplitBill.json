@@ -54,13 +54,13 @@
   }, {
     "name" : "pageNo",
     "type" : "Integer",
-    "required" : false,
+    "required" : true,
     "position" : "QUERY",
     "desc_key" : "finance.QueryCostSplitBill.pageNo"
   }, {
     "name" : "pageSize",
     "type" : "Integer",
-    "required" : false,
+    "required" : true,
     "position" : "QUERY",
     "desc_key" : "finance.QueryCostSplitBill.pageSize"
   } ],

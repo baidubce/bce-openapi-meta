@@ -9,7 +9,7 @@
     "showDeductPrice" : "Whether to list special adjustment amounts separately. true splits them out; false returns payable amount without listing adjustments separately. Defaults to false.",
     "showControversial" : "Whether to return dispute flags, operation time and confirmation time. Defaults to false.",
     "displaySystemUnit" : "Display unit for bps or bytes billing items, options B, M, G. Auto-selected if not passed or empty.",
-    "pageNo" : "Page number, starting from 1, defaults to 1.",
-    "pageSize" : "Maximum entries per page, defaults to 100, up to 1000 entries returned."
+    "pageNo" : "Page number, starting from 1",
+    "pageSize" : "Maximum records per page, up to 1000"
   }
 }

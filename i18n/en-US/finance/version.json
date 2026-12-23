@@ -3,6 +3,11 @@
   "style" : "rpc",
   "description" : "finance",
   "apis" : {
+    "QueryCostSplitBill" : {
+      "title" : "queryCostSplitBill",
+      "summary" : "queryCostSplitBill",
+      "product_sub_category_name" : "账单相关接口"
+    },
     "QueryCostShareBill" : {
       "title" : "queryCostShareBill",
       "summary" : "queryCostShareBill",
@@ -31,11 +36,6 @@
     "QueryResourceMonthBill" : {
       "title" : "queryResourceMonthBill",
       "summary" : "queryResourceMonthBill",
-      "product_sub_category_name" : "账单相关接口"
-    },
-    "QueryCostSplitBill" : {
-      "title" : "queryCostSplitBill",
-      "summary" : "queryCostSplitBill",
       "product_sub_category_name" : "账单相关接口"
     }
   }

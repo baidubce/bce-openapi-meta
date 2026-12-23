@@ -8,6 +8,6 @@
     "serviceType" : "产品代码，例如 BOS、BLB。不传则查询所有产品。",
     "instanceId" : "按实例长 ID 或短 ID 筛选。",
     "pageNo" : "页码，从 1 开始。",
-    "pageSize" : "每页最大条数，默认为 100，最多返回 1000 条。"
+    "pageSize" : "每页最大条数，最多返回 1000 条。"
   }
 }

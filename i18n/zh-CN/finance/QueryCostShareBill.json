@@ -9,7 +9,7 @@
     "showDeductPrice" : "是否单列特殊调减金额。true 表示拆分展示，false 表示按应付金额返回，不单列调减，默认为 false。",
     "showControversial" : "是否返回争议标记、操作时间和确认时间。默认为 false。",
     "displaySystemUnit" : "bps 或 bytes 计费项的展示单位，可选 B、M、G。不传或传空时自动选择。",
-    "pageNo" : "页码，从 1 开始，默认为 1。",
-    "pageSize" : "每页最大条数，默认为 100，最多返回 1000 条。"
+    "pageNo" : "页码，从 1 开始",
+    "pageSize" : "每页最大条数，最多返回 1000 条。"
   }
 }

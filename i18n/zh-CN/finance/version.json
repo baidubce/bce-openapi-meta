@@ -3,6 +3,11 @@
   "style" : "rpc",
   "description" : "财务相关",
   "apis" : {
+    "QueryCostSplitBill" : {
+      "title" : "成本拆分账单",
+      "summary" : "成本拆分账单",
+      "product_sub_category_name" : "账单相关接口"
+    },
     "QueryCostShareBill" : {
       "title" : "成本分摊账单",
       "summary" : "成本分摊账单",
@@ -31,11 +36,6 @@
     "QueryResourceMonthBill" : {
       "title" : "资源月账单",
       "summary" : "资源月账单",
-      "product_sub_category_name" : "账单相关接口"
-    },
-    "QueryCostSplitBill" : {
-      "title" : "成本拆分账单",
-      "summary" : "成本拆分账单",
       "product_sub_category_name" : "账单相关接口"
     }
   }
