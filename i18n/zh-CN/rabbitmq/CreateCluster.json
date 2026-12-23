@@ -3,10 +3,23 @@
     "name" : "集群名称，在当前账号和地域内唯一。长度为 1～65 个字符，以英文字母开头，其余字符可使用英文字母、数字、连字符（`-`）、下划线（`_`）、斜杠（`/`）和英文句点（`.`）。",
     "description" : "集群描述。",
     "mode" : "部署模式。默认 `HP`，使用 1 个子网。`HA` 使用 2～3 个不同子网，建议分布在不同可用区。",
-    "type" : "集群类型。当前仅支持 `PROVISIONED`，默认值为 `PROVISIONED`。",
-    "provisioned" : "集群配置，详见下表。",
-    "tags" : "绑定到集群的标签列表。每个标签必须同时包含 `tagKey` 和 `tagValue`。",
-    "tags[].tagKey" : "标签键。传入标签时必填，不能为空字符串或仅包含空白字符。",
-    "tags[].tagValue" : "标签值。传入标签时必填，允许空字符串，不能为 `null`。"
+    "type" : "集群类型，当前仅支持 `PROVISIONED`，可省略。",
+    "provisioned" : "集群的版本、网络、规格、存储和计费配置。服务根据子网确定可用区。",
+    "provisioned.rabbitmqVersion" : "必填。RabbitMQ 版本，由英文句点分隔的 3 段或 4 段数字组成，最低为 `3.12.14`。请选择目标地域支持的版本。",
+    "provisioned.vpcId" : "必填。集群所在的虚拟私有云（VPC）ID，可在 VPC 控制台查询。",
+    "provisioned.subnetIds" : "必填。所选 VPC 下的子网 ID 列表。`HP` 模式指定 1 个子网，`HA` 模式指定 2～3 个不同的子网。请确保各子网有足够的可用 IP 地址。",
+    "provisioned.securityGroupIds" : "必填。所选 VPC 下的安全组 ID 列表。请选择 1～2 个不同的安全组，并放行 `encryptionInTransit` 对应的入站端口。",
+    "provisioned.nodeType" : "必填。节点规格名称，例如 `rabbitmq.c4.c2m4`。请选择目标地域有库存且当前账号有配额的规格。",
+    "provisioned.numberOfBrokerNodes" : "必填。集群节点总数，须为正奇数且不少于所选子网数。可选范围以目标地域为准。",
+    "provisioned.deploySetEnabled" : "可选。是否启用部署集，默认值为 `true`。",
+    "provisioned.storageType" : "必填。磁盘类型，不区分大小写，例如 `ssd` 或 `enhanced_ssd_pl1`。支持的类型以目标地域的配置为准。",
+    "provisioned.storageSize" : "必填。每个节点的磁盘容量，单位为 GB，取值范围为 100～32000。每个节点使用 1 块磁盘。",
+    "provisioned.publicAccessEnabled" : "可选。是否开启公网访问，默认值为 `false`。开启时系统自动分配弹性公网 IP（EIP）并设置带宽。",
+    "provisioned.encryptionInTransit" : "必填。传输方式，至少选一项。推荐使用 `SSL`（加密传输，TCP 5671）。`PLAINTEXT` 为明文传输（TCP 5672）。可同时指定两种方式。",
+    "provisioned.adminPassword" : "可选。管理员 `root` 的密码。省略或传入空字符串时，由系统自动生成。自行指定时，长度为 8～32 个字符，须同时包含英文字母、数字和特殊字符，特殊字符仅限 `!@#$%^*()`。响应中不返回密码。",
+    "provisioned.billing" : "必填。付费和续费配置。后付费只需设置 `payment` 为 `Postpaid`。",
+    "tags" : "要绑定的标签列表。每个标签都必须提供 `tagKey` 和 `tagValue`。",
+    "tags.tagKey" : "标签键，不能为空字符串或仅包含空白字符。",
+    "tags.tagValue" : "标签值，允许空字符串，不能为 `null`。"
   }
 }

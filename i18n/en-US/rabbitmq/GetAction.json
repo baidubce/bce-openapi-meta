@@ -1,6 +1,6 @@
 {
   "GetAction" : {
-    "clusterId" : "Cluster ID, available via [List Clusters](../Cluster Management/List Clusters.md).",
-    "actionId" : "Task ID, consisting of `action-` plus 20 English letters or digits. Available from `actions[].actionId` in [List Tasks](List Tasks.md), or from the `actionId` returned by the cluster change API."
+    "clusterId" : "Cluster ID, which can be queried via the \"Get Cluster List\" API.",
+    "actionId" : "Task ID, which can be queried via the \"Query Task List\" API, or directly use the `actionId` returned when modifying the cluster."
   }
 }

@@ -35,28 +35,134 @@
     "desc_key" : "rabbitmq.CreateCluster.type"
   }, {
     "name" : "provisioned",
-    "type" : "String",
+    "type" : "Object",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "rabbitmq.CreateCluster.provisioned"
+    "desc_key" : "rabbitmq.CreateCluster.provisioned",
+    "sub_parameters" : [ {
+      "name" : "rabbitmqVersion",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.rabbitmqVersion"
+    }, {
+      "name" : "vpcId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.vpcId"
+    }, {
+      "name" : "subnetIds",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.subnetIds"
+    }, {
+      "name" : "securityGroupIds",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.securityGroupIds"
+    }, {
+      "name" : "nodeType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.nodeType"
+    }, {
+      "name" : "numberOfBrokerNodes",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.numberOfBrokerNodes"
+    }, {
+      "name" : "deploySetEnabled",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.deploySetEnabled"
+    }, {
+      "name" : "storageType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.storageType"
+    }, {
+      "name" : "storageSize",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.storageSize"
+    }, {
+      "name" : "publicAccessEnabled",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.publicAccessEnabled"
+    }, {
+      "name" : "encryptionInTransit",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.encryptionInTransit"
+    }, {
+      "name" : "adminPassword",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.adminPassword"
+    }, {
+      "name" : "billing",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.provisioned.billing",
+      "sub_parameters" : [ {
+        "name" : "payment",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rabbitmq.CreateCluster.provisioned.billing.payment"
+      }, {
+        "name" : "timeLength",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "rabbitmq.CreateCluster.provisioned.billing.timeLength"
+      }, {
+        "name" : "timeUnit",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rabbitmq.CreateCluster.provisioned.billing.timeUnit"
+      }, {
+        "name" : "autoRenewEnabled",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "rabbitmq.CreateCluster.provisioned.billing.autoRenewEnabled"
+      }, {
+        "name" : "autoRenewTimeLength",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "rabbitmq.CreateCluster.provisioned.billing.autoRenewTimeLength"
+      }, {
+        "name" : "autoRenewTimeUnit",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rabbitmq.CreateCluster.provisioned.billing.autoRenewTimeUnit"
+      }, {
+        "name" : "couponIds",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "rabbitmq.CreateCluster.provisioned.billing.couponIds"
+      }, {
+        "name" : "isAutoPay",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "rabbitmq.CreateCluster.provisioned.billing.isAutoPay"
+      } ]
+    } ]
   }, {
     "name" : "tags",
     "type" : "List",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "rabbitmq.CreateCluster.tags"
-  }, {
-    "name" : "tags[].tagKey",
-    "type" : "String",
-    "required" : false,
-    "position" : "BODY",
-    "desc_key" : "rabbitmq.CreateCluster.tags[].tagKey"
-  }, {
-    "name" : "tags[].tagValue",
-    "type" : "String",
-    "required" : false,
-    "position" : "BODY",
-    "desc_key" : "rabbitmq.CreateCluster.tags[].tagValue"
+    "desc_key" : "rabbitmq.CreateCluster.tags",
+    "sub_parameters" : [ {
+      "name" : "tagKey",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.tags.tagKey"
+    }, {
+      "name" : "tagValue",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rabbitmq.CreateCluster.tags.tagValue"
+    } ]
   } ],
   "desc_key" : "rabbitmq.CreateCluster.desc"
 }

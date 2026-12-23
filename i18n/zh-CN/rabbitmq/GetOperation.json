@@ -1,7 +1,7 @@
 {
   "GetOperation" : {
-    "clusterId" : "集群 ID，可通过[查询集群列表](../集群管理/查询集群列表.md)获取。",
-    "actionId" : "任务 ID，由 `action-` 和 20 位英文字母或数字组成。可从[查询任务列表](查询任务列表.md)的 `actions[].actionId` 获取，也可使用集群变更接口返回的 `actionId`。",
-    "operationId" : "操作 ID，按原值传入。从[获取任务详情](获取任务详情.md)的 `action.operations[].operationId` 获取，必须属于指定任务。"
+    "clusterId" : "集群 ID，可通过「获取集群列表」接口查询。",
+    "actionId" : "任务 ID，可通过「查询任务列表」接口查询，也可直接使用变更该集群时返回的 `actionId`。",
+    "operationId" : "操作 ID，可通过「获取任务详情」接口查询。该操作必须属于 `actionId` 指定的任务。"
   }
 }

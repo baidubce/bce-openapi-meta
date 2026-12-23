@@ -1,12 +1,12 @@
 {
   "ListClusters" : {
-    "marker" : "The cluster ID of the first record on this page. Omit for the first query, then pass the `nextMarker` returned by the previous page. Passing an empty string or an ID that does not exist in the current filter results returns 400.",
-    "maxKeys" : "The maximum number of clusters returned per page. Range is 1 to 1000, default is 1000.",
-    "clusterName" : "Fuzzy query by a name substring. The substring is 1 to 65 characters long, must start with an English letter, and the remaining characters may be English letters, digits, hyphens (`-`), underscores (`_`), slashes (`/`), and periods (`.`).",
-    "state" : "Cluster state, case-sensitive. Common values are `DEPLOYING`, `ACTIVE`, `SUSPENDED`, `UPDATING`, and `RELEASING`. Only queries clusters not marked for deletion; `DELETED` is not supported.",
+    "marker" : "Pagination marker. Omit it for the first query. To query the next page, keep the filter conditions unchanged and pass the `nextMarker` returned by the previous page as-is.",
+    "maxKeys" : "Maximum number of clusters returned per page, ranging from 1 to 1000, default 1000.",
+    "clusterName" : "Matches part of a cluster name. Enter 1 to 65 characters, starting with an English letter; remaining characters can be English letters, digits, hyphens (`-`), underscores (`_`), slashes (`/`), and periods (`.`).",
+    "state" : "Cluster state, case-sensitive. Common values are `DEPLOYING`, `ACTIVE`, `SUSPENDED`, `UPDATING`, and `RELEASING`. Deleted clusters are no longer returned, and querying by `DELETED` is not supported.",
     "mode" : "Deployment mode, either `HP` or `HA`.",
-    "rabbitmqVersion" : "Exact match of the RabbitMQ version, formatted as 3 or 4 dot-separated numeric segments, for example `3.12.14`. Supports querying existing clusters whose version is lower than the current minimum purchasable version.",
-    "payment" : "Payment method, case-sensitive. `Postpaid` means postpaid, `Prepaid` means prepaid. Omit this parameter to query all payment methods. Explicitly passing `payment=` returns an empty list.",
+    "rabbitmqVersion" : "Matches a full RabbitMQ version number. The version number consists of 3 or 4 dot-separated numeric segments, for example `3.12.14`. You can also query existing clusters whose version is lower than `3.12.14`.",
+    "payment" : "Payment method, case-sensitive. `Postpaid` means pay-as-you-go, and `Prepaid` means prepaid. Omit this parameter to query all payment methods. Passing an empty value (`payment=`) returns an empty list.",
     "tagKey" : "Tag key. Required when `tagValue` is provided; cannot be empty or contain only whitespace.",
     "tagValue" : "Tag value. Required when `tagKey` is provided; empty string is allowed. For example, `tagKey=stage&tagValue=test`."
   }

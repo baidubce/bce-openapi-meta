@@ -1,5 +1,5 @@
 {
   "DeleteCluster" : {
-    "clusterId" : "The ID of the cluster to delete, which can be obtained from [Query Cluster List](查询集群列表.md). Use the ID, not the cluster name."
+    "clusterId" : "Cluster ID, which can be queried via the List Clusters API."
   }
 }

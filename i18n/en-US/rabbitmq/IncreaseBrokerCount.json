@@ -1,8 +1,8 @@
 {
   "IncreaseBrokerCount" : {
-    "clusterId" : "Cluster ID, which can be obtained via [List Clusters](查询集群列表.md).",
-    "numberOfBrokerNodes" : "Total number of broker nodes after scaling. Must be an odd number greater than the current node count; the range depends on the configuration of the current region.",
-    "couponIds" : "List of coupon IDs. If using coupons, specify the coupons applicable to this change.",
-    "isAutoPay" : "Whether to pay automatically. Defaults to `false`. If manual payment is required, complete the order payment promptly."
+    "clusterId" : "The cluster ID, which can be queried via the \"Get Cluster List\" API.",
+    "numberOfBrokerNodes" : "The total number of broker nodes after scaling out. It must be an odd number greater than the current node count. The available range depends on the current region.",
+    "couponIds" : "A list of coupon IDs to use for this change. It can be omitted if no coupons are used.",
+    "isAutoPay" : "Whether to automatically pay for this prepaid change order. Defaults to `false`. If there is an amount due and auto-pay is disabled, complete the payment promptly."
   }
 }

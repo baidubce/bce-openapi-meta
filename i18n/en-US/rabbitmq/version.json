@@ -3,34 +3,19 @@
   "style" : "rpc",
   "description" : "rabbitmq",
   "apis" : {
-    "ListActions" : {
-      "title" : "listActions",
-      "summary" : "listActions",
-      "product_sub_category_name" : "任务管理"
+    "StopCluster" : {
+      "title" : "stopCluster",
+      "summary" : "stopCluster",
+      "product_sub_category_name" : "集群管理"
     },
     "DeleteCluster" : {
       "title" : "deleteCluster",
       "summary" : "deleteCluster",
       "product_sub_category_name" : "集群管理"
     },
-    "GetAction" : {
-      "title" : "getAction",
-      "summary" : "getAction",
-      "product_sub_category_name" : "任务管理"
-    },
     "UpdateBrokerNodeType" : {
       "title" : "updateBrokerNodeType",
       "summary" : "updateBrokerNodeType",
-      "product_sub_category_name" : "集群管理"
-    },
-    "StopCluster" : {
-      "title" : "stopCluster",
-      "summary" : "stopCluster",
-      "product_sub_category_name" : "集群管理"
-    },
-    "StartCluster" : {
-      "title" : "startCluster",
-      "summary" : "startCluster",
       "product_sub_category_name" : "集群管理"
     },
     "UpdateSecurityGroups" : {
@@ -38,24 +23,9 @@
       "summary" : "updateSecurityGroups",
       "product_sub_category_name" : "集群管理"
     },
-    "GetOperation" : {
-      "title" : "getOperation",
-      "summary" : "getOperation",
-      "product_sub_category_name" : "任务管理"
-    },
-    "SwitchClusterPublicAccess" : {
-      "title" : "switchClusterPublicAccess",
-      "summary" : "switchClusterPublicAccess",
-      "product_sub_category_name" : "集群管理"
-    },
-    "GetClusterAccessEndpoints" : {
-      "title" : "getClusterAccessEndpoints",
-      "summary" : "getClusterAccessEndpoints",
-      "product_sub_category_name" : "集群管理"
-    },
-    "GetClusterDetail" : {
-      "title" : "getClusterDetail",
-      "summary" : "getClusterDetail",
+    "ListClusters" : {
+      "title" : "listClusters",
+      "summary" : "listClusters",
       "product_sub_category_name" : "集群管理"
     },
     "IncreaseBrokerCount" : {
@@ -68,9 +38,39 @@
       "summary" : "expandBrokerDiskCapacity",
       "product_sub_category_name" : "集群管理"
     },
+    "SwitchClusterPublicAccess" : {
+      "title" : "switchClusterPublicAccess",
+      "summary" : "switchClusterPublicAccess",
+      "product_sub_category_name" : "集群管理"
+    },
+    "ListActions" : {
+      "title" : "listActions",
+      "summary" : "listActions",
+      "product_sub_category_name" : "任务管理"
+    },
+    "GetAction" : {
+      "title" : "getAction",
+      "summary" : "getAction",
+      "product_sub_category_name" : "任务管理"
+    },
+    "GetOperation" : {
+      "title" : "getOperation",
+      "summary" : "getOperation",
+      "product_sub_category_name" : "任务管理"
+    },
     "CreateCluster" : {
       "title" : "createCluster",
       "summary" : "createCluster",
+      "product_sub_category_name" : "集群管理"
+    },
+    "GetClusterAccessEndpoints" : {
+      "title" : "getClusterAccessEndpoints",
+      "summary" : "getClusterAccessEndpoints",
+      "product_sub_category_name" : "集群管理"
+    },
+    "GetClusterDetail" : {
+      "title" : "getClusterDetail",
+      "summary" : "getClusterDetail",
       "product_sub_category_name" : "集群管理"
     },
     "GetClusterNodes" : {
@@ -78,9 +78,9 @@
       "summary" : "getClusterNodes",
       "product_sub_category_name" : "集群管理"
     },
-    "ListClusters" : {
-      "title" : "listClusters",
-      "summary" : "listClusters",
+    "StartCluster" : {
+      "title" : "startCluster",
+      "summary" : "startCluster",
       "product_sub_category_name" : "集群管理"
     }
   }

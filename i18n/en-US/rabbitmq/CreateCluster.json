@@ -3,10 +3,23 @@
     "name" : "Cluster name, unique within the current account and region. 1 to 65 characters, starting with an English letter; remaining characters may be English letters, digits, hyphens (`-`), underscores (`_`), slashes (`/`), and periods (`.`).",
     "description" : "Cluster description.",
     "mode" : "Deployment mode. Defaults to `HP`, using 1 subnet. `HA` uses 2 to 3 different subnets, recommended across different availability zones.",
-    "type" : "Cluster type. Currently only `PROVISIONED` is supported; the default value is `PROVISIONED`.",
-    "provisioned" : "Cluster configuration. See the table below.",
-    "tags" : "The list of tags bound to the cluster. Each tag must include both `tagKey` and `tagValue`.",
-    "tags[].tagKey" : "Tag key. Required when a tag is provided; cannot be an empty string or contain only whitespace characters.",
-    "tags[].tagValue" : "Tag value. Required when a tag is provided; empty string is allowed, but cannot be `null`."
+    "type" : "Cluster type. Currently only `PROVISIONED` is supported; can be omitted.",
+    "provisioned" : "Version, network, specification, storage, and billing configuration for the cluster. The service determines the availability zone based on the subnet.",
+    "provisioned.rabbitmqVersion" : "Required. RabbitMQ version, consisting of 3 or 4 dot-separated numbers, minimum `3.12.14`. Choose a version supported in the target region.",
+    "provisioned.vpcId" : "Required. ID of the Virtual Private Cloud (VPC) where the cluster resides. Can be queried in the VPC console.",
+    "provisioned.subnetIds" : "Required. List of subnet IDs under the selected VPC. Specify 1 subnet for `HP` mode, or 2–3 distinct subnets for `HA` mode. Ensure each subnet has enough available IP addresses.",
+    "provisioned.securityGroupIds" : "Required. List of security group IDs under the selected VPC. Choose 1–2 distinct security groups and allow the inbound port corresponding to `encryptionInTransit`.",
+    "provisioned.nodeType" : "Required. Node specification name, e.g. `rabbitmq.c4.c2m4`. Choose a specification with stock in the target region and quota for the current account.",
+    "provisioned.numberOfBrokerNodes" : "Required. Total number of cluster nodes. Must be a positive odd number and no less than the number of selected subnets. Available range depends on the target region.",
+    "provisioned.deploySetEnabled" : "Optional. Whether to enable the deploy set. Defaults to `true`.",
+    "provisioned.storageType" : "Required. Disk type, case-insensitive, e.g. `ssd` or `enhanced_ssd_pl1`. Supported types depend on the target region.",
+    "provisioned.storageSize" : "Required. Disk capacity per node in GB, ranging from 100 to 32000. Each node uses one disk.",
+    "provisioned.publicAccessEnabled" : "Optional. Whether to enable public access. Defaults to `false`. When enabled, the system automatically assigns an elastic IP (EIP) and sets the bandwidth.",
+    "provisioned.encryptionInTransit" : "Required. Transport method; select at least one. `SSL` (encrypted transport, TCP 5671) is recommended. `PLAINTEXT` is plaintext transport (TCP 5672). Both methods can be specified simultaneously.",
+    "provisioned.adminPassword" : "Optional. Password for the `root` admin. When omitted or an empty string is passed, it is generated automatically by the system. When specified, it must be 8–32 characters containing letters, digits, and special characters, with special characters limited to `!@#$%^*()`. The password is not returned in the response.",
+    "provisioned.billing" : "Required. Payment and renewal configuration. For postpaid billing, set only `payment` to `Postpaid`.",
+    "tags" : "List of tags to bind. Each tag must provide both `tagKey` and `tagValue`.",
+    "tags.tagKey" : "Tag key. Cannot be an empty string or contain only whitespace.",
+    "tags.tagValue" : "Tag value. Empty string is allowed but cannot be `null`."
   }
 }

@@ -1,6 +1,6 @@
 {
   "SwitchClusterPublicAccess" : {
-    "clusterId" : "集群 ID，可通过[查询集群列表](查询集群列表.md)获取。",
-    "publicAccessEnabled" : "`true` 表示开启公网，`false` 表示关闭公网。"
+    "clusterId" : "集群 ID，可通过「获取集群列表」接口查询。",
+    "publicAccessEnabled" : "是否开启公网访问。`true` 表示开启，`false` 表示关闭。"
   }
 }

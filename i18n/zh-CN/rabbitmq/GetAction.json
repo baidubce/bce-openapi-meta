@@ -1,6 +1,6 @@
 {
   "GetAction" : {
-    "clusterId" : "集群 ID，可通过[查询集群列表](../集群管理/查询集群列表.md)获取。",
-    "actionId" : "任务 ID，由 `action-` 和 20 位英文字母或数字组成。可从[查询任务列表](查询任务列表.md)的 `actions[].actionId` 获取，也可使用集群变更接口返回的 `actionId`。"
+    "clusterId" : "集群 ID，可通过「获取集群列表」接口查询。",
+    "actionId" : "任务 ID，可通过「查询任务列表」接口查询，也可直接使用变更该集群时返回的 `actionId`。"
   }
 }

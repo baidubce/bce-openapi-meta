@@ -1,8 +1,8 @@
 {
   "ExpandBrokerDiskCapacity" : {
-    "clusterId" : "Cluster ID, which can be obtained through [Query Cluster List](查询集群列表.md).",
+    "clusterId" : "Cluster ID. You can query it via the \"Get Cluster List\" API.",
     "storageSize" : "The single-disk capacity of each node after expansion, in GB. It must be greater than the current capacity, ranging from 100 to 32000 GB, and cannot exceed the available upper limit of the region.",
-    "couponIds" : "List of coupon IDs. If using coupons, specify the coupons applicable to this change.",
-    "isAutoPay" : "Whether to pay automatically. Defaults to `false`. For manual payment, please complete the order payment in time."
+    "couponIds" : "List of coupon IDs used for this change. Omit it if no coupon is used.",
+    "isAutoPay" : "Whether to automatically pay this prepaid change order. Default is false. If there is an outstanding amount and auto-pay is disabled, complete the payment promptly."
   }
 }

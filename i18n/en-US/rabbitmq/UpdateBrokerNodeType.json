@@ -1,8 +1,8 @@
 {
   "UpdateBrokerNodeType" : {
-    "clusterId" : "Cluster ID, which can be obtained via [Query Cluster List](查询集群列表.md).",
-    "nodeType" : "Full name of the target node type, e.g. `rabbitmq.c4.c4m8`. The name consists of three segments of letters or digits separated by periods. The target type must be on sale in the current region, within the account's available range, compatible with the current instance type, and different from the current type.",
-    "couponIds" : "List of coupon IDs. If coupons are used, specify the coupons that can be applied to this change.",
-    "isAutoPay" : "Whether to pay automatically. Defaults to `false`. For manual payment, complete the order payment in time."
+    "clusterId" : "Cluster ID, which can be queried via the \"Get Cluster List\" API.",
+    "nodeType" : "Full name of the target node type, e.g. `rabbitmq.c4.c4m8`. Select a type that is available in the current region, within your account quota, and compatible with the current model. The target type must differ from the current type.",
+    "couponIds" : "List of coupon IDs used for this change. Omit if no coupons are used.",
+    "isAutoPay" : "Whether to automatically pay this prepaid change order. Default: `false`. If there is an amount due and auto-pay is not enabled, complete the payment in time."
   }
 }
