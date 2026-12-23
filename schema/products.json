@@ -425,5 +425,13 @@
       "su" : "waf.su.baidubce.com",
       "yq" : "waf.yq.baidubce.com"
     }
+  }, {
+    "code" : "kms",
+    "protocol" : "HTTP",
+    "endpoint" : {
+      "bj" : "bkm.bj.baidubce.com",
+      "gz" : "bkm.gz.baidubce.com",
+      "su" : "bkm.su.baidubce.com"
+    }
   } ]
 }

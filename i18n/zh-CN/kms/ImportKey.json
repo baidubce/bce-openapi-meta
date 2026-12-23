@@ -1,0 +1,10 @@
+{
+  "ImportKey" : {
+    "`action`" : "固定为 `ImportKey`。",
+    "`keyId`" : "CMK ID。",
+    "`importToken`" : "`GetParametersForImport` 返回的导入令牌。",
+    "`encryptedKey`" : "使用包装公钥加密后的密钥材料，Base64 编码。",
+    "`keySpec`" : "密钥规格；官网列出 `AES_128`、`AES_256`、`SM1`、`SM4`。",
+    "`keyUsage`" : "密钥用途；官网列出 `ENCRYPT_DECRYPT`。"
+  }
+}

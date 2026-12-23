@@ -1,0 +1,8 @@
+{
+  "Encrypt" : {
+    "`action`" : "固定为 `Encrypt`。",
+    "`keyId`" : "CMK ID。",
+    "`plaintext`" : "待加密明文。",
+    "`algorithmMode`" : "`CBC` 或 `GCM`；不传时官网称默认为 `CBC`。"
+  }
+}

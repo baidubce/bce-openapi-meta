@@ -1,0 +1,49 @@
+{
+  "name" : "CalculateDigest",
+  "method" : "POST",
+  "uri" : "/?action=CalculateDigest",
+  "parameters" : [ {
+    "name" : "`action`",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "kms.CalculateDigest.`action`"
+  }, {
+    "name" : "`keyId`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.CalculateDigest.`keyId`"
+  }, {
+    "name" : "`message`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.CalculateDigest.`message`"
+  }, {
+    "name" : "`algorithm`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.CalculateDigest.`algorithm`"
+  }, {
+    "name" : "`messageNum`",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.CalculateDigest.`messageNum`"
+  }, {
+    "name" : "`messageSum`",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.CalculateDigest.`messageSum`"
+  }, {
+    "name" : "`hashContextIn`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.CalculateDigest.`hashContextIn`"
+  } ],
+  "desc_key" : "kms.CalculateDigest.desc"
+}

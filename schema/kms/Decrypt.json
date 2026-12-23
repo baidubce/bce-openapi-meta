@@ -1,0 +1,31 @@
+{
+  "name" : "Decrypt",
+  "method" : "POST",
+  "uri" : "/?action=Decrypt",
+  "parameters" : [ {
+    "name" : "`action`",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "kms.Decrypt.`action`"
+  }, {
+    "name" : "`keyId`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.Decrypt.`keyId`"
+  }, {
+    "name" : "`ciphertext`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.Decrypt.`ciphertext`"
+  }, {
+    "name" : "`algorithmMode`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.Decrypt.`algorithmMode`"
+  } ],
+  "desc_key" : "kms.Decrypt.desc"
+}

@@ -1,0 +1,8 @@
+{
+  "Decrypt" : {
+    "`action`" : "固定为 `Decrypt`。",
+    "`keyId`" : "CMK ID。",
+    "`ciphertext`" : "Base64 编码密文。",
+    "`algorithmMode`" : "`CBC` 或 `GCM`；不传时官网称默认为 `CBC`。"
+  }
+}

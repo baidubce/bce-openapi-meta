@@ -1,0 +1,11 @@
+{
+  "CalculateDigest" : {
+    "`action`" : "固定为 `CalculateDigest`。",
+    "`keyId`" : "CMK ID。",
+    "`message`" : "Base64 编码消息，官网说明长度不超过 4096。",
+    "`algorithm`" : "杂凑算法；官网当前仅支持 `SM3`。",
+    "`messageNum`" : "当前数据包编号。",
+    "`messageSum`" : "数据包总数。",
+    "`hashContextIn`" : "上一个数据包返回的上下文。"
+  }
+}

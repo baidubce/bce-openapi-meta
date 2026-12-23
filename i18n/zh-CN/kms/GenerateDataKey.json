@@ -1,0 +1,8 @@
+{
+  "GenerateDataKey" : {
+    "`action`" : "固定为 `GenerateDataKey`。",
+    "`keyId`" : "CMK ID。",
+    "`keySpec`" : "数据密钥规格；官网列出 `AES_128`、`AES_256`。",
+    "`numberOfBytes`" : "数据密钥字节数；与 `keySpec` 同时指定时以此字段为准。"
+  }
+}

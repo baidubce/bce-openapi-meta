@@ -1,0 +1,8 @@
+{
+  "Decrypt" : {
+    "`action`" : "Fixed to `Decrypt`.",
+    "`keyId`" : "CMK ID.",
+    "`ciphertext`" : "Base64-encoded ciphertext.",
+    "`algorithmMode`" : "`CBC` or `GCM`; if not specified, defaults to `CBC` per the official documentation."
+  }
+}

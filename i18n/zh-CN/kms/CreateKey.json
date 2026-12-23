@@ -1,0 +1,11 @@
+{
+  "CreateKey" : {
+    "`action`" : "固定为 `CreateKey`。",
+    "`keySpec`" : "密钥类型。官网列出 `BAIDU_AES_256`、`AES_128`、`AES_256`、`SM1_128`、`SM4_128`、`RSA_1024`、`RSA_2048`、`RSA_4096`、`SM2_256`。",
+    "`protectedBy`" : "保护级别：`SOFTWARE` 或 `HSM`。",
+    "`origin`" : "来源：`BAIDU_KMS` 或 `EXTERNAL`。",
+    "`description`" : "密钥描述。",
+    "`keyUsage`" : "密钥用途，CLI 默认发送 `ENCRYPT_DECRYPT`。",
+    "`rotateCycle`" : "轮转周期，7–365 天。"
+  }
+}

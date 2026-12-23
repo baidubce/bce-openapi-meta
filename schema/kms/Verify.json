@@ -1,0 +1,49 @@
+{
+  "name" : "Verify",
+  "method" : "POST",
+  "uri" : "/?action=Verify",
+  "parameters" : [ {
+    "name" : "`action`",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "kms.Verify.`action`"
+  }, {
+    "name" : "`keyId`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.Verify.`keyId`"
+  }, {
+    "name" : "`algorithm`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.Verify.`algorithm`"
+  }, {
+    "name" : "`signature`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.Verify.`signature`"
+  }, {
+    "name" : "`message`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.Verify.`message`"
+  }, {
+    "name" : "`keyVersion`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.Verify.`keyVersion`"
+  }, {
+    "name" : "`messageType`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.Verify.`messageType`"
+  } ],
+  "desc_key" : "kms.Verify.desc"
+}

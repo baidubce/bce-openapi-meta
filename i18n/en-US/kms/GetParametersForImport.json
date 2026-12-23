@@ -1,0 +1,9 @@
+{
+  "GetParametersForImport" : {
+    "`action`" : "Fixed to `GetParametersForImport`.",
+    "`keyId`" : "The CMK ID that has been created and is awaiting import material.",
+    "`wrappingAlgorithm`" : "Wrapping algorithm; the official documentation example is `RSAES_PKCS1_V1_5`.",
+    "`wrappingKeySpec`" : "Wrapping public key spec; the official documentation example is `RSA_2048`.",
+    "`publicKeyEncoding`" : "Public key encoding: `RAW_HEX` (official documentation default), `BASE64`, or `PEM`. The CLI schema does not set a default value."
+  }
+}

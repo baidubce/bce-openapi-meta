@@ -1,0 +1,6 @@
+{
+  "DescribeKey" : {
+    "`action`" : "固定为 `DescribeKey`。",
+    "`keyId`" : "CMK ID。"
+  }
+}

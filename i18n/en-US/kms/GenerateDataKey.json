@@ -1,0 +1,8 @@
+{
+  "GenerateDataKey" : {
+    "`action`" : "Fixed to `GenerateDataKey`.",
+    "`keyId`" : "CMK ID.",
+    "`keySpec`" : "Data key spec; the official documentation lists `AES_128` and `AES_256`.",
+    "`numberOfBytes`" : "Number of bytes of the data key; when both this field and `keySpec` are specified, this field takes precedence."
+  }
+}

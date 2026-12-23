@@ -1,0 +1,7 @@
+{
+  "EnableRotation" : {
+    "`action`" : "Fixed value `EnableRotation`.",
+    "`keyId`" : "CMK ID.",
+    "`rotateCycle`" : "`0` means disabled; 7–365 means the rotation period (in days)."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name" : "ImportKey",
+  "method" : "POST",
+  "uri" : "/?action=ImportKey",
+  "parameters" : [ {
+    "name" : "`action`",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "kms.ImportKey.`action`"
+  }, {
+    "name" : "`keyId`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportKey.`keyId`"
+  }, {
+    "name" : "`importToken`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportKey.`importToken`"
+  }, {
+    "name" : "`encryptedKey`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportKey.`encryptedKey`"
+  }, {
+    "name" : "`keySpec`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportKey.`keySpec`"
+  }, {
+    "name" : "`keyUsage`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportKey.`keyUsage`"
+  } ],
+  "desc_key" : "kms.ImportKey.desc"
+}

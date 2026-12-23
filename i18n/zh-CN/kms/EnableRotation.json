@@ -1,0 +1,7 @@
+{
+  "EnableRotation" : {
+    "`action`" : "固定为 `EnableRotation`。",
+    "`keyId`" : "CMK ID。",
+    "`rotateCycle`" : "`0` 表示关闭；7–365 表示轮转周期（天）。"
+  }
+}

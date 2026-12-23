@@ -1,0 +1,43 @@
+{
+  "name" : "Sign",
+  "method" : "POST",
+  "uri" : "/?action=Sign",
+  "parameters" : [ {
+    "name" : "`action`",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "kms.Sign.`action`"
+  }, {
+    "name" : "`keyId`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.Sign.`keyId`"
+  }, {
+    "name" : "`algorithm`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.Sign.`algorithm`"
+  }, {
+    "name" : "`message`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.Sign.`message`"
+  }, {
+    "name" : "`keyVersion`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.Sign.`keyVersion`"
+  }, {
+    "name" : "`messageType`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.Sign.`messageType`"
+  } ],
+  "desc_key" : "kms.Sign.desc"
+}

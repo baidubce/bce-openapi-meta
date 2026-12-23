@@ -1,0 +1,6 @@
+{
+  "CancelKeyDeletion" : {
+    "`action`" : "固定为 `CancelKeyDeletion`。",
+    "`keyId`" : "CMK ID。"
+  }
+}

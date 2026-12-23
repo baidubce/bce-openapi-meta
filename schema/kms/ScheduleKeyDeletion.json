@@ -1,0 +1,25 @@
+{
+  "name" : "ScheduleKeyDeletion",
+  "method" : "POST",
+  "uri" : "/?action=ScheduleKeyDeletion",
+  "parameters" : [ {
+    "name" : "`action`",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "kms.ScheduleKeyDeletion.`action`"
+  }, {
+    "name" : "`keyId`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ScheduleKeyDeletion.`keyId`"
+  }, {
+    "name" : "`pendingWindowInDays`",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ScheduleKeyDeletion.`pendingWindowInDays`"
+  } ],
+  "desc_key" : "kms.ScheduleKeyDeletion.desc"
+}

@@ -1,0 +1,19 @@
+{
+  "name" : "DisableKey",
+  "method" : "POST",
+  "uri" : "/?action=DisableKey",
+  "parameters" : [ {
+    "name" : "`action`",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "kms.DisableKey.`action`"
+  }, {
+    "name" : "`keyId`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.DisableKey.`keyId`"
+  } ],
+  "desc_key" : "kms.DisableKey.desc"
+}

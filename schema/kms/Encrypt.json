@@ -1,0 +1,31 @@
+{
+  "name" : "Encrypt",
+  "method" : "POST",
+  "uri" : "/?action=Encrypt",
+  "parameters" : [ {
+    "name" : "`action`",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "kms.Encrypt.`action`"
+  }, {
+    "name" : "`keyId`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.Encrypt.`keyId`"
+  }, {
+    "name" : "`plaintext`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.Encrypt.`plaintext`"
+  }, {
+    "name" : "`algorithmMode`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.Encrypt.`algorithmMode`"
+  } ],
+  "desc_key" : "kms.Encrypt.desc"
+}

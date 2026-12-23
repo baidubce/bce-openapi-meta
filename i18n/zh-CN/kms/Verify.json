@@ -1,0 +1,11 @@
+{
+  "Verify" : {
+    "`action`" : "固定为 `Verify`。",
+    "`keyId`" : "非对称 CMK ID。",
+    "`algorithm`" : "验签算法；官网列出 `RSA_PKCS1_SHA_256`、`SM2DSA` 等。",
+    "`signature`" : "Base64 编码签名值。官网参数表使用 `signature`，但请求示例写成 `signatureValue`；本版本 CLI schema 使用 `signature`。",
+    "`message`" : "Base64 编码的消息原文或摘要；长度规则同 `Sign`。",
+    "`keyVersion`" : "密钥版本；不传则使用当前版本。",
+    "`messageType`" : "`RAW` 或 `DIGEST`；不传默认为 `RAW`。"
+  }
+}

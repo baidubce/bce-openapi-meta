@@ -1,0 +1,109 @@
+{
+  "name" : "ImportAsymmetricKey",
+  "method" : "POST",
+  "uri" : "/?action=ImportAsymmetricKey",
+  "parameters" : [ {
+    "name" : "`action`",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "kms.ImportAsymmetricKey.`action`"
+  }, {
+    "name" : "`keyId`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`keyId`"
+  }, {
+    "name" : "`importToken`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`importToken`"
+  }, {
+    "name" : "`encryptedKeyEncryptionKey`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedKeyEncryptionKey`"
+  }, {
+    "name" : "`asymmetricKeySpec`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`asymmetricKeySpec`"
+  }, {
+    "name" : "`asymmetricKeyUsage`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`asymmetricKeyUsage`"
+  }, {
+    "name" : "`encryptedRsaKey`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedRsaKey`"
+  }, {
+    "name" : "`encryptedRsaKey.publicKeyDer`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedRsaKey.publicKeyDer`"
+  }, {
+    "name" : "`encryptedRsaKey.encryptedD`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedRsaKey.encryptedD`"
+  }, {
+    "name" : "`encryptedRsaKey.encryptedP`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedRsaKey.encryptedP`"
+  }, {
+    "name" : "`encryptedRsaKey.encryptedQ`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedRsaKey.encryptedQ`"
+  }, {
+    "name" : "`encryptedRsaKey.encryptedDp`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedRsaKey.encryptedDp`"
+  }, {
+    "name" : "`encryptedRsaKey.encryptedDq`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedRsaKey.encryptedDq`"
+  }, {
+    "name" : "`encryptedRsaKey.encryptedQinv`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedRsaKey.encryptedQinv`"
+  }, {
+    "name" : "`encryptedSm2Key`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedSm2Key`"
+  }, {
+    "name" : "`encryptedSm2Key.publicKeyDer`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedSm2Key.publicKeyDer`"
+  }, {
+    "name" : "`encryptedSm2Key.encryptedPrivateKey`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.ImportAsymmetricKey.`encryptedSm2Key.encryptedPrivateKey`"
+  } ],
+  "desc_key" : "kms.ImportAsymmetricKey.desc"
+}

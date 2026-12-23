@@ -1,0 +1,37 @@
+{
+  "name" : "GetParametersForImport",
+  "method" : "POST",
+  "uri" : "/?action=GetParametersForImport",
+  "parameters" : [ {
+    "name" : "`action`",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "kms.GetParametersForImport.`action`"
+  }, {
+    "name" : "`keyId`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.GetParametersForImport.`keyId`"
+  }, {
+    "name" : "`wrappingAlgorithm`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.GetParametersForImport.`wrappingAlgorithm`"
+  }, {
+    "name" : "`wrappingKeySpec`",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "kms.GetParametersForImport.`wrappingKeySpec`"
+  }, {
+    "name" : "`publicKeyEncoding`",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "kms.GetParametersForImport.`publicKeyEncoding`"
+  } ],
+  "desc_key" : "kms.GetParametersForImport.desc"
+}
