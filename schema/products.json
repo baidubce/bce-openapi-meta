@@ -410,5 +410,19 @@
     "endpoint" : {
       "bj" : "aw-harness.bj.baidubce.com"
     }
+  }, {
+    "code" : "waf",
+    "protocol" : "HTTP",
+    "endpoint" : {
+      "bd" : "waf.bd.baidubce.com",
+      "bj" : "waf.bj.baidubce.com",
+      "cd" : "waf.cd.baidubce.com",
+      "fwh" : "waf.fwh.baidubce.com",
+      "gz" : "waf.gz.baidubce.com",
+      "hkg" : "waf.hkg.baidubce.com",
+      "nj" : "waf.nj.baidubce.com",
+      "su" : "waf.su.baidubce.com",
+      "yq" : "waf.yq.baidubce.com"
+    }
   } ]
 }

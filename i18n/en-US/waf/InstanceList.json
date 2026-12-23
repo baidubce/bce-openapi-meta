@@ -1,0 +1,11 @@
+{
+  "InstanceList" : {
+    "domain" : "Specifies the subdomain to query",
+    "pageNo" : "Specifies the page number to query",
+    "pageSize" : "Specifies the number of items returned per page",
+    "status" : "Status: 0 all, 1 not configured, 2 running, 3 service stopped, 4 about to expire",
+    "instanceName" : "",
+    "instanceId" : "",
+    "wafType" : "WAF type: Load Balancer (native), SaaS, CDN"
+  }
+}

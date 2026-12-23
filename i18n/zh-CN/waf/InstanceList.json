@@ -1,0 +1,11 @@
+{
+  "InstanceList" : {
+    "domain" : "指定查询的子域名",
+    "pageNo" : "指定查询的页码",
+    "pageSize" : "指定每页返回的数量",
+    "status" : "状态 0全部，1未配置，2运行中，3已停服，4即将到期",
+    "instanceName" : "",
+    "instanceId" : "",
+    "wafType" : "负载均衡 native，saas，cdn"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name" : "InstanceList",
+  "method" : "GET",
+  "uri" : "/v{version}/waf/instance/list",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "domain",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "waf.InstanceList.domain"
+  }, {
+    "name" : "pageNo",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "waf.InstanceList.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "waf.InstanceList.pageSize"
+  }, {
+    "name" : "status",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "waf.InstanceList.status"
+  }, {
+    "name" : "instanceName",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "waf.InstanceList.instanceName"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "waf.InstanceList.instanceId"
+  }, {
+    "name" : "wafType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "waf.InstanceList.wafType"
+  } ],
+  "desc_key" : "waf.InstanceList.desc"
+}

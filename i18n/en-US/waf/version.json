@@ -1,0 +1,12 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "waf",
+  "apis" : {
+    "InstanceList" : {
+      "title" : "instanceList",
+      "summary" : "instanceList",
+      "product_sub_category_name" : "默认分组"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "WEB应用防火墙",
+  "apis" : {
+    "InstanceList" : {
+      "title" : "实例列表",
+      "summary" : "实例列表",
+      "product_sub_category_name" : "默认分组"
+    }
+  }
+}
