@@ -3,41 +3,41 @@
   "method" : "POST",
   "uri" : "/?action=Sign",
   "parameters" : [ {
-    "name" : "`action`",
+    "name" : "action",
     "type" : "String",
     "required" : true,
     "position" : "QUERY",
-    "desc_key" : "kms.Sign.`action`"
+    "desc_key" : "kms.Sign.action"
   }, {
-    "name" : "`keyId`",
+    "name" : "keyId",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.Sign.`keyId`"
+    "desc_key" : "kms.Sign.keyId"
   }, {
-    "name" : "`algorithm`",
+    "name" : "algorithm",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.Sign.`algorithm`"
+    "desc_key" : "kms.Sign.algorithm"
   }, {
-    "name" : "`message`",
+    "name" : "message",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.Sign.`message`"
+    "desc_key" : "kms.Sign.message"
   }, {
-    "name" : "`keyVersion`",
+    "name" : "keyVersion",
     "type" : "String",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.Sign.`keyVersion`"
+    "desc_key" : "kms.Sign.keyVersion"
   }, {
-    "name" : "`messageType`",
+    "name" : "messageType",
     "type" : "String",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.Sign.`messageType`"
+    "desc_key" : "kms.Sign.messageType"
   } ],
   "desc_key" : "kms.Sign.desc"
 }

@@ -3,9 +3,24 @@
   "style" : "rpc",
   "description" : "密钥管理系统",
   "apis" : {
+    "GetSecretValue" : {
+      "title" : "获取指定凭据的值",
+      "summary" : "获取指定凭据的值",
+      "product_sub_category_name" : "凭据"
+    },
+    "PutSecretValue" : {
+      "title" : "写入指定凭据的值",
+      "summary" : "写入指定凭据的值",
+      "product_sub_category_name" : "凭据"
+    },
     "EnableRotation" : {
       "title" : "设置指定密钥的轮转",
       "summary" : "设置指定密钥的轮转",
+      "product_sub_category_name" : "密钥"
+    },
+    "DescribeKey" : {
+      "title" : "查询指定CMK元数据",
+      "summary" : "查询指定CMK元数据",
       "product_sub_category_name" : "密钥"
     },
     "CreateKey" : {
@@ -13,9 +28,9 @@
       "summary" : "创建主密钥（CMK）",
       "product_sub_category_name" : "密钥"
     },
-    "DescribeKey" : {
-      "title" : "查询指定CMK元数据",
-      "summary" : "查询指定CMK元数据",
+    "ScheduleKeyDeletion" : {
+      "title" : "安排删除指定 CMK",
+      "summary" : "安排删除指定 CMK",
       "product_sub_category_name" : "密钥"
     },
     "EnableKey" : {
@@ -26,11 +41,6 @@
     "DisableKey" : {
       "title" : "将指定 CMK 置为 disabled",
       "summary" : "将指定 CMK 置为 disabled",
-      "product_sub_category_name" : "密钥"
-    },
-    "ScheduleKeyDeletion" : {
-      "title" : "安排删除指定 CMK",
-      "summary" : "安排删除指定 CMK",
       "product_sub_category_name" : "密钥"
     },
     "CancelKeyDeletion" : {
@@ -48,11 +58,6 @@
       "summary" : "导入对称密钥材料",
       "product_sub_category_name" : "密钥"
     },
-    "ListSecrets" : {
-      "title" : "列举凭据",
-      "summary" : "列举凭据",
-      "product_sub_category_name" : "凭据"
-    },
     "ImportAsymmetricKey" : {
       "title" : "导入非对称密钥材料",
       "summary" : "导入非对称密钥材料",
@@ -62,11 +67,6 @@
       "title" : "使用指定 CMK 加密明文",
       "summary" : "使用指定 CMK 加密明文",
       "product_sub_category_name" : "密钥"
-    },
-    "GetSecretInfo" : {
-      "title" : "获取凭据元数据",
-      "summary" : "获取凭据元数据",
-      "product_sub_category_name" : "凭据"
     },
     "Decrypt" : {
       "title" : "使用指定 CMK 解密密文",
@@ -88,24 +88,24 @@
       "summary" : "使用指定 CMK 签名",
       "product_sub_category_name" : "密钥"
     },
-    "GetSecretValue" : {
-      "title" : "获取指定凭据的值",
-      "summary" : "获取指定凭据的值",
-      "product_sub_category_name" : "凭据"
-    },
     "Verify" : {
       "title" : "使用指定 CMK 验证签名",
       "summary" : "使用指定 CMK 验证签名",
       "product_sub_category_name" : "密钥"
     },
-    "PutSecretValue" : {
-      "title" : "写入指定凭据的值",
-      "summary" : "写入指定凭据的值",
-      "product_sub_category_name" : "凭据"
-    },
     "CreateSecret" : {
       "title" : "创建凭据",
       "summary" : "创建凭据",
+      "product_sub_category_name" : "凭据"
+    },
+    "ListSecrets" : {
+      "title" : "列举凭据",
+      "summary" : "列举凭据",
+      "product_sub_category_name" : "凭据"
+    },
+    "GetSecretInfo" : {
+      "title" : "获取凭据元数据",
+      "summary" : "获取凭据元数据",
       "product_sub_category_name" : "凭据"
     }
   }

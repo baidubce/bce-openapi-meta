@@ -3,9 +3,24 @@
   "style" : "rpc",
   "description" : "kms",
   "apis" : {
+    "GetSecretValue" : {
+      "title" : "getSecretValue",
+      "summary" : "getSecretValue",
+      "product_sub_category_name" : "凭据"
+    },
+    "PutSecretValue" : {
+      "title" : "putSecretValue",
+      "summary" : "putSecretValue",
+      "product_sub_category_name" : "凭据"
+    },
     "EnableRotation" : {
       "title" : "enableRotation",
       "summary" : "enableRotation",
+      "product_sub_category_name" : "密钥"
+    },
+    "DescribeKey" : {
+      "title" : "describeKey",
+      "summary" : "describeKey",
       "product_sub_category_name" : "密钥"
     },
     "CreateKey" : {
@@ -13,9 +28,9 @@
       "summary" : "createKey",
       "product_sub_category_name" : "密钥"
     },
-    "DescribeKey" : {
-      "title" : "describeKey",
-      "summary" : "describeKey",
+    "ScheduleKeyDeletion" : {
+      "title" : "scheduleKeyDeletion",
+      "summary" : "scheduleKeyDeletion",
       "product_sub_category_name" : "密钥"
     },
     "EnableKey" : {
@@ -26,11 +41,6 @@
     "DisableKey" : {
       "title" : "disableKey",
       "summary" : "disableKey",
-      "product_sub_category_name" : "密钥"
-    },
-    "ScheduleKeyDeletion" : {
-      "title" : "scheduleKeyDeletion",
-      "summary" : "scheduleKeyDeletion",
       "product_sub_category_name" : "密钥"
     },
     "CancelKeyDeletion" : {
@@ -48,11 +58,6 @@
       "summary" : "importKey",
       "product_sub_category_name" : "密钥"
     },
-    "ListSecrets" : {
-      "title" : "listSecrets",
-      "summary" : "listSecrets",
-      "product_sub_category_name" : "凭据"
-    },
     "ImportAsymmetricKey" : {
       "title" : "importAsymmetricKey",
       "summary" : "importAsymmetricKey",
@@ -62,11 +67,6 @@
       "title" : "encrypt",
       "summary" : "encrypt",
       "product_sub_category_name" : "密钥"
-    },
-    "GetSecretInfo" : {
-      "title" : "getSecretInfo",
-      "summary" : "getSecretInfo",
-      "product_sub_category_name" : "凭据"
     },
     "Decrypt" : {
       "title" : "decrypt",
@@ -88,24 +88,24 @@
       "summary" : "sign",
       "product_sub_category_name" : "密钥"
     },
-    "GetSecretValue" : {
-      "title" : "getSecretValue",
-      "summary" : "getSecretValue",
-      "product_sub_category_name" : "凭据"
-    },
     "Verify" : {
       "title" : "verify",
       "summary" : "verify",
       "product_sub_category_name" : "密钥"
     },
-    "PutSecretValue" : {
-      "title" : "putSecretValue",
-      "summary" : "putSecretValue",
-      "product_sub_category_name" : "凭据"
-    },
     "CreateSecret" : {
       "title" : "createSecret",
       "summary" : "createSecret",
+      "product_sub_category_name" : "凭据"
+    },
+    "ListSecrets" : {
+      "title" : "listSecrets",
+      "summary" : "listSecrets",
+      "product_sub_category_name" : "凭据"
+    },
+    "GetSecretInfo" : {
+      "title" : "getSecretInfo",
+      "summary" : "getSecretInfo",
       "product_sub_category_name" : "凭据"
     }
   }

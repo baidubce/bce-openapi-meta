@@ -1,21 +1,12 @@
 {
   "ImportAsymmetricKey" : {
-    "`action`" : "Fixed as `ImportAsymmetricKey`.",
-    "`keyId`" : "CMK ID.",
-    "`importToken`" : "Import token.",
-    "`encryptedKeyEncryptionKey`" : "Ciphertext of the envelope key after encrypting with the wrapping key, Base64-encoded.",
-    "`asymmetricKeySpec`" : "Asymmetric key spec; the official site lists `RSA_1024`, `RSA_2048`, `RSA_4096`, `SM2_256`.",
-    "`asymmetricKeyUsage`" : "Key usage; the official example is `ENCRYPT_DECRYPT`.",
-    "`encryptedRsaKey`" : "RSA key material object.",
-    "`encryptedRsaKey.publicKeyDer`" : "DER-encoded public key, Base64-encoded.",
-    "`encryptedRsaKey.encryptedD`" : "Envelope-key-encrypted result of the RSA private key's D component, Base64-encoded.",
-    "`encryptedRsaKey.encryptedP`" : "Envelope-key-encrypted result of the RSA private key's P component, Base64-encoded.",
-    "`encryptedRsaKey.encryptedQ`" : "Envelope-key-encrypted result of the RSA private key's Q component, Base64-encoded.",
-    "`encryptedRsaKey.encryptedDp`" : "Envelope-key-encrypted result of the RSA private key's Dp component, Base64-encoded.",
-    "`encryptedRsaKey.encryptedDq`" : "Envelope-key-encrypted result of the RSA private key's Dq component, Base64-encoded.",
-    "`encryptedRsaKey.encryptedQinv`" : "Envelope-key-encrypted result of the RSA private key's Qinv component, Base64-encoded.",
-    "`encryptedSm2Key`" : "SM2 key material object.",
-    "`encryptedSm2Key.publicKeyDer`" : "DER-encoded public key, Base64-encoded.",
-    "`encryptedSm2Key.encryptedPrivateKey`" : "Envelope-key-encrypted result of the private key, Base64-encoded."
+    "action" : "Fixed to `ImportAsymmetricKey`.",
+    "keyId" : "CMK ID.",
+    "importToken" : "Import token.",
+    "encryptedKeyEncryptionKey" : "Base64-encoded ciphertext of the envelope key encrypted by the wrapping key.",
+    "asymmetricKeySpec" : "Asymmetric key spec; the official site lists `RSA_1024`, `RSA_2048`, `RSA_4096`, `SM2_256`.",
+    "asymmetricKeyUsage" : "Key usage; the official site example is `ENCRYPT_DECRYPT`.",
+    "encryptedRsaKey" : "RSA key material object.",
+    "encryptedSm2Key" : "SM2 key material object."
   }
 }

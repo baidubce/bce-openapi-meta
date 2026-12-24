@@ -3,47 +3,47 @@
   "method" : "POST",
   "uri" : "/?action=Verify",
   "parameters" : [ {
-    "name" : "`action`",
+    "name" : "action",
     "type" : "String",
     "required" : true,
     "position" : "QUERY",
-    "desc_key" : "kms.Verify.`action`"
+    "desc_key" : "kms.Verify.action"
   }, {
-    "name" : "`keyId`",
+    "name" : "keyId",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.Verify.`keyId`"
+    "desc_key" : "kms.Verify.keyId"
   }, {
-    "name" : "`algorithm`",
+    "name" : "algorithm",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.Verify.`algorithm`"
+    "desc_key" : "kms.Verify.algorithm"
   }, {
-    "name" : "`signature`",
+    "name" : "signature",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.Verify.`signature`"
+    "desc_key" : "kms.Verify.signature"
   }, {
-    "name" : "`message`",
+    "name" : "message",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.Verify.`message`"
+    "desc_key" : "kms.Verify.message"
   }, {
-    "name" : "`keyVersion`",
+    "name" : "keyVersion",
     "type" : "String",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.Verify.`keyVersion`"
+    "desc_key" : "kms.Verify.keyVersion"
   }, {
-    "name" : "`messageType`",
+    "name" : "messageType",
     "type" : "String",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.Verify.`messageType`"
+    "desc_key" : "kms.Verify.messageType"
   } ],
   "desc_key" : "kms.Verify.desc"
 }

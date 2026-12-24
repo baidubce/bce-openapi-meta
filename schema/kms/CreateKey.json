@@ -3,47 +3,47 @@
   "method" : "POST",
   "uri" : "/?action=CreateKey",
   "parameters" : [ {
-    "name" : "`action`",
+    "name" : "action",
     "type" : "String",
     "required" : true,
     "position" : "QUERY",
-    "desc_key" : "kms.CreateKey.`action`"
+    "desc_key" : "kms.CreateKey.action"
   }, {
-    "name" : "`keySpec`",
+    "name" : "keySpec",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.CreateKey.`keySpec`"
+    "desc_key" : "kms.CreateKey.keySpec"
   }, {
-    "name" : "`protectedBy`",
+    "name" : "protectedBy",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.CreateKey.`protectedBy`"
+    "desc_key" : "kms.CreateKey.protectedBy"
   }, {
-    "name" : "`origin`",
+    "name" : "origin",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.CreateKey.`origin`"
+    "desc_key" : "kms.CreateKey.origin"
   }, {
-    "name" : "`description`",
+    "name" : "description",
     "type" : "String",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.CreateKey.`description`"
+    "desc_key" : "kms.CreateKey.description"
   }, {
-    "name" : "`keyUsage`",
+    "name" : "keyUsage",
     "type" : "String",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.CreateKey.`keyUsage`"
+    "desc_key" : "kms.CreateKey.keyUsage"
   }, {
-    "name" : "`rotateCycle`",
+    "name" : "rotateCycle",
     "type" : "Integer",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.CreateKey.`rotateCycle`"
+    "desc_key" : "kms.CreateKey.rotateCycle"
   } ],
   "desc_key" : "kms.CreateKey.desc"
 }

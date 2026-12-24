@@ -3,17 +3,17 @@
   "method" : "POST",
   "uri" : "/?action=CancelKeyDeletion",
   "parameters" : [ {
-    "name" : "`action`",
+    "name" : "action",
     "type" : "String",
     "required" : true,
     "position" : "QUERY",
-    "desc_key" : "kms.CancelKeyDeletion.`action`"
+    "desc_key" : "kms.CancelKeyDeletion.action"
   }, {
-    "name" : "`keyId`",
+    "name" : "keyId",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.CancelKeyDeletion.`keyId`"
+    "desc_key" : "kms.CancelKeyDeletion.keyId"
   } ],
   "desc_key" : "kms.CancelKeyDeletion.desc"
 }

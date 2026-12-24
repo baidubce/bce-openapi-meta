@@ -1,6 +1,6 @@
 {
   "EnableKey" : {
-    "`action`" : "Fixed to `EnableKey`.",
-    "`keyId`" : "CMK ID."
+    "action" : "Fixed as `EnableKey`.",
+    "keyId" : "CMK ID."
   }
 }

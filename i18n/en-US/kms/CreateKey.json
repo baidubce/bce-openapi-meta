@@ -1,11 +1,11 @@
 {
   "CreateKey" : {
-    "`action`" : "Fixed to `CreateKey`.",
-    "`keySpec`" : "Key type. The official site lists `BAIDU_AES_256`, `AES_128`, `AES_256`, `SM1_128`, `SM4_128`, `RSA_1024`, `RSA_2048`, `RSA_4096`, `SM2_256`.",
-    "`protectedBy`" : "Protection level: `SOFTWARE` or `HSM`.",
-    "`origin`" : "Origin: `BAIDU_KMS` or `EXTERNAL`.",
-    "`description`" : "Key description.",
-    "`keyUsage`" : "Key usage; the CLI sends `ENCRYPT_DECRYPT` by default.",
-    "`rotateCycle`" : "Rotation cycle, 7–365 days."
+    "action" : "Fixed as `CreateKey`.",
+    "keySpec" : "Key type. The official site lists `BAIDU_AES_256`, `AES_128`, `AES_256`, `SM1_128`, `SM4_128`, `RSA_1024`, `RSA_2048`, `RSA_4096`, `SM2_256`.",
+    "protectedBy" : "Protection level: `SOFTWARE` or `HSM`.",
+    "origin" : "Origin: `BAIDU_KMS` or `EXTERNAL`.",
+    "description" : "Key description.",
+    "keyUsage" : "Key usage. The CLI sends `ENCRYPT_DECRYPT` by default.",
+    "rotateCycle" : "Rotation period, 7–365 days."
   }
 }

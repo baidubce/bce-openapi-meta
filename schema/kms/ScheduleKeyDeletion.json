@@ -3,23 +3,23 @@
   "method" : "POST",
   "uri" : "/?action=ScheduleKeyDeletion",
   "parameters" : [ {
-    "name" : "`action`",
+    "name" : "action",
     "type" : "String",
     "required" : true,
     "position" : "QUERY",
-    "desc_key" : "kms.ScheduleKeyDeletion.`action`"
+    "desc_key" : "kms.ScheduleKeyDeletion.action"
   }, {
-    "name" : "`keyId`",
+    "name" : "keyId",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.ScheduleKeyDeletion.`keyId`"
+    "desc_key" : "kms.ScheduleKeyDeletion.keyId"
   }, {
-    "name" : "`pendingWindowInDays`",
+    "name" : "pendingWindowInDays",
     "type" : "Integer",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.ScheduleKeyDeletion.`pendingWindowInDays`"
+    "desc_key" : "kms.ScheduleKeyDeletion.pendingWindowInDays"
   } ],
   "desc_key" : "kms.ScheduleKeyDeletion.desc"
 }

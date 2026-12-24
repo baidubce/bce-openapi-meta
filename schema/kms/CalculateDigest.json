@@ -3,47 +3,47 @@
   "method" : "POST",
   "uri" : "/?action=CalculateDigest",
   "parameters" : [ {
-    "name" : "`action`",
+    "name" : "action",
     "type" : "String",
     "required" : true,
     "position" : "QUERY",
-    "desc_key" : "kms.CalculateDigest.`action`"
+    "desc_key" : "kms.CalculateDigest.action"
   }, {
-    "name" : "`keyId`",
+    "name" : "keyId",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.CalculateDigest.`keyId`"
+    "desc_key" : "kms.CalculateDigest.keyId"
   }, {
-    "name" : "`message`",
+    "name" : "message",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.CalculateDigest.`message`"
+    "desc_key" : "kms.CalculateDigest.message"
   }, {
-    "name" : "`algorithm`",
+    "name" : "algorithm",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.CalculateDigest.`algorithm`"
+    "desc_key" : "kms.CalculateDigest.algorithm"
   }, {
-    "name" : "`messageNum`",
+    "name" : "messageNum",
     "type" : "Integer",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.CalculateDigest.`messageNum`"
+    "desc_key" : "kms.CalculateDigest.messageNum"
   }, {
-    "name" : "`messageSum`",
+    "name" : "messageSum",
     "type" : "Integer",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.CalculateDigest.`messageSum`"
+    "desc_key" : "kms.CalculateDigest.messageSum"
   }, {
-    "name" : "`hashContextIn`",
+    "name" : "hashContextIn",
     "type" : "String",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.CalculateDigest.`hashContextIn`"
+    "desc_key" : "kms.CalculateDigest.hashContextIn"
   } ],
   "desc_key" : "kms.CalculateDigest.desc"
 }

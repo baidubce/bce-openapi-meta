@@ -1,10 +1,10 @@
 {
   "Sign" : {
-    "`action`" : "Fixed as `Sign`.",
-    "`keyId`" : "Asymmetric CMK ID.",
-    "`algorithm`" : "Signature algorithm; the official site lists `RSA_PKCS1_SHA_256`, `SM2DSA`, etc.",
-    "`message`" : "Base64-encoded original message or digest. The original message must not exceed 4096 bytes after Base64 encoding; the digest must be 32 bytes before Base64 encoding.",
-    "`keyVersion`" : "Key version; the current version is used if omitted.",
-    "`messageType`" : "`RAW` or `DIGEST`; defaults to `RAW` if omitted."
+    "action" : "Fixed to `Sign`.",
+    "keyId" : "Asymmetric CMK ID.",
+    "algorithm" : "Signature algorithm; the official website lists `RSA_PKCS1_SHA_256`, `SM2DSA`, etc.",
+    "message" : "Base64-encoded message or digest. The Base64-encoded message must not exceed 4096 bytes; the digest must be 32 bytes before Base64 encoding.",
+    "keyVersion" : "Key version; if omitted, the current version is used.",
+    "messageType" : "`RAW` or `DIGEST`; defaults to `RAW` if omitted."
   }
 }

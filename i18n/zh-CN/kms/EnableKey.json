@@ -1,6 +1,6 @@
 {
   "EnableKey" : {
-    "`action`" : "固定为 `EnableKey`。",
-    "`keyId`" : "CMK ID。"
+    "action" : "固定为 `EnableKey`。",
+    "keyId" : "CMK ID。"
   }
 }

@@ -1,6 +1,6 @@
 {
   "DescribeKey" : {
-    "`action`" : "Fixed to `DescribeKey`.",
-    "`keyId`" : "CMK ID."
+    "action" : "Fixed to `DescribeKey`.",
+    "keyId" : "CMK ID."
   }
 }

@@ -3,29 +3,29 @@
   "method" : "POST",
   "uri" : "/?action=GenerateDataKey",
   "parameters" : [ {
-    "name" : "`action`",
+    "name" : "action",
     "type" : "String",
     "required" : true,
     "position" : "QUERY",
-    "desc_key" : "kms.GenerateDataKey.`action`"
+    "desc_key" : "kms.GenerateDataKey.action"
   }, {
-    "name" : "`keyId`",
+    "name" : "keyId",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.GenerateDataKey.`keyId`"
+    "desc_key" : "kms.GenerateDataKey.keyId"
   }, {
-    "name" : "`keySpec`",
+    "name" : "keySpec",
     "type" : "String",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.GenerateDataKey.`keySpec`"
+    "desc_key" : "kms.GenerateDataKey.keySpec"
   }, {
-    "name" : "`numberOfBytes`",
+    "name" : "numberOfBytes",
     "type" : "Integer",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.GenerateDataKey.`numberOfBytes`"
+    "desc_key" : "kms.GenerateDataKey.numberOfBytes"
   } ],
   "desc_key" : "kms.GenerateDataKey.desc"
 }

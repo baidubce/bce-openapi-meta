@@ -1,11 +1,11 @@
 {
   "CalculateDigest" : {
-    "`action`" : "Fixed value `CalculateDigest`.",
-    "`keyId`" : "CMK ID.",
-    "`message`" : "Base64-encoded message; length does not exceed 4096 per the official documentation.",
-    "`algorithm`" : "Hash algorithm; currently only `SM3` is supported.",
-    "`messageNum`" : "Current packet number.",
-    "`messageSum`" : "Total number of packets.",
-    "`hashContextIn`" : "Context returned by the previous packet."
+    "action" : "Fixed as `CalculateDigest`.",
+    "keyId" : "CMK ID.",
+    "message" : "Base64-encoded message; the official documentation states the length must not exceed 4096.",
+    "algorithm" : "Hash algorithm; the official documentation currently supports only `SM3`.",
+    "messageNum" : "The sequence number of the current data packet.",
+    "messageSum" : "The total number of data packets.",
+    "hashContextIn" : "The context returned by the previous data packet."
   }
 }

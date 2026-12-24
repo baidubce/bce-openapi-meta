@@ -1,9 +1,9 @@
 {
   "GetParametersForImport" : {
-    "`action`" : "固定为 `GetParametersForImport`。",
-    "`keyId`" : "已创建且等待导入材料的 CMK ID。",
-    "`wrappingAlgorithm`" : "包装算法；官网示例为 `RSAES_PKCS1_V1_5`。",
-    "`wrappingKeySpec`" : "包装公钥规格；官网示例为 `RSA_2048`。",
-    "`publicKeyEncoding`" : "公钥编码：`RAW_HEX`（官网默认）、`BASE64` 或 `PEM`。CLI schema 不设置默认值。"
+    "action" : "固定为 `GetParametersForImport`。",
+    "keyId" : "已创建且等待导入材料的 CMK ID。",
+    "wrappingAlgorithm" : "包装算法；官网示例为 `RSAES_PKCS1_V1_5`。",
+    "wrappingKeySpec" : "包装公钥规格；官网示例为 `RSA_2048`。",
+    "publicKeyEncoding" : "公钥编码：`RAW_HEX`（官网默认）、`BASE64` 或 `PEM`。CLI schema 不设置默认值。"
   }
 }

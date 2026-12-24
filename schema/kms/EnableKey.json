@@ -3,17 +3,17 @@
   "method" : "POST",
   "uri" : "/?action=EnableKey",
   "parameters" : [ {
-    "name" : "`action`",
+    "name" : "action",
     "type" : "String",
     "required" : true,
     "position" : "QUERY",
-    "desc_key" : "kms.EnableKey.`action`"
+    "desc_key" : "kms.EnableKey.action"
   }, {
-    "name" : "`keyId`",
+    "name" : "keyId",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.EnableKey.`keyId`"
+    "desc_key" : "kms.EnableKey.keyId"
   } ],
   "desc_key" : "kms.EnableKey.desc"
 }

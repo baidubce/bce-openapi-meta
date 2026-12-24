@@ -3,17 +3,17 @@
   "method" : "POST",
   "uri" : "/?action=DescribeKey",
   "parameters" : [ {
-    "name" : "`action`",
+    "name" : "action",
     "type" : "String",
     "required" : true,
     "position" : "QUERY",
-    "desc_key" : "kms.DescribeKey.`action`"
+    "desc_key" : "kms.DescribeKey.action"
   }, {
-    "name" : "`keyId`",
+    "name" : "keyId",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.DescribeKey.`keyId`"
+    "desc_key" : "kms.DescribeKey.keyId"
   } ],
   "desc_key" : "kms.DescribeKey.desc"
 }

@@ -3,23 +3,23 @@
   "method" : "POST",
   "uri" : "/?action=EnableRotation",
   "parameters" : [ {
-    "name" : "`action`",
+    "name" : "action",
     "type" : "String",
     "required" : true,
     "position" : "QUERY",
-    "desc_key" : "kms.EnableRotation.`action`"
+    "desc_key" : "kms.EnableRotation.action"
   }, {
-    "name" : "`keyId`",
+    "name" : "keyId",
     "type" : "String",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.EnableRotation.`keyId`"
+    "desc_key" : "kms.EnableRotation.keyId"
   }, {
-    "name" : "`rotateCycle`",
+    "name" : "rotateCycle",
     "type" : "Integer",
     "required" : true,
     "position" : "BODY",
-    "desc_key" : "kms.EnableRotation.`rotateCycle`"
+    "desc_key" : "kms.EnableRotation.rotateCycle"
   } ],
   "desc_key" : "kms.EnableRotation.desc"
 }

@@ -1,21 +1,12 @@
 {
   "ImportAsymmetricKey" : {
-    "`action`" : "固定为 `ImportAsymmetricKey`。",
-    "`keyId`" : "CMK ID。",
-    "`importToken`" : "导入令牌。",
-    "`encryptedKeyEncryptionKey`" : "包装密钥加密后的信封密钥密文，Base64 编码。",
-    "`asymmetricKeySpec`" : "非对称密钥规格；官网列出 `RSA_1024`、`RSA_2048`、`RSA_4096`、`SM2_256`。",
-    "`asymmetricKeyUsage`" : "密钥用途；官网示例为 `ENCRYPT_DECRYPT`。",
-    "`encryptedRsaKey`" : "RSA 密钥材料对象。",
-    "`encryptedRsaKey.publicKeyDer`" : "公钥 DER 编码，Base64 编码。",
-    "`encryptedRsaKey.encryptedD`" : "RSA 私钥 D 分量的信封密钥加密结果，Base64 编码。",
-    "`encryptedRsaKey.encryptedP`" : "RSA 私钥 P 分量的信封密钥加密结果，Base64 编码。",
-    "`encryptedRsaKey.encryptedQ`" : "RSA 私钥 Q 分量的信封密钥加密结果，Base64 编码。",
-    "`encryptedRsaKey.encryptedDp`" : "RSA 私钥 Dp 分量的信封密钥加密结果，Base64 编码。",
-    "`encryptedRsaKey.encryptedDq`" : "RSA 私钥 Dq 分量的信封密钥加密结果，Base64 编码。",
-    "`encryptedRsaKey.encryptedQinv`" : "RSA 私钥 Qinv 分量的信封密钥加密结果，Base64 编码。",
-    "`encryptedSm2Key`" : "SM2 密钥材料对象。",
-    "`encryptedSm2Key.publicKeyDer`" : "公钥 DER 编码，Base64 编码。",
-    "`encryptedSm2Key.encryptedPrivateKey`" : "私钥的信封密钥加密结果，Base64 编码。"
+    "action" : "固定为 `ImportAsymmetricKey`。",
+    "keyId" : "CMK ID。",
+    "importToken" : "导入令牌。",
+    "encryptedKeyEncryptionKey" : "包装密钥加密后的信封密钥密文，Base64 编码。",
+    "asymmetricKeySpec" : "非对称密钥规格；官网列出 `RSA_1024`、`RSA_2048`、`RSA_4096`、`SM2_256`。",
+    "asymmetricKeyUsage" : "密钥用途；官网示例为 `ENCRYPT_DECRYPT`。",
+    "encryptedRsaKey" : "RSA 密钥材料对象。",
+    "encryptedSm2Key" : "SM2 密钥材料对象。"
   }
 }

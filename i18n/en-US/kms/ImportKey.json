@@ -1,10 +1,10 @@
 {
   "ImportKey" : {
-    "`action`" : "Fixed to `ImportKey`.",
-    "`keyId`" : "CMK ID.",
-    "`importToken`" : "The import token returned by `GetParametersForImport`.",
-    "`encryptedKey`" : "Key material encrypted with the wrapping public key, Base64-encoded.",
-    "`keySpec`" : "Key spec; the official site lists `AES_128`, `AES_256`, `SM1`, `SM4`.",
-    "`keyUsage`" : "Key usage; the official site lists `ENCRYPT_DECRYPT`."
+    "action" : "Fixed as `ImportKey`.",
+    "keyId" : "CMK ID.",
+    "importToken" : "The import token returned by `GetParametersForImport`.",
+    "encryptedKey" : "Key material encrypted with the wrapping public key, Base64-encoded.",
+    "keySpec" : "Key spec; the official site lists `AES_128`, `AES_256`, `SM1`, and `SM4`.",
+    "keyUsage" : "Key usage; the official site lists `ENCRYPT_DECRYPT`."
   }
 }
