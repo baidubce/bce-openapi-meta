@@ -5,679 +5,848 @@
   "apis" : {
     "AddAclRule" : {
       "title" : "添加ACL规则",
-      "summary" : "添加ACL规则"
+      "summary" : "添加ACL规则",
+      "product_sub_category_name" : "ACL"
     },
     "DeleteIpv6GatewayEgressOnlyRule" : {
       "title" : "删除IPv6只出不进策略",
-      "summary" : "删除IPv6只出不进策略"
+      "summary" : "删除IPv6只出不进策略",
+      "product_sub_category_name" : "IPv6网关"
     },
     "GetNat" : {
       "title" : "查询NAT网关详情",
-      "summary" : "查询NAT网关详情"
+      "summary" : "查询NAT网关详情",
+      "product_sub_category_name" : "NAT"
     },
     "AuthorizeEnterpriseSecurityGroupRules" : {
       "title" : "授权企业安全组规则",
-      "summary" : "授权企业安全组规则"
+      "summary" : "授权企业安全组规则",
+      "product_sub_category_name" : "企业安全组"
     },
     "QueryEnterpriseSecurityGroupList" : {
       "title" : "查询企业安全组列表",
-      "summary" : "查询企业安全组列表"
-    },
-    "AddEniIp" : {
-      "title" : "增加弹性网卡辅助IP",
-      "summary" : "增加弹性网卡辅助IP"
+      "summary" : "查询企业安全组列表",
+      "product_sub_category_name" : "企业安全组"
     },
     "DeleteEniIp" : {
       "title" : "删除弹性网卡辅助IP",
-      "summary" : "删除弹性网卡辅助IP"
+      "summary" : "删除弹性网卡辅助IP",
+      "product_sub_category_name" : "弹性网卡"
     },
     "BatchDeleteEniIp" : {
       "title" : "批量删除弹性网卡内网IP",
-      "summary" : "批量删除弹性网卡内网IP"
+      "summary" : "批量删除弹性网卡内网IP",
+      "product_sub_category_name" : "弹性网卡"
     },
     "CreatePeerConn" : {
       "title" : "创建对等连接",
-      "summary" : "创建对等连接"
+      "summary" : "创建对等连接",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "BindEniEip" : {
       "title" : "弹性网卡绑定EIP",
-      "summary" : "弹性网卡绑定EIP"
+      "summary" : "弹性网卡绑定EIP",
+      "product_sub_category_name" : "弹性网卡"
     },
     "DeleteAclRule" : {
       "title" : "删除ACL规则",
-      "summary" : "删除ACL规则"
+      "summary" : "删除ACL规则",
+      "product_sub_category_name" : "ACL"
     },
     "UnbindEniEip" : {
       "title" : "弹性网卡解绑EIP",
-      "summary" : "弹性网卡解绑EIP"
+      "summary" : "弹性网卡解绑EIP",
+      "product_sub_category_name" : "弹性网卡"
     },
     "UpdateAclRules" : {
       "title" : "更新ACL规则",
-      "summary" : "更新ACL规则"
+      "summary" : "更新ACL规则",
+      "product_sub_category_name" : "ACL"
     },
     "ReleasePeerConn" : {
       "title" : "释放对等连接",
-      "summary" : "释放对等连接"
+      "summary" : "释放对等连接",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "BatchAddEniIp" : {
       "title" : "批量增加弹性网卡内网IP",
-      "summary" : "批量增加弹性网卡内网IP"
+      "summary" : "批量增加弹性网卡内网IP",
+      "product_sub_category_name" : "弹性网卡"
     },
     "UpdatePeerConnBandwidth" : {
       "title" : "对等连接带宽升降级",
-      "summary" : "对等连接带宽升降级"
+      "summary" : "对等连接带宽升降级",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "RenewPeerConn" : {
       "title" : "对等连接续费",
-      "summary" : "对等连接续费"
+      "summary" : "对等连接续费",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "OpenPeerConnSyncDns" : {
       "title" : "开启对等连接同步DNS",
-      "summary" : "开启对等连接同步DNS"
+      "summary" : "开启对等连接同步DNS",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "UnbindHaVipInstance" : {
       "title" : "高可用虚拟IP解绑实例",
-      "summary" : "高可用虚拟IP解绑实例"
+      "summary" : "高可用虚拟IP解绑实例",
+      "product_sub_category_name" : "高可用虚拟IP"
     },
     "ClosePeerConnSyncDns" : {
       "title" : "关闭对等连接同步DNS",
-      "summary" : "关闭对等连接同步DNS"
+      "summary" : "关闭对等连接同步DNS",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "UnbindHaVipEip" : {
       "title" : "高可用虚拟IP解绑EIP",
-      "summary" : "高可用虚拟IP解绑EIP"
+      "summary" : "高可用虚拟IP解绑EIP",
+      "product_sub_category_name" : "高可用虚拟IP"
+    },
+    "AddEniIp" : {
+      "title" : "增加弹性网卡辅助IP",
+      "summary" : "增加弹性网卡辅助IP",
+      "product_sub_category_name" : "弹性网卡"
     },
     "RefundPeerConn" : {
       "title" : "预付费对等连接退订",
-      "summary" : "预付费对等连接退订"
+      "summary" : "预付费对等连接退订",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "AcceptPeerConn" : {
       "title" : "接受对等连接申请",
-      "summary" : "接受对等连接申请"
+      "summary" : "接受对等连接申请",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "BindHaVipEip" : {
       "title" : "高可用虚拟IP绑定EIP",
-      "summary" : "高可用虚拟IP绑定EIP"
+      "summary" : "高可用虚拟IP绑定EIP",
+      "product_sub_category_name" : "高可用虚拟IP"
     },
     "CreateSubnet" : {
       "title" : "创建子网",
-      "summary" : "创建子网"
+      "summary" : "创建子网",
+      "product_sub_category_name" : "子网"
     },
     "RejectPeerConn" : {
       "title" : "拒绝对等连接申请",
-      "summary" : "拒绝对等连接申请"
+      "summary" : "拒绝对等连接申请",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "CreateNat" : {
       "title" : "创建NAT网关",
-      "summary" : "创建NAT网关"
+      "summary" : "创建NAT网关",
+      "product_sub_category_name" : "NAT"
     },
     "QuerySubnetList" : {
       "title" : "查询子网列表",
-      "summary" : "查询子网列表"
+      "summary" : "查询子网列表",
+      "product_sub_category_name" : "子网"
     },
     "DeleteEnterpriseSecurityGroup" : {
       "title" : "删除企业安全组",
-      "summary" : "删除企业安全组"
+      "summary" : "删除企业安全组",
+      "product_sub_category_name" : "企业安全组"
     },
     "BindHaVipInstance" : {
       "title" : "高可用虚拟IP绑定实例",
-      "summary" : "高可用虚拟IP绑定实例"
+      "summary" : "高可用虚拟IP绑定实例",
+      "product_sub_category_name" : "高可用虚拟IP"
     },
     "QuerySpecifiedSubnet" : {
       "title" : "查询指定子网",
-      "summary" : "查询指定子网"
+      "summary" : "查询指定子网",
+      "product_sub_category_name" : "子网"
     },
     "UpdatePeerConn" : {
       "title" : "更新对等连接本端接口名称和备注",
-      "summary" : "更新对等连接本端接口名称和备注"
+      "summary" : "更新对等连接本端接口名称和备注",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "UpdateSubnet" : {
       "title" : "更新子网",
-      "summary" : "更新子网"
+      "summary" : "更新子网",
+      "product_sub_category_name" : "子网"
     },
     "UpdatePeerConnDeleteProtect" : {
       "title" : "更新对等连接释放保护开关",
-      "summary" : "更新对等连接释放保护开关"
+      "summary" : "更新对等连接释放保护开关",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "DeleteEnterpriseSecurityGroupRules" : {
       "title" : "删除企业安全组规则",
-      "summary" : "删除企业安全组规则"
+      "summary" : "删除企业安全组规则",
+      "product_sub_category_name" : "企业安全组"
     },
     "DeleteSubnet" : {
       "title" : "删除子网",
-      "summary" : "删除子网"
+      "summary" : "删除子网",
+      "product_sub_category_name" : "子网"
     },
     "CreateProbe" : {
       "title" : "创建网络探测",
-      "summary" : "创建网络探测"
+      "summary" : "创建网络探测",
+      "product_sub_category_name" : "网络探测"
     },
     "CreateIpReserved" : {
       "title" : "创建预留网段",
-      "summary" : "创建预留网段"
+      "summary" : "创建预留网段",
+      "product_sub_category_name" : "子网"
     },
     "UpdateEnterpriseSecurityGroupRules" : {
       "title" : "更新企业安全组规则",
-      "summary" : "更新企业安全组规则"
+      "summary" : "更新企业安全组规则",
+      "product_sub_category_name" : "企业安全组"
     },
     "ListIpReserve" : {
       "title" : "查询预留网段列表",
-      "summary" : "查询预留网段列表"
+      "summary" : "查询预留网段列表",
+      "product_sub_category_name" : "子网"
     },
     "DeleteProbe" : {
       "title" : "删除网络探测",
-      "summary" : "删除网络探测"
+      "summary" : "删除网络探测",
+      "product_sub_category_name" : "网络探测"
     },
     "DeleteIpReserve" : {
       "title" : "删除预留网段",
-      "summary" : "删除预留网段"
+      "summary" : "删除预留网段",
+      "product_sub_category_name" : "子网"
     },
     "UpdateProbe" : {
       "title" : "更新网络探测",
-      "summary" : "更新网络探测"
+      "summary" : "更新网络探测",
+      "product_sub_category_name" : "网络探测"
     },
     "ListProbes" : {
       "title" : "查询网络探测列表",
-      "summary" : "查询网络探测列表"
+      "summary" : "查询网络探测列表",
+      "product_sub_category_name" : "网络探测"
     },
     "DeleteVpc" : {
       "title" : "删除VPC",
-      "summary" : "删除VPC"
+      "summary" : "删除VPC",
+      "product_sub_category_name" : "VPC"
     },
     "ActiveStandbySwitchover" : {
       "title" : "主备切换",
-      "summary" : "主备切换"
+      "summary" : "主备切换",
+      "product_sub_category_name" : "路由表"
     },
     "GetProbeDetail" : {
       "title" : "查询网络探测详情",
-      "summary" : "查询网络探测详情"
+      "summary" : "查询网络探测详情",
+      "product_sub_category_name" : "网络探测"
     },
     "UpdateVpc" : {
       "title" : "更新VPC",
-      "summary" : "更新VPC"
+      "summary" : "更新VPC",
+      "product_sub_category_name" : "VPC"
     },
     "QueryRoutingTable" : {
       "title" : "查询路由表",
-      "summary" : "查询路由表"
+      "summary" : "查询路由表",
+      "product_sub_category_name" : "路由表"
     },
     "UpdateDeleteProtect" : {
       "title" : "更新IPv6网关释放保护开关",
-      "summary" : "更新IPv6网关释放保护开关"
+      "summary" : "更新IPv6网关释放保护开关",
+      "product_sub_category_name" : "IPv6网关"
     },
     "QueryVpcIntranetIp" : {
       "title" : "查询VPC内网IP",
-      "summary" : "查询VPC内网IP"
+      "summary" : "查询VPC内网IP",
+      "product_sub_category_name" : "VPC"
     },
     "CloseVpcRelay" : {
       "title" : "关闭VPC中继",
-      "summary" : "关闭VPC中继"
+      "summary" : "关闭VPC中继",
+      "product_sub_category_name" : "VPC"
     },
     "OpenVpcRelay" : {
       "title" : "开启VPC中继",
-      "summary" : "开启VPC中继"
+      "summary" : "开启VPC中继",
+      "product_sub_category_name" : "VPC"
     },
     "ListPeerConn" : {
       "title" : "查询对等连接列表",
-      "summary" : "查询对等连接列表"
+      "summary" : "查询对等连接列表",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "GetVpcResourceIpInfo" : {
       "title" : "查询VPC内产品占用IP",
-      "summary" : "查询VPC内产品占用IP"
+      "summary" : "查询VPC内产品占用IP",
+      "product_sub_category_name" : "VPC"
     },
     "GetPeerConn" : {
       "title" : "查看对等连接详情",
-      "summary" : "查看对等连接详情"
-    },
-    "CreateVpn" : {
-      "title" : "创建VPN",
-      "summary" : "创建VPN"
+      "summary" : "查看对等连接详情",
+      "product_sub_category_name" : "对等连接相关接口"
     },
     "SearchForVpnDetails" : {
       "title" : "查询VPN详情",
-      "summary" : "查询VPN详情"
+      "summary" : "查询VPN详情",
+      "product_sub_category_name" : "VPN"
     },
     "UpdateVpn" : {
       "title" : "更新VPN",
-      "summary" : "更新VPN"
+      "summary" : "更新VPN",
+      "product_sub_category_name" : "VPN"
     },
     "ReleaseVpn" : {
       "title" : "释放VPN",
-      "summary" : "释放VPN"
+      "summary" : "释放VPN",
+      "product_sub_category_name" : "VPN"
     },
     "BindEip" : {
       "title" : "绑定EIP",
-      "summary" : "绑定EIP"
+      "summary" : "绑定EIP",
+      "product_sub_category_name" : "VPN"
     },
     "UnbindEip" : {
       "title" : "解绑EIP",
-      "summary" : "解绑EIP"
+      "summary" : "解绑EIP",
+      "product_sub_category_name" : "VPN"
     },
     "RenewVpn" : {
       "title" : "VPN网关续费",
-      "summary" : "VPN网关续费"
+      "summary" : "VPN网关续费",
+      "product_sub_category_name" : "VPN"
     },
     "UpdateVpnReleaseProtection" : {
       "title" : "更新VPN释放保护开关",
-      "summary" : "更新VPN释放保护开关"
-    },
-    "CreateVpnTunnel" : {
-      "title" : "创建VPN隧道",
-      "summary" : "创建VPN隧道"
+      "summary" : "更新VPN释放保护开关",
+      "product_sub_category_name" : "VPN"
     },
     "SearchVpnTunnel" : {
       "title" : "查询VPN隧道",
-      "summary" : "查询VPN隧道"
+      "summary" : "查询VPN隧道",
+      "product_sub_category_name" : "VPN"
     },
     "UpdateVpnTunnel" : {
       "title" : "更新VPN隧道",
-      "summary" : "更新VPN隧道"
+      "summary" : "更新VPN隧道",
+      "product_sub_category_name" : "VPN"
     },
     "DeleteVpnTunnel" : {
       "title" : "删除VPN隧道",
-      "summary" : "删除VPN隧道"
+      "summary" : "删除VPN隧道",
+      "product_sub_category_name" : "VPN"
     },
     "CreateUserGateway" : {
       "title" : "创建用户网关",
-      "summary" : "创建用户网关"
+      "summary" : "创建用户网关",
+      "product_sub_category_name" : "VPN"
     },
     "UserGatewayList" : {
       "title" : "用户网关列表",
-      "summary" : "用户网关列表"
+      "summary" : "用户网关列表",
+      "product_sub_category_name" : "VPN"
     },
     "UserGatewayDetails" : {
       "title" : "用户网关详情",
-      "summary" : "用户网关详情"
+      "summary" : "用户网关详情",
+      "product_sub_category_name" : "VPN"
     },
     "DeleteUserGateway" : {
       "title" : "删除用户网关",
-      "summary" : "删除用户网关"
+      "summary" : "删除用户网关",
+      "product_sub_category_name" : "VPN"
     },
     "UpdateUserGateway" : {
       "title" : "更新用户网关",
-      "summary" : "更新用户网关"
+      "summary" : "更新用户网关",
+      "product_sub_category_name" : "VPN"
     },
     "CreateSslVpnServer" : {
       "title" : "创建SSL-VPN服务端",
-      "summary" : "创建SSL-VPN服务端"
+      "summary" : "创建SSL-VPN服务端",
+      "product_sub_category_name" : "VPN"
     },
     "QuerySslVpnServer" : {
       "title" : "查询SSL-VPN服务端",
-      "summary" : "查询SSL-VPN服务端"
+      "summary" : "查询SSL-VPN服务端",
+      "product_sub_category_name" : "VPN"
     },
     "UpdateSslVpnServer" : {
       "title" : "更新SSL-VPN服务端",
-      "summary" : "更新SSL-VPN服务端"
+      "summary" : "更新SSL-VPN服务端",
+      "product_sub_category_name" : "VPN"
     },
     "DeleteSslVpnServer" : {
       "title" : "删除SSL-VPN服务端",
-      "summary" : "删除SSL-VPN服务端"
+      "summary" : "删除SSL-VPN服务端",
+      "product_sub_category_name" : "VPN"
     },
     "BatchCreateSslVpnUsers" : {
       "title" : "批量创建SSL-VPN用户",
-      "summary" : "批量创建SSL-VPN用户"
+      "summary" : "批量创建SSL-VPN用户",
+      "product_sub_category_name" : "VPN"
     },
     "UpdateSslVpnUsers" : {
       "title" : "更新SSL-VPN用户",
-      "summary" : "更新SSL-VPN用户"
+      "summary" : "更新SSL-VPN用户",
+      "product_sub_category_name" : "VPN"
     },
     "QuerySslVpnUsers" : {
       "title" : "查询SSL-VPN用户",
-      "summary" : "查询SSL-VPN用户"
-    },
-    "QueryVpnList" : {
-      "title" : "查询VPN列表",
-      "summary" : "查询VPN列表"
+      "summary" : "查询SSL-VPN用户",
+      "product_sub_category_name" : "VPN"
     },
     "DeleteSslVpnUser" : {
       "title" : "删除SSL-VPN用户",
-      "summary" : "删除SSL-VPN用户"
+      "summary" : "删除SSL-VPN用户",
+      "product_sub_category_name" : "VPN"
     },
     "DeleteIpv6Gateway" : {
       "title" : "删除Ipv6网关",
-      "summary" : "删除Ipv6网关"
+      "summary" : "删除Ipv6网关",
+      "product_sub_category_name" : "IPv6网关"
     },
     "CreateEnterpriseSecurityGroup" : {
       "title" : "创建企业安全组",
-      "summary" : "创建企业安全组"
+      "summary" : "创建企业安全组",
+      "product_sub_category_name" : "企业安全组"
     },
     "ModifyGatewayLimitRules" : {
       "title" : "修改网关限速规则",
-      "summary" : "修改网关限速规则"
+      "summary" : "修改网关限速规则",
+      "product_sub_category_name" : "网关限速规则"
     },
     "DeleteGatewayLimitRule" : {
       "title" : "删除网关限速规则",
-      "summary" : "删除网关限速规则"
+      "summary" : "删除网关限速规则",
+      "product_sub_category_name" : "网关限速规则"
     },
     "ViewGatewayLimitRules" : {
       "title" : "查看网关限速规则",
-      "summary" : "查看网关限速规则"
+      "summary" : "查看网关限速规则",
+      "product_sub_category_name" : "网关限速规则"
     },
     "QueryIpv6Gateway" : {
       "title" : "查询IPv6网关",
-      "summary" : "查询IPv6网关"
+      "summary" : "查询IPv6网关",
+      "product_sub_category_name" : "IPv6网关"
     },
     "UpdateNatReleaseProtectionSwitch" : {
       "title" : "更新NAT释放保护开关",
-      "summary" : "更新NAT释放保护开关"
+      "summary" : "更新NAT释放保护开关",
+      "product_sub_category_name" : "NAT"
     },
     "CreateGatewayLimitRules" : {
       "title" : "创建网关限速规则",
-      "summary" : "创建网关限速规则"
+      "summary" : "创建网关限速规则",
+      "product_sub_category_name" : "网关限速规则"
+    },
+    "CreateVpn" : {
+      "title" : "创建VPN",
+      "summary" : "创建VPN",
+      "product_sub_category_name" : "VPN"
+    },
+    "QueryVpnList" : {
+      "title" : "查询VPN列表",
+      "summary" : "查询VPN列表",
+      "product_sub_category_name" : "VPN"
     },
     "CreateVpc" : {
       "title" : "创建VPC",
-      "summary" : "创建VPC"
+      "summary" : "创建VPC",
+      "product_sub_category_name" : "VPC"
     },
     "ModifyNat" : {
       "title" : "更新NAT网关名称",
-      "summary" : "更新NAT网关名称"
+      "summary" : "更新NAT网关名称",
+      "product_sub_category_name" : "NAT"
     },
     "ReleaseNat" : {
       "title" : "释放NAT网关",
-      "summary" : "释放NAT网关"
+      "summary" : "释放NAT网关",
+      "product_sub_category_name" : "NAT"
     },
     "PurchaseReservedNat" : {
       "title" : "NAT网关续费",
-      "summary" : "NAT网关续费"
+      "summary" : "NAT网关续费",
+      "product_sub_category_name" : "NAT"
     },
     "UpdateSnatRule" : {
       "title" : "更新SNAT规则",
-      "summary" : "更新SNAT规则"
+      "summary" : "更新SNAT规则",
+      "product_sub_category_name" : "NAT"
     },
     "ListSnatRule" : {
       "title" : "查询SNAT规则",
-      "summary" : "查询SNAT规则"
+      "summary" : "查询SNAT规则",
+      "product_sub_category_name" : "NAT"
     },
     "UpdateDnatRule" : {
       "title" : "更新DNAT规则",
-      "summary" : "更新DNAT规则"
+      "summary" : "更新DNAT规则",
+      "product_sub_category_name" : "NAT"
     },
     "DeleteIpGroup" : {
       "title" : "删除IP地址组",
-      "summary" : "删除IP地址组"
+      "summary" : "删除IP地址组",
+      "product_sub_category_name" : "参数模板"
     },
     "ListNat" : {
       "title" : "查询NAT网关列表",
-      "summary" : "查询NAT网关列表"
+      "summary" : "查询NAT网关列表",
+      "product_sub_category_name" : "NAT"
     },
     "ResizeNat" : {
       "title" : "NAT网关变配",
-      "summary" : "NAT网关变配"
+      "summary" : "NAT网关变配",
+      "product_sub_category_name" : "NAT"
     },
     "CreateSnatRule" : {
       "title" : "创建SNAT规则",
-      "summary" : "创建SNAT规则"
+      "summary" : "创建SNAT规则",
+      "product_sub_category_name" : "NAT"
     },
     "QueryIpGroupList" : {
       "title" : "查询IP地址组列表",
-      "summary" : "查询IP地址组列表"
+      "summary" : "查询IP地址组列表",
+      "product_sub_category_name" : "参数模板"
     },
     "NatBindEip" : {
       "title" : "NAT网关绑定EIP",
-      "summary" : "NAT网关绑定EIP"
+      "summary" : "NAT网关绑定EIP",
+      "product_sub_category_name" : "NAT"
     },
     "BatchAddSnatRules" : {
       "title" : "批量创建SNAT规则",
-      "summary" : "批量创建SNAT规则"
+      "summary" : "批量创建SNAT规则",
+      "product_sub_category_name" : "NAT"
     },
     "NatUnBindEip" : {
       "title" : "NAT网关解绑EIP",
-      "summary" : "NAT网关解绑EIP"
+      "summary" : "NAT网关解绑EIP",
+      "product_sub_category_name" : "NAT"
     },
     "DeleteSnatRule" : {
       "title" : "删除SNAT规则",
-      "summary" : "删除SNAT规则"
+      "summary" : "删除SNAT规则",
+      "product_sub_category_name" : "NAT"
     },
     "CreateDnatRule" : {
       "title" : "创建DNAT规则",
-      "summary" : "创建DNAT规则"
+      "summary" : "创建DNAT规则",
+      "product_sub_category_name" : "NAT"
     },
     "DeleteRoutingRules" : {
       "title" : "删除路由规则",
-      "summary" : "删除路由规则"
+      "summary" : "删除路由规则",
+      "product_sub_category_name" : "路由表"
     },
     "CreateIpSet" : {
       "title" : "创建IP地址族",
-      "summary" : "创建IP地址族"
+      "summary" : "创建IP地址族",
+      "product_sub_category_name" : "参数模板"
     },
     "BatchAddDnatRules" : {
       "title" : "批量创建DNAT规则",
-      "summary" : "批量创建DNAT规则"
+      "summary" : "批量创建DNAT规则",
+      "product_sub_category_name" : "NAT"
     },
     "DeleteIpSet" : {
       "title" : "删除IP地址族",
-      "summary" : "删除IP地址族"
+      "summary" : "删除IP地址族",
+      "product_sub_category_name" : "参数模板"
     },
     "UpdateRoutingRules" : {
       "title" : "更新路由规则",
-      "summary" : "更新路由规则"
+      "summary" : "更新路由规则",
+      "product_sub_category_name" : "路由表"
     },
     "QueryRoutingRules" : {
       "title" : "查询路由规则",
-      "summary" : "查询路由规则"
+      "summary" : "查询路由规则",
+      "product_sub_category_name" : "路由表"
     },
     "UpdateIpSet" : {
       "title" : "更新IP地址族",
-      "summary" : "更新IP地址族"
+      "summary" : "更新IP地址族",
+      "product_sub_category_name" : "参数模板"
     },
     "CreateRoutingRules" : {
       "title" : "创建路由规则",
-      "summary" : "创建路由规则"
+      "summary" : "创建路由规则",
+      "product_sub_category_name" : "路由表"
     },
     "DeleteDnatRule" : {
       "title" : "删除DNAT规则",
-      "summary" : "删除DNAT规则"
+      "summary" : "删除DNAT规则",
+      "product_sub_category_name" : "NAT"
     },
     "QueryIpSetDetail" : {
       "title" : "查询指定的IP地址族",
-      "summary" : "查询指定的IP地址族"
+      "summary" : "查询指定的IP地址族",
+      "product_sub_category_name" : "参数模板"
     },
     "AddIpGroupToIpSet" : {
       "title" : "IP地址族添加IP地址组",
-      "summary" : "IP地址族添加IP地址组"
+      "summary" : "IP地址族添加IP地址组",
+      "product_sub_category_name" : "参数模板"
     },
     "RemoveIpGroupFromIpSet" : {
       "title" : "IP地址族移除IP地址组",
-      "summary" : "IP地址族移除IP地址组"
+      "summary" : "IP地址族移除IP地址组",
+      "product_sub_category_name" : "参数模板"
     },
     "RemoveIpAddressFromIpGroup" : {
       "title" : "IP地址组删除IP地址",
-      "summary" : "IP地址组删除IP地址"
+      "summary" : "IP地址组删除IP地址",
+      "product_sub_category_name" : "参数模板"
     },
     "CreateIpGroup" : {
       "title" : "创建IP地址组",
-      "summary" : "创建IP地址组"
+      "summary" : "创建IP地址组",
+      "product_sub_category_name" : "参数模板"
     },
     "UpdateIpGroup" : {
       "title" : "更新IP地址组",
-      "summary" : "更新IP地址组"
+      "summary" : "更新IP地址组",
+      "product_sub_category_name" : "参数模板"
     },
     "AddIpAddressToIpGroup" : {
       "title" : "IP地址组添加IP地址",
-      "summary" : "IP地址组添加IP地址"
+      "summary" : "IP地址组添加IP地址",
+      "product_sub_category_name" : "参数模板"
     },
     "CreateDedicatedGatewayHealthCheck" : {
       "title" : "创建专线网关健康检查",
-      "summary" : "创建专线网关健康检查"
+      "summary" : "创建专线网关健康检查",
+      "product_sub_category_name" : "专线网关相关接口"
     },
     "QueryIpSetList" : {
       "title" : "查询IP地址族列表",
-      "summary" : "查询IP地址族列表"
+      "summary" : "查询IP地址族列表",
+      "product_sub_category_name" : "参数模板"
     },
     "DeleteSecurityGroup" : {
       "title" : "删除普通安全组",
-      "summary" : "删除普通安全组"
+      "summary" : "删除普通安全组",
+      "product_sub_category_name" : "普通安全组"
     },
     "QueryIpGroupDetail" : {
       "title" : "查询指定的IP地址组",
-      "summary" : "查询指定的IP地址组"
+      "summary" : "查询指定的IP地址组",
+      "product_sub_category_name" : "参数模板"
     },
     "RevokeSecurityGroupRules" : {
       "title" : "撤销普通安全组规则",
-      "summary" : "撤销普通安全组规则"
+      "summary" : "撤销普通安全组规则",
+      "product_sub_category_name" : "普通安全组"
+    },
+    "CreateVpnTunnel" : {
+      "title" : "创建VPN隧道",
+      "summary" : "创建VPN隧道",
+      "product_sub_category_name" : "VPN"
     },
     "UpdateSecurityGroupRules" : {
       "title" : "更新普通安全组规则",
-      "summary" : "更新普通安全组规则"
+      "summary" : "更新普通安全组规则",
+      "product_sub_category_name" : "普通安全组"
     },
     "RemoveEni" : {
       "title" : "删除弹性网卡",
-      "summary" : "删除弹性网卡"
+      "summary" : "删除弹性网卡",
+      "product_sub_category_name" : "弹性网卡"
     },
     "QuerySecurityGroupsList" : {
       "title" : "查询普通安全组列表",
-      "summary" : "查询普通安全组列表"
+      "summary" : "查询普通安全组列表",
+      "product_sub_category_name" : "普通安全组"
     },
     "CreateSecurityGroup" : {
       "title" : "创建普通安全组",
-      "summary" : "创建普通安全组"
+      "summary" : "创建普通安全组",
+      "product_sub_category_name" : "普通安全组"
     },
     "DeleteSecurityGroupRules" : {
       "title" : "删除普通安全组规则",
-      "summary" : "删除普通安全组规则"
+      "summary" : "删除普通安全组规则",
+      "product_sub_category_name" : "普通安全组"
     },
     "QuerySpecifiedVpc" : {
       "title" : "查询指定VPC",
-      "summary" : "查询指定VPC"
+      "summary" : "查询指定VPC",
+      "product_sub_category_name" : "VPC"
     },
     "GetSecurityGroupDetails" : {
       "title" : "查看安全组详情",
-      "summary" : "查看安全组详情"
+      "summary" : "查看安全组详情",
+      "product_sub_category_name" : "普通安全组"
     },
     "AuthorizeSecurityGroupRules" : {
       "title" : "授权普通安全组规则",
-      "summary" : "授权普通安全组规则"
+      "summary" : "授权普通安全组规则",
+      "product_sub_category_name" : "普通安全组"
     },
     "DetachEniInstance" : {
       "title" : "弹性网卡卸载云产品实例",
-      "summary" : "弹性网卡卸载云产品实例"
+      "summary" : "弹性网卡卸载云产品实例",
+      "product_sub_category_name" : "弹性网卡"
     },
     "UpdateEni" : {
       "title" : "更新弹性网卡",
-      "summary" : "更新弹性网卡"
+      "summary" : "更新弹性网卡",
+      "product_sub_category_name" : "弹性网卡"
     },
     "AttachEniInstance" : {
       "title" : "弹性网卡挂载云产品实例",
-      "summary" : "弹性网卡挂载云产品实例"
+      "summary" : "弹性网卡挂载云产品实例",
+      "product_sub_category_name" : "弹性网卡"
     },
     "UpdateEniSecurityGroup" : {
       "title" : "弹性网卡更新普通安全组",
-      "summary" : "弹性网卡更新普通安全组"
+      "summary" : "弹性网卡更新普通安全组",
+      "product_sub_category_name" : "弹性网卡"
     },
     "UpdateEniEnterpriseSecurityGroup" : {
       "title" : "弹性网卡更新企业安全组",
-      "summary" : "弹性网卡更新企业安全组"
+      "summary" : "弹性网卡更新企业安全组",
+      "product_sub_category_name" : "弹性网卡"
     },
     "CreateEni" : {
       "title" : "创建弹性网卡",
-      "summary" : "创建弹性网卡"
+      "summary" : "创建弹性网卡",
+      "product_sub_category_name" : "弹性网卡"
     },
     "ListEni" : {
       "title" : "查询弹性网卡列表",
-      "summary" : "查询弹性网卡列表"
+      "summary" : "查询弹性网卡列表",
+      "product_sub_category_name" : "弹性网卡"
     },
     "GetEniStatus" : {
       "title" : "查询弹性网卡状态",
-      "summary" : "查询弹性网卡状态"
+      "summary" : "查询弹性网卡状态",
+      "product_sub_category_name" : "弹性网卡"
     },
     "GetEniDetail" : {
       "title" : "查询指定的弹性网卡",
-      "summary" : "查询指定的弹性网卡"
+      "summary" : "查询指定的弹性网卡",
+      "product_sub_category_name" : "弹性网卡"
     },
     "CreateHaVip" : {
       "title" : "创建高可用虚拟IP",
-      "summary" : "创建高可用虚拟IP"
+      "summary" : "创建高可用虚拟IP",
+      "product_sub_category_name" : "高可用虚拟IP"
     },
     "ListHaVip" : {
       "title" : "查询高可用虚拟IP列表",
-      "summary" : "查询高可用虚拟IP列表"
+      "summary" : "查询高可用虚拟IP列表",
+      "product_sub_category_name" : "高可用虚拟IP"
     },
     "ListDnatRule" : {
       "title" : "查询DNAT规则",
-      "summary" : "查询DNAT规则"
+      "summary" : "查询DNAT规则",
+      "product_sub_category_name" : "NAT"
     },
     "QueryAcl" : {
       "title" : "查询ACL",
-      "summary" : "查询ACL"
+      "summary" : "查询ACL",
+      "product_sub_category_name" : "ACL"
     },
     "QueryAclRules" : {
       "title" : "查询ACL规则",
-      "summary" : "查询ACL规则"
+      "summary" : "查询ACL规则",
+      "product_sub_category_name" : "ACL"
     },
     "UpdateHaVip" : {
       "title" : "更新高可用虚拟IP",
-      "summary" : "更新高可用虚拟IP"
+      "summary" : "更新高可用虚拟IP",
+      "product_sub_category_name" : "高可用虚拟IP"
     },
     "DeleteHaVip" : {
       "title" : "删除高可用虚拟IP",
-      "summary" : "删除高可用虚拟IP"
+      "summary" : "删除高可用虚拟IP",
+      "product_sub_category_name" : "高可用虚拟IP"
     },
     "GetHaVipDetail" : {
       "title" : "查询指定的高可用虚拟IP",
-      "summary" : "查询指定的高可用虚拟IP"
+      "summary" : "查询指定的高可用虚拟IP",
+      "product_sub_category_name" : "高可用虚拟IP"
     },
     "CreateIpv6Gateway" : {
       "title" : "创建IPv6网关",
-      "summary" : "创建IPv6网关"
+      "summary" : "创建IPv6网关",
+      "product_sub_category_name" : "IPv6网关"
     },
     "ResizeIpv6Gateway" : {
       "title" : "IPv6网关带宽升降级",
-      "summary" : "IPv6网关带宽升降级"
+      "summary" : "IPv6网关带宽升降级",
+      "product_sub_category_name" : "IPv6网关"
     },
     "CreateRateLimitRule" : {
       "title" : "创建IPv6网关限速策略",
-      "summary" : "创建IPv6网关限速策略"
+      "summary" : "创建IPv6网关限速策略",
+      "product_sub_category_name" : "IPv6网关"
     },
     "ReleaseDedicatedGateway" : {
       "title" : "释放专线网关",
-      "summary" : "释放专线网关"
+      "summary" : "释放专线网关",
+      "product_sub_category_name" : "专线网关相关接口"
     },
     "DeleteIpv6GatewayRateLimitRule" : {
       "title" : "删除IPv6网关限速策略",
-      "summary" : "删除IPv6网关限速策略"
+      "summary" : "删除IPv6网关限速策略",
+      "product_sub_category_name" : "IPv6网关"
     },
     "QueryVpcList" : {
       "title" : "查询VPC列表",
-      "summary" : "查询VPC列表"
+      "summary" : "查询VPC列表",
+      "product_sub_category_name" : "VPC"
     },
     "QueryTheListOfDedicatedLineGateways" : {
       "title" : "查询专线网关列表",
-      "summary" : "查询专线网关列表"
+      "summary" : "查询专线网关列表",
+      "product_sub_category_name" : "专线网关相关接口"
     },
     "ListRateLimitRule" : {
       "title" : "查询IPv6网关限速策略列表",
-      "summary" : "查询IPv6网关限速策略列表"
+      "summary" : "查询IPv6网关限速策略列表",
+      "product_sub_category_name" : "IPv6网关"
     },
     "BindPhysicalDedicatedLine" : {
       "title" : "绑定物理专线",
-      "summary" : "绑定物理专线"
+      "summary" : "绑定物理专线",
+      "product_sub_category_name" : "专线网关相关接口"
     },
     "CreateDedicatedGateway" : {
       "title" : "创建专线网关",
-      "summary" : "创建专线网关"
+      "summary" : "创建专线网关",
+      "product_sub_category_name" : "专线网关相关接口"
     },
     "UpdateRateLimitRule" : {
       "title" : "更新IPv6网关限速策略",
-      "summary" : "更新IPv6网关限速策略"
+      "summary" : "更新IPv6网关限速策略",
+      "product_sub_category_name" : "IPv6网关"
     },
     "UpdateDedicatedGateway" : {
       "title" : "更新专线网关",
-      "summary" : "更新专线网关"
+      "summary" : "更新专线网关",
+      "product_sub_category_name" : "专线网关相关接口"
     },
     "QueryTheDetailsOfTheDedicatedGateway" : {
       "title" : "查询专线网关详情",
-      "summary" : "查询专线网关详情"
+      "summary" : "查询专线网关详情",
+      "product_sub_category_name" : "专线网关相关接口"
     },
     "CreateEgressOnlyRule" : {
       "title" : "添加IPv6只出不进策略",
-      "summary" : "添加IPv6只出不进策略"
+      "summary" : "添加IPv6只出不进策略",
+      "product_sub_category_name" : "IPv6网关"
     },
     "UnbindPhysicalDedicatedLine" : {
       "title" : "解绑物理专线",
-      "summary" : "解绑物理专线"
+      "summary" : "解绑物理专线",
+      "product_sub_category_name" : "专线网关相关接口"
     },
     "ListEgressOnlyRule" : {
       "title" : "查询IPv6只出不进策略列表",
-      "summary" : "查询IPv6只出不进策略列表"
+      "summary" : "查询IPv6只出不进策略列表",
+      "product_sub_category_name" : "IPv6网关"
     }
   }
 }
