@@ -17,11 +17,13 @@
     "code" : "blb",
     "protocol" : "HTTP",
     "endpoint" : {
+      "batam" : "blb.batam.baidubce.com",
       "bd" : "blb.bd.baidubce.com",
       "bj" : "blb.bj.baidubce.com",
       "cd" : "blb.cd.baidubce.com",
       "fwh" : "blb.fwh.baidubce.com",
       "gz" : "blb.gz.baidubce.com",
+      "hhht" : "blb.hhht.baidubce.com",
       "hkg" : "blb.hkg.baidubce.com",
       "nj" : "blb.nj.baidubce.com",
       "su" : "blb.su.baidubce.com",
