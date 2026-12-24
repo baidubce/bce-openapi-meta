@@ -3,64 +3,44 @@
   "style" : "rpc",
   "description" : "云监控",
   "apis" : {
-    "CreateNotifyTemplate" : {
-      "title" : "创建通知模版",
-      "summary" : "创建通知模版",
-      "product_sub_category_name" : "云监控-通知模板"
-    },
-    "DescribeReceivers" : {
-      "title" : "通知对象列表获取",
-      "summary" : "通知对象列表获取",
-      "product_sub_category_name" : "云监控-通知模板"
-    },
-    "DescribeNotifyTemplate" : {
-      "title" : "通知模版详情",
-      "summary" : "通知模版详情",
-      "product_sub_category_name" : "云监控-通知模板"
-    },
-    "DeleteNotifyTemplate" : {
-      "title" : "删除通知模版",
-      "summary" : "删除通知模版",
-      "product_sub_category_name" : "云监控-通知模板"
-    },
-    "UpdateNotifyTemplate" : {
-      "title" : "更新通知模版",
-      "summary" : "更新通知模版",
-      "product_sub_category_name" : "云监控-通知模板"
-    },
-    "DescribeNotifyTemplates" : {
-      "title" : "通知模版列表",
-      "summary" : "通知模版列表",
-      "product_sub_category_name" : "云监控-通知模板"
-    },
-    "CreateAlarmTemplate" : {
-      "title" : "创建报警模版",
-      "summary" : "创建报警模版",
-      "product_sub_category_name" : "云监控-报警模板"
-    },
-    "ImportAlarmTemplates" : {
-      "title" : "报警模版导入",
-      "summary" : "报警模版导入",
-      "product_sub_category_name" : "云监控-报警模板"
-    },
-    "DescribeAlarmTemplate" : {
-      "title" : "查询单个报警模版",
-      "summary" : "查询单个报警模版",
-      "product_sub_category_name" : "云监控-报警模板"
+    "CreateAlarmPolicy" : {
+      "title" : "创建报警策略",
+      "summary" : "创建报警策略",
+      "product_sub_category_name" : "云监控-报警策略"
     },
     "DescribeSystemTemplateRules" : {
       "title" : "查询系统模版规则",
       "summary" : "查询系统模版规则",
       "product_sub_category_name" : "云监控-报警模板"
     },
+    "DescribeAlarmPolicy" : {
+      "title" : "查询报警策略详情",
+      "summary" : "查询报警策略详情",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "DescribeMetricDataLatest" : {
+      "title" : "查询监控指标最新数据点",
+      "summary" : "查询监控指标最新数据点",
+      "product_sub_category_name" : "云监控-指标查询"
+    },
+    "DeleteAlarmPolicyActions" : {
+      "title" : "批量删除报警策略通知模版",
+      "summary" : "批量删除报警策略通知模版",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "ImportAlarmTemplates" : {
+      "title" : "报警模版导入",
+      "summary" : "报警模版导入",
+      "product_sub_category_name" : "云监控-报警模板"
+    },
+    "AddAlarmPolicyActions" : {
+      "title" : "添加报警策略通知模版",
+      "summary" : "添加报警策略通知模版",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
     "DeleteAlarmTemplates" : {
       "title" : "删除报警模版",
       "summary" : "删除报警模版",
-      "product_sub_category_name" : "云监控-报警模板"
-    },
-    "ExportAlarmTemplates" : {
-      "title" : "报警模版导出",
-      "summary" : "报警模版导出",
       "product_sub_category_name" : "云监控-报警模板"
     },
     "UpdateAlarmTemplate" : {
@@ -68,129 +48,29 @@
       "summary" : "更新报警模版",
       "product_sub_category_name" : "云监控-报警模板"
     },
+    "ExportAlarmTemplates" : {
+      "title" : "报警模版导出",
+      "summary" : "报警模版导出",
+      "product_sub_category_name" : "云监控-报警模板"
+    },
     "DescribeAlarmTemplates" : {
       "title" : "查询报警模版列表",
       "summary" : "查询报警模版列表",
       "product_sub_category_name" : "云监控-报警模板"
+    },
+    "DescribeAlarmMasking" : {
+      "title" : "查询报警屏蔽详情",
+      "summary" : "查询报警屏蔽详情",
+      "product_sub_category_name" : "云监控-报警屏蔽"
     },
     "CreateInstanceGroup" : {
       "title" : "创建实例组",
       "summary" : "创建实例组",
       "product_sub_category_name" : "云监控-实例组"
     },
-    "DeleteInstanceGroupInstances" : {
-      "title" : "删除实例组实例",
-      "summary" : "删除实例组实例",
-      "product_sub_category_name" : "云监控-实例组"
-    },
-    "DescribeInstanceGroups" : {
-      "title" : "实例组列表",
-      "summary" : "实例组列表",
-      "product_sub_category_name" : "云监控-实例组"
-    },
-    "DeleteInstanceGroup" : {
-      "title" : "删除实例组",
-      "summary" : "删除实例组",
-      "product_sub_category_name" : "云监控-实例组"
-    },
-    "DescribeInstanceGroup" : {
-      "title" : "实例组详情",
-      "summary" : "实例组详情",
-      "product_sub_category_name" : "云监控-实例组"
-    },
-    "UpdateInstanceGroup" : {
-      "title" : "更新实例组",
-      "summary" : "更新实例组",
-      "product_sub_category_name" : "云监控-实例组"
-    },
-    "DescribeResourceCatalogs" : {
-      "title" : "查询云产品资源目录",
-      "summary" : "查询云产品资源目录",
-      "product_sub_category_name" : "云监控-指标元数据"
-    },
-    "DescribeMetricCatalogs" : {
-      "title" : "查询指标目录",
-      "summary" : "查询指标目录",
-      "product_sub_category_name" : "云监控-指标元数据"
-    },
-    "DescribeDimensionValues" : {
-      "title" : "查询指标维度值",
-      "summary" : "查询指标维度值",
-      "product_sub_category_name" : "云监控-指标查询"
-    },
-    "DescribeMetricDataLatestTop" : {
-      "title" : "查询监控指标最近Top数据",
-      "summary" : "查询监控指标最近Top数据",
-      "product_sub_category_name" : "云监控-指标查询"
-    },
-    "DescribeMetricData" : {
-      "title" : "查询监控指标数据",
-      "summary" : "查询监控指标数据",
-      "product_sub_category_name" : "云监控-指标查询"
-    },
-    "DescribeMetricDataLatest" : {
-      "title" : "查询监控指标最新数据点",
-      "summary" : "查询监控指标最新数据点",
-      "product_sub_category_name" : "云监控-指标查询"
-    },
-    "DeleteAlarmPolicies" : {
-      "title" : "批量删除报警策略",
-      "summary" : "批量删除报警策略",
-      "product_sub_category_name" : "云监控-报警策略"
-    },
-    "UpdateAlarmPolicyState" : {
-      "title" : "批量启停报警策略",
-      "summary" : "批量启停报警策略",
-      "product_sub_category_name" : "云监控-报警策略"
-    },
-    "DescribeAlarmPolicies" : {
-      "title" : "批量查询报警策略",
-      "summary" : "批量查询报警策略",
-      "product_sub_category_name" : "云监控-报警策略"
-    },
-    "UpdateAlarmPolicy" : {
-      "title" : "更新报警策略",
-      "summary" : "更新报警策略",
-      "product_sub_category_name" : "云监控-报警策略"
-    },
-    "AddAlarmPolicyActions" : {
-      "title" : "添加报警策略通知模版",
-      "summary" : "添加报警策略通知模版",
-      "product_sub_category_name" : "云监控-报警策略"
-    },
-    "CreateAlarmPolicy" : {
-      "title" : "创建报警策略",
-      "summary" : "创建报警策略",
-      "product_sub_category_name" : "云监控-报警策略"
-    },
-    "DeleteAlarmPolicyActions" : {
-      "title" : "批量删除报警策略通知模版",
-      "summary" : "批量删除报警策略通知模版",
-      "product_sub_category_name" : "云监控-报警策略"
-    },
-    "UpdateAlarmPolicyNotifyEnabled" : {
-      "title" : "批量启停报警通知",
-      "summary" : "批量启停报警通知",
-      "product_sub_category_name" : "云监控-报警策略"
-    },
-    "DescribeAlarmPolicy" : {
-      "title" : "查询报警策略详情",
-      "summary" : "查询报警策略详情",
-      "product_sub_category_name" : "云监控-报警策略"
-    },
-    "CreateAlarmMasking" : {
-      "title" : "创建报警屏蔽",
-      "summary" : "创建报警屏蔽",
-      "product_sub_category_name" : "云监控-报警屏蔽"
-    },
     "UpdateAlarmMasking" : {
       "title" : "更新报警屏蔽",
       "summary" : "更新报警屏蔽",
-      "product_sub_category_name" : "云监控-报警屏蔽"
-    },
-    "DescribeAlarmMasking" : {
-      "title" : "查询报警屏蔽详情",
-      "summary" : "查询报警屏蔽详情",
       "product_sub_category_name" : "云监控-报警屏蔽"
     },
     "DeleteAlarmMaskings" : {
@@ -208,15 +88,135 @@
       "summary" : "批量查询报警屏蔽",
       "product_sub_category_name" : "云监控-报警屏蔽"
     },
-    "DescribeAlarms" : {
-      "title" : "批量查询报警历史",
-      "summary" : "批量查询报警历史",
-      "product_sub_category_name" : "云监控-报警历史"
+    "DescribeInstanceGroups" : {
+      "title" : "实例组列表",
+      "summary" : "实例组列表",
+      "product_sub_category_name" : "云监控-实例组"
+    },
+    "CreateAlarmMasking" : {
+      "title" : "创建报警屏蔽",
+      "summary" : "创建报警屏蔽",
+      "product_sub_category_name" : "云监控-报警屏蔽"
+    },
+    "UpdateAlarmPolicyState" : {
+      "title" : "批量启停报警策略",
+      "summary" : "批量启停报警策略",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "DeleteInstanceGroup" : {
+      "title" : "删除实例组",
+      "summary" : "删除实例组",
+      "product_sub_category_name" : "云监控-实例组"
+    },
+    "UpdateAlarmPolicyNotifyEnabled" : {
+      "title" : "批量启停报警通知",
+      "summary" : "批量启停报警通知",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "UpdateInstanceGroup" : {
+      "title" : "更新实例组",
+      "summary" : "更新实例组",
+      "product_sub_category_name" : "云监控-实例组"
     },
     "DescribeAlarm" : {
       "title" : "查询报警历史详情",
       "summary" : "查询报警历史详情",
       "product_sub_category_name" : "云监控-报警历史"
+    },
+    "DescribeInstanceGroup" : {
+      "title" : "实例组详情",
+      "summary" : "实例组详情",
+      "product_sub_category_name" : "云监控-实例组"
+    },
+    "DeleteInstanceGroupInstances" : {
+      "title" : "删除实例组实例",
+      "summary" : "删除实例组实例",
+      "product_sub_category_name" : "云监控-实例组"
+    },
+    "DescribeAlarms" : {
+      "title" : "批量查询报警历史",
+      "summary" : "批量查询报警历史",
+      "product_sub_category_name" : "云监控-报警历史"
+    },
+    "DescribeReceivers" : {
+      "title" : "通知对象列表获取",
+      "summary" : "通知对象列表获取",
+      "product_sub_category_name" : "云监控-通知模板"
+    },
+    "CreateAlarmTemplate" : {
+      "title" : "创建报警模版",
+      "summary" : "创建报警模版",
+      "product_sub_category_name" : "云监控-报警模板"
+    },
+    "DescribeResourceCatalogs" : {
+      "title" : "查询云产品资源目录",
+      "summary" : "查询云产品资源目录",
+      "product_sub_category_name" : "云监控-指标元数据"
+    },
+    "DescribeMetricCatalogs" : {
+      "title" : "查询指标目录",
+      "summary" : "查询指标目录",
+      "product_sub_category_name" : "云监控-指标元数据"
+    },
+    "DescribeDimensionValues" : {
+      "title" : "查询指标维度值",
+      "summary" : "查询指标维度值",
+      "product_sub_category_name" : "云监控-指标查询"
+    },
+    "CreateNotifyTemplate" : {
+      "title" : "创建通知模版",
+      "summary" : "创建通知模版",
+      "product_sub_category_name" : "云监控-通知模板"
+    },
+    "DescribeNotifyTemplate" : {
+      "title" : "通知模版详情",
+      "summary" : "通知模版详情",
+      "product_sub_category_name" : "云监控-通知模板"
+    },
+    "DeleteNotifyTemplate" : {
+      "title" : "删除通知模版",
+      "summary" : "删除通知模版",
+      "product_sub_category_name" : "云监控-通知模板"
+    },
+    "DescribeNotifyTemplates" : {
+      "title" : "通知模版列表",
+      "summary" : "通知模版列表",
+      "product_sub_category_name" : "云监控-通知模板"
+    },
+    "UpdateNotifyTemplate" : {
+      "title" : "更新通知模版",
+      "summary" : "更新通知模版",
+      "product_sub_category_name" : "云监控-通知模板"
+    },
+    "DeleteAlarmPolicies" : {
+      "title" : "批量删除报警策略",
+      "summary" : "批量删除报警策略",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "DescribeAlarmPolicies" : {
+      "title" : "批量查询报警策略",
+      "summary" : "批量查询报警策略",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "UpdateAlarmPolicy" : {
+      "title" : "更新报警策略",
+      "summary" : "更新报警策略",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "DescribeMetricDataLatestTop" : {
+      "title" : "查询监控指标最近Top数据",
+      "summary" : "查询监控指标最近Top数据",
+      "product_sub_category_name" : "云监控-指标查询"
+    },
+    "DescribeAlarmTemplate" : {
+      "title" : "查询单个报警模版",
+      "summary" : "查询单个报警模版",
+      "product_sub_category_name" : "云监控-报警模板"
+    },
+    "DescribeMetricData" : {
+      "title" : "查询监控指标数据",
+      "summary" : "查询监控指标数据",
+      "product_sub_category_name" : "云监控-指标查询"
     }
   }
 }
