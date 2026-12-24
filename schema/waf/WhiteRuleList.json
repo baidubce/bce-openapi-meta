@@ -1,0 +1,50 @@
+{
+  "name" : "WhiteRuleList",
+  "method" : "POST",
+  "uri" : "/v{version}/waf/whiteRules/list",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "waf.WhiteRuleList.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "waf.WhiteRuleList.pageSize"
+  }, {
+    "name" : "switch",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.WhiteRuleList.switch"
+  }, {
+    "name" : "subdomain",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.WhiteRuleList.subdomain"
+  }, {
+    "name" : "ruleID",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.WhiteRuleList.ruleID"
+  }, {
+    "name" : "ruleName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.WhiteRuleList.ruleName"
+  } ],
+  "desc_key" : "waf.WhiteRuleList.desc"
+}

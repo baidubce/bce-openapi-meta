@@ -1,0 +1,12 @@
+{
+  "DomainList" : {
+    "pageNo" : "",
+    "pageSize" : "",
+    "wafType" : "",
+    "instanceName" : "",
+    "instanceID" : "",
+    "subdomain" : "",
+    "defenseSwitch" : "1=>开启 2=>关闭 0=>全部",
+    "hcStatus" : "1=>正常 2=>异常 3=>未配置"
+  }
+}

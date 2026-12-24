@@ -1,0 +1,56 @@
+{
+  "name" : "CustomRuleList",
+  "method" : "POST",
+  "uri" : "/v{version}/waf/customRules/list",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "waf.CustomRuleList.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "waf.CustomRuleList.pageSize"
+  }, {
+    "name" : "action",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.CustomRuleList.action"
+  }, {
+    "name" : "switch",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.CustomRuleList.switch"
+  }, {
+    "name" : "subdomain",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.CustomRuleList.subdomain"
+  }, {
+    "name" : "ruleID",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.CustomRuleList.ruleID"
+  }, {
+    "name" : "ruleName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.CustomRuleList.ruleName"
+  } ],
+  "desc_key" : "waf.CustomRuleList.desc"
+}

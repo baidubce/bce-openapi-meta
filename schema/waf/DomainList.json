@@ -1,0 +1,62 @@
+{
+  "name" : "DomainList",
+  "method" : "POST",
+  "uri" : "/v{version}/waf/domain/list",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "waf.DomainList.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "waf.DomainList.pageSize"
+  }, {
+    "name" : "wafType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.DomainList.wafType"
+  }, {
+    "name" : "instanceName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.DomainList.instanceName"
+  }, {
+    "name" : "instanceID",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.DomainList.instanceID"
+  }, {
+    "name" : "subdomain",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.DomainList.subdomain"
+  }, {
+    "name" : "defenseSwitch",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.DomainList.defenseSwitch"
+  }, {
+    "name" : "hcStatus",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "waf.DomainList.hcStatus"
+  } ],
+  "desc_key" : "waf.DomainList.desc"
+}

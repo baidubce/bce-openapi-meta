@@ -7,6 +7,21 @@
       "title" : "实例列表",
       "summary" : "实例列表",
       "product_sub_category_name" : "默认分组"
+    },
+    "CustomRuleList" : {
+      "title" : "自定义规则 列表",
+      "summary" : "自定义规则 列表",
+      "product_sub_category_name" : "默认分组"
+    },
+    "DomainList" : {
+      "title" : "域名列表",
+      "summary" : "域名列表",
+      "product_sub_category_name" : "默认分组"
+    },
+    "WhiteRuleList" : {
+      "title" : "白名单规则 列表",
+      "summary" : "白名单规则 列表",
+      "product_sub_category_name" : "默认分组"
     }
   }
 }

@@ -7,6 +7,21 @@
       "title" : "instanceList",
       "summary" : "instanceList",
       "product_sub_category_name" : "默认分组"
+    },
+    "CustomRuleList" : {
+      "title" : "customRuleList",
+      "summary" : "customRuleList",
+      "product_sub_category_name" : "默认分组"
+    },
+    "DomainList" : {
+      "title" : "domainList",
+      "summary" : "domainList",
+      "product_sub_category_name" : "默认分组"
+    },
+    "WhiteRuleList" : {
+      "title" : "whiteRuleList",
+      "summary" : "whiteRuleList",
+      "product_sub_category_name" : "默认分组"
     }
   }
 }

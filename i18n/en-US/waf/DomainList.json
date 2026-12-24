@@ -1,0 +1,12 @@
+{
+  "DomainList" : {
+    "pageNo" : "Page number",
+    "pageSize" : "Page size",
+    "wafType" : "WAF type",
+    "instanceName" : "Instance name",
+    "instanceID" : "Instance ID",
+    "subdomain" : "Subdomain",
+    "defenseSwitch" : "1=>enabled 2=>disabled 0=>all",
+    "hcStatus" : "1=>healthy 2=>abnormal 3=>not configured"
+  }
+}

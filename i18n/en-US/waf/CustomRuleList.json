@@ -1,0 +1,11 @@
+{
+  "CustomRuleList" : {
+    "pageNo" : "Page number",
+    "pageSize" : "Page size",
+    "action" : "Action",
+    "switch" : "Switch",
+    "subdomain" : "Subdomain",
+    "ruleID" : "Rule ID",
+    "ruleName" : "Rule name"
+  }
+}
