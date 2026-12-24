@@ -1,0 +1,7 @@
+{
+  "DeleteTrigger" : {
+    "Target" : "The BRN of the trigger's target function.",
+    "Source" : "The trigger source identifier, which must be consistent with the one used at creation.",
+    "RelationId" : "The relation ID of the trigger to be deleted."
+  }
+}

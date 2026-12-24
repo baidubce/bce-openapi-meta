@@ -1,0 +1,7 @@
+{
+  "GetExecutionHistory" : {
+    "flowName" : "工作流名称。",
+    "executionName" : "本次执行的名称。",
+    "limit" : "本次查询最多返回的事件数。"
+  }
+}

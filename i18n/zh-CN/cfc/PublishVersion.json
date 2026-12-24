@@ -1,0 +1,7 @@
+{
+  "PublishVersion" : {
+    "FunctionName" : "函数名称或函数 BRN。",
+    "Description" : "版本描述，最多 125 个字符。成功时在 VersionDesc 中返回。",
+    "CodeSha256" : "代码包的 SHA-256 摘要。传入时须与 $LATEST 当前使用的代码包摘要一致。"
+  }
+}

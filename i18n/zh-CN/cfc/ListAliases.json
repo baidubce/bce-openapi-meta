@@ -1,0 +1,8 @@
+{
+  "ListAliases" : {
+    "FunctionName" : "函数名称或函数 BRN。",
+    "FunctionVersion" : "仅返回主版本匹配的别名。函数 BRN 中指定了版本时，两者须一致。",
+    "Marker" : "本页起始偏移量。查询下一页时传入上次响应的 NextMarker。",
+    "MaxItems" : "单次请求返回的最大条数。"
+  }
+}

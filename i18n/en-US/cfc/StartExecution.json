@@ -1,0 +1,7 @@
+{
+  "StartExecution" : {
+    "flowName" : "Workflow name.",
+    "executionName" : "Name of this execution.",
+    "input" : "Execution input. When passing JSON, serialize the content to a string first."
+  }
+}

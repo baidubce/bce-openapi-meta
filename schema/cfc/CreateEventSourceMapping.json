@@ -1,0 +1,121 @@
+{
+  "name" : "CreateEventSourceMapping",
+  "method" : "POST",
+  "uri" : "/v1/event-source-mappings",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.FunctionName"
+  }, {
+    "name" : "EventSourceBrn",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.EventSourceBrn"
+  }, {
+    "name" : "StartingPosition",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.StartingPosition"
+  }, {
+    "name" : "BatchSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.BatchSize"
+  }, {
+    "name" : "Enabled",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.Enabled"
+  }, {
+    "name" : "Type",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.Type"
+  }, {
+    "name" : "StartingPositionTimestamp",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.StartingPositionTimestamp"
+  }, {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.clusterID"
+  }, {
+    "name" : "ConsumerGroupId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.ConsumerGroupId"
+  }, {
+    "name" : "UserName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.UserName"
+  }, {
+    "name" : "Password",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.Password"
+  }, {
+    "name" : "MetaHostEndpoint",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.MetaHostEndpoint"
+  }, {
+    "name" : "MetaHostPort",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.MetaHostPort"
+  }, {
+    "name" : "ClusterName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.ClusterName"
+  }, {
+    "name" : "PipeName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.PipeName"
+  }, {
+    "name" : "PipeletNum",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.PipeletNum"
+  }, {
+    "name" : "StartPoint",
+    "type" : "Long",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.StartPoint"
+  }, {
+    "name" : "ACLName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.ACLName"
+  }, {
+    "name" : "ACLPassword",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateEventSourceMapping.ACLPassword"
+  } ],
+  "desc_key" : "cfc.CreateEventSourceMapping.desc"
+}

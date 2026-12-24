@@ -1,0 +1,7 @@
+{
+  "ListEventSourceMappings" : {
+    "FunctionName" : "函数名称或函数 BRN。省略时查询账号下的映射。",
+    "Marker" : "分页起始标记。首请求省略，后续使用上一页返回的 NextMarker。",
+    "MaxItems" : "本页最多返回的条数。"
+  }
+}

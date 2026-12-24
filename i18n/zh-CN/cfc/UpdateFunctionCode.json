@@ -1,0 +1,10 @@
+{
+  "UpdateFunctionCode" : {
+    "FunctionName" : "函数名称或函数 BRN。",
+    "ZipFile" : "Base64 编码的 ZIP 代码包。使用此字段时省略 BosBucket 和 BosObject。",
+    "BosBucket" : "存放代码包的 BOS 存储桶，与 BosObject 一起填写。",
+    "BosObject" : "存储桶中 ZIP 代码包的对象键。",
+    "Publish" : "是否在代码更新后发布一个新的编号版本。默认为 false。",
+    "DryRun" : "当前服务端仍会执行更新。请勿使用此参数进行无写入的试运行。"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "name" : "CreateFunction",
+  "method" : "POST",
+  "uri" : "/v1/functions",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.FunctionName"
+  }, {
+    "name" : "Runtime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.Runtime"
+  }, {
+    "name" : "Code",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.Code",
+    "sub_parameters" : [ {
+      "name" : "ZipFile",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateFunction.Code.ZipFile"
+    }, {
+      "name" : "BosBucket",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateFunction.Code.BosBucket"
+    }, {
+      "name" : "BosObject",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateFunction.Code.BosObject"
+    } ]
+  }, {
+    "name" : "Publish",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.Publish"
+  }, {
+    "name" : "Description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.Description"
+  }, {
+    "name" : "Handler",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.Handler"
+  }, {
+    "name" : "MemorySize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.MemorySize"
+  }, {
+    "name" : "Timeout",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.Timeout"
+  }, {
+    "name" : "Environment",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.Environment",
+    "sub_parameters" : [ {
+      "name" : "Variables",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "cfc.CreateFunction.Environment.Variables"
+    } ]
+  }, {
+    "name" : "Role",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.Role"
+  }, {
+    "name" : "LogType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.LogType"
+  }, {
+    "name" : "LogBosDir",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.LogBosDir"
+  }, {
+    "name" : "BlsLogSet",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.BlsLogSet"
+  }, {
+    "name" : "DeadLetterTopic",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.DeadLetterTopic"
+  }, {
+    "name" : "VpcConfig",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.VpcConfig",
+    "sub_parameters" : [ {
+      "name" : "VpcId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateFunction.VpcConfig.VpcId"
+    }, {
+      "name" : "SubnetIds",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cfc.CreateFunction.VpcConfig.SubnetIds"
+    }, {
+      "name" : "SecurityGroupIds",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cfc.CreateFunction.VpcConfig.SecurityGroupIds"
+    } ]
+  }, {
+    "name" : "PodConcurrentQuota",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.PodConcurrentQuota"
+  }, {
+    "name" : "ServiceName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFunction.ServiceName"
+  } ],
+  "desc_key" : "cfc.CreateFunction.desc"
+}

@@ -1,0 +1,9 @@
+{
+  "UpdateAlias" : {
+    "FunctionName" : "The function name or function BRN.",
+    "AliasName" : "The alias to operate on.",
+    "FunctionVersion" : "The primary version number or $LATEST that the alias points to. When specifying an additional version, a published version number must be used.",
+    "Description" : "The alias description, up to 125 characters.",
+    "AdditionalVersionWeights" : "Keys are published additional version numbers, and values are the traffic ratios assigned to them, ranging from 0 to 1. When provided, it can contain only one version and must not be an empty object. When omitted, the existing additional versions are removed."
+  }
+}

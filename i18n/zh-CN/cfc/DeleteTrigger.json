@@ -1,0 +1,7 @@
+{
+  "DeleteTrigger" : {
+    "Target" : "触发器的目标函数 BRN。",
+    "Source" : "触发源标识，须与创建时一致。",
+    "RelationId" : "待删除触发器的关系 ID。"
+  }
+}

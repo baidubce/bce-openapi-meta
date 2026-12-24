@@ -1,0 +1,19 @@
+{
+  "name" : "GetFunction",
+  "method" : "GET",
+  "uri" : "/v1/functions/{FunctionName}",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.GetFunction.FunctionName"
+  }, {
+    "name" : "Qualifier",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.GetFunction.Qualifier"
+  } ],
+  "desc_key" : "cfc.GetFunction.desc"
+}

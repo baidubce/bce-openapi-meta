@@ -1,0 +1,182 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "函数计算",
+  "apis" : {
+    "GetFunction" : {
+      "title" : "获取函数信息",
+      "summary" : "获取函数信息",
+      "product_sub_category_name" : "函数操作"
+    },
+    "CreateTrigger" : {
+      "title" : "创建触发器",
+      "summary" : "创建触发器",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "DeleteTrigger" : {
+      "title" : "删除触发器",
+      "summary" : "删除触发器",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "UpdateTrigger" : {
+      "title" : "更新触发器",
+      "summary" : "更新触发器",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "ListTriggers" : {
+      "title" : "获取触发器列表",
+      "summary" : "获取触发器列表",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "PublishVersion" : {
+      "title" : "发布版本",
+      "summary" : "发布版本",
+      "product_sub_category_name" : "版本操作"
+    },
+    "ListVersionsByFunction" : {
+      "title" : "获取函数版本列表",
+      "summary" : "获取函数版本列表",
+      "product_sub_category_name" : "版本操作"
+    },
+    "StopExecution" : {
+      "title" : "停止执行",
+      "summary" : "停止执行",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "DeleteWorkflow" : {
+      "title" : "删除工作流",
+      "summary" : "删除工作流",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "StartExecution" : {
+      "title" : "开始执行",
+      "summary" : "开始执行",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "UpdateFlow" : {
+      "title" : "更新工作流",
+      "summary" : "更新工作流",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "GetExecutionHistory" : {
+      "title" : "获取执行历史",
+      "summary" : "获取执行历史",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "CreateFlow" : {
+      "title" : "创建工作流",
+      "summary" : "创建工作流",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "ListFlow" : {
+      "title" : "工作流列表",
+      "summary" : "工作流列表",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "DescribeExecution" : {
+      "title" : "获取执行信息",
+      "summary" : "获取执行信息",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "ListExecutions" : {
+      "title" : "获取执行列表",
+      "summary" : "获取执行列表",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "DescribeFlow" : {
+      "title" : "获取工作流信息",
+      "summary" : "获取工作流信息",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "GetAlias" : {
+      "title" : "获取别名信息",
+      "summary" : "获取别名信息",
+      "product_sub_category_name" : "别名操作"
+    },
+    "UpdateAlias" : {
+      "title" : "更新别名信息",
+      "summary" : "更新别名信息",
+      "product_sub_category_name" : "别名操作"
+    },
+    "ListAliases" : {
+      "title" : "别名列表",
+      "summary" : "别名列表",
+      "product_sub_category_name" : "别名操作"
+    },
+    "CreateFunction" : {
+      "title" : "创建函数",
+      "summary" : "创建函数",
+      "product_sub_category_name" : "函数操作"
+    },
+    "DeleteAlias" : {
+      "title" : "删除别名信息",
+      "summary" : "删除别名信息",
+      "product_sub_category_name" : "别名操作"
+    },
+    "CreateAlias" : {
+      "title" : "创建别名",
+      "summary" : "创建别名",
+      "product_sub_category_name" : "别名操作"
+    },
+    "CreateEventSourceMapping" : {
+      "title" : "创建事件源映射",
+      "summary" : "创建事件源映射",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "GetEventSourceMapping" : {
+      "title" : "获取事件源映射",
+      "summary" : "获取事件源映射",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "ListEventSourceMappings" : {
+      "title" : "事件源映射列表",
+      "summary" : "事件源映射列表",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "UpdateEventSourceMapping" : {
+      "title" : "更新事件源映射",
+      "summary" : "更新事件源映射",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "DeleteEventSourceMapping" : {
+      "title" : "删除事件源映射",
+      "summary" : "删除事件源映射",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "SetReservedConcurrency" : {
+      "title" : "设置函数预留并发度",
+      "summary" : "设置函数预留并发度",
+      "product_sub_category_name" : "函数操作"
+    },
+    "DeleteReservedConcurrency" : {
+      "title" : "删除函数预留并发度",
+      "summary" : "删除函数预留并发度",
+      "product_sub_category_name" : "函数操作"
+    },
+    "DeleteFunction" : {
+      "title" : "删除函数",
+      "summary" : "删除函数",
+      "product_sub_category_name" : "函数操作"
+    },
+    "GetFunctionConfiguration" : {
+      "title" : "获取函数配置",
+      "summary" : "获取函数配置",
+      "product_sub_category_name" : "函数操作"
+    },
+    "UpdateFunctionCode" : {
+      "title" : "更新函数代码",
+      "summary" : "更新函数代码",
+      "product_sub_category_name" : "函数操作"
+    },
+    "ListFunctions" : {
+      "title" : "函数列表",
+      "summary" : "函数列表",
+      "product_sub_category_name" : "函数操作"
+    },
+    "UpdateFunctionConfig" : {
+      "title" : "更新函数配置",
+      "summary" : "更新函数配置",
+      "product_sub_category_name" : "函数操作"
+    }
+  }
+}

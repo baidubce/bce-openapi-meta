@@ -1,0 +1,8 @@
+{
+  "ListAliases" : {
+    "FunctionName" : "Function name or function BRN.",
+    "FunctionVersion" : "Only return aliases whose primary version matches. When a version is specified in the function BRN, the two must match.",
+    "Marker" : "The starting offset of this page. When querying the next page, pass in the NextMarker from the previous response.",
+    "MaxItems" : "The maximum number of entries returned in a single request."
+  }
+}

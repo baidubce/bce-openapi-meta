@@ -1,0 +1,6 @@
+{
+  "ListTriggers" : {
+    "FunctionBrn" : "被触发函数的 BRN。API Gateway 触发器须使用 $LATEST 版本。",
+    "ScopeType" : "触发器类型筛选。省略时排除 cfc-edge，传 all 返回全部类型。"
+  }
+}

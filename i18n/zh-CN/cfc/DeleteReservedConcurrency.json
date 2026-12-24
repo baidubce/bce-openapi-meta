@@ -1,0 +1,5 @@
+{
+  "DeleteReservedConcurrency" : {
+    "FunctionName" : "函数名称或函数 BRN。"
+  }
+}

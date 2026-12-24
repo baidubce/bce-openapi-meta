@@ -439,5 +439,13 @@
       "gz" : "bkm.gz.baidubce.com",
       "su" : "bkm.su.baidubce.com"
     }
+  }, {
+    "code" : "cfc",
+    "protocol" : "HTTP",
+    "endpoint" : {
+      "bj" : "cfc.bj.baidubce.com",
+      "gz" : "cfc.gz.baidubce.com",
+      "su" : "cfc.su.baidubce.com"
+    }
   } ]
 }

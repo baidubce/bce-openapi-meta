@@ -1,0 +1,7 @@
+{
+  "PublishVersion" : {
+    "FunctionName" : "Function name or function BRN.",
+    "Description" : "Version description, up to 125 characters. Returned in VersionDesc on success.",
+    "CodeSha256" : "SHA-256 digest of the code package. When provided, it must match the digest of the code package currently used by $LATEST."
+  }
+}

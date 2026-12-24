@@ -1,0 +1,19 @@
+{
+  "name" : "ListTriggers",
+  "method" : "GET",
+  "uri" : "/v1/relation",
+  "parameters" : [ {
+    "name" : "FunctionBrn",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListTriggers.FunctionBrn"
+  }, {
+    "name" : "ScopeType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListTriggers.ScopeType"
+  } ],
+  "desc_key" : "cfc.ListTriggers.desc"
+}

@@ -1,0 +1,6 @@
+{
+  "GetFunction" : {
+    "FunctionName" : "Function name or function BRN.",
+    "Qualifier" : "Function version, alias, or $LATEST. Queries $LATEST when no version is specified."
+  }
+}

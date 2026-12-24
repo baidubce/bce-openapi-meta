@@ -1,0 +1,10 @@
+{
+  "UpdateFunctionCode" : {
+    "FunctionName" : "Function name or function BRN.",
+    "ZipFile" : "Base64-encoded ZIP code package. When using this field, omit BosBucket and BosObject.",
+    "BosBucket" : "BOS bucket storing the code package; fill in together with BosObject.",
+    "BosObject" : "Object key of the ZIP code package in the bucket.",
+    "Publish" : "Whether to publish a new numbered version after the code update. Defaults to false.",
+    "DryRun" : "The server still performs the update. Do not use this parameter for a write-free dry run."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "ListVersionsByFunction" : {
+    "FunctionName" : "Function name or function BRN.",
+    "Marker" : "Start offset, expressed as a decimal string. When querying the next page, fill in the NextMarker returned last time.",
+    "MaxItems" : "The maximum number of items returned per page. After it is passed in, the server limits it to between 1 and 50."
+  }
+}

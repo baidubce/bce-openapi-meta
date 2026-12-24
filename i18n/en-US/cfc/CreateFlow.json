@@ -1,0 +1,8 @@
+{
+  "CreateFlow" : {
+    "name" : "The name of the workflow, 1 to 128 characters long.",
+    "type" : "The type of the workflow, currently fixed to FDL.",
+    "definition" : "The workflow definition in YAML format, up to 10000 characters. Pass it as a JSON string, with newlines escaped.",
+    "description" : "The description of the workflow, up to 128 characters."
+  }
+}

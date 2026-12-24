@@ -1,0 +1,6 @@
+{
+  "StopExecution" : {
+    "flowName" : "工作流名称。",
+    "executionName" : "要停止的执行名称。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "GetFunctionConfiguration" : {
+    "FunctionName" : "Function name or function BRN.",
+    "Qualifier" : "Function version, alias, or $LATEST. Defaults to $LATEST when no version is specified."
+  }
+}

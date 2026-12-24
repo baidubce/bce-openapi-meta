@@ -1,0 +1,91 @@
+{
+  "name" : "UpdateEventSourceMapping",
+  "method" : "PUT",
+  "uri" : "/v1/event-source-mappings/{UUID}",
+  "parameters" : [ {
+    "name" : "UUID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.UpdateEventSourceMapping.UUID"
+  }, {
+    "name" : "BatchSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.BatchSize"
+  }, {
+    "name" : "Enabled",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.Enabled"
+  }, {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.FunctionName"
+  }, {
+    "name" : "EventSourceBrn",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.EventSourceBrn"
+  }, {
+    "name" : "Type",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.Type"
+  }, {
+    "name" : "MetaHostEndpoint",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.MetaHostEndpoint"
+  }, {
+    "name" : "MetaHostPort",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.MetaHostPort"
+  }, {
+    "name" : "ClusterName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.ClusterName"
+  }, {
+    "name" : "PipeName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.PipeName"
+  }, {
+    "name" : "PipeletNum",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.PipeletNum"
+  }, {
+    "name" : "StartPoint",
+    "type" : "Long",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.StartPoint"
+  }, {
+    "name" : "ACLName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.ACLName"
+  }, {
+    "name" : "ACLPassword",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateEventSourceMapping.ACLPassword"
+  } ],
+  "desc_key" : "cfc.UpdateEventSourceMapping.desc"
+}

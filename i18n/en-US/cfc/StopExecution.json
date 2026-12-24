@@ -1,0 +1,6 @@
+{
+  "StopExecution" : {
+    "flowName" : "Workflow name.",
+    "executionName" : "The name of the execution to stop."
+  }
+}

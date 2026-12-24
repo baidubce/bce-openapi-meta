@@ -1,0 +1,6 @@
+{
+  "DescribeExecution" : {
+    "flowName" : "Workflow name.",
+    "executionName" : "Name of this execution."
+  }
+}

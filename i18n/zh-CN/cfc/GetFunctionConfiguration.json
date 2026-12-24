@@ -1,0 +1,6 @@
+{
+  "GetFunctionConfiguration" : {
+    "FunctionName" : "函数名称或函数 BRN。",
+    "Qualifier" : "函数版本号、别名或 $LATEST。未限定版本时查询 $LATEST。"
+  }
+}

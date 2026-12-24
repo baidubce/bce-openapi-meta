@@ -1,0 +1,19 @@
+{
+  "name" : "GetFunctionConfiguration",
+  "method" : "GET",
+  "uri" : "/v1/functions/{FunctionName}/configuration",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.GetFunctionConfiguration.FunctionName"
+  }, {
+    "name" : "Qualifier",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.GetFunctionConfiguration.Qualifier"
+  } ],
+  "desc_key" : "cfc.GetFunctionConfiguration.desc"
+}

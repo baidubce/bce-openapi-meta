@@ -1,0 +1,28 @@
+{
+  "CreateFunction" : {
+    "FunctionName" : "函数名称，长度为 1 至 64 个字符，可使用字母、数字、连字符和下划线。",
+    "Runtime" : "函数运行时，须使用当前地域支持的版本。",
+    "Code" : "函数代码。指定 ZipFile，或同时指定 BosBucket 和 BosObject。",
+    "Code.ZipFile" : "Base64 编码的 ZIP 代码包。使用此字段时省略 BosBucket 和 BosObject。",
+    "Code.BosBucket" : "存放代码包的 BOS 存储桶，与 BosObject 一起填写。",
+    "Code.BosObject" : "存储桶中 ZIP 代码包的对象键。",
+    "Publish" : "是否在创建后发布首个编号版本。默认为 false。该参数与 Code 同级。",
+    "Description" : "函数描述，最多 255 个字符。",
+    "Handler" : "函数入口，例如 index.handler，最长 128 个字符。",
+    "MemorySize" : "运行内存，单位为 MB。最小为 128，须为 128 的整数倍，上限由运行时和账号配额决定。",
+    "Timeout" : "执行超时时间，单位为秒，最小为 1。上限取决于运行环境和账号配额。",
+    "Environment" : "环境变量对象。将键值对放在 Variables 中。",
+    "Environment.Variables" : "环境变量名到变量值的映射。即使值是数字，也应按字符串传递。",
+    "Role" : "执行角色，最长 64 个字符。",
+    "LogType" : "日志输出类型，可取 none、bos、bls、kafka 或 fluentd_kafka。",
+    "LogBosDir" : "日志输出位置。使用 BOS 时须以 bos:// 开头，使用 Kafka 时须包含 topic=。",
+    "BlsLogSet" : "使用 BLS 时指定的日志集。",
+    "DeadLetterTopic" : "异步调用的死信主题。",
+    "VpcConfig" : "启用私有网络时需同时指定 VpcId、SubnetIds 和 SecurityGroupIds。",
+    "VpcConfig.VpcId" : "私有网络 ID。启用私有网络时须同时填写子网和安全组。",
+    "VpcConfig.SubnetIds" : "所属子网 ID 列表。启用时填写 1 至 16 个。",
+    "VpcConfig.SecurityGroupIds" : "所属安全组 ID 列表。启用时填写 1 至 5 个。",
+    "PodConcurrentQuota" : "单个实例允许的并发执行数。",
+    "ServiceName" : "函数所属服务的名称。"
+  }
+}

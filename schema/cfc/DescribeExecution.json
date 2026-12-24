@@ -1,0 +1,19 @@
+{
+  "name" : "DescribeExecution",
+  "method" : "GET",
+  "uri" : "/v1/execution",
+  "parameters" : [ {
+    "name" : "flowName",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cfc.DescribeExecution.flowName"
+  }, {
+    "name" : "executionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cfc.DescribeExecution.executionName"
+  } ],
+  "desc_key" : "cfc.DescribeExecution.desc"
+}

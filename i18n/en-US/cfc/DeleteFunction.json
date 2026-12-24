@@ -1,0 +1,6 @@
+{
+  "DeleteFunction" : {
+    "FunctionName" : "The function name or function BRN.",
+    "Qualifier" : "The function version to delete. If the function BRN already specifies a version, the two must be consistent."
+  }
+}

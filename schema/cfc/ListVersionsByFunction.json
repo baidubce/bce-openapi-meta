@@ -1,0 +1,25 @@
+{
+  "name" : "ListVersionsByFunction",
+  "method" : "GET",
+  "uri" : "/v1/functions/{FunctionName}/versions",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.ListVersionsByFunction.FunctionName"
+  }, {
+    "name" : "Marker",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListVersionsByFunction.Marker"
+  }, {
+    "name" : "MaxItems",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListVersionsByFunction.MaxItems"
+  } ],
+  "desc_key" : "cfc.ListVersionsByFunction.desc"
+}

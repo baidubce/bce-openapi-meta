@@ -1,0 +1,31 @@
+{
+  "name" : "CreateFlow",
+  "method" : "POST",
+  "uri" : "/v1/flow",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFlow.name"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFlow.type"
+  }, {
+    "name" : "definition",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFlow.definition"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateFlow.description"
+  } ],
+  "desc_key" : "cfc.CreateFlow.desc"
+}

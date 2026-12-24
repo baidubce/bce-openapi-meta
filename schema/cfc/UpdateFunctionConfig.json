@@ -1,0 +1,131 @@
+{
+  "name" : "UpdateFunctionConfig",
+  "method" : "PUT",
+  "uri" : "/v1/functions/{FunctionName}/configuration",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.UpdateFunctionConfig.FunctionName"
+  }, {
+    "name" : "Qualifier",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.UpdateFunctionConfig.Qualifier"
+  }, {
+    "name" : "Version",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.Version"
+  }, {
+    "name" : "Runtime",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.Runtime"
+  }, {
+    "name" : "Description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.Description"
+  }, {
+    "name" : "Handler",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.Handler"
+  }, {
+    "name" : "MemorySize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.MemorySize"
+  }, {
+    "name" : "Timeout",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.Timeout"
+  }, {
+    "name" : "Environment",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.Environment",
+    "sub_parameters" : [ {
+      "name" : "Variables",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "cfc.UpdateFunctionConfig.Environment.Variables"
+    } ]
+  }, {
+    "name" : "Role",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.Role"
+  }, {
+    "name" : "LogType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.LogType"
+  }, {
+    "name" : "LogBosDir",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.LogBosDir"
+  }, {
+    "name" : "BlsLogSet",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.BlsLogSet"
+  }, {
+    "name" : "DeadLetterTopic",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.DeadLetterTopic"
+  }, {
+    "name" : "VpcConfig",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.VpcConfig",
+    "sub_parameters" : [ {
+      "name" : "VpcId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.UpdateFunctionConfig.VpcConfig.VpcId"
+    }, {
+      "name" : "SubnetIds",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cfc.UpdateFunctionConfig.VpcConfig.SubnetIds"
+    }, {
+      "name" : "SecurityGroupIds",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cfc.UpdateFunctionConfig.VpcConfig.SecurityGroupIds"
+    } ]
+  }, {
+    "name" : "PodConcurrentQuota",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.PodConcurrentQuota"
+  }, {
+    "name" : "ServiceName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionConfig.ServiceName"
+  } ],
+  "desc_key" : "cfc.UpdateFunctionConfig.desc"
+}

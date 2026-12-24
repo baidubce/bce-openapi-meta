@@ -1,0 +1,9 @@
+{
+  "CreateAlias" : {
+    "FunctionName" : "函数名称或函数 BRN。",
+    "Name" : "长度为 1 至 64 个字符，可使用字母、数字、连字符和下划线。",
+    "FunctionVersion" : "别名指向的主版本号或 $LATEST。指定附加版本时须使用已发布的版本号。",
+    "Description" : "别名描述，最长 125 个字符。",
+    "AdditionalVersionWeights" : "键为已发布的附加版本号，值为分配给它的流量比例，范围为 0 至 1。提供时只能包含一个版本，不可传空对象。"
+  }
+}

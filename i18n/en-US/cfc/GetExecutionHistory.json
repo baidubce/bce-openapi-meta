@@ -1,0 +1,7 @@
+{
+  "GetExecutionHistory" : {
+    "flowName" : "The workflow name.",
+    "executionName" : "The name of this execution.",
+    "limit" : "The maximum number of events returned by this query."
+  }
+}

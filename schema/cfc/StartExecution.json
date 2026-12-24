@@ -1,0 +1,25 @@
+{
+  "name" : "StartExecution",
+  "method" : "POST",
+  "uri" : "/v1/execution/start",
+  "parameters" : [ {
+    "name" : "flowName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.StartExecution.flowName"
+  }, {
+    "name" : "executionName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.StartExecution.executionName"
+  }, {
+    "name" : "input",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.StartExecution.input"
+  } ],
+  "desc_key" : "cfc.StartExecution.desc"
+}

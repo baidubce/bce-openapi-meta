@@ -1,0 +1,6 @@
+{
+  "SetReservedConcurrency" : {
+    "FunctionName" : "Function name or function BRN.",
+    "ReservedConcurrentExecutions" : "Reserved concurrency. Minimum value is 1, and the maximum is limited by the account concurrency quota."
+  }
+}

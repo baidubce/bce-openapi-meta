@@ -1,0 +1,5 @@
+{
+  "DeleteEventSourceMapping" : {
+    "UUID" : "事件源映射唯一标识。"
+  }
+}

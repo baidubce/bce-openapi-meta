@@ -1,0 +1,6 @@
+{
+  "SetReservedConcurrency" : {
+    "FunctionName" : "函数名称或函数 BRN。",
+    "ReservedConcurrentExecutions" : "预留并发度，最小为 1，最大值受账号并发配额限制。"
+  }
+}

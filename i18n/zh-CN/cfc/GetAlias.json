@@ -1,0 +1,6 @@
+{
+  "GetAlias" : {
+    "FunctionName" : "函数名称或函数 BRN。",
+    "AliasName" : "要操作的别名。"
+  }
+}

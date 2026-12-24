@@ -1,0 +1,28 @@
+{
+  "CreateFunction" : {
+    "FunctionName" : "Function name, 1 to 64 characters, using letters, digits, hyphens, and underscores.",
+    "Runtime" : "Function runtime; must use a version supported in the current region.",
+    "Code" : "Function code. Specify ZipFile, or both BosBucket and BosObject.",
+    "Code.ZipFile" : "Base64-encoded ZIP code package. Omit BosBucket and BosObject when using this field.",
+    "Code.BosBucket" : "BOS bucket containing the code package; fill together with BosObject.",
+    "Code.BosObject" : "Object key of the ZIP code package in the bucket.",
+    "Publish" : "Whether to publish the first numbered version after creation. Default false. This parameter is at the same level as Code.",
+    "Description" : "Function description, up to 255 characters.",
+    "Handler" : "Function entry point, e.g. index.handler, up to 128 characters.",
+    "MemorySize" : "Memory in MB. Minimum 128, must be a multiple of 128; upper limit depends on runtime and account quota.",
+    "Timeout" : "Execution timeout in seconds, minimum 1. Upper limit depends on runtime environment and account quota.",
+    "Environment" : "Environment variables object. Put key-value pairs in Variables.",
+    "Environment.Variables" : "Map of environment variable names to values. Pass values as strings even if numeric.",
+    "Role" : "Execution role, up to 64 characters.",
+    "LogType" : "Log output type: none, bos, bls, kafka, or fluentd_kafka.",
+    "LogBosDir" : "Log output location. Must start with bos:// when using BOS; must include topic= when using Kafka.",
+    "BlsLogSet" : "Log set specified when using BLS.",
+    "DeadLetterTopic" : "Dead-letter topic for asynchronous invocations.",
+    "VpcConfig" : "When enabling private network, VpcId, SubnetIds, and SecurityGroupIds must all be specified.",
+    "VpcConfig.VpcId" : "Private network ID. Subnet and security group must also be provided when enabling private network.",
+    "VpcConfig.SubnetIds" : "List of subnet IDs. Provide 1 to 16 when enabled.",
+    "VpcConfig.SecurityGroupIds" : "List of security group IDs. Provide 1 to 5 when enabled.",
+    "PodConcurrentQuota" : "Number of concurrent executions allowed per instance.",
+    "ServiceName" : "Name of the service the function belongs to."
+  }
+}

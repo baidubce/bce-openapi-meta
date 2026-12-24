@@ -1,0 +1,43 @@
+{
+  "name" : "UpdateFunctionCode",
+  "method" : "PUT",
+  "uri" : "/v1/functions/{FunctionName}/code",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.UpdateFunctionCode.FunctionName"
+  }, {
+    "name" : "ZipFile",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionCode.ZipFile"
+  }, {
+    "name" : "BosBucket",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionCode.BosBucket"
+  }, {
+    "name" : "BosObject",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionCode.BosObject"
+  }, {
+    "name" : "Publish",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionCode.Publish"
+  }, {
+    "name" : "DryRun",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateFunctionCode.DryRun"
+  } ],
+  "desc_key" : "cfc.UpdateFunctionCode.desc"
+}

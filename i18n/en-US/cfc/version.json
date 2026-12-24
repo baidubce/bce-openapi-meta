@@ -1,0 +1,182 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "cfc",
+  "apis" : {
+    "GetFunction" : {
+      "title" : "getFunction",
+      "summary" : "getFunction",
+      "product_sub_category_name" : "函数操作"
+    },
+    "CreateTrigger" : {
+      "title" : "createTrigger",
+      "summary" : "createTrigger",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "DeleteTrigger" : {
+      "title" : "deleteTrigger",
+      "summary" : "deleteTrigger",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "UpdateTrigger" : {
+      "title" : "updateTrigger",
+      "summary" : "updateTrigger",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "ListTriggers" : {
+      "title" : "listTriggers",
+      "summary" : "listTriggers",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "PublishVersion" : {
+      "title" : "publishVersion",
+      "summary" : "publishVersion",
+      "product_sub_category_name" : "版本操作"
+    },
+    "ListVersionsByFunction" : {
+      "title" : "listVersionsByFunction",
+      "summary" : "listVersionsByFunction",
+      "product_sub_category_name" : "版本操作"
+    },
+    "StopExecution" : {
+      "title" : "stopExecution",
+      "summary" : "stopExecution",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "DeleteWorkflow" : {
+      "title" : "deleteWorkflow",
+      "summary" : "deleteWorkflow",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "StartExecution" : {
+      "title" : "startExecution",
+      "summary" : "startExecution",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "UpdateFlow" : {
+      "title" : "updateFlow",
+      "summary" : "updateFlow",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "GetExecutionHistory" : {
+      "title" : "getExecutionHistory",
+      "summary" : "getExecutionHistory",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "CreateFlow" : {
+      "title" : "createFlow",
+      "summary" : "createFlow",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "ListFlow" : {
+      "title" : "listFlow",
+      "summary" : "listFlow",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "DescribeExecution" : {
+      "title" : "describeExecution",
+      "summary" : "describeExecution",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "ListExecutions" : {
+      "title" : "listExecutions",
+      "summary" : "listExecutions",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "DescribeFlow" : {
+      "title" : "describeFlow",
+      "summary" : "describeFlow",
+      "product_sub_category_name" : "工作流操作"
+    },
+    "GetAlias" : {
+      "title" : "getAlias",
+      "summary" : "getAlias",
+      "product_sub_category_name" : "别名操作"
+    },
+    "UpdateAlias" : {
+      "title" : "updateAlias",
+      "summary" : "updateAlias",
+      "product_sub_category_name" : "别名操作"
+    },
+    "ListAliases" : {
+      "title" : "listAliases",
+      "summary" : "listAliases",
+      "product_sub_category_name" : "别名操作"
+    },
+    "CreateFunction" : {
+      "title" : "createFunction",
+      "summary" : "createFunction",
+      "product_sub_category_name" : "函数操作"
+    },
+    "DeleteAlias" : {
+      "title" : "deleteAlias",
+      "summary" : "deleteAlias",
+      "product_sub_category_name" : "别名操作"
+    },
+    "CreateAlias" : {
+      "title" : "createAlias",
+      "summary" : "createAlias",
+      "product_sub_category_name" : "别名操作"
+    },
+    "CreateEventSourceMapping" : {
+      "title" : "createEventSourceMapping",
+      "summary" : "createEventSourceMapping",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "GetEventSourceMapping" : {
+      "title" : "getEventSourceMapping",
+      "summary" : "getEventSourceMapping",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "ListEventSourceMappings" : {
+      "title" : "listEventSourceMappings",
+      "summary" : "listEventSourceMappings",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "UpdateEventSourceMapping" : {
+      "title" : "updateEventSourceMapping",
+      "summary" : "updateEventSourceMapping",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "DeleteEventSourceMapping" : {
+      "title" : "deleteEventSourceMapping",
+      "summary" : "deleteEventSourceMapping",
+      "product_sub_category_name" : "触发器操作"
+    },
+    "SetReservedConcurrency" : {
+      "title" : "setReservedConcurrency",
+      "summary" : "setReservedConcurrency",
+      "product_sub_category_name" : "函数操作"
+    },
+    "DeleteReservedConcurrency" : {
+      "title" : "deleteReservedConcurrency",
+      "summary" : "deleteReservedConcurrency",
+      "product_sub_category_name" : "函数操作"
+    },
+    "DeleteFunction" : {
+      "title" : "deleteFunction",
+      "summary" : "deleteFunction",
+      "product_sub_category_name" : "函数操作"
+    },
+    "GetFunctionConfiguration" : {
+      "title" : "getFunctionConfiguration",
+      "summary" : "getFunctionConfiguration",
+      "product_sub_category_name" : "函数操作"
+    },
+    "UpdateFunctionCode" : {
+      "title" : "updateFunctionCode",
+      "summary" : "updateFunctionCode",
+      "product_sub_category_name" : "函数操作"
+    },
+    "ListFunctions" : {
+      "title" : "listFunctions",
+      "summary" : "listFunctions",
+      "product_sub_category_name" : "函数操作"
+    },
+    "UpdateFunctionConfig" : {
+      "title" : "updateFunctionConfig",
+      "summary" : "updateFunctionConfig",
+      "product_sub_category_name" : "函数操作"
+    }
+  }
+}

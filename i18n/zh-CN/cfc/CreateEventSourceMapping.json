@@ -1,0 +1,23 @@
+{
+  "CreateEventSourceMapping" : {
+    "FunctionName" : "函数名称或函数 BRN。",
+    "EventSourceBrn" : "Kafka 或 RocketMQ 消息主题，使用这些事件源时必填。",
+    "StartingPosition" : "Kafka 或 RocketMQ 消费起点，使用这些事件源时必填。取值为 LATEST 或 TRIM_HORIZON。",
+    "BatchSize" : "单批消费的最大消息数。RocketMQ 为 1 至 32，其他类型为 1 至 1000。",
+    "Enabled" : "是否启用，默认启用。",
+    "Type" : "事件源类型，如 bms、exclusive_kafka、rocketmq 或 datahub_topic。",
+    "StartingPositionTimestamp" : "可选时间字段，JSON 值使用 RFC 3339 格式。消费起点由 StartingPosition 指定。",
+    "clusterID" : "集群 ID。专享 Kafka 和 RocketMQ 需指定。",
+    "ConsumerGroupId" : "RocketMQ 消费组 ID。使用 RocketMQ 时必填。",
+    "UserName" : "RocketMQ ACL 用户名。",
+    "Password" : "RocketMQ ACL 密码。",
+    "MetaHostEndpoint" : "DataHub 的 MetaHost 接入点。",
+    "MetaHostPort" : "DataHub 的 MetaHost 端口。",
+    "ClusterName" : "DataHub 集群名称。",
+    "PipeName" : "DataHub Pipe 名称。",
+    "PipeletNum" : "DataHub 订阅的 Pipelet 数量。范围为 1 至 100。",
+    "StartPoint" : "DataHub 起始消费位置。-1 为最新消息，-2 为最早消息，也可传正整数消息 ID。",
+    "ACLName" : "DataHub ACL 用户名。",
+    "ACLPassword" : "DataHub ACL 密码。"
+  }
+}

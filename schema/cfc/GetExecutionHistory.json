@@ -1,0 +1,25 @@
+{
+  "name" : "GetExecutionHistory",
+  "method" : "GET",
+  "uri" : "/v1/execution/history",
+  "parameters" : [ {
+    "name" : "flowName",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cfc.GetExecutionHistory.flowName"
+  }, {
+    "name" : "executionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cfc.GetExecutionHistory.executionName"
+  }, {
+    "name" : "limit",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cfc.GetExecutionHistory.limit"
+  } ],
+  "desc_key" : "cfc.GetExecutionHistory.desc"
+}

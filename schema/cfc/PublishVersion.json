@@ -1,0 +1,25 @@
+{
+  "name" : "PublishVersion",
+  "method" : "POST",
+  "uri" : "/v1/functions/{FunctionName}/versions",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.PublishVersion.FunctionName"
+  }, {
+    "name" : "Description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.PublishVersion.Description"
+  }, {
+    "name" : "CodeSha256",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.PublishVersion.CodeSha256"
+  } ],
+  "desc_key" : "cfc.PublishVersion.desc"
+}

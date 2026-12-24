@@ -1,0 +1,38 @@
+{
+  "name" : "UpdateAlias",
+  "method" : "PUT",
+  "uri" : "/v1/functions/{FunctionName}/aliases/{AliasName}",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.UpdateAlias.FunctionName"
+  }, {
+    "name" : "AliasName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.UpdateAlias.AliasName"
+  }, {
+    "name" : "FunctionVersion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateAlias.FunctionVersion"
+  }, {
+    "name" : "Description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateAlias.Description"
+  }, {
+    "name" : "AdditionalVersionWeights",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.UpdateAlias.AdditionalVersionWeights",
+    "sub_parameters" : [ ]
+  } ],
+  "desc_key" : "cfc.UpdateAlias.desc"
+}

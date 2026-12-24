@@ -1,0 +1,13 @@
+{
+  "name" : "DeleteEventSourceMapping",
+  "method" : "DELETE",
+  "uri" : "/v1/event-source-mappings/{UUID}",
+  "parameters" : [ {
+    "name" : "UUID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.DeleteEventSourceMapping.UUID"
+  } ],
+  "desc_key" : "cfc.DeleteEventSourceMapping.desc"
+}

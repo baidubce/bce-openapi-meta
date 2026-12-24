@@ -1,0 +1,5 @@
+{
+  "DeleteWorkflow" : {
+    "flowName" : "Workflow name."
+  }
+}

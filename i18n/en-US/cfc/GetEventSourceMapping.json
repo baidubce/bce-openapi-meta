@@ -1,0 +1,5 @@
+{
+  "GetEventSourceMapping" : {
+    "UUID" : "Unique identifier of the event source mapping."
+  }
+}

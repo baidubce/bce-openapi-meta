@@ -1,0 +1,23 @@
+{
+  "CreateEventSourceMapping" : {
+    "FunctionName" : "Function name or function BRN.",
+    "EventSourceBrn" : "Kafka or RocketMQ message topic. Required when using these event sources.",
+    "StartingPosition" : "Kafka or RocketMQ consumption starting position. Required when using these event sources. Value is LATEST or TRIM_HORIZON.",
+    "BatchSize" : "Maximum number of messages consumed per batch. 1 to 32 for RocketMQ, 1 to 1000 for other types.",
+    "Enabled" : "Whether to enable it. Enabled by default.",
+    "Type" : "Event source type, such as bms, exclusive_kafka, rocketmq, or datahub_topic.",
+    "StartingPositionTimestamp" : "Optional time field. The JSON value uses RFC 3339 format. The consumption starting position is specified by StartingPosition.",
+    "clusterID" : "Cluster ID. Required for dedicated Kafka and RocketMQ.",
+    "ConsumerGroupId" : "RocketMQ consumer group ID. Required when using RocketMQ.",
+    "UserName" : "RocketMQ ACL username.",
+    "Password" : "RocketMQ ACL password.",
+    "MetaHostEndpoint" : "DataHub MetaHost endpoint.",
+    "MetaHostPort" : "DataHub MetaHost port.",
+    "ClusterName" : "DataHub cluster name.",
+    "PipeName" : "DataHub pipe name.",
+    "PipeletNum" : "Number of pipelets subscribed by DataHub. Ranges from 1 to 100.",
+    "StartPoint" : "DataHub starting consumption position. -1 for latest messages, -2 for earliest messages, or a positive integer message ID.",
+    "ACLName" : "DataHub ACL username.",
+    "ACLPassword" : "DataHub ACL password."
+  }
+}

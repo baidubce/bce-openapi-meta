@@ -1,0 +1,13 @@
+{
+  "name" : "ListExecutions",
+  "method" : "GET",
+  "uri" : "/v1/executions",
+  "parameters" : [ {
+    "name" : "flowName",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListExecutions.flowName"
+  } ],
+  "desc_key" : "cfc.ListExecutions.desc"
+}

@@ -1,0 +1,5 @@
+{
+  "DeleteReservedConcurrency" : {
+    "FunctionName" : "Function name or function BRN."
+  }
+}

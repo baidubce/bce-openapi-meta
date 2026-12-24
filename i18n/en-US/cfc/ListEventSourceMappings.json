@@ -1,0 +1,7 @@
+{
+  "ListEventSourceMappings" : {
+    "FunctionName" : "Function name or function BRN. If omitted, lists mappings under the account.",
+    "Marker" : "Pagination start marker. Omit for the first request; use the NextMarker returned by the previous page for subsequent requests.",
+    "MaxItems" : "Maximum number of entries returned per page."
+  }
+}

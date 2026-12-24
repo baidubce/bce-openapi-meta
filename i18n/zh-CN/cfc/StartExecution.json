@@ -1,0 +1,7 @@
+{
+  "StartExecution" : {
+    "flowName" : "工作流名称。",
+    "executionName" : "本次执行的名称。",
+    "input" : "执行输入。传递 JSON 时，先将内容序列化为字符串。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name" : "ListFlow",
+  "method" : "GET",
+  "uri" : "/v1/flows",
+  "parameters" : [ ],
+  "desc_key" : "cfc.ListFlow.desc"
+}

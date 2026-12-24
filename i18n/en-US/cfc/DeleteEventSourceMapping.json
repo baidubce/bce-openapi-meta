@@ -1,0 +1,5 @@
+{
+  "DeleteEventSourceMapping" : {
+    "UUID" : "The unique identifier of the event source mapping."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name" : "DescribeFlow",
+  "method" : "GET",
+  "uri" : "/v1/flow",
+  "parameters" : [ {
+    "name" : "flowName",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cfc.DescribeFlow.flowName"
+  } ],
+  "desc_key" : "cfc.DescribeFlow.desc"
+}

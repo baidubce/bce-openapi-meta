@@ -1,0 +1,12 @@
+{
+  "ListFunctions" : {
+    "FunctionVersion" : "Version filter. Omitted queries $LATEST; ALL queries all versions; a specific version number may also be specified.",
+    "Marker" : "Starting offset as a decimal string. When querying the next page, pass the NextMarker returned last time.",
+    "MaxItems" : "Maximum number of items returned per page. If provided, the server clamps it to 1–50.",
+    "page" : "Page number, starting from 1. Defaults to 1 when querying by page.",
+    "pageSize" : "Number of items per page when querying by page. Defaults to 10; range is 1–100.",
+    "searchFN" : "Filter by function name.",
+    "runtime" : "Filter by runtime.",
+    "serviceName" : "Filter by owning service name."
+  }
+}

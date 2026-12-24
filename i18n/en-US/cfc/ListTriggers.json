@@ -1,0 +1,6 @@
+{
+  "ListTriggers" : {
+    "FunctionBrn" : "BRN of the triggered function. API Gateway triggers must use the $LATEST version.",
+    "ScopeType" : "Trigger type filter. When omitted, cfc-edge is excluded; pass \"all\" to return all types."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name" : "ListFunctions",
+  "method" : "GET",
+  "uri" : "/v1/functions",
+  "parameters" : [ {
+    "name" : "FunctionVersion",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListFunctions.FunctionVersion"
+  }, {
+    "name" : "Marker",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListFunctions.Marker"
+  }, {
+    "name" : "MaxItems",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListFunctions.MaxItems"
+  }, {
+    "name" : "page",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListFunctions.page"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListFunctions.pageSize"
+  }, {
+    "name" : "searchFN",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListFunctions.searchFN"
+  }, {
+    "name" : "runtime",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListFunctions.runtime"
+  }, {
+    "name" : "serviceName",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListFunctions.serviceName"
+  } ],
+  "desc_key" : "cfc.ListFunctions.desc"
+}

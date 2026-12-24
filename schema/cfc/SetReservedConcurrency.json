@@ -1,0 +1,19 @@
+{
+  "name" : "SetReservedConcurrency",
+  "method" : "PUT",
+  "uri" : "/v1/functions/{FunctionName}/concurrency",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.SetReservedConcurrency.FunctionName"
+  }, {
+    "name" : "ReservedConcurrentExecutions",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.SetReservedConcurrency.ReservedConcurrentExecutions"
+  } ],
+  "desc_key" : "cfc.SetReservedConcurrency.desc"
+}

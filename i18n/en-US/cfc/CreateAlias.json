@@ -1,0 +1,9 @@
+{
+  "CreateAlias" : {
+    "FunctionName" : "The function name or function BRN.",
+    "Name" : "1 to 64 characters; can contain letters, digits, hyphens, and underscores.",
+    "FunctionVersion" : "The primary version or $LATEST the alias points to. When specifying an additional version, a published version number must be used.",
+    "Description" : "A description of the alias, up to 125 characters.",
+    "AdditionalVersionWeights" : "A map whose key is a published additional version and whose value is the traffic ratio assigned to it, ranging from 0 to 1. When provided, it can contain only one version and must not be an empty object."
+  }
+}

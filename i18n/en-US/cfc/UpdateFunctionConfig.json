@@ -1,0 +1,25 @@
+{
+  "UpdateFunctionConfig" : {
+    "FunctionName" : "Function name or function BRN.",
+    "Qualifier" : "Function version to update. Must be consistent with the BRN and the version in the request body.",
+    "Version" : "Function version; must match the version specified in the URL.",
+    "Runtime" : "The runtime to change to; must use a version supported in the current region.",
+    "Description" : "Function description, up to 255 characters.",
+    "Handler" : "Function entry point, e.g. index.handler, up to 128 characters.",
+    "MemorySize" : "Runtime memory in MB. Minimum 128, must be a multiple of 128; the upper limit is determined by the runtime and account quota.",
+    "Timeout" : "Execution timeout in seconds, minimum 1. The upper limit depends on the runtime environment and account quota.",
+    "Environment" : "Environment variable object. Place key-value pairs in Variables.",
+    "Environment.Variables" : "Mapping of environment variable names to values. Values should be passed as strings even if numeric.",
+    "Role" : "Execution role, up to 64 characters.",
+    "LogType" : "Log output type: none, bos, bls, kafka, or fluentd_kafka.",
+    "LogBosDir" : "Log output location. Must start with bos:// when using BOS, and must include topic= when using Kafka.",
+    "BlsLogSet" : "Log set to use with BLS.",
+    "DeadLetterTopic" : "Dead-letter topic for asynchronous invocations.",
+    "VpcConfig" : "VpcId, SubnetIds, and SecurityGroupIds must all be specified when enabling a private network.",
+    "VpcConfig.VpcId" : "Private network ID. Subnet and security group must also be specified when enabling a private network.",
+    "VpcConfig.SubnetIds" : "List of subnet IDs. Specify 1 to 16 when enabled.",
+    "VpcConfig.SecurityGroupIds" : "List of security group IDs. Specify 1 to 5 when enabled.",
+    "PodConcurrentQuota" : "Number of concurrent executions allowed per instance.",
+    "ServiceName" : "Name of the service the function belongs to."
+  }
+}

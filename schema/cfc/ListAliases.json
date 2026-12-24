@@ -1,0 +1,31 @@
+{
+  "name" : "ListAliases",
+  "method" : "GET",
+  "uri" : "/v1/functions/{FunctionName}/aliases",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.ListAliases.FunctionName"
+  }, {
+    "name" : "FunctionVersion",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListAliases.FunctionVersion"
+  }, {
+    "name" : "Marker",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListAliases.Marker"
+  }, {
+    "name" : "MaxItems",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListAliases.MaxItems"
+  } ],
+  "desc_key" : "cfc.ListAliases.desc"
+}

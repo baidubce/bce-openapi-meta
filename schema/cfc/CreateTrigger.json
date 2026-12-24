@@ -1,0 +1,393 @@
+{
+  "name" : "CreateTrigger",
+  "method" : "POST",
+  "uri" : "/v1/relation",
+  "parameters" : [ {
+    "name" : "Target",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateTrigger.Target"
+  }, {
+    "name" : "Source",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateTrigger.Source"
+  }, {
+    "name" : "Data",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateTrigger.Data",
+    "sub_parameters" : [ {
+      "name" : "Name",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Name"
+    }, {
+      "name" : "GroupID",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.GroupID"
+    }, {
+      "name" : "ApiName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.ApiName"
+    }, {
+      "name" : "ApiID",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.ApiID"
+    }, {
+      "name" : "GroupName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.GroupName"
+    }, {
+      "name" : "FunctionBrn",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.FunctionBrn"
+    }, {
+      "name" : "Method",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Method"
+    }, {
+      "name" : "AuthConfig",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.AuthConfig"
+    }, {
+      "name" : "Protocol",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Protocol"
+    }, {
+      "name" : "DeployStage",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.DeployStage"
+    }, {
+      "name" : "StageTag",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.StageTag"
+    }, {
+      "name" : "EndpointPrefix",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.EndpointPrefix"
+    }, {
+      "name" : "Description",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Description"
+    }, {
+      "name" : "ResourcePath",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.ResourcePath"
+    }, {
+      "name" : "AuthType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.AuthType"
+    }, {
+      "name" : "IsBinary",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.IsBinary"
+    }, {
+      "name" : "InternetForbidden",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.InternetForbidden"
+    }, {
+      "name" : "JwtConfig",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.JwtConfig",
+      "sub_parameters" : [ {
+        "name" : "jwks",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks",
+        "sub_parameters" : [ {
+          "name" : "keys",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks.keys",
+          "sub_parameters" : [ {
+            "name" : "kty",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks.keys.kty"
+          }, {
+            "name" : "kid",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks.keys.kid"
+          }, {
+            "name" : "alg",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks.keys.alg"
+          }, {
+            "name" : "use",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks.keys.use"
+          }, {
+            "name" : "n",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks.keys.n"
+          }, {
+            "name" : "e",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks.keys.e"
+          }, {
+            "name" : "crv",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks.keys.crv"
+          }, {
+            "name" : "x",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks.keys.x"
+          }, {
+            "name" : "y",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks.keys.y"
+          }, {
+            "name" : "k",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.jwks.keys.k"
+          } ]
+        } ]
+      }, {
+        "name" : "tokenExtractors",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.tokenExtractors",
+        "sub_parameters" : [ {
+          "name" : "source",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.tokenExtractors.source"
+        }, {
+          "name" : "name",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.tokenExtractors.name"
+        }, {
+          "name" : "prefix",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.tokenExtractors.prefix"
+        } ]
+      }, {
+        "name" : "claimMapping",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.claimMapping",
+        "sub_parameters" : [ {
+          "name" : "from",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.claimMapping.from"
+        }, {
+          "name" : "to",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.claimMapping.to"
+        }, {
+          "name" : "location",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.claimMapping.location"
+        } ]
+      }, {
+        "name" : "pathMatchMode",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.pathMatchMode"
+      }, {
+        "name" : "pathPatterns",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "cfc.CreateTrigger.Data.JwtConfig.pathPatterns"
+      } ]
+    }, {
+      "name" : "BearerConfig",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.BearerConfig",
+      "sub_parameters" : [ {
+        "name" : "tokens",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "cfc.CreateTrigger.Data.BearerConfig.tokens",
+        "sub_parameters" : [ {
+          "name" : "name",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cfc.CreateTrigger.Data.BearerConfig.tokens.name"
+        }, {
+          "name" : "value",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cfc.CreateTrigger.Data.BearerConfig.tokens.value"
+        } ]
+      }, {
+        "name" : "pathMatchMode",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cfc.CreateTrigger.Data.BearerConfig.pathMatchMode"
+      }, {
+        "name" : "pathPatterns",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "cfc.CreateTrigger.Data.BearerConfig.pathPatterns"
+      } ]
+    }, {
+      "name" : "Brn",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Brn"
+    }, {
+      "name" : "EventType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.EventType"
+    }, {
+      "name" : "Resource",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Resource"
+    }, {
+      "name" : "Status",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Status"
+    }, {
+      "name" : "Prefix",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Prefix"
+    }, {
+      "name" : "Suffix",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Suffix"
+    }, {
+      "name" : "Domains",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Domains"
+    }, {
+      "name" : "Domain",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Domain"
+    }, {
+      "name" : "Path",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Path"
+    }, {
+      "name" : "Remark",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Remark"
+    }, {
+      "name" : "Enabled",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Enabled"
+    }, {
+      "name" : "Input",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Input"
+    }, {
+      "name" : "ScheduleExpression",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.ScheduleExpression"
+    }, {
+      "name" : "InstanceId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.InstanceId"
+    }, {
+      "name" : "McpServiceName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.McpServiceName"
+    }, {
+      "name" : "AccessPath",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.AccessPath"
+    }, {
+      "name" : "UpstreamPath",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.UpstreamPath"
+    }, {
+      "name" : "AuthEnabled",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.AuthEnabled"
+    }, {
+      "name" : "AllowedConsumers",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.AllowedConsumers"
+    }, {
+      "name" : "McpServiceType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.McpServiceType"
+    }, {
+      "name" : "McpProtocol",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.McpProtocol"
+    }, {
+      "name" : "McpServerHosts",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.McpServerHosts"
+    }, {
+      "name" : "CreateTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.CreateTime"
+    }, {
+      "name" : "LogStreamName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.LogStreamName"
+    }, {
+      "name" : "Logrecord",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.Logrecord"
+    }, {
+      "name" : "TriggerInterval",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cfc.CreateTrigger.Data.TriggerInterval"
+    } ]
+  } ],
+  "desc_key" : "cfc.CreateTrigger.desc"
+}

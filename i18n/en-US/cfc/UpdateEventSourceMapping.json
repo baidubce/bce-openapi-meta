@@ -1,0 +1,18 @@
+{
+  "UpdateEventSourceMapping" : {
+    "UUID" : "Unique identifier of the event source mapping.",
+    "BatchSize" : "Maximum number of messages consumed per batch. 1 to 32 for RocketMQ, 1 to 1000 for other types.",
+    "Enabled" : "Whether to enable. Keeps the current setting when omitted.",
+    "FunctionName" : "New function name or function BRN. Keeps the original function when omitted. DataHub requires the complete configuration.",
+    "EventSourceBrn" : "Event source identifier. DataHub generates this value based on the Pipe configuration.",
+    "Type" : "Event source type used to validate BatchSize. Pass rocketmq when updating a RocketMQ mapping.",
+    "MetaHostEndpoint" : "MetaHost endpoint for DataHub.",
+    "MetaHostPort" : "MetaHost port for DataHub.",
+    "ClusterName" : "DataHub cluster name.",
+    "PipeName" : "DataHub Pipe name.",
+    "PipeletNum" : "Number of Pipelets subscribed by DataHub. Ranges from 1 to 100.",
+    "StartPoint" : "DataHub starting consumption position. -1 for the latest message, -2 for the earliest message, or a positive integer message ID.",
+    "ACLName" : "DataHub ACL username.",
+    "ACLPassword" : "DataHub ACL password."
+  }
+}

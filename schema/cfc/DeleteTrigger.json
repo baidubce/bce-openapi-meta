@@ -1,0 +1,25 @@
+{
+  "name" : "DeleteTrigger",
+  "method" : "DELETE",
+  "uri" : "/v1/relation",
+  "parameters" : [ {
+    "name" : "Target",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cfc.DeleteTrigger.Target"
+  }, {
+    "name" : "Source",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cfc.DeleteTrigger.Source"
+  }, {
+    "name" : "RelationId",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cfc.DeleteTrigger.RelationId"
+  } ],
+  "desc_key" : "cfc.DeleteTrigger.desc"
+}

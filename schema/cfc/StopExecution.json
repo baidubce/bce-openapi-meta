@@ -1,0 +1,19 @@
+{
+  "name" : "StopExecution",
+  "method" : "POST",
+  "uri" : "/v1/execution/stop",
+  "parameters" : [ {
+    "name" : "flowName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.StopExecution.flowName"
+  }, {
+    "name" : "executionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.StopExecution.executionName"
+  } ],
+  "desc_key" : "cfc.StopExecution.desc"
+}

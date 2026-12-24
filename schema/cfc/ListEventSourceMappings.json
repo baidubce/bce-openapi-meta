@@ -1,0 +1,25 @@
+{
+  "name" : "ListEventSourceMappings",
+  "method" : "GET",
+  "uri" : "/v1/event-source-mappings",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListEventSourceMappings.FunctionName"
+  }, {
+    "name" : "Marker",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListEventSourceMappings.Marker"
+  }, {
+    "name" : "MaxItems",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cfc.ListEventSourceMappings.MaxItems"
+  } ],
+  "desc_key" : "cfc.ListEventSourceMappings.desc"
+}

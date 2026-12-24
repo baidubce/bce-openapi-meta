@@ -1,0 +1,6 @@
+{
+  "DeleteFunction" : {
+    "FunctionName" : "函数名称或函数 BRN。",
+    "Qualifier" : "指定要删除的函数版本。若函数 BRN 已指定版本，两者须一致。"
+  }
+}

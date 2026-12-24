@@ -1,0 +1,13 @@
+{
+  "name" : "DeleteReservedConcurrency",
+  "method" : "DELETE",
+  "uri" : "/v1/functions/{FunctionName}/concurrency",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.DeleteReservedConcurrency.FunctionName"
+  } ],
+  "desc_key" : "cfc.DeleteReservedConcurrency.desc"
+}

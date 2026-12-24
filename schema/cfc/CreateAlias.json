@@ -1,0 +1,38 @@
+{
+  "name" : "CreateAlias",
+  "method" : "POST",
+  "uri" : "/v1/functions/{FunctionName}/aliases",
+  "parameters" : [ {
+    "name" : "FunctionName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cfc.CreateAlias.FunctionName"
+  }, {
+    "name" : "Name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateAlias.Name"
+  }, {
+    "name" : "FunctionVersion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateAlias.FunctionVersion"
+  }, {
+    "name" : "Description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateAlias.Description"
+  }, {
+    "name" : "AdditionalVersionWeights",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cfc.CreateAlias.AdditionalVersionWeights",
+    "sub_parameters" : [ ]
+  } ],
+  "desc_key" : "cfc.CreateAlias.desc"
+}

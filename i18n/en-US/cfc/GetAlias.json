@@ -1,0 +1,6 @@
+{
+  "GetAlias" : {
+    "FunctionName" : "Function name or function BRN.",
+    "AliasName" : "The alias to operate on."
+  }
+}

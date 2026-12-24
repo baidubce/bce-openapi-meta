@@ -1,0 +1,18 @@
+{
+  "UpdateEventSourceMapping" : {
+    "UUID" : "事件源映射唯一标识。",
+    "BatchSize" : "单批消费的最大消息数。RocketMQ 为 1 至 32，其他类型为 1 至 1000。",
+    "Enabled" : "是否启用。省略时保持原设置。",
+    "FunctionName" : "新的函数名称或函数 BRN。省略时保留原函数。DataHub 必须提供完整配置。",
+    "EventSourceBrn" : "事件源标识。DataHub 根据 Pipe 配置生成该值。",
+    "Type" : "用于校验 BatchSize 的事件源类型。更新 RocketMQ 映射时传 rocketmq。",
+    "MetaHostEndpoint" : "DataHub 的 MetaHost 接入点。",
+    "MetaHostPort" : "DataHub 的 MetaHost 端口。",
+    "ClusterName" : "DataHub 集群名称。",
+    "PipeName" : "DataHub Pipe 名称。",
+    "PipeletNum" : "DataHub 订阅的 Pipelet 数量。范围为 1 至 100。",
+    "StartPoint" : "DataHub 起始消费位置。-1 为最新消息，-2 为最早消息，也可传正整数消息 ID。",
+    "ACLName" : "DataHub ACL 用户名。",
+    "ACLPassword" : "DataHub ACL 密码。"
+  }
+}
