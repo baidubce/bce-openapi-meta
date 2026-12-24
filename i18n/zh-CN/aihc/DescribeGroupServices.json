@@ -1,0 +1,10 @@
+{
+  "DescribeGroupServices" : {
+    "description" : "按服务组描述模糊过滤",
+    "pageNumber" : "页码，默认 1，必须大于等于 1",
+    "pageSize" : "每页条数，默认 10，必须大于等于 1",
+    "keyword" : "按服务组名称模糊过滤",
+    "orderBy" : "排序字段，目前只支持 `createdAt`",
+    "order" : "排序方式，`asc` 或 `desc`。必须和 `orderBy` 同时填写或同时不填"
+  }
+}

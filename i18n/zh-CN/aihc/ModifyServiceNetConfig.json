@@ -1,0 +1,7 @@
+{
+  "ModifyServiceNetConfig" : {
+    "serviceId" : "服务ID",
+    "publicAccess" : "是否开启公网，true开启，false关闭；networkType=aiGateway且aiGateway.version=v2时不生效",
+    "eip" : "未使用云原生网关（networkType=\"\"）开启公网时必填，填入未绑定的EIP IP，如需更换EIP，需要先关闭公网，再选新的EIP。使用云原生网关（networkType=aiGateway）时此参数不用于指定EIP；其中v2托管网关不会由本接口切换公网"
+  }
+}

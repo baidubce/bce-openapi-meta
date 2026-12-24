@@ -1,0 +1,10 @@
+{
+  "DescribeServices" : {
+    "pageNumber" : "Page number, >=1, default 1",
+    "pageSize" : "Page size, >=1, default 10",
+    "orderBy" : "Currently only supports createdAt, must be used together with order",
+    "order" : "asc or desc; fill in or omit together with orderBy",
+    "keyword" : "Fuzzy filter by service name",
+    "description" : "Fuzzy filter by service description"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name" : "DescribeServiceWebterminal",
+  "method" : "POST",
+  "uri" : "/?action=DescribeServiceWebterminal",
+  "parameters" : [ {
+    "name" : "Version",
+    "type" : "String",
+    "required" : true,
+    "position" : "HEADER",
+    "default" : "v2",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "serviceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceWebterminal.serviceId"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceWebterminal.instanceId"
+  }, {
+    "name" : "resourcePoolId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceWebterminal.resourcePoolId"
+  }, {
+    "name" : "queue",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceWebterminal.queue"
+  }, {
+    "name" : "resourcePoolType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceWebterminal.resourcePoolType"
+  }, {
+    "name" : "commandType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceWebterminal.commandType"
+  }, {
+    "name" : "handshakeTimeoutSecond",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceWebterminal.handshakeTimeoutSecond"
+  }, {
+    "name" : "pingTimeoutSecond",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceWebterminal.pingTimeoutSecond"
+  } ],
+  "desc_key" : "aihc.DescribeServiceWebterminal.desc"
+}

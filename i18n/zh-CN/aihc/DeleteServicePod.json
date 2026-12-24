@@ -1,0 +1,6 @@
+{
+  "DeleteServicePod" : {
+    "serviceId" : "服务ID",
+    "instanceId" : "实例ID,单机情况下是服务下某个pod的id，分布式情况下是指某个实例组的Id，该实例组一般包含一个或多个pod"
+  }
+}

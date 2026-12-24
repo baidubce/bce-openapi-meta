@@ -1,0 +1,62 @@
+{
+  "name" : "DescribeServiceLogs",
+  "method" : "POST",
+  "uri" : "/?action=DescribeServiceLogs",
+  "parameters" : [ {
+    "name" : "Version",
+    "type" : "String",
+    "required" : true,
+    "position" : "HEADER",
+    "default" : "v2",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "serviceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceLogs.serviceId"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceLogs.instanceId"
+  }, {
+    "name" : "startTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceLogs.startTime"
+  }, {
+    "name" : "endTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceLogs.endTime"
+  }, {
+    "name" : "keywords",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceLogs.keywords"
+  }, {
+    "name" : "sort",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceLogs.sort"
+  }, {
+    "name" : "maxLines",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceLogs.maxLines"
+  }, {
+    "name" : "marker",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeServiceLogs.marker"
+  } ],
+  "desc_key" : "aihc.DescribeServiceLogs.desc"
+}

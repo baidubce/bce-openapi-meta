@@ -1,0 +1,6 @@
+{
+  "DeleteServicePod" : {
+    "serviceId" : "Service ID",
+    "instanceId" : "Instance ID. In standalone mode, it is the ID of a pod under the service; in distributed mode, it is the ID of an instance group, which generally contains one or more pods."
+  }
+}

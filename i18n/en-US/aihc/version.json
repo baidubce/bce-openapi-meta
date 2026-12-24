@@ -5,127 +5,263 @@
   "apis" : {
     "DescribeJobWebterminal" : {
       "title" : "describeJobWebterminal",
-      "summary" : "describeJobWebterminal"
+      "summary" : "describeJobWebterminal",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "DescribeJobNodes" : {
       "title" : "describeJobNodes",
-      "summary" : "describeJobNodes"
-    },
-    "DescribeJobEvents" : {
-      "title" : "describeJobEvents",
-      "summary" : "describeJobEvents"
+      "summary" : "describeJobNodes",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "DeleteDataset" : {
       "title" : "deleteDataset",
-      "summary" : "deleteDataset"
-    },
-    "DescribeJobMetrics" : {
-      "title" : "describeJobMetrics",
-      "summary" : "describeJobMetrics"
+      "summary" : "deleteDataset",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "DescribeDatasets" : {
       "title" : "describeDatasets",
-      "summary" : "describeDatasets"
-    },
-    "DescribePodEvents" : {
-      "title" : "describePodEvents",
-      "summary" : "describePodEvents"
+      "summary" : "describeDatasets",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "BatchStopTrainingTasksV2" : {
       "title" : "batchStopTrainingTasksV2",
-      "summary" : "batchStopTrainingTasksV2"
+      "summary" : "batchStopTrainingTasksV2",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "DescribeDatasetVersions" : {
       "title" : "describeDatasetVersions",
-      "summary" : "describeDatasetVersions"
-    },
-    "CreateJob" : {
-      "title" : "createJob",
-      "summary" : "createJob"
+      "summary" : "describeDatasetVersions",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "ModifyDataset" : {
       "title" : "modifyDataset",
-      "summary" : "modifyDataset"
-    },
-    "DescribeJobs" : {
-      "title" : "describeJobs",
-      "summary" : "describeJobs"
+      "summary" : "modifyDataset",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "CreateDatasetVersion" : {
       "title" : "createDatasetVersion",
-      "summary" : "createDatasetVersion"
-    },
-    "DescribeJob" : {
-      "title" : "describeJob",
-      "summary" : "describeJob"
+      "summary" : "createDatasetVersion",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "DeleteDatasetVersion" : {
       "title" : "deleteDatasetVersion",
-      "summary" : "deleteDatasetVersion"
+      "summary" : "deleteDatasetVersion",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "DescribeDatasetVersion" : {
       "title" : "describeDatasetVersion",
-      "summary" : "describeDatasetVersion"
+      "summary" : "describeDatasetVersion",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "DescribeDataset" : {
       "title" : "describeDataset",
-      "summary" : "describeDataset"
+      "summary" : "describeDataset",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "ModifyModel" : {
       "title" : "modifyModel",
-      "summary" : "modifyModel"
+      "summary" : "modifyModel",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DeleteModelVersion" : {
       "title" : "deleteModelVersion",
-      "summary" : "deleteModelVersion"
+      "summary" : "deleteModelVersion",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DescribeModelVersion" : {
       "title" : "describeModelVersion",
-      "summary" : "describeModelVersion"
+      "summary" : "describeModelVersion",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DescribeModel" : {
       "title" : "describeModel",
-      "summary" : "describeModel"
+      "summary" : "describeModel",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DeleteModel" : {
       "title" : "deleteModel",
-      "summary" : "deleteModel"
+      "summary" : "deleteModel",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "CreateModelVersion" : {
       "title" : "createModelVersion",
-      "summary" : "createModelVersion"
+      "summary" : "createModelVersion",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DescribeModels" : {
       "title" : "describeModels",
-      "summary" : "describeModels"
+      "summary" : "describeModels",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DescribeModelVersions" : {
       "title" : "describeModelVersions",
-      "summary" : "describeModelVersions"
+      "summary" : "describeModelVersions",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DeleteJob" : {
       "title" : "deleteJob",
-      "summary" : "deleteJob"
+      "summary" : "deleteJob",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "ModifyJob" : {
       "title" : "modifyJob",
-      "summary" : "modifyJob"
+      "summary" : "modifyJob",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "DescribeJobLogs" : {
       "title" : "describeJobLogs",
-      "summary" : "describeJobLogs"
+      "summary" : "describeJobLogs",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "CreateModel" : {
       "title" : "createModel",
-      "summary" : "createModel"
+      "summary" : "createModel",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "CreateDataset" : {
       "title" : "createDataset",
-      "summary" : "createDataset"
+      "summary" : "createDataset",
+      "product_sub_category_name" : "数据集相关接口"
+    },
+    "DescribeServicePods" : {
+      "title" : "describeServicePods",
+      "summary" : "describeServicePods",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServiceLogs" : {
+      "title" : "describeServiceLogs",
+      "summary" : "describeServiceLogs",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServiceWebterminal" : {
+      "title" : "describeServiceWebterminal",
+      "summary" : "describeServiceWebterminal",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "CreateService" : {
+      "title" : "createService",
+      "summary" : "createService",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServiceStatus" : {
+      "title" : "describeServiceStatus",
+      "summary" : "describeServiceStatus",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeService" : {
+      "title" : "describeService",
+      "summary" : "describeService",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "ModifyService" : {
+      "title" : "modifyService",
+      "summary" : "modifyService",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "ModifyServiceReplicas" : {
+      "title" : "modifyServiceReplicas",
+      "summary" : "modifyServiceReplicas",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "ModifyServiceNetConfig" : {
+      "title" : "modifyServiceNetConfig",
+      "summary" : "modifyServiceNetConfig",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServiceChangelogs" : {
+      "title" : "describeServiceChangelogs",
+      "summary" : "describeServiceChangelogs",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServiceChangelog" : {
+      "title" : "describeServiceChangelog",
+      "summary" : "describeServiceChangelog",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DeleteService" : {
+      "title" : "deleteService",
+      "summary" : "deleteService",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DisableServicePod" : {
+      "title" : "disableServicePod",
+      "summary" : "disableServicePod",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DeleteServicePod" : {
+      "title" : "deleteServicePod",
+      "summary" : "deleteServicePod",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServicePodGroups" : {
+      "title" : "describeServicePodGroups",
+      "summary" : "describeServicePodGroups",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "CreateGroupService" : {
+      "title" : "createGroupService",
+      "summary" : "createGroupService",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DeleteGroupService" : {
+      "title" : "deleteGroupService",
+      "summary" : "deleteGroupService",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeGroupServiceAccess" : {
+      "title" : "describeGroupServiceAccess",
+      "summary" : "describeGroupServiceAccess",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeJobEvents" : {
+      "title" : "describeJobEvents",
+      "summary" : "describeJobEvents",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "DescribeJobMetrics" : {
+      "title" : "describeJobMetrics",
+      "summary" : "describeJobMetrics",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "DescribePodEvents" : {
+      "title" : "describePodEvents",
+      "summary" : "describePodEvents",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "CreateJob" : {
+      "title" : "createJob",
+      "summary" : "createJob",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "DescribeJobs" : {
+      "title" : "describeJobs",
+      "summary" : "describeJobs",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "DescribeJob" : {
+      "title" : "describeJob",
+      "summary" : "describeJob",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "DescribeGroupServices" : {
+      "title" : "describeGroupServices",
+      "summary" : "describeGroupServices",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeGroupService" : {
+      "title" : "describeGroupService",
+      "summary" : "describeGroupService",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServices" : {
+      "title" : "describeServices",
+      "summary" : "describeServices",
+      "product_sub_category_name" : "在线服务部署相关接口"
     },
     "StopJob" : {
       "title" : "stopJob",
-      "summary" : "stopJob"
+      "summary" : "stopJob",
+      "product_sub_category_name" : "分布式训练相关接口"
     }
   }
 }

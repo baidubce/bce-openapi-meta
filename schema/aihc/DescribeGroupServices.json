@@ -1,0 +1,50 @@
+{
+  "name" : "DescribeGroupServices",
+  "method" : "POST",
+  "uri" : "/?action=DescribeGroupServices",
+  "parameters" : [ {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "aihc.DescribeGroupServices.description"
+  }, {
+    "name" : "Version",
+    "type" : "String",
+    "required" : true,
+    "position" : "HEADER",
+    "default" : "v2",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "pageNumber",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeGroupServices.pageNumber"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeGroupServices.pageSize"
+  }, {
+    "name" : "keyword",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeGroupServices.keyword"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeGroupServices.orderBy"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.DescribeGroupServices.order"
+  } ],
+  "desc_key" : "aihc.DescribeGroupServices.desc"
+}

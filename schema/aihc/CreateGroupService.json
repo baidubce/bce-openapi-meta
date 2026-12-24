@@ -1,0 +1,1233 @@
+{
+  "name" : "CreateGroupService",
+  "method" : "POST",
+  "uri" : "/?action=CreateGroupService",
+  "parameters" : [ {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "aihc.CreateGroupService.clientToken"
+  }, {
+    "name" : "Version",
+    "type" : "String",
+    "required" : true,
+    "position" : "HEADER",
+    "default" : "v2",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "groupName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateGroupService.groupName"
+  }, {
+    "name" : "aiGateway",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateGroupService.aiGateway",
+    "sub_parameters" : [ {
+      "name" : "aigwId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.aiGateway.aigwId"
+    }, {
+      "name" : "enableAuth",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.aiGateway.enableAuth"
+    }, {
+      "name" : "strategy",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.aiGateway.strategy"
+    }, {
+      "name" : "aigwName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.aiGateway.aigwName"
+    }, {
+      "name" : "version",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.aiGateway.version"
+    }, {
+      "name" : "protocol",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.aiGateway.protocol"
+    } ]
+  }, {
+    "name" : "roles",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateGroupService.roles",
+    "sub_parameters" : [ {
+      "name" : "roleName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.roleName"
+    }, {
+      "name" : "acceleratorType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.acceleratorType"
+    }, {
+      "name" : "workloadType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.workloadType"
+    }, {
+      "name" : "instanceCount",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.instanceCount"
+    }, {
+      "name" : "resourcePool",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.resourcePool",
+      "sub_parameters" : [ {
+        "name" : "queueName",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.resourcePool.queueName"
+      }, {
+        "name" : "resourcePoolId",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.resourcePool.resourcePoolId"
+      }, {
+        "name" : "resourcePoolType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.resourcePool.resourcePoolType"
+      } ]
+    }, {
+      "name" : "storage",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.storage",
+      "sub_parameters" : [ {
+        "name" : "shmSize",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.storage.shmSize"
+      }, {
+        "name" : "volumns",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.storage.volumns",
+        "sub_parameters" : [ {
+          "name" : "volumeType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.volumeType"
+        }, {
+          "name" : "volumnName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.volumnName"
+        }, {
+          "name" : "dynamic",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dynamic"
+        }, {
+          "name" : "pfs",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfs",
+          "sub_parameters" : [ {
+            "name" : "instanceId",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfs.instanceId"
+          }, {
+            "name" : "sourcePath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfs.sourcePath"
+          }, {
+            "name" : "instanceType",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfs.instanceType"
+          }, {
+            "name" : "hostMountPath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfs.hostMountPath"
+          }, {
+            "name" : "mountTargetId",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfs.mountTargetId"
+          }, {
+            "name" : "clusterIP",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfs.clusterIP"
+          }, {
+            "name" : "clientID",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfs.clientID"
+          }, {
+            "name" : "clusterPort",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfs.clusterPort"
+          } ]
+        }, {
+          "name" : "hostpath",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.hostpath",
+          "sub_parameters" : [ {
+            "name" : "sourcePath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.hostpath.sourcePath"
+          } ]
+        }, {
+          "name" : "bos",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.bos",
+          "sub_parameters" : [ {
+            "name" : "sourcePath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.bos.sourcePath"
+          }, {
+            "name" : "secret",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.bos.secret",
+            "sub_parameters" : [ {
+              "name" : "name",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.bos.secret.name"
+            }, {
+              "name" : "namespace",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.bos.secret.namespace"
+            } ]
+          }, {
+            "name" : "version",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.bos.version"
+          }, {
+            "name" : "region",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.bos.region"
+          }, {
+            "name" : "cacheLimitSize",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.bos.cacheLimitSize"
+          } ]
+        }, {
+          "name" : "cfs",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.cfs",
+          "sub_parameters" : [ {
+            "name" : "instanceId",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.cfs.instanceId"
+          }, {
+            "name" : "sourcePath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.cfs.sourcePath"
+          }, {
+            "name" : "mountPoint",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.cfs.mountPoint"
+          } ]
+        }, {
+          "name" : "cds",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.cds",
+          "sub_parameters" : [ {
+            "name" : "instanceId",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.cds.instanceId"
+          }, {
+            "name" : "storageType",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.cds.storageType"
+          }, {
+            "name" : "capacity",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.cds.capacity"
+          }, {
+            "name" : "sourcePath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.cds.sourcePath"
+          } ]
+        }, {
+          "name" : "dataset",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset",
+          "sub_parameters" : [ {
+            "name" : "datasetId",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.datasetId"
+          }, {
+            "name" : "versionId",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.versionId"
+          }, {
+            "name" : "source",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.source"
+          }, {
+            "name" : "storageType",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.storageType"
+          }, {
+            "name" : "pfs",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfs",
+            "sub_parameters" : [ {
+              "name" : "instanceId",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfs.instanceId"
+            }, {
+              "name" : "sourcePath",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfs.sourcePath"
+            }, {
+              "name" : "instanceType",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfs.instanceType"
+            }, {
+              "name" : "hostMountPath",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfs.hostMountPath"
+            }, {
+              "name" : "mountTargetId",
+              "type" : "List",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfs.mountTargetId"
+            }, {
+              "name" : "clusterIP",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfs.clusterIP"
+            }, {
+              "name" : "clientID",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfs.clientID"
+            }, {
+              "name" : "clusterPort",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfs.clusterPort"
+            } ]
+          }, {
+            "name" : "bos",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.bos",
+            "sub_parameters" : [ {
+              "name" : "sourcePath",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.bos.sourcePath"
+            }, {
+              "name" : "secret",
+              "type" : "Object",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.bos.secret",
+              "sub_parameters" : [ {
+                "name" : "name",
+                "type" : "String",
+                "required" : false,
+                "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.bos.secret.name"
+              }, {
+                "name" : "namespace",
+                "type" : "String",
+                "required" : false,
+                "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.bos.secret.namespace"
+              } ]
+            }, {
+              "name" : "version",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.bos.version"
+            }, {
+              "name" : "region",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.bos.region"
+            }, {
+              "name" : "cacheLimitSize",
+              "type" : "Integer",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.bos.cacheLimitSize"
+            } ]
+          }, {
+            "name" : "pfsl3",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfsl3",
+            "sub_parameters" : [ {
+              "name" : "instanceId",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfsl3.instanceId"
+            }, {
+              "name" : "srcPath",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfsl3.srcPath"
+            }, {
+              "name" : "mountPoint",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.dataset.pfsl3.mountPoint"
+            } ]
+          } ]
+        }, {
+          "name" : "nfs",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.nfs",
+          "sub_parameters" : [ {
+            "name" : "server",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.nfs.server"
+          }, {
+            "name" : "path",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.nfs.path"
+          } ]
+        }, {
+          "name" : "pfsl3",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfsl3",
+          "sub_parameters" : [ {
+            "name" : "instanceId",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfsl3.instanceId"
+          }, {
+            "name" : "srcPath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfsl3.srcPath"
+          }, {
+            "name" : "mountPoint",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.storage.volumns.pfsl3.mountPoint"
+          } ]
+        } ]
+      } ]
+    }, {
+      "name" : "containers",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.containers",
+      "sub_parameters" : [ {
+        "name" : "name",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.name"
+      }, {
+        "name" : "cpus",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.cpus"
+      }, {
+        "name" : "memory",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.memory"
+      }, {
+        "name" : "acceleratorCount",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.acceleratorCount"
+      }, {
+        "name" : "acceleratorCards",
+        "type" : "Float",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.acceleratorCards"
+      }, {
+        "name" : "command",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.command"
+      }, {
+        "name" : "runArgs",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.runArgs"
+      }, {
+        "name" : "ports",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.ports",
+        "sub_parameters" : [ {
+          "name" : "name",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.ports.name"
+        }, {
+          "name" : "port",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.ports.port"
+        }, {
+          "name" : "protocol",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.ports.protocol"
+        }, {
+          "name" : "prefix",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.ports.prefix"
+        }, {
+          "name" : "rewrite",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.ports.rewrite"
+        }, {
+          "name" : "accessPort",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.ports.accessPort"
+        }, {
+          "name" : "accessMode",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.ports.accessMode"
+        } ]
+      }, {
+        "name" : "envs",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.envs"
+      }, {
+        "name" : "envsConf",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.envsConf"
+      }, {
+        "name" : "image",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.image",
+        "sub_parameters" : [ {
+          "name" : "imageType",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.image.imageType"
+        }, {
+          "name" : "imageUrl",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.image.imageUrl"
+        }, {
+          "name" : "username",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.image.username"
+        }, {
+          "name" : "password",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.image.password"
+        } ]
+      }, {
+        "name" : "volumeMounts",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.volumeMounts",
+        "sub_parameters" : [ {
+          "name" : "volumnName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.volumeMounts.volumnName"
+        }, {
+          "name" : "mountPath",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.volumeMounts.mountPath"
+        }, {
+          "name" : "readOnly",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.volumeMounts.readOnly"
+        } ]
+      }, {
+        "name" : "readinessProbe",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe",
+        "sub_parameters" : [ {
+          "name" : "initialDelaySeconds",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.initialDelaySeconds"
+        }, {
+          "name" : "timeoutSeconds",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.timeoutSeconds"
+        }, {
+          "name" : "periodSeconds",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.periodSeconds"
+        }, {
+          "name" : "successThreshold",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.successThreshold"
+        }, {
+          "name" : "failureThreshold",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.failureThreshold"
+        }, {
+          "name" : "handler",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.handler",
+          "sub_parameters" : [ {
+            "name" : "exec",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.handler.exec",
+            "sub_parameters" : [ {
+              "name" : "command",
+              "type" : "List",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.handler.exec.command"
+            } ]
+          }, {
+            "name" : "httpGet",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.handler.httpGet",
+            "sub_parameters" : [ {
+              "name" : "path",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.handler.httpGet.path"
+            }, {
+              "name" : "port",
+              "type" : "Integer",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.handler.httpGet.port"
+            } ]
+          }, {
+            "name" : "tcpSocketAction",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.handler.tcpSocketAction",
+            "sub_parameters" : [ {
+              "name" : "port",
+              "type" : "Integer",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.readinessProbe.handler.tcpSocketAction.port"
+            } ]
+          } ]
+        } ]
+      }, {
+        "name" : "startupsProbe",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe",
+        "sub_parameters" : [ {
+          "name" : "initialDelaySeconds",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.initialDelaySeconds"
+        }, {
+          "name" : "timeoutSeconds",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.timeoutSeconds"
+        }, {
+          "name" : "periodSeconds",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.periodSeconds"
+        }, {
+          "name" : "successThreshold",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.successThreshold"
+        }, {
+          "name" : "failureThreshold",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.failureThreshold"
+        }, {
+          "name" : "handler",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.handler",
+          "sub_parameters" : [ {
+            "name" : "exec",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.handler.exec",
+            "sub_parameters" : [ {
+              "name" : "command",
+              "type" : "List",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.handler.exec.command"
+            } ]
+          }, {
+            "name" : "httpGet",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.handler.httpGet",
+            "sub_parameters" : [ {
+              "name" : "path",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.handler.httpGet.path"
+            }, {
+              "name" : "port",
+              "type" : "Integer",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.handler.httpGet.port"
+            } ]
+          }, {
+            "name" : "tcpSocketAction",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.handler.tcpSocketAction",
+            "sub_parameters" : [ {
+              "name" : "port",
+              "type" : "Integer",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.startupsProbe.handler.tcpSocketAction.port"
+            } ]
+          } ]
+        } ]
+      }, {
+        "name" : "livenessProbe",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe",
+        "sub_parameters" : [ {
+          "name" : "initialDelaySeconds",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.initialDelaySeconds"
+        }, {
+          "name" : "timeoutSeconds",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.timeoutSeconds"
+        }, {
+          "name" : "periodSeconds",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.periodSeconds"
+        }, {
+          "name" : "successThreshold",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.successThreshold"
+        }, {
+          "name" : "failureThreshold",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.failureThreshold"
+        }, {
+          "name" : "handler",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.handler",
+          "sub_parameters" : [ {
+            "name" : "exec",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.handler.exec",
+            "sub_parameters" : [ {
+              "name" : "command",
+              "type" : "List",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.handler.exec.command"
+            } ]
+          }, {
+            "name" : "httpGet",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.handler.httpGet",
+            "sub_parameters" : [ {
+              "name" : "path",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.handler.httpGet.path"
+            }, {
+              "name" : "port",
+              "type" : "Integer",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.handler.httpGet.port"
+            } ]
+          }, {
+            "name" : "tcpSocketAction",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.handler.tcpSocketAction",
+            "sub_parameters" : [ {
+              "name" : "port",
+              "type" : "Integer",
+              "required" : false,
+              "desc_key" : "aihc.CreateGroupService.roles.containers.livenessProbe.handler.tcpSocketAction.port"
+            } ]
+          } ]
+        } ]
+      }, {
+        "name" : "postStart",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.postStart",
+        "sub_parameters" : [ {
+          "name" : "exec",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.postStart.exec",
+          "sub_parameters" : [ {
+            "name" : "command",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.postStart.exec.command"
+          } ]
+        }, {
+          "name" : "httpGet",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.postStart.httpGet",
+          "sub_parameters" : [ {
+            "name" : "path",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.postStart.httpGet.path"
+          }, {
+            "name" : "port",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.postStart.httpGet.port"
+          } ]
+        }, {
+          "name" : "tcpSocket",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.postStart.tcpSocket",
+          "sub_parameters" : [ {
+            "name" : "port",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.postStart.tcpSocket.port"
+          } ]
+        }, {
+          "name" : "sleepSec",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.postStart.sleepSec"
+        } ]
+      }, {
+        "name" : "preStop",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.preStop",
+        "sub_parameters" : [ {
+          "name" : "exec",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.preStop.exec",
+          "sub_parameters" : [ {
+            "name" : "command",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.preStop.exec.command"
+          } ]
+        }, {
+          "name" : "httpGet",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.preStop.httpGet",
+          "sub_parameters" : [ {
+            "name" : "path",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.preStop.httpGet.path"
+          }, {
+            "name" : "port",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.preStop.httpGet.port"
+          } ]
+        }, {
+          "name" : "tcpSocket",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.preStop.tcpSocket",
+          "sub_parameters" : [ {
+            "name" : "port",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateGroupService.roles.containers.preStop.tcpSocket.port"
+          } ]
+        }, {
+          "name" : "sleepSec",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.containers.preStop.sleepSec"
+        } ]
+      }, {
+        "name" : "isInitContainer",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.containers.isInitContainer"
+      } ]
+    }, {
+      "name" : "log",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.log",
+      "sub_parameters" : [ {
+        "name" : "persistent",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.log.persistent"
+      } ]
+    }, {
+      "name" : "deploy",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.deploy",
+      "sub_parameters" : [ {
+        "name" : "canaryStrategy",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.deploy.canaryStrategy",
+        "sub_parameters" : [ {
+          "name" : "maxSurge",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.deploy.canaryStrategy.maxSurge"
+        }, {
+          "name" : "maxUnavailable",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.deploy.canaryStrategy.maxUnavailable"
+        } ]
+      }, {
+        "name" : "schedule",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.deploy.schedule",
+        "sub_parameters" : [ {
+          "name" : "priority",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.deploy.schedule.priority"
+        } ]
+      } ]
+    }, {
+      "name" : "misc",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.misc",
+      "sub_parameters" : [ {
+        "name" : "podLabels",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.misc.podLabels"
+      }, {
+        "name" : "podAnnotations",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.misc.podAnnotations"
+      }, {
+        "name" : "gracePeriodSec",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.misc.gracePeriodSec"
+      }, {
+        "name" : "fedPodsPerIns",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.misc.fedPodsPerIns"
+      }, {
+        "name" : "enableRDMA",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.misc.enableRDMA"
+      }, {
+        "name" : "pdMode",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.misc.pdMode",
+        "sub_parameters" : [ {
+          "name" : "enable",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.misc.pdMode.enable"
+        }, {
+          "name" : "arch",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.misc.pdMode.arch"
+        }, {
+          "name" : "role",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.misc.pdMode.role"
+        } ]
+      }, {
+        "name" : "kvCache",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.misc.kvCache",
+        "sub_parameters" : [ {
+          "name" : "enable",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.misc.kvCache.enable"
+        } ]
+      }, {
+        "name" : "mig",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.misc.mig",
+        "sub_parameters" : [ {
+          "name" : "enable",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.misc.mig.enable"
+        }, {
+          "name" : "cardLabel",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.misc.mig.cardLabel"
+        }, {
+          "name" : "gpuProduct",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.misc.mig.gpuProduct"
+        } ]
+      } ]
+    }, {
+      "name" : "llmScheduler",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.llmScheduler",
+      "sub_parameters" : [ {
+        "name" : "enable",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.llmScheduler.enable"
+      }, {
+        "name" : "replicas",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.llmScheduler.replicas"
+      }, {
+        "name" : "resourceSpec",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.llmScheduler.resourceSpec",
+        "sub_parameters" : [ {
+          "name" : "cpus",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.llmScheduler.resourceSpec.cpus"
+        }, {
+          "name" : "memory",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.llmScheduler.resourceSpec.memory"
+        } ]
+      }, {
+        "name" : "policy",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.llmScheduler.policy"
+      }, {
+        "name" : "pdPolicy",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.llmScheduler.pdPolicy",
+        "sub_parameters" : [ {
+          "name" : "prefillPolicy",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.llmScheduler.pdPolicy.prefillPolicy"
+        }, {
+          "name" : "decodePolicy",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.llmScheduler.pdPolicy.decodePolicy"
+        } ]
+      }, {
+        "name" : "inferEngine",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.llmScheduler.inferEngine"
+      } ]
+    }, {
+      "name" : "alertConf",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.roles.alertConf",
+      "sub_parameters" : [ {
+        "name" : "notifyRuleId",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.alertConf.notifyRuleId"
+      }, {
+        "name" : "insPendingAlert",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.roles.alertConf.insPendingAlert",
+        "sub_parameters" : [ {
+          "name" : "enable",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.alertConf.insPendingAlert.enable"
+        }, {
+          "name" : "durationMin",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateGroupService.roles.alertConf.insPendingAlert.durationMin"
+        } ]
+      } ]
+    } ]
+  }, {
+    "name" : "llmScheduler",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateGroupService.llmScheduler",
+    "sub_parameters" : [ {
+      "name" : "enable",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.llmScheduler.enable"
+    }, {
+      "name" : "replicas",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.llmScheduler.replicas"
+    }, {
+      "name" : "resourceSpec",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.llmScheduler.resourceSpec",
+      "sub_parameters" : [ {
+        "name" : "cpus",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.llmScheduler.resourceSpec.cpus"
+      }, {
+        "name" : "memory",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.llmScheduler.resourceSpec.memory"
+      } ]
+    }, {
+      "name" : "policy",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.llmScheduler.policy"
+    }, {
+      "name" : "pdPolicy",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.llmScheduler.pdPolicy",
+      "sub_parameters" : [ {
+        "name" : "prefillPolicy",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.llmScheduler.pdPolicy.prefillPolicy"
+      }, {
+        "name" : "decodePolicy",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateGroupService.llmScheduler.pdPolicy.decodePolicy"
+      } ]
+    }, {
+      "name" : "inferEngine",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.llmScheduler.inferEngine"
+    } ]
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateGroupService.description"
+  }, {
+    "name" : "publicModel",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateGroupService.publicModel",
+    "sub_parameters" : [ {
+      "name" : "enable",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.publicModel.enable"
+    }, {
+      "name" : "modelId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.publicModel.modelId"
+    }, {
+      "name" : "engine",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.publicModel.engine"
+    }, {
+      "name" : "scenario",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateGroupService.publicModel.scenario"
+    } ]
+  } ],
+  "desc_key" : "aihc.CreateGroupService.desc"
+}

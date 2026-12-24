@@ -1,0 +1,10 @@
+{
+  "DescribeGroupServices" : {
+    "description" : "Fuzzy filter by service group description",
+    "pageNumber" : "Page number, default 1, must be greater than or equal to 1",
+    "pageSize" : "Number of entries per page, default 10, must be greater than or equal to 1",
+    "keyword" : "Fuzzy filter by service group name",
+    "orderBy" : "Sort field, currently only supports `createdAt`",
+    "order" : "Sort order, `asc` or `desc`. Must be filled in together with `orderBy`, or both left empty"
+  }
+}

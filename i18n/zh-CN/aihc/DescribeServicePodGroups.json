@@ -1,0 +1,5 @@
+{
+  "DescribeServicePodGroups" : {
+    "serviceId" : "服务id"
+  }
+}

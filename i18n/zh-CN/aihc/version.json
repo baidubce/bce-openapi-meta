@@ -5,127 +5,263 @@
   "apis" : {
     "DescribeJobWebterminal" : {
       "title" : "获取训练任务WebTerminal地址",
-      "summary" : "获取训练任务WebTerminal地址"
+      "summary" : "获取训练任务WebTerminal地址",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "DescribeJobNodes" : {
       "title" : "查询训练任务所在节点列表",
-      "summary" : "查询训练任务所在节点列表"
-    },
-    "DescribeJobEvents" : {
-      "title" : "查询训练任务事件",
-      "summary" : "查询训练任务事件"
+      "summary" : "查询训练任务所在节点列表",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "DeleteDataset" : {
       "title" : "删除数据集",
-      "summary" : "删除数据集"
-    },
-    "DescribeJobMetrics" : {
-      "title" : "查询训练任务监控",
-      "summary" : "查询训练任务监控"
+      "summary" : "删除数据集",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "DescribeDatasets" : {
       "title" : "获取数据集列表",
-      "summary" : "获取数据集列表"
-    },
-    "DescribePodEvents" : {
-      "title" : "查询训练任务Pod事件",
-      "summary" : "查询训练任务Pod事件"
+      "summary" : "获取数据集列表",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "BatchStopTrainingTasksV2" : {
       "title" : "批量停止训练任务",
-      "summary" : "批量停止训练任务"
+      "summary" : "批量停止训练任务",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "DescribeDatasetVersions" : {
       "title" : "获取数据集版本列表",
-      "summary" : "获取数据集版本列表"
-    },
-    "CreateJob" : {
-      "title" : "创建训练任务",
-      "summary" : "创建训练任务"
+      "summary" : "获取数据集版本列表",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "ModifyDataset" : {
       "title" : "修改数据集",
-      "summary" : "修改数据集"
-    },
-    "DescribeJobs" : {
-      "title" : "查询训练任务列表",
-      "summary" : "查询训练任务列表"
+      "summary" : "修改数据集",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "CreateDatasetVersion" : {
       "title" : "创建数据集版本",
-      "summary" : "创建数据集版本"
-    },
-    "DescribeJob" : {
-      "title" : "查询训练任务详情",
-      "summary" : "查询训练任务详情"
+      "summary" : "创建数据集版本",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "DeleteDatasetVersion" : {
       "title" : "删除数据集版本",
-      "summary" : "删除数据集版本"
+      "summary" : "删除数据集版本",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "DescribeDatasetVersion" : {
       "title" : "获取数据集版本详情",
-      "summary" : "获取数据集版本详情"
+      "summary" : "获取数据集版本详情",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "DescribeDataset" : {
       "title" : "获取数据集详情",
-      "summary" : "获取数据集详情"
+      "summary" : "获取数据集详情",
+      "product_sub_category_name" : "数据集相关接口"
     },
     "ModifyModel" : {
       "title" : "修改模型",
-      "summary" : "修改模型"
+      "summary" : "修改模型",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DeleteModelVersion" : {
       "title" : "删除模型版本",
-      "summary" : "删除模型版本"
+      "summary" : "删除模型版本",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DescribeModelVersion" : {
       "title" : "获取模型版本详情",
-      "summary" : "获取模型版本详情"
+      "summary" : "获取模型版本详情",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DescribeModel" : {
       "title" : "获取模型详情",
-      "summary" : "获取模型详情"
+      "summary" : "获取模型详情",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DeleteModel" : {
       "title" : "删除模型",
-      "summary" : "删除模型"
+      "summary" : "删除模型",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "CreateModelVersion" : {
       "title" : "新建模型版本",
-      "summary" : "新建模型版本"
+      "summary" : "新建模型版本",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DescribeModels" : {
       "title" : "获取模型列表",
-      "summary" : "获取模型列表"
+      "summary" : "获取模型列表",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DescribeModelVersions" : {
       "title" : "获取模型版本列表",
-      "summary" : "获取模型版本列表"
+      "summary" : "获取模型版本列表",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "DeleteJob" : {
       "title" : "删除训练任务",
-      "summary" : "删除训练任务"
+      "summary" : "删除训练任务",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "ModifyJob" : {
       "title" : "更新训练任务",
-      "summary" : "更新训练任务"
+      "summary" : "更新训练任务",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "DescribeJobLogs" : {
       "title" : "查询训练任务日志",
-      "summary" : "查询训练任务日志"
+      "summary" : "查询训练任务日志",
+      "product_sub_category_name" : "分布式训练相关接口"
     },
     "CreateModel" : {
       "title" : "创建模型",
-      "summary" : "创建模型"
+      "summary" : "创建模型",
+      "product_sub_category_name" : "模型管理相关接口"
     },
     "CreateDataset" : {
       "title" : "创建数据集",
-      "summary" : "创建数据集"
+      "summary" : "创建数据集",
+      "product_sub_category_name" : "数据集相关接口"
+    },
+    "DescribeServicePods" : {
+      "title" : "拉取服务pod列表",
+      "summary" : "拉取服务pod列表",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServiceLogs" : {
+      "title" : "查询推理服务日志",
+      "summary" : "查询推理服务日志",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServiceWebterminal" : {
+      "title" : "获取推理服务WebTerminal地址",
+      "summary" : "获取推理服务WebTerminal地址",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "CreateService" : {
+      "title" : "创建服务",
+      "summary" : "创建服务",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServiceStatus" : {
+      "title" : "获取服务状态",
+      "summary" : "获取服务状态",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeService" : {
+      "title" : "查询服务详情",
+      "summary" : "查询服务详情",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "ModifyService" : {
+      "title" : "升级服务",
+      "summary" : "升级服务",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "ModifyServiceReplicas" : {
+      "title" : "服务扩缩容",
+      "summary" : "服务扩缩容",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "ModifyServiceNetConfig" : {
+      "title" : "配置公网访问",
+      "summary" : "配置公网访问",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServiceChangelogs" : {
+      "title" : "拉取服务变更记录",
+      "summary" : "拉取服务变更记录",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServiceChangelog" : {
+      "title" : "查询服务变更详情",
+      "summary" : "查询服务变更详情",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DeleteService" : {
+      "title" : "删除服务",
+      "summary" : "删除服务",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DisableServicePod" : {
+      "title" : "摘除Pod流量",
+      "summary" : "摘除Pod流量",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DeleteServicePod" : {
+      "title" : "删除Pod并重建",
+      "summary" : "删除Pod并重建",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServicePodGroups" : {
+      "title" : "获取实例组列表",
+      "summary" : "获取实例组列表",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "CreateGroupService" : {
+      "title" : "创建多角色服务",
+      "summary" : "创建多角色服务",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DeleteGroupService" : {
+      "title" : "删除多角色服务",
+      "summary" : "删除多角色服务",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeGroupServiceAccess" : {
+      "title" : "查询多角色服务访问信息",
+      "summary" : "查询多角色服务访问信息",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeJobEvents" : {
+      "title" : "查询训练任务事件",
+      "summary" : "查询训练任务事件",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "DescribeJobMetrics" : {
+      "title" : "查询训练任务监控",
+      "summary" : "查询训练任务监控",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "DescribePodEvents" : {
+      "title" : "查询训练任务Pod事件",
+      "summary" : "查询训练任务Pod事件",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "CreateJob" : {
+      "title" : "创建训练任务",
+      "summary" : "创建训练任务",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "DescribeJobs" : {
+      "title" : "查询训练任务列表",
+      "summary" : "查询训练任务列表",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "DescribeJob" : {
+      "title" : "查询训练任务详情",
+      "summary" : "查询训练任务详情",
+      "product_sub_category_name" : "分布式训练相关接口"
+    },
+    "DescribeGroupServices" : {
+      "title" : "拉取多角色服务列表",
+      "summary" : "拉取多角色服务列表",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeGroupService" : {
+      "title" : "查询多角色服务详情",
+      "summary" : "查询多角色服务详情",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServices" : {
+      "title" : "拉取服务列表",
+      "summary" : "拉取服务列表",
+      "product_sub_category_name" : "在线服务部署相关接口"
     },
     "StopJob" : {
       "title" : "停止训练任务",
-      "summary" : "停止训练任务"
+      "summary" : "停止训练任务",
+      "product_sub_category_name" : "分布式训练相关接口"
     }
   }
 }

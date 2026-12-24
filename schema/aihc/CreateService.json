@@ -1,0 +1,1310 @@
+{
+  "name" : "CreateService",
+  "method" : "POST",
+  "uri" : "/?action=CreateService",
+  "parameters" : [ {
+    "name" : "clientToken",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "aihc.CreateService.clientToken"
+  }, {
+    "name" : "Version",
+    "type" : "String",
+    "required" : true,
+    "position" : "HEADER",
+    "default" : "v2",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "log",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.log",
+    "sub_parameters" : [ {
+      "name" : "persistent",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.log.persistent"
+    } ]
+  }, {
+    "name" : "instanceCount",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.instanceCount"
+  }, {
+    "name" : "misc",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.misc",
+    "sub_parameters" : [ {
+      "name" : "podLabels",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.misc.podLabels"
+    }, {
+      "name" : "podAnnotations",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.misc.podAnnotations"
+    }, {
+      "name" : "gracePeriodSec",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.misc.gracePeriodSec"
+    }, {
+      "name" : "fedPodsPerIns",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.misc.fedPodsPerIns"
+    }, {
+      "name" : "enableRDMA",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.misc.enableRDMA"
+    }, {
+      "name" : "pdMode",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.misc.pdMode",
+      "sub_parameters" : [ {
+        "name" : "enable",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.misc.pdMode.enable"
+      }, {
+        "name" : "arch",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.misc.pdMode.arch"
+      }, {
+        "name" : "role",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.misc.pdMode.role"
+      } ]
+    }, {
+      "name" : "kvCache",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.misc.kvCache",
+      "sub_parameters" : [ {
+        "name" : "enable",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.misc.kvCache.enable"
+      } ]
+    }, {
+      "name" : "mig",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.misc.mig",
+      "sub_parameters" : [ {
+        "name" : "enable",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.misc.mig.enable"
+      }, {
+        "name" : "cardLabel",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.misc.mig.cardLabel"
+      }, {
+        "name" : "gpuProduct",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.misc.mig.gpuProduct"
+      } ]
+    } ]
+  }, {
+    "name" : "resourcePool",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.resourcePool",
+    "sub_parameters" : [ {
+      "name" : "resourcePoolId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.resourcePool.resourcePoolId"
+    }, {
+      "name" : "queueName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.resourcePool.queueName"
+    }, {
+      "name" : "resourcePoolType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.resourcePool.resourcePoolType"
+    }, {
+      "name" : "resourcePoolName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.resourcePool.resourcePoolName"
+    } ]
+  }, {
+    "name" : "deploy",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.deploy",
+    "sub_parameters" : [ {
+      "name" : "canaryStrategy",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.deploy.canaryStrategy",
+      "sub_parameters" : [ {
+        "name" : "maxSurge",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.deploy.canaryStrategy.maxSurge"
+      }, {
+        "name" : "maxUnavailable",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.deploy.canaryStrategy.maxUnavailable"
+      } ]
+    }, {
+      "name" : "schedule",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.deploy.schedule",
+      "sub_parameters" : [ {
+        "name" : "priority",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.deploy.schedule.priority"
+      } ]
+    } ]
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.name"
+  }, {
+    "name" : "acceleratorType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.acceleratorType"
+  }, {
+    "name" : "workloadType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.workloadType"
+  }, {
+    "name" : "containers",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.containers",
+    "sub_parameters" : [ {
+      "name" : "name",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.name"
+    }, {
+      "name" : "cpus",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.cpus"
+    }, {
+      "name" : "memory",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.memory"
+    }, {
+      "name" : "acceleratorCount",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.acceleratorCount"
+    }, {
+      "name" : "acceleratorCards",
+      "type" : "Float",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.acceleratorCards"
+    }, {
+      "name" : "command",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.command"
+    }, {
+      "name" : "runArgs",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.runArgs"
+    }, {
+      "name" : "ports",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.ports",
+      "sub_parameters" : [ {
+        "name" : "name",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.ports.name"
+      }, {
+        "name" : "port",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.ports.port"
+      }, {
+        "name" : "protocol",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.ports.protocol"
+      }, {
+        "name" : "prefix",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.ports.prefix"
+      }, {
+        "name" : "rewrite",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.ports.rewrite"
+      }, {
+        "name" : "accessPort",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.ports.accessPort"
+      }, {
+        "name" : "accessMode",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.ports.accessMode"
+      } ]
+    }, {
+      "name" : "envs",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.envs"
+    }, {
+      "name" : "image",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.image",
+      "sub_parameters" : [ {
+        "name" : "imageType",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.image.imageType"
+      }, {
+        "name" : "imageUrl",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.image.imageUrl"
+      }, {
+        "name" : "username",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.image.username"
+      }, {
+        "name" : "password",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.image.password"
+      } ]
+    }, {
+      "name" : "volumeMounts",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.volumeMounts",
+      "sub_parameters" : [ {
+        "name" : "volumnName",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.volumeMounts.volumnName"
+      }, {
+        "name" : "mountPath",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.volumeMounts.mountPath"
+      }, {
+        "name" : "readOnly",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.volumeMounts.readOnly"
+      } ]
+    }, {
+      "name" : "readinessProbe",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.readinessProbe",
+      "sub_parameters" : [ {
+        "name" : "initialDelaySeconds",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.readinessProbe.initialDelaySeconds"
+      }, {
+        "name" : "timeoutSeconds",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.readinessProbe.timeoutSeconds"
+      }, {
+        "name" : "periodSeconds",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.readinessProbe.periodSeconds"
+      }, {
+        "name" : "successThreshold",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.readinessProbe.successThreshold"
+      }, {
+        "name" : "failureThreshold",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.readinessProbe.failureThreshold"
+      }, {
+        "name" : "handler",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.readinessProbe.handler",
+        "sub_parameters" : [ {
+          "name" : "exec",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.readinessProbe.handler.exec",
+          "sub_parameters" : [ {
+            "name" : "command",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.readinessProbe.handler.exec.command"
+          } ]
+        }, {
+          "name" : "httpGet",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.readinessProbe.handler.httpGet",
+          "sub_parameters" : [ {
+            "name" : "path",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.readinessProbe.handler.httpGet.path"
+          }, {
+            "name" : "port",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.readinessProbe.handler.httpGet.port"
+          } ]
+        }, {
+          "name" : "tcpSocketAction",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.readinessProbe.handler.tcpSocketAction",
+          "sub_parameters" : [ {
+            "name" : "port",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.readinessProbe.handler.tcpSocketAction.port"
+          } ]
+        } ]
+      } ]
+    }, {
+      "name" : "startupsProbe",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.startupsProbe",
+      "sub_parameters" : [ {
+        "name" : "initialDelaySeconds",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.startupsProbe.initialDelaySeconds"
+      }, {
+        "name" : "timeoutSeconds",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.startupsProbe.timeoutSeconds"
+      }, {
+        "name" : "periodSeconds",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.startupsProbe.periodSeconds"
+      }, {
+        "name" : "successThreshold",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.startupsProbe.successThreshold"
+      }, {
+        "name" : "failureThreshold",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.startupsProbe.failureThreshold"
+      }, {
+        "name" : "handler",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.startupsProbe.handler",
+        "sub_parameters" : [ {
+          "name" : "exec",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.startupsProbe.handler.exec",
+          "sub_parameters" : [ {
+            "name" : "command",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.startupsProbe.handler.exec.command"
+          } ]
+        }, {
+          "name" : "httpGet",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.startupsProbe.handler.httpGet",
+          "sub_parameters" : [ {
+            "name" : "path",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.startupsProbe.handler.httpGet.path"
+          }, {
+            "name" : "port",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.startupsProbe.handler.httpGet.port"
+          } ]
+        }, {
+          "name" : "tcpSocketAction",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.startupsProbe.handler.tcpSocketAction",
+          "sub_parameters" : [ {
+            "name" : "port",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.startupsProbe.handler.tcpSocketAction.port"
+          } ]
+        } ]
+      } ]
+    }, {
+      "name" : "livenessProbe",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.livenessProbe",
+      "sub_parameters" : [ {
+        "name" : "initialDelaySeconds",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.livenessProbe.initialDelaySeconds"
+      }, {
+        "name" : "timeoutSeconds",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.livenessProbe.timeoutSeconds"
+      }, {
+        "name" : "periodSeconds",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.livenessProbe.periodSeconds"
+      }, {
+        "name" : "successThreshold",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.livenessProbe.successThreshold"
+      }, {
+        "name" : "failureThreshold",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.livenessProbe.failureThreshold"
+      }, {
+        "name" : "handler",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.livenessProbe.handler",
+        "sub_parameters" : [ {
+          "name" : "exec",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.livenessProbe.handler.exec",
+          "sub_parameters" : [ {
+            "name" : "command",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.livenessProbe.handler.exec.command"
+          } ]
+        }, {
+          "name" : "httpGet",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.livenessProbe.handler.httpGet",
+          "sub_parameters" : [ {
+            "name" : "path",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.livenessProbe.handler.httpGet.path"
+          }, {
+            "name" : "port",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.livenessProbe.handler.httpGet.port"
+          } ]
+        }, {
+          "name" : "tcpSocketAction",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.livenessProbe.handler.tcpSocketAction",
+          "sub_parameters" : [ {
+            "name" : "port",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.containers.livenessProbe.handler.tcpSocketAction.port"
+          } ]
+        } ]
+      } ]
+    }, {
+      "name" : "postStart",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.postStart",
+      "sub_parameters" : [ {
+        "name" : "exec",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.postStart.exec",
+        "sub_parameters" : [ {
+          "name" : "command",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.postStart.exec.command"
+        } ]
+      }, {
+        "name" : "httpGet",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.postStart.httpGet",
+        "sub_parameters" : [ {
+          "name" : "path",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.postStart.httpGet.path"
+        }, {
+          "name" : "port",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.postStart.httpGet.port"
+        } ]
+      }, {
+        "name" : "tcpSocket",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.postStart.tcpSocket",
+        "sub_parameters" : [ {
+          "name" : "port",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.postStart.tcpSocket.port"
+        } ]
+      }, {
+        "name" : "sleepSec",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.postStart.sleepSec"
+      } ]
+    }, {
+      "name" : "preStop",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.preStop",
+      "sub_parameters" : [ {
+        "name" : "exec",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.preStop.exec",
+        "sub_parameters" : [ {
+          "name" : "command",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.preStop.exec.command"
+        } ]
+      }, {
+        "name" : "httpGet",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.preStop.httpGet",
+        "sub_parameters" : [ {
+          "name" : "path",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.preStop.httpGet.path"
+        }, {
+          "name" : "port",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.preStop.httpGet.port"
+        } ]
+      }, {
+        "name" : "tcpSocket",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.preStop.tcpSocket",
+        "sub_parameters" : [ {
+          "name" : "port",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.containers.preStop.tcpSocket.port"
+        } ]
+      }, {
+        "name" : "sleepSec",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.containers.preStop.sleepSec"
+      } ]
+    }, {
+      "name" : "isInitContainer",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.isInitContainer"
+    }, {
+      "name" : "envsConf",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.containers.envsConf"
+    } ]
+  }, {
+    "name" : "storage",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.storage",
+    "sub_parameters" : [ {
+      "name" : "shmSize",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.storage.shmSize"
+    }, {
+      "name" : "volumns",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.storage.volumns",
+      "sub_parameters" : [ {
+        "name" : "volumeType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.storage.volumns.volumeType"
+      }, {
+        "name" : "volumnName",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.storage.volumns.volumnName"
+      }, {
+        "name" : "dynamic",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.storage.volumns.dynamic"
+      }, {
+        "name" : "pfs",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.storage.volumns.pfs",
+        "sub_parameters" : [ {
+          "name" : "instanceId",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.pfs.instanceId"
+        }, {
+          "name" : "sourcePath",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.pfs.sourcePath"
+        }, {
+          "name" : "instanceType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.pfs.instanceType"
+        }, {
+          "name" : "hostMountPath",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.pfs.hostMountPath"
+        }, {
+          "name" : "mountTargetId",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.pfs.mountTargetId"
+        }, {
+          "name" : "clusterIP",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.pfs.clusterIP"
+        }, {
+          "name" : "clientID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.pfs.clientID"
+        }, {
+          "name" : "clusterPort",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.pfs.clusterPort"
+        } ]
+      }, {
+        "name" : "hostpath",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.storage.volumns.hostpath",
+        "sub_parameters" : [ {
+          "name" : "sourcePath",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.hostpath.sourcePath"
+        } ]
+      }, {
+        "name" : "bos",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.storage.volumns.bos",
+        "sub_parameters" : [ {
+          "name" : "sourcePath",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.bos.sourcePath"
+        }, {
+          "name" : "secret",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.bos.secret",
+          "sub_parameters" : [ {
+            "name" : "name",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.bos.secret.name"
+          }, {
+            "name" : "namespace",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.bos.secret.namespace"
+          } ]
+        }, {
+          "name" : "version",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.bos.version"
+        }, {
+          "name" : "region",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.bos.region"
+        }, {
+          "name" : "cacheLimitSize",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.bos.cacheLimitSize"
+        } ]
+      }, {
+        "name" : "cfs",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.storage.volumns.cfs",
+        "sub_parameters" : [ {
+          "name" : "instanceId",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.cfs.instanceId"
+        }, {
+          "name" : "sourcePath",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.cfs.sourcePath"
+        }, {
+          "name" : "mountPoint",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.cfs.mountPoint"
+        } ]
+      }, {
+        "name" : "cds",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.storage.volumns.cds",
+        "sub_parameters" : [ {
+          "name" : "instanceId",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.cds.instanceId"
+        }, {
+          "name" : "storageType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.cds.storageType"
+        }, {
+          "name" : "capacity",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.cds.capacity"
+        }, {
+          "name" : "sourcePath",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.cds.sourcePath"
+        } ]
+      }, {
+        "name" : "dataset",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.storage.volumns.dataset",
+        "sub_parameters" : [ {
+          "name" : "datasetId",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.dataset.datasetId"
+        }, {
+          "name" : "versionId",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.dataset.versionId"
+        }, {
+          "name" : "source",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.dataset.source"
+        }, {
+          "name" : "storageType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.dataset.storageType"
+        }, {
+          "name" : "pfs",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfs",
+          "sub_parameters" : [ {
+            "name" : "instanceId",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfs.instanceId"
+          }, {
+            "name" : "sourcePath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfs.sourcePath"
+          }, {
+            "name" : "instanceType",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfs.instanceType"
+          }, {
+            "name" : "hostMountPath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfs.hostMountPath"
+          }, {
+            "name" : "mountTargetId",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfs.mountTargetId"
+          }, {
+            "name" : "clusterIP",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfs.clusterIP"
+          }, {
+            "name" : "clientID",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfs.clientID"
+          }, {
+            "name" : "clusterPort",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfs.clusterPort"
+          } ]
+        }, {
+          "name" : "bos",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.dataset.bos",
+          "sub_parameters" : [ {
+            "name" : "sourcePath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.bos.sourcePath"
+          }, {
+            "name" : "secret",
+            "type" : "Object",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.bos.secret",
+            "sub_parameters" : [ {
+              "name" : "name",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateService.storage.volumns.dataset.bos.secret.name"
+            }, {
+              "name" : "namespace",
+              "type" : "String",
+              "required" : false,
+              "desc_key" : "aihc.CreateService.storage.volumns.dataset.bos.secret.namespace"
+            } ]
+          }, {
+            "name" : "version",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.bos.version"
+          }, {
+            "name" : "region",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.bos.region"
+          }, {
+            "name" : "cacheLimitSize",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.bos.cacheLimitSize"
+          } ]
+        }, {
+          "name" : "pfsl3",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfsl3",
+          "sub_parameters" : [ {
+            "name" : "instanceId",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfsl3.instanceId"
+          }, {
+            "name" : "srcPath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfsl3.srcPath"
+          }, {
+            "name" : "mountPoint",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "aihc.CreateService.storage.volumns.dataset.pfsl3.mountPoint"
+          } ]
+        } ]
+      }, {
+        "name" : "nfs",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.storage.volumns.nfs",
+        "sub_parameters" : [ {
+          "name" : "server",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.nfs.server"
+        }, {
+          "name" : "path",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.nfs.path"
+        } ]
+      }, {
+        "name" : "pfsl3",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.storage.volumns.pfsl3",
+        "sub_parameters" : [ {
+          "name" : "instanceId",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.pfsl3.instanceId"
+        }, {
+          "name" : "srcPath",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.pfsl3.srcPath"
+        }, {
+          "name" : "mountPoint",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.storage.volumns.pfsl3.mountPoint"
+        } ]
+      } ]
+    } ]
+  }, {
+    "name" : "access",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.access",
+    "sub_parameters" : [ {
+      "name" : "publicAccess",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.access.publicAccess"
+    }, {
+      "name" : "eip",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.access.eip"
+    }, {
+      "name" : "aiGateway",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.access.aiGateway",
+      "sub_parameters" : [ {
+        "name" : "enableAuth",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.access.aiGateway.enableAuth"
+      }, {
+        "name" : "aigwId",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.access.aiGateway.aigwId"
+      }, {
+        "name" : "aigwName",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.access.aiGateway.aigwName"
+      }, {
+        "name" : "strategy",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.access.aiGateway.strategy"
+      }, {
+        "name" : "version",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.access.aiGateway.version"
+      }, {
+        "name" : "protocol",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.access.aiGateway.protocol"
+      } ]
+    }, {
+      "name" : "networkType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.access.networkType"
+    }, {
+      "name" : "blbId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.access.blbId"
+    }, {
+      "name" : "serviceLabels",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.access.serviceLabels"
+    }, {
+      "name" : "serviceAnnotations",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.access.serviceAnnotations"
+    } ]
+  }, {
+    "name" : "hpa",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.hpa",
+    "sub_parameters" : [ {
+      "name" : "timeBased",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.hpa.timeBased",
+      "sub_parameters" : [ {
+        "name" : "enable",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.hpa.timeBased.enable"
+      }, {
+        "name" : "items",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.hpa.timeBased.items",
+        "sub_parameters" : [ {
+          "name" : "desiredReplicas",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.hpa.timeBased.items.desiredReplicas"
+        }, {
+          "name" : "type",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.hpa.timeBased.items.type"
+        }, {
+          "name" : "hour",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.hpa.timeBased.items.hour"
+        }, {
+          "name" : "minute",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.hpa.timeBased.items.minute"
+        }, {
+          "name" : "second",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.hpa.timeBased.items.second"
+        }, {
+          "name" : "dayOfWeek",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.hpa.timeBased.items.dayOfWeek"
+        }, {
+          "name" : "dayOfMonth",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.hpa.timeBased.items.dayOfMonth"
+        }, {
+          "name" : "cron",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.hpa.timeBased.items.cron"
+        } ]
+      } ]
+    }, {
+      "name" : "metricBased",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.hpa.metricBased",
+      "sub_parameters" : [ {
+        "name" : "enable",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.hpa.metricBased.enable"
+      }, {
+        "name" : "minInstances",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.hpa.metricBased.minInstances"
+      }, {
+        "name" : "maxInstances",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.hpa.metricBased.maxInstances"
+      }, {
+        "name" : "scaleIndicators",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.hpa.metricBased.scaleIndicators",
+        "sub_parameters" : [ {
+          "name" : "defaultIndicators",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.hpa.metricBased.scaleIndicators.defaultIndicators"
+        }, {
+          "name" : "customIndicators",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "aihc.CreateService.hpa.metricBased.scaleIndicators.customIndicators"
+        } ]
+      }, {
+        "name" : "scaleOutDuration",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.hpa.metricBased.scaleOutDuration"
+      }, {
+        "name" : "scaleInDuration",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.hpa.metricBased.scaleInDuration"
+      } ]
+    } ]
+  }, {
+    "name" : "llmScheduler",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.llmScheduler",
+    "sub_parameters" : [ {
+      "name" : "enable",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.llmScheduler.enable"
+    }, {
+      "name" : "resourceSpec",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.llmScheduler.resourceSpec",
+      "sub_parameters" : [ {
+        "name" : "cpus",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.llmScheduler.resourceSpec.cpus"
+      }, {
+        "name" : "memory",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.llmScheduler.resourceSpec.memory"
+      } ]
+    }, {
+      "name" : "replicas",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.llmScheduler.replicas"
+    }, {
+      "name" : "inferEngine",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.llmScheduler.inferEngine"
+    }, {
+      "name" : "policy",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.llmScheduler.policy"
+    }, {
+      "name" : "pdPolicy",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.llmScheduler.pdPolicy",
+      "sub_parameters" : [ {
+        "name" : "prefillPolicy",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.llmScheduler.pdPolicy.prefillPolicy"
+      }, {
+        "name" : "decodePolicy",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.llmScheduler.pdPolicy.decodePolicy"
+      } ]
+    } ]
+  }, {
+    "name" : "alertConf",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.alertConf",
+    "sub_parameters" : [ {
+      "name" : "notifyRuleId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.alertConf.notifyRuleId"
+    }, {
+      "name" : "insPendingAlert",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "aihc.CreateService.alertConf.insPendingAlert",
+      "sub_parameters" : [ {
+        "name" : "enable",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.alertConf.insPendingAlert.enable"
+      }, {
+        "name" : "durationMin",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "aihc.CreateService.alertConf.insPendingAlert.durationMin"
+      } ]
+    } ]
+  }, {
+    "name" : "groupName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.groupName"
+  }, {
+    "name" : "roleName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.roleName"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "aihc.CreateService.description"
+  } ],
+  "desc_key" : "aihc.CreateService.desc"
+}

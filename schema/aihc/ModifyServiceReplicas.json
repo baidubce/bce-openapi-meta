@@ -1,0 +1,26 @@
+{
+  "name" : "ModifyServiceReplicas",
+  "method" : "POST",
+  "uri" : "/?action=ModifyServiceReplicas",
+  "parameters" : [ {
+    "name" : "serviceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "aihc.ModifyServiceReplicas.serviceId"
+  }, {
+    "name" : "instanceCount",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "aihc.ModifyServiceReplicas.instanceCount"
+  }, {
+    "name" : "Version",
+    "type" : "String",
+    "required" : true,
+    "position" : "HEADER",
+    "default" : "v2",
+    "desc_key" : "common.version"
+  } ],
+  "desc_key" : "aihc.ModifyServiceReplicas.desc"
+}

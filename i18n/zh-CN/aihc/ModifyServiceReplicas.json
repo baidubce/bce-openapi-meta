@@ -1,0 +1,6 @@
+{
+  "ModifyServiceReplicas" : {
+    "serviceId" : "操作对象",
+    "instanceCount" : "目标实例数量，整数>=0；workloadType为fed时表示实例组数量，每组Pod数由misc.fedPodsPerIns决定"
+  }
+}

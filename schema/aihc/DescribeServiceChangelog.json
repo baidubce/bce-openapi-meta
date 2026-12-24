@@ -1,0 +1,20 @@
+{
+  "name" : "DescribeServiceChangelog",
+  "method" : "GET",
+  "uri" : "/?action=DescribeServiceChangelog",
+  "parameters" : [ {
+    "name" : "changeId",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "aihc.DescribeServiceChangelog.changeId"
+  }, {
+    "name" : "Version",
+    "type" : "String",
+    "required" : true,
+    "position" : "HEADER",
+    "default" : "v2",
+    "desc_key" : "common.version"
+  } ],
+  "desc_key" : "aihc.DescribeServiceChangelog.desc"
+}

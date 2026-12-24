@@ -1,0 +1,6 @@
+{
+  "ModifyServiceReplicas" : {
+    "serviceId" : "Target object",
+    "instanceCount" : "Target instance count, integer >=0; when workloadType is \"fed\", indicates the number of instance groups, with the number of Pods per group determined by misc.fedPodsPerIns"
+  }
+}

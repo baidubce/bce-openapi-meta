@@ -1,0 +1,7 @@
+{
+  "DisableServicePod" : {
+    "serviceId" : "服务ID",
+    "instanceId" : "实例ID，单机情况下是服务下某个pod的id，分布式情况下是指某个实例组的Id，该实例一般包含一个或多个pod",
+    "block" : "是否封锁流量，必须显式填写true或false；true摘流，false恢复流量，缺参会报错"
+  }
+}

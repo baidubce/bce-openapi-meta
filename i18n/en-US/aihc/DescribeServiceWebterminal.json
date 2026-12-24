@@ -1,0 +1,12 @@
+{
+  "DescribeServiceWebterminal" : {
+    "serviceId" : "Service ID",
+    "instanceId" : "Instance ID, which is the instanceId returned when pulling the service pod list",
+    "resourcePoolId" : "For self-managed resource pools, pass the resource pool ID (example: cce-example); for fully managed resource pools, pass aihc-serverless",
+    "queue" : "The queue the service belongs to. For self-managed resource pools, fill in the queue name; for fully managed resource pools, fill in the queue ID",
+    "resourcePoolType" : "Resource pool type. Valid values: \"\" (empty string), serverless, public. Empty string means self-managed resource pool, serverless means fully managed resource pool, public is a reserved field not yet in use",
+    "commandType" : "Shell used by the terminal, bash or sh. Default: bash",
+    "handshakeTimeoutSecond" : "Connection timeout, used only when establishing the connection, in seconds. If not set or set to 0, defaults to 30. Range: 30-9999",
+    "pingTimeoutSecond" : "Heartbeat timeout, in seconds. If not set or set to 0, defaults to 900. Range: 30-3600"
+  }
+}

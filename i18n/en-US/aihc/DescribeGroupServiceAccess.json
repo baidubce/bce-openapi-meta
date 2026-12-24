@@ -1,0 +1,5 @@
+{
+  "DescribeGroupServiceAccess" : {
+    "serviceGroupId" : "Service group ID"
+  }
+}

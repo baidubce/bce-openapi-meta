@@ -1,0 +1,5 @@
+{
+  "DescribeServiceStatus" : {
+    "serviceId" : "ID of a single service"
+  }
+}

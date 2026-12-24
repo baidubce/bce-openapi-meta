@@ -1,0 +1,7 @@
+{
+  "ModifyServiceNetConfig" : {
+    "serviceId" : "Service ID",
+    "publicAccess" : "Whether to enable public network access, true to enable, false to disable; not effective when networkType=aiGateway and aiGateway.version=v2",
+    "eip" : "Required when enabling public access without a cloud-native gateway (networkType=\"\"), fill in an unbound EIP IP. To change the EIP, first disable public access, then select a new EIP. When using a cloud-native gateway (networkType=aiGateway), this parameter is not used to specify an EIP; the v2 managed gateway does not toggle public access through this API"
+  }
+}

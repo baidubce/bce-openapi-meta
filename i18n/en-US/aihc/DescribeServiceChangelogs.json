@@ -1,0 +1,10 @@
+{
+  "DescribeServiceChangelogs" : {
+    "serviceId" : "Service ID",
+    "changeType" : "All types by default. 1: Create 2: Update 3: Scale in/out 4: Traffic access change",
+    "order" : "asc or desc. Must be specified together with orderBy, or neither. When both are omitted, the server uses its default sorting and the response order is an empty string",
+    "orderBy" : "Currently only supports createdAt. Must be specified together with order",
+    "pageNumber" : "Defaults to 1. Must be >= 1",
+    "pageSize" : "Page size. Defaults to 10. Must be >= 1"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "DisableServicePod" : {
+    "serviceId" : "Service ID",
+    "instanceId" : "Instance ID. In standalone mode, this is the ID of a pod under the service; in distributed mode, it is the ID of an instance group, which typically contains one or more pods.",
+    "block" : "Whether to block traffic; must be explicitly set to true or false. true removes traffic, false restores traffic; an error is returned if omitted."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "DescribeServices" : {
+    "pageNumber" : "页码，>=1，默认1",
+    "pageSize" : "分页大小，>=1，默认10",
+    "orderBy" : "暂时只支持创建时间createdAt，需要和order同时出现",
+    "order" : "asc或desc；与orderBy同时填写或同时省略",
+    "keyword" : "按服务名称模糊筛选",
+    "description" : "按服务描述模糊筛选"
+  }
+}

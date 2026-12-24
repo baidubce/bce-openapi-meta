@@ -1,0 +1,5 @@
+{
+  "DescribeServiceStatus" : {
+    "serviceId" : "单个服务id"
+  }
+}

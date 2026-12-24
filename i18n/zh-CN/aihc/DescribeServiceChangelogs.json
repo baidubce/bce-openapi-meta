@@ -1,0 +1,10 @@
+{
+  "DescribeServiceChangelogs" : {
+    "serviceId" : "服务ID",
+    "changeType" : "默认全部类型，1:创建 2:更新 3:扩缩容 4:流量接入变更",
+    "order" : "asc或desc，必须与orderBy同时填写或同时不填；都不填时由服务端默认排序，响应order为空字符串",
+    "orderBy" : "暂时只支持createdAt，需要和order同时出现",
+    "pageNumber" : "默认为1，必须>=1",
+    "pageSize" : "分页大小，默认为10，必须>=1"
+  }
+}
