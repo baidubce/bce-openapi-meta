@@ -2,7 +2,7 @@
   "UpdateBlb" : {
     "blbId" : "ID of the LoadBalancer to be updated.",
     "clientToken" : "Idempotency Token",
-    "name" : "Name of the LoadBalancer, supporting uppercase and lowercase letters, digits, Chinese characters, and special characters -_ /., must begin with a letter or Chinese character, length 1–256 characters",
+    "name" : "The name of the LoadBalancer for easy identification. Length: 1-65 bytes, must start with a letter, and can contain letters, digits, and the characters -_/. If not specified, a name is auto-generated.",
     "desc" : "Description of the LoadBalancer instance for additional details. Length 0–450 bytes, supports Chinese characters. Defaults to empty.",
     "allowDelete" : "Whether deletion is allowed. Defaults to true, meaning deletion is permitted.",
     "allocateIpv6" : "Whether to allocate an IPv6 address. true means allocate, false means do not allocate."

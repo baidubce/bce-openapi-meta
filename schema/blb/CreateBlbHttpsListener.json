@@ -59,7 +59,7 @@
     "desc_key" : "blb.CreateBlbHttpsListener.keepSessionDuration"
   }, {
     "name" : "keepSessionCookieName",
-    "type" : "Integer",
+    "type" : "String",
     "required" : false,
     "position" : "BODY",
     "desc_key" : "blb.CreateBlbHttpsListener.keepSessionCookieName"

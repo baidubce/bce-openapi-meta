@@ -1,7 +1,7 @@
 {
   "BlbInquiry" : {
     "blbType" : "blb type. Defaults to normal type if not specified. Valid values: \"normal\" (standard), \"application\" (application), \"ipv6\" (standard IPv6), \"ipv6Application\" (application IPv6)",
-    "performanceLevel" : "Performance specification parameter. Defaults to shared type when not specified. Required when the specification is prepaid. Valid values: \"small1\" standard type 1, \"small2\" standard type 2, \"medium1\" enhanced type 1, \"medium2\" enhanced type 2, \"large1\" extra-large type 1, \"large2\" extra-large type 2, \"large3\" extra-large type 3.",
+    "performanceLevel" : "Performance specification parameter. Defaults to shared type if not specified. Valid values: \"small1\" standard type 1, \"small2\" standard type 2, \"medium1\" enhanced type 1, \"medium2\" enhanced type 2, \"large1\" ultra-large type 1, \"large2\" ultra-large type 2, \"large3\" ultra-large type 3.",
     "count" : "Purchase quantity. Defaults to 1 if not specified",
     "billing" : "Order billing information",
     "billing.paymentTiming" : "Payment timing. Prepaid (Prepaid) or postpaid (Postpaid)",

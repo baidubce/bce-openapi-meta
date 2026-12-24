@@ -3,29 +3,24 @@
   "style" : "rpc",
   "description" : "blb",
   "apis" : {
+    "UpgradeLbdc" : {
+      "title" : "upgradeLbdc",
+      "summary" : "upgradeLbdc",
+      "product_sub_category_name" : "专属集群"
+    },
+    "RenewLbdc" : {
+      "title" : "renewLbdc",
+      "summary" : "renewLbdc",
+      "product_sub_category_name" : "专属集群"
+    },
+    "UpdateService" : {
+      "title" : "updateService",
+      "summary" : "updateService",
+      "product_sub_category_name" : "服务发布点"
+    },
     "UpdateBlbModifyProtection" : {
       "title" : "updateBlbModifyProtection",
       "summary" : "updateBlbModifyProtection",
-      "product_sub_category_name" : "普通型BLB-实例"
-    },
-    "UpdateBlbAcl" : {
-      "title" : "updateBlbAcl",
-      "summary" : "updateBlbAcl",
-      "product_sub_category_name" : "普通型BLB-实例"
-    },
-    "ReleaseBlb" : {
-      "title" : "releaseBlb",
-      "summary" : "releaseBlb",
-      "product_sub_category_name" : "普通型BLB-实例"
-    },
-    "DescribeBlb" : {
-      "title" : "describeBlb",
-      "summary" : "describeBlb",
-      "product_sub_category_name" : "普通型BLB-实例"
-    },
-    "DescribeBlbs" : {
-      "title" : "describeBlbs",
-      "summary" : "describeBlbs",
       "product_sub_category_name" : "普通型BLB-实例"
     },
     "DescribeBlbTcpListener" : {
@@ -33,44 +28,64 @@
       "summary" : "describeBlbTcpListener",
       "product_sub_category_name" : "普通型BLB-监听"
     },
+    "AddServiceAuth" : {
+      "title" : "addServiceAuth",
+      "summary" : "addServiceAuth",
+      "product_sub_category_name" : "服务发布点"
+    },
+    "UpdateServiceAuth" : {
+      "title" : "updateServiceAuth",
+      "summary" : "updateServiceAuth",
+      "product_sub_category_name" : "服务发布点"
+    },
     "DescribeBlbUdpListener" : {
       "title" : "describeBlbUdpListener",
       "summary" : "describeBlbUdpListener",
       "product_sub_category_name" : "普通型BLB-监听"
+    },
+    "DeleteServiceAuth" : {
+      "title" : "deleteServiceAuth",
+      "summary" : "deleteServiceAuth",
+      "product_sub_category_name" : "服务发布点"
+    },
+    "BindInstanceToService" : {
+      "title" : "bindInstanceToService",
+      "summary" : "bindInstanceToService",
+      "product_sub_category_name" : "服务发布点"
     },
     "DescribeBlbSslListener" : {
       "title" : "describeBlbSslListener",
       "summary" : "describeBlbSslListener",
       "product_sub_category_name" : "普通型BLB-监听"
     },
+    "UnbindInstanceFromService" : {
+      "title" : "unbindInstanceFromService",
+      "summary" : "unbindInstanceFromService",
+      "product_sub_category_name" : "服务发布点"
+    },
     "DescribeBlbServerHealth" : {
       "title" : "describeBlbServerHealth",
       "summary" : "describeBlbServerHealth",
       "product_sub_category_name" : "普通型BLB-后端服务器"
     },
-    "DescribeBlbServers" : {
-      "title" : "describeBlbServers",
-      "summary" : "describeBlbServers",
-      "product_sub_category_name" : "普通型BLB-后端服务器"
+    "CreateLbdc" : {
+      "title" : "createLbdc",
+      "summary" : "createLbdc",
+      "product_sub_category_name" : "专属集群"
     },
-    "DescribeAppBlbs" : {
-      "title" : "describeAppBlbs",
-      "summary" : "describeAppBlbs",
-      "product_sub_category_name" : "应用型BLB-实例"
-    },
-    "DescribeAppBlb" : {
-      "title" : "describeAppBlb",
-      "summary" : "describeAppBlb",
-      "product_sub_category_name" : "应用型BLB-实例"
+    "DescribeAppBlbHttpsListener" : {
+      "title" : "describeAppBlbHttpsListener",
+      "summary" : "describeAppBlbHttpsListener",
+      "product_sub_category_name" : "应用型BLB-监听"
     },
     "CreateAppBlbServerGroup" : {
       "title" : "createAppBlbServerGroup",
       "summary" : "createAppBlbServerGroup",
       "product_sub_category_name" : "应用型BLB-服务器组"
     },
-    "DescribeAppBlbTcpListener" : {
-      "title" : "describeAppBlbTcpListener",
-      "summary" : "describeAppBlbTcpListener",
+    "DescribeAppBlbListener" : {
+      "title" : "describeAppBlbListener",
+      "summary" : "describeAppBlbListener",
       "product_sub_category_name" : "应用型BLB-监听"
     },
     "DescribeAppBlbUdpListener" : {
@@ -83,19 +98,9 @@
       "summary" : "updateAppBlbServerGroup",
       "product_sub_category_name" : "应用型BLB-服务器组"
     },
-    "DescribeAppBlbSslListener" : {
-      "title" : "describeAppBlbSslListener",
-      "summary" : "describeAppBlbSslListener",
-      "product_sub_category_name" : "应用型BLB-监听"
-    },
     "DescribeAppBlbHttpListener" : {
       "title" : "describeAppBlbHttpListener",
       "summary" : "describeAppBlbHttpListener",
-      "product_sub_category_name" : "应用型BLB-监听"
-    },
-    "DescribeAppBlbListener" : {
-      "title" : "describeAppBlbListener",
-      "summary" : "describeAppBlbListener",
       "product_sub_category_name" : "应用型BLB-监听"
     },
     "UpdateAppBlbIpGroup" : {
@@ -107,6 +112,11 @@
       "title" : "createAppBlbIpGroup",
       "summary" : "createAppBlbIpGroup",
       "product_sub_category_name" : "应用型BLB-IP组"
+    },
+    "DescribeAppBlb" : {
+      "title" : "describeAppBlb",
+      "summary" : "describeAppBlb",
+      "product_sub_category_name" : "应用型BLB-实例"
     },
     "CreateBlbHttpListener" : {
       "title" : "createBlbHttpListener",
@@ -123,11 +133,6 @@
       "summary" : "describeBlbHttpsListener",
       "product_sub_category_name" : "普通型BLB-监听"
     },
-    "DescribeAppBlbPolicy" : {
-      "title" : "describeAppBlbPolicy",
-      "summary" : "describeAppBlbPolicy",
-      "product_sub_category_name" : "应用型BLB-转发策略"
-    },
     "DescribeBlbListener" : {
       "title" : "describeBlbListener",
       "summary" : "describeBlbListener",
@@ -137,11 +142,6 @@
       "title" : "updateBlbHttpListener",
       "summary" : "updateBlbHttpListener",
       "product_sub_category_name" : "普通型BLB-监听"
-    },
-    "UpdateAppBlbPolicy" : {
-      "title" : "updateAppBlbPolicy",
-      "summary" : "updateAppBlbPolicy",
-      "product_sub_category_name" : "应用型BLB-转发策略"
     },
     "UpdateBlbHttpsListener" : {
       "title" : "updateBlbHttpsListener",
@@ -168,35 +168,70 @@
       "summary" : "createAppBlbIpGroupProtocol",
       "product_sub_category_name" : "应用型BLB-IP组"
     },
+    "CreateBlb" : {
+      "title" : "createBlb",
+      "summary" : "createBlb",
+      "product_sub_category_name" : "普通型BLB-实例"
+    },
+    "DeleteAppBlbIpGroupProtocol" : {
+      "title" : "deleteAppBlbIpGroupProtocol",
+      "summary" : "deleteAppBlbIpGroupProtocol",
+      "product_sub_category_name" : "应用型BLB-IP组"
+    },
     "UpdateAppBlbIpGroupProtocol" : {
       "title" : "updateAppBlbIpGroupProtocol",
       "summary" : "updateAppBlbIpGroupProtocol",
       "product_sub_category_name" : "应用型BLB-IP组"
-    },
-    "DescribeAppBlbServerGroupUnmountRs" : {
-      "title" : "describeAppBlbServerGroupUnmountRs",
-      "summary" : "describeAppBlbServerGroupUnmountRs",
-      "product_sub_category_name" : "应用型BLB-服务器组"
     },
     "DescribeAppBlbIpGroup" : {
       "title" : "describeAppBlbIpGroup",
       "summary" : "describeAppBlbIpGroup",
       "product_sub_category_name" : "应用型BLB-IP组"
     },
-    "DescribeAppBlbServerGroupRs" : {
-      "title" : "describeAppBlbServerGroupRs",
-      "summary" : "describeAppBlbServerGroupRs",
-      "product_sub_category_name" : "应用型BLB-服务器组"
+    "ReleaseBlb" : {
+      "title" : "releaseBlb",
+      "summary" : "releaseBlb",
+      "product_sub_category_name" : "普通型BLB-实例"
     },
-    "DescribeAppBlbServerGroupMountRs" : {
-      "title" : "describeAppBlbServerGroupMountRs",
-      "summary" : "describeAppBlbServerGroupMountRs",
-      "product_sub_category_name" : "应用型BLB-服务器组"
+    "DescribeServices" : {
+      "title" : "describeServices",
+      "summary" : "describeServices",
+      "product_sub_category_name" : "服务发布点"
     },
-    "DeleteAppBlbIpGroupProtocol" : {
-      "title" : "deleteAppBlbIpGroupProtocol",
-      "summary" : "deleteAppBlbIpGroupProtocol",
-      "product_sub_category_name" : "应用型BLB-IP组"
+    "UpdateBlbAcl" : {
+      "title" : "updateBlbAcl",
+      "summary" : "updateBlbAcl",
+      "product_sub_category_name" : "普通型BLB-实例"
+    },
+    "DescribeService" : {
+      "title" : "describeService",
+      "summary" : "describeService",
+      "product_sub_category_name" : "服务发布点"
+    },
+    "UpdateBlb" : {
+      "title" : "updateBlb",
+      "summary" : "updateBlb",
+      "product_sub_category_name" : "普通型BLB-实例"
+    },
+    "DescribeLbdc" : {
+      "title" : "describeLbdc",
+      "summary" : "describeLbdc",
+      "product_sub_category_name" : "专属集群"
+    },
+    "DescribeAppBlbs" : {
+      "title" : "describeAppBlbs",
+      "summary" : "describeAppBlbs",
+      "product_sub_category_name" : "应用型BLB-实例"
+    },
+    "CreateService" : {
+      "title" : "createService",
+      "summary" : "createService",
+      "product_sub_category_name" : "服务发布点"
+    },
+    "DescribeBlb" : {
+      "title" : "describeBlb",
+      "summary" : "describeBlb",
+      "product_sub_category_name" : "普通型BLB-实例"
     },
     "BlbInquiry" : {
       "title" : "blbInquiry",
@@ -208,95 +243,10 @@
       "summary" : "refundBlb",
       "product_sub_category_name" : "BLB订单接口"
     },
-    "CreateLbdc" : {
-      "title" : "createLbdc",
-      "summary" : "createLbdc",
-      "product_sub_category_name" : "专属集群"
-    },
-    "DescribeLbdcs" : {
-      "title" : "describeLbdcs",
-      "summary" : "describeLbdcs",
-      "product_sub_category_name" : "专属集群"
-    },
-    "DescribeLbdc" : {
-      "title" : "describeLbdc",
-      "summary" : "describeLbdc",
-      "product_sub_category_name" : "专属集群"
-    },
-    "DescribeLbdcBlb" : {
-      "title" : "describeLbdcBlb",
-      "summary" : "describeLbdcBlb",
-      "product_sub_category_name" : "专属集群"
-    },
-    "UpdateLbdc" : {
-      "title" : "updateLbdc",
-      "summary" : "updateLbdc",
-      "product_sub_category_name" : "专属集群"
-    },
-    "UpgradeLbdc" : {
-      "title" : "upgradeLbdc",
-      "summary" : "upgradeLbdc",
-      "product_sub_category_name" : "专属集群"
-    },
-    "RenewLbdc" : {
-      "title" : "renewLbdc",
-      "summary" : "renewLbdc",
-      "product_sub_category_name" : "专属集群"
-    },
-    "CreateService" : {
-      "title" : "createService",
-      "summary" : "createService",
-      "product_sub_category_name" : "服务发布点"
-    },
-    "DescribeServices" : {
-      "title" : "describeServices",
-      "summary" : "describeServices",
-      "product_sub_category_name" : "服务发布点"
-    },
-    "DescribeService" : {
-      "title" : "describeService",
-      "summary" : "describeService",
-      "product_sub_category_name" : "服务发布点"
-    },
-    "UpdateService" : {
-      "title" : "updateService",
-      "summary" : "updateService",
-      "product_sub_category_name" : "服务发布点"
-    },
-    "DeleteService" : {
-      "title" : "deleteService",
-      "summary" : "deleteService",
-      "product_sub_category_name" : "服务发布点"
-    },
-    "AddServiceAuth" : {
-      "title" : "addServiceAuth",
-      "summary" : "addServiceAuth",
-      "product_sub_category_name" : "服务发布点"
-    },
-    "UpdateServiceAuth" : {
-      "title" : "updateServiceAuth",
-      "summary" : "updateServiceAuth",
-      "product_sub_category_name" : "服务发布点"
-    },
-    "DeleteServiceAuth" : {
-      "title" : "deleteServiceAuth",
-      "summary" : "deleteServiceAuth",
-      "product_sub_category_name" : "服务发布点"
-    },
-    "BindInstanceToService" : {
-      "title" : "bindInstanceToService",
-      "summary" : "bindInstanceToService",
-      "product_sub_category_name" : "服务发布点"
-    },
-    "UnbindInstanceFromService" : {
-      "title" : "unbindInstanceFromService",
-      "summary" : "unbindInstanceFromService",
-      "product_sub_category_name" : "服务发布点"
-    },
-    "DescribeAppBlbIpGroupMember" : {
-      "title" : "describeAppBlbIpGroupMember",
-      "summary" : "describeAppBlbIpGroupMember",
-      "product_sub_category_name" : "应用型BLB-IP组"
+    "DescribeAppBlbPolicy" : {
+      "title" : "describeAppBlbPolicy",
+      "summary" : "describeAppBlbPolicy",
+      "product_sub_category_name" : "应用型BLB-转发策略"
     },
     "DescribeBlbSecurityGroups" : {
       "title" : "describeBlbSecurityGroups",
@@ -308,35 +258,50 @@
       "summary" : "describeBlbEnterpriseSecurityGroups",
       "product_sub_category_name" : "安全组"
     },
-    "BindBlbSecurityGroup" : {
-      "title" : "bindBlbSecurityGroup",
-      "summary" : "bindBlbSecurityGroup",
-      "product_sub_category_name" : "安全组"
+    "DescribeLbdcs" : {
+      "title" : "describeLbdcs",
+      "summary" : "describeLbdcs",
+      "product_sub_category_name" : "专属集群"
+    },
+    "DescribeAppBlbIpGroupMember" : {
+      "title" : "describeAppBlbIpGroupMember",
+      "summary" : "describeAppBlbIpGroupMember",
+      "product_sub_category_name" : "应用型BLB-IP组"
+    },
+    "DescribeLbdcBlb" : {
+      "title" : "describeLbdcBlb",
+      "summary" : "describeLbdcBlb",
+      "product_sub_category_name" : "专属集群"
+    },
+    "UpdateLbdc" : {
+      "title" : "updateLbdc",
+      "summary" : "updateLbdc",
+      "product_sub_category_name" : "专属集群"
     },
     "CreateAppBlbIpGroupMember" : {
       "title" : "createAppBlbIpGroupMember",
       "summary" : "createAppBlbIpGroupMember",
       "product_sub_category_name" : "应用型BLB-IP组"
     },
-    "UnbindBlbSecurityGroup" : {
-      "title" : "unbindBlbSecurityGroup",
-      "summary" : "unbindBlbSecurityGroup",
-      "product_sub_category_name" : "安全组"
-    },
     "UpdateAppBlbIpGroupMember" : {
       "title" : "updateAppBlbIpGroupMember",
       "summary" : "updateAppBlbIpGroupMember",
       "product_sub_category_name" : "应用型BLB-IP组"
     },
-    "BindBlbEnterpriseSecurityGroup" : {
-      "title" : "bindBlbEnterpriseSecurityGroup",
-      "summary" : "bindBlbEnterpriseSecurityGroup",
-      "product_sub_category_name" : "安全组"
+    "DescribeAppBlbSslListener" : {
+      "title" : "describeAppBlbSslListener",
+      "summary" : "describeAppBlbSslListener",
+      "product_sub_category_name" : "应用型BLB-监听"
     },
-    "UnbindBlbEnterpriseSecurityGroup" : {
-      "title" : "unbindBlbEnterpriseSecurityGroup",
-      "summary" : "unbindBlbEnterpriseSecurityGroup",
-      "product_sub_category_name" : "安全组"
+    "DescribeAppBlbTcpListener" : {
+      "title" : "describeAppBlbTcpListener",
+      "summary" : "describeAppBlbTcpListener",
+      "product_sub_category_name" : "应用型BLB-监听"
+    },
+    "DescribeAppBlbServerGroupUnmountRs" : {
+      "title" : "describeAppBlbServerGroupUnmountRs",
+      "summary" : "describeAppBlbServerGroupUnmountRs",
+      "product_sub_category_name" : "应用型BLB-服务器组"
     },
     "CreateBlbUdpListener" : {
       "title" : "createBlbUdpListener",
@@ -348,15 +313,40 @@
       "summary" : "createBlbTcpListener",
       "product_sub_category_name" : "普通型BLB-监听"
     },
+    "BindBlbSecurityGroup" : {
+      "title" : "bindBlbSecurityGroup",
+      "summary" : "bindBlbSecurityGroup",
+      "product_sub_category_name" : "安全组"
+    },
     "CreateBlbSslListener" : {
       "title" : "createBlbSslListener",
       "summary" : "createBlbSslListener",
       "product_sub_category_name" : "普通型BLB-监听"
     },
+    "UnbindBlbSecurityGroup" : {
+      "title" : "unbindBlbSecurityGroup",
+      "summary" : "unbindBlbSecurityGroup",
+      "product_sub_category_name" : "安全组"
+    },
+    "BindBlbEnterpriseSecurityGroup" : {
+      "title" : "bindBlbEnterpriseSecurityGroup",
+      "summary" : "bindBlbEnterpriseSecurityGroup",
+      "product_sub_category_name" : "安全组"
+    },
+    "UnbindBlbEnterpriseSecurityGroup" : {
+      "title" : "unbindBlbEnterpriseSecurityGroup",
+      "summary" : "unbindBlbEnterpriseSecurityGroup",
+      "product_sub_category_name" : "安全组"
+    },
     "UpdateBlbTcpListener" : {
       "title" : "updateBlbTcpListener",
       "summary" : "updateBlbTcpListener",
       "product_sub_category_name" : "普通型BLB-监听"
+    },
+    "DeleteService" : {
+      "title" : "deleteService",
+      "summary" : "deleteService",
+      "product_sub_category_name" : "服务发布点"
     },
     "UpdateBlbUdpListener" : {
       "title" : "updateBlbUdpListener",
@@ -388,6 +378,26 @@
       "summary" : "deleteBlbListener",
       "product_sub_category_name" : "普通型BLB-监听"
     },
+    "DescribeBlbServers" : {
+      "title" : "describeBlbServers",
+      "summary" : "describeBlbServers",
+      "product_sub_category_name" : "普通型BLB-后端服务器"
+    },
+    "CreateAppBlb" : {
+      "title" : "createAppBlb",
+      "summary" : "createAppBlb",
+      "product_sub_category_name" : "应用型BLB-实例"
+    },
+    "CreateBlbHttpsListener" : {
+      "title" : "createBlbHttpsListener",
+      "summary" : "createBlbHttpsListener",
+      "product_sub_category_name" : "普通型BLB-监听"
+    },
+    "UpdateAppBlb" : {
+      "title" : "updateAppBlb",
+      "summary" : "updateAppBlb",
+      "product_sub_category_name" : "应用型BLB-实例"
+    },
     "ReleaseAppBlb" : {
       "title" : "releaseAppBlb",
       "summary" : "releaseAppBlb",
@@ -417,6 +427,11 @@
       "title" : "createAppBlbHttpsListener",
       "summary" : "createAppBlbHttpsListener",
       "product_sub_category_name" : "应用型BLB-监听"
+    },
+    "DescribeAppBlbServerGroupRs" : {
+      "title" : "describeAppBlbServerGroupRs",
+      "summary" : "describeAppBlbServerGroupRs",
+      "product_sub_category_name" : "应用型BLB-服务器组"
     },
     "UpdateAppBlbTcpListener" : {
       "title" : "updateAppBlbTcpListener",
@@ -448,6 +463,11 @@
       "summary" : "deleteAppBlbListener",
       "product_sub_category_name" : "应用型BLB-监听"
     },
+    "DescribeAppBlbServerGroupMountRs" : {
+      "title" : "describeAppBlbServerGroupMountRs",
+      "summary" : "describeAppBlbServerGroupMountRs",
+      "product_sub_category_name" : "应用型BLB-服务器组"
+    },
     "CreateAppBlbPolicy" : {
       "title" : "createAppBlbPolicy",
       "summary" : "createAppBlbPolicy",
@@ -462,6 +482,11 @@
       "title" : "deleteAppBlbServerGroup",
       "summary" : "deleteAppBlbServerGroup",
       "product_sub_category_name" : "应用型BLB-服务器组"
+    },
+    "DescribeBlbs" : {
+      "title" : "describeBlbs",
+      "summary" : "describeBlbs",
+      "product_sub_category_name" : "普通型BLB-实例"
     },
     "AddAppBlbServerGroupRs" : {
       "title" : "addAppBlbServerGroupRs",
@@ -498,20 +523,10 @@
       "summary" : "billingChangePostToPreBlb",
       "product_sub_category_name" : "BLB订单接口"
     },
-    "DescribeAppBlbHttpsListener" : {
-      "title" : "describeAppBlbHttpsListener",
-      "summary" : "describeAppBlbHttpsListener",
-      "product_sub_category_name" : "应用型BLB-监听"
-    },
     "BillingChangePreToPostBlb" : {
       "title" : "billingChangePreToPostBlb",
       "summary" : "billingChangePreToPostBlb",
       "product_sub_category_name" : "BLB订单接口"
-    },
-    "CreateBlbHttpsListener" : {
-      "title" : "createBlbHttpsListener",
-      "summary" : "createBlbHttpsListener",
-      "product_sub_category_name" : "普通型BLB-监听"
     },
     "BillingChangeCancelToPostBlb" : {
       "title" : "billingChangeCancelToPostBlb",
@@ -523,25 +538,10 @@
       "summary" : "resizeBlb",
       "product_sub_category_name" : "BLB订单接口"
     },
-    "CreateBlb" : {
-      "title" : "createBlb",
-      "summary" : "createBlb",
-      "product_sub_category_name" : "普通型BLB-实例"
-    },
-    "UpdateBlb" : {
-      "title" : "updateBlb",
-      "summary" : "updateBlb",
-      "product_sub_category_name" : "普通型BLB-实例"
-    },
-    "CreateAppBlb" : {
-      "title" : "createAppBlb",
-      "summary" : "createAppBlb",
-      "product_sub_category_name" : "应用型BLB-实例"
-    },
-    "UpdateAppBlb" : {
-      "title" : "updateAppBlb",
-      "summary" : "updateAppBlb",
-      "product_sub_category_name" : "应用型BLB-实例"
+    "UpdateAppBlbPolicy" : {
+      "title" : "updateAppBlbPolicy",
+      "summary" : "updateAppBlbPolicy",
+      "product_sub_category_name" : "应用型BLB-转发策略"
     }
   }
 }
