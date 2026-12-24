@@ -3,177 +3,220 @@
   "style" : "rpc",
   "description" : "bcm",
   "apis" : {
-    "CreateAlarmPolicy" : {
-      "title" : "createAlarmPolicy",
-      "summary" : "createAlarmPolicy"
-    },
-    "DescribeSystemTemplateRules" : {
-      "title" : "describeSystemTemplateRules",
-      "summary" : "describeSystemTemplateRules"
-    },
-    "DescribeAlarmPolicy" : {
-      "title" : "describeAlarmPolicy",
-      "summary" : "describeAlarmPolicy"
-    },
-    "DescribeMetricDataLatest" : {
-      "title" : "describeMetricDataLatest",
-      "summary" : "describeMetricDataLatest"
-    },
-    "DeleteAlarmPolicyActions" : {
-      "title" : "deleteAlarmPolicyActions",
-      "summary" : "deleteAlarmPolicyActions"
-    },
-    "ImportAlarmTemplates" : {
-      "title" : "importAlarmTemplates",
-      "summary" : "importAlarmTemplates"
-    },
-    "AddAlarmPolicyActions" : {
-      "title" : "addAlarmPolicyActions",
-      "summary" : "addAlarmPolicyActions"
-    },
-    "DeleteAlarmTemplates" : {
-      "title" : "deleteAlarmTemplates",
-      "summary" : "deleteAlarmTemplates"
-    },
-    "UpdateAlarmTemplate" : {
-      "title" : "updateAlarmTemplate",
-      "summary" : "updateAlarmTemplate"
-    },
-    "ExportAlarmTemplates" : {
-      "title" : "exportAlarmTemplates",
-      "summary" : "exportAlarmTemplates"
-    },
-    "DescribeAlarmTemplates" : {
-      "title" : "describeAlarmTemplates",
-      "summary" : "describeAlarmTemplates"
-    },
-    "DescribeAlarmMasking" : {
-      "title" : "describeAlarmMasking",
-      "summary" : "describeAlarmMasking"
-    },
-    "CreateInstanceGroup" : {
-      "title" : "createInstanceGroup",
-      "summary" : "createInstanceGroup"
-    },
-    "UpdateAlarmMasking" : {
-      "title" : "updateAlarmMasking",
-      "summary" : "updateAlarmMasking"
-    },
-    "DeleteAlarmMaskings" : {
-      "title" : "deleteAlarmMaskings",
-      "summary" : "deleteAlarmMaskings"
-    },
-    "UpdateAlarmMaskingStates" : {
-      "title" : "updateAlarmMaskingStates",
-      "summary" : "updateAlarmMaskingStates"
-    },
-    "DescribeAlarmMaskings" : {
-      "title" : "describeAlarmMaskings",
-      "summary" : "describeAlarmMaskings"
-    },
-    "DescribeInstanceGroups" : {
-      "title" : "describeInstanceGroups",
-      "summary" : "describeInstanceGroups"
-    },
-    "CreateAlarmMasking" : {
-      "title" : "createAlarmMasking",
-      "summary" : "createAlarmMasking"
-    },
-    "UpdateAlarmPolicyState" : {
-      "title" : "updateAlarmPolicyState",
-      "summary" : "updateAlarmPolicyState"
-    },
-    "DeleteInstanceGroup" : {
-      "title" : "deleteInstanceGroup",
-      "summary" : "deleteInstanceGroup"
-    },
-    "UpdateAlarmPolicyNotifyEnabled" : {
-      "title" : "updateAlarmPolicyNotifyEnabled",
-      "summary" : "updateAlarmPolicyNotifyEnabled"
-    },
-    "UpdateInstanceGroup" : {
-      "title" : "updateInstanceGroup",
-      "summary" : "updateInstanceGroup"
-    },
-    "DescribeAlarm" : {
-      "title" : "describeAlarm",
-      "summary" : "describeAlarm"
-    },
-    "DescribeInstanceGroup" : {
-      "title" : "describeInstanceGroup",
-      "summary" : "describeInstanceGroup"
-    },
-    "DeleteInstanceGroupInstances" : {
-      "title" : "deleteInstanceGroupInstances",
-      "summary" : "deleteInstanceGroupInstances"
-    },
-    "DescribeAlarms" : {
-      "title" : "describeAlarms",
-      "summary" : "describeAlarms"
+    "CreateNotifyTemplate" : {
+      "title" : "createNotifyTemplate",
+      "summary" : "createNotifyTemplate",
+      "product_sub_category_name" : "云监控-通知模板"
     },
     "DescribeReceivers" : {
       "title" : "describeReceivers",
-      "summary" : "describeReceivers"
-    },
-    "CreateAlarmTemplate" : {
-      "title" : "createAlarmTemplate",
-      "summary" : "createAlarmTemplate"
-    },
-    "DescribeDimensionValues" : {
-      "title" : "describeDimensionValues",
-      "summary" : "describeDimensionValues"
-    },
-    "DescribeMetricCatalogs" : {
-      "title" : "describeMetricCatalogs",
-      "summary" : "describeMetricCatalogs"
-    },
-    "DescribeResourceCatalogs" : {
-      "title" : "describeResourceCatalogs",
-      "summary" : "describeResourceCatalogs"
-    },
-    "CreateNotifyTemplate" : {
-      "title" : "createNotifyTemplate",
-      "summary" : "createNotifyTemplate"
+      "summary" : "describeReceivers",
+      "product_sub_category_name" : "云监控-通知模板"
     },
     "DescribeNotifyTemplate" : {
       "title" : "describeNotifyTemplate",
-      "summary" : "describeNotifyTemplate"
+      "summary" : "describeNotifyTemplate",
+      "product_sub_category_name" : "云监控-通知模板"
     },
     "DeleteNotifyTemplate" : {
       "title" : "deleteNotifyTemplate",
-      "summary" : "deleteNotifyTemplate"
-    },
-    "DescribeNotifyTemplates" : {
-      "title" : "describeNotifyTemplates",
-      "summary" : "describeNotifyTemplates"
+      "summary" : "deleteNotifyTemplate",
+      "product_sub_category_name" : "云监控-通知模板"
     },
     "UpdateNotifyTemplate" : {
       "title" : "updateNotifyTemplate",
-      "summary" : "updateNotifyTemplate"
+      "summary" : "updateNotifyTemplate",
+      "product_sub_category_name" : "云监控-通知模板"
     },
-    "DeleteAlarmPolicies" : {
-      "title" : "deleteAlarmPolicies",
-      "summary" : "deleteAlarmPolicies"
+    "DescribeNotifyTemplates" : {
+      "title" : "describeNotifyTemplates",
+      "summary" : "describeNotifyTemplates",
+      "product_sub_category_name" : "云监控-通知模板"
     },
-    "DescribeAlarmPolicies" : {
-      "title" : "describeAlarmPolicies",
-      "summary" : "describeAlarmPolicies"
+    "CreateAlarmTemplate" : {
+      "title" : "createAlarmTemplate",
+      "summary" : "createAlarmTemplate",
+      "product_sub_category_name" : "云监控-报警模板"
     },
-    "UpdateAlarmPolicy" : {
-      "title" : "updateAlarmPolicy",
-      "summary" : "updateAlarmPolicy"
-    },
-    "DescribeMetricDataLatestTop" : {
-      "title" : "describeMetricDataLatestTop",
-      "summary" : "describeMetricDataLatestTop"
+    "ImportAlarmTemplates" : {
+      "title" : "importAlarmTemplates",
+      "summary" : "importAlarmTemplates",
+      "product_sub_category_name" : "云监控-报警模板"
     },
     "DescribeAlarmTemplate" : {
       "title" : "describeAlarmTemplate",
-      "summary" : "describeAlarmTemplate"
+      "summary" : "describeAlarmTemplate",
+      "product_sub_category_name" : "云监控-报警模板"
+    },
+    "DescribeSystemTemplateRules" : {
+      "title" : "describeSystemTemplateRules",
+      "summary" : "describeSystemTemplateRules",
+      "product_sub_category_name" : "云监控-报警模板"
+    },
+    "DeleteAlarmTemplates" : {
+      "title" : "deleteAlarmTemplates",
+      "summary" : "deleteAlarmTemplates",
+      "product_sub_category_name" : "云监控-报警模板"
+    },
+    "ExportAlarmTemplates" : {
+      "title" : "exportAlarmTemplates",
+      "summary" : "exportAlarmTemplates",
+      "product_sub_category_name" : "云监控-报警模板"
+    },
+    "UpdateAlarmTemplate" : {
+      "title" : "updateAlarmTemplate",
+      "summary" : "updateAlarmTemplate",
+      "product_sub_category_name" : "云监控-报警模板"
+    },
+    "DescribeAlarmTemplates" : {
+      "title" : "describeAlarmTemplates",
+      "summary" : "describeAlarmTemplates",
+      "product_sub_category_name" : "云监控-报警模板"
+    },
+    "CreateInstanceGroup" : {
+      "title" : "createInstanceGroup",
+      "summary" : "createInstanceGroup",
+      "product_sub_category_name" : "云监控-实例组"
+    },
+    "DeleteInstanceGroupInstances" : {
+      "title" : "deleteInstanceGroupInstances",
+      "summary" : "deleteInstanceGroupInstances",
+      "product_sub_category_name" : "云监控-实例组"
+    },
+    "DescribeInstanceGroups" : {
+      "title" : "describeInstanceGroups",
+      "summary" : "describeInstanceGroups",
+      "product_sub_category_name" : "云监控-实例组"
+    },
+    "DeleteInstanceGroup" : {
+      "title" : "deleteInstanceGroup",
+      "summary" : "deleteInstanceGroup",
+      "product_sub_category_name" : "云监控-实例组"
+    },
+    "DescribeInstanceGroup" : {
+      "title" : "describeInstanceGroup",
+      "summary" : "describeInstanceGroup",
+      "product_sub_category_name" : "云监控-实例组"
+    },
+    "UpdateInstanceGroup" : {
+      "title" : "updateInstanceGroup",
+      "summary" : "updateInstanceGroup",
+      "product_sub_category_name" : "云监控-实例组"
+    },
+    "DescribeResourceCatalogs" : {
+      "title" : "describeResourceCatalogs",
+      "summary" : "describeResourceCatalogs",
+      "product_sub_category_name" : "云监控-指标元数据"
+    },
+    "DescribeMetricCatalogs" : {
+      "title" : "describeMetricCatalogs",
+      "summary" : "describeMetricCatalogs",
+      "product_sub_category_name" : "云监控-指标元数据"
+    },
+    "DescribeDimensionValues" : {
+      "title" : "describeDimensionValues",
+      "summary" : "describeDimensionValues",
+      "product_sub_category_name" : "云监控-指标查询"
+    },
+    "DescribeMetricDataLatestTop" : {
+      "title" : "describeMetricDataLatestTop",
+      "summary" : "describeMetricDataLatestTop",
+      "product_sub_category_name" : "云监控-指标查询"
     },
     "DescribeMetricData" : {
       "title" : "describeMetricData",
-      "summary" : "describeMetricData"
+      "summary" : "describeMetricData",
+      "product_sub_category_name" : "云监控-指标查询"
+    },
+    "DescribeMetricDataLatest" : {
+      "title" : "describeMetricDataLatest",
+      "summary" : "describeMetricDataLatest",
+      "product_sub_category_name" : "云监控-指标查询"
+    },
+    "DeleteAlarmPolicies" : {
+      "title" : "deleteAlarmPolicies",
+      "summary" : "deleteAlarmPolicies",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "UpdateAlarmPolicyState" : {
+      "title" : "updateAlarmPolicyState",
+      "summary" : "updateAlarmPolicyState",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "DescribeAlarmPolicies" : {
+      "title" : "describeAlarmPolicies",
+      "summary" : "describeAlarmPolicies",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "UpdateAlarmPolicy" : {
+      "title" : "updateAlarmPolicy",
+      "summary" : "updateAlarmPolicy",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "AddAlarmPolicyActions" : {
+      "title" : "addAlarmPolicyActions",
+      "summary" : "addAlarmPolicyActions",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "CreateAlarmPolicy" : {
+      "title" : "createAlarmPolicy",
+      "summary" : "createAlarmPolicy",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "DeleteAlarmPolicyActions" : {
+      "title" : "deleteAlarmPolicyActions",
+      "summary" : "deleteAlarmPolicyActions",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "UpdateAlarmPolicyNotifyEnabled" : {
+      "title" : "updateAlarmPolicyNotifyEnabled",
+      "summary" : "updateAlarmPolicyNotifyEnabled",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "DescribeAlarmPolicy" : {
+      "title" : "describeAlarmPolicy",
+      "summary" : "describeAlarmPolicy",
+      "product_sub_category_name" : "云监控-报警策略"
+    },
+    "CreateAlarmMasking" : {
+      "title" : "createAlarmMasking",
+      "summary" : "createAlarmMasking",
+      "product_sub_category_name" : "云监控-报警屏蔽"
+    },
+    "UpdateAlarmMasking" : {
+      "title" : "updateAlarmMasking",
+      "summary" : "updateAlarmMasking",
+      "product_sub_category_name" : "云监控-报警屏蔽"
+    },
+    "DescribeAlarmMasking" : {
+      "title" : "describeAlarmMasking",
+      "summary" : "describeAlarmMasking",
+      "product_sub_category_name" : "云监控-报警屏蔽"
+    },
+    "DeleteAlarmMaskings" : {
+      "title" : "deleteAlarmMaskings",
+      "summary" : "deleteAlarmMaskings",
+      "product_sub_category_name" : "云监控-报警屏蔽"
+    },
+    "UpdateAlarmMaskingStates" : {
+      "title" : "updateAlarmMaskingStates",
+      "summary" : "updateAlarmMaskingStates",
+      "product_sub_category_name" : "云监控-报警屏蔽"
+    },
+    "DescribeAlarmMaskings" : {
+      "title" : "describeAlarmMaskings",
+      "summary" : "describeAlarmMaskings",
+      "product_sub_category_name" : "云监控-报警屏蔽"
+    },
+    "DescribeAlarms" : {
+      "title" : "describeAlarms",
+      "summary" : "describeAlarms",
+      "product_sub_category_name" : "云监控-报警历史"
+    },
+    "DescribeAlarm" : {
+      "title" : "describeAlarm",
+      "summary" : "describeAlarm",
+      "product_sub_category_name" : "云监控-报警历史"
     }
   }
 }

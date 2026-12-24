@@ -12,8 +12,8 @@
   }, {
     "name" : "locale",
     "type" : "String",
-    "required" : true,
-    "position" : "URL",
+    "required" : false,
+    "position" : "QUERY",
     "desc_key" : "bcm.DescribeResourceCatalogs.locale"
   } ],
   "desc_key" : "bcm.DescribeResourceCatalogs.desc"

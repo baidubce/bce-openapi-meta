@@ -12,8 +12,8 @@
   }, {
     "name" : "locale",
     "type" : "String",
-    "required" : true,
-    "position" : "URL",
+    "required" : false,
+    "position" : "QUERY",
     "desc_key" : "bcm.DescribeMetricCatalogs.locale"
   }, {
     "name" : "scope",
@@ -60,30 +60,6 @@
       "required" : false,
       "desc_key" : "bcm.DescribeMetricCatalogs.filters.values"
     } ]
-  }, {
-    "name" : "filters[].key",
-    "type" : "String",
-    "required" : true,
-    "position" : "BODY",
-    "desc_key" : "bcm.DescribeMetricCatalogs.filters[].key"
-  }, {
-    "name" : "filters[].op",
-    "type" : "String",
-    "required" : true,
-    "position" : "BODY",
-    "desc_key" : "bcm.DescribeMetricCatalogs.filters[].op"
-  }, {
-    "name" : "filters[].value",
-    "type" : "String",
-    "required" : false,
-    "position" : "BODY",
-    "desc_key" : "bcm.DescribeMetricCatalogs.filters[].value"
-  }, {
-    "name" : "filters[].values",
-    "type" : "List",
-    "required" : false,
-    "position" : "BODY",
-    "desc_key" : "bcm.DescribeMetricCatalogs.filters[].values"
   }, {
     "name" : "includingDimensions",
     "type" : "List",
