@@ -123,6 +123,11 @@
       "summary" : "cancelEipTransfer",
       "product_sub_category_name" : "EIP"
     },
+    "ListEipGroup" : {
+      "title" : "listEipGroup",
+      "summary" : "listEipGroup",
+      "product_sub_category_name" : "共享带宽"
+    },
     "RejectEipTransfer" : {
       "title" : "rejectEipTransfer",
       "summary" : "rejectEipTransfer",
@@ -317,11 +322,6 @@
       "title" : "createEipTransfer",
       "summary" : "createEipTransfer",
       "product_sub_category_name" : "EIP"
-    },
-    "ListEipGroup" : {
-      "title" : "listEipGroup",
-      "summary" : "listEipGroup",
-      "product_sub_category_name" : "共享带宽"
     },
     "UpdateBaseDdosThreshold" : {
       "title" : "updateBaseDdosThreshold",

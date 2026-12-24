@@ -123,6 +123,11 @@
       "summary" : "取消EIP资源转移任务",
       "product_sub_category_name" : "EIP"
     },
+    "ListEipGroup" : {
+      "title" : "查询共享带宽列表",
+      "summary" : "查询共享带宽列表",
+      "product_sub_category_name" : "共享带宽"
+    },
     "RejectEipTransfer" : {
       "title" : "拒绝EIP资源转移任务",
       "summary" : "拒绝EIP资源转移任务",
@@ -317,11 +322,6 @@
       "title" : "创建EIP资源转移任务",
       "summary" : "创建EIP资源转移任务",
       "product_sub_category_name" : "EIP"
-    },
-    "ListEipGroup" : {
-      "title" : "查询共享带宽列表",
-      "summary" : "查询共享带宽列表",
-      "product_sub_category_name" : "共享带宽"
     },
     "UpdateBaseDdosThreshold" : {
       "title" : "修改DDoS基础防护阈值",
