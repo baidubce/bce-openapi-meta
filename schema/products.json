@@ -33,11 +33,13 @@
     "code" : "eip",
     "protocol" : "HTTP",
     "endpoint" : {
+      "batam" : "eip.batam.baidubce.com",
       "bd" : "eip.bd.baidubce.com",
       "bj" : "eip.bj.baidubce.com",
       "cd" : "eip.cd.baidubce.com",
       "fwh" : "eip.fwh.baidubce.com",
       "gz" : "eip.gz.baidubce.com",
+      "hhht" : "eip.hhht.baidubce.com",
       "hkg" : "eip.hkg.baidubce.com",
       "nj" : "eip.nj.baidubce.com",
       "su" : "eip.su.baidubce.com",

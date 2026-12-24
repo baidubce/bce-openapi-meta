@@ -5,295 +5,368 @@
   "apis" : {
     "ResizeEipBpBandwidth" : {
       "title" : "resizeEipBpBandwidth",
-      "summary" : "resizeEipBpBandwidth"
+      "summary" : "resizeEipBpBandwidth",
+      "product_sub_category_name" : "带宽包"
     },
     "CreateASharedTrafficPackage" : {
       "title" : "createASharedTrafficPackage",
-      "summary" : "createASharedTrafficPackage"
+      "summary" : "createASharedTrafficPackage",
+      "product_sub_category_name" : "共享流量包"
     },
     "QueryTheDetailsOfSharedTrafficPackages" : {
       "title" : "queryTheDetailsOfSharedTrafficPackages",
-      "summary" : "queryTheDetailsOfSharedTrafficPackages"
+      "summary" : "queryTheDetailsOfSharedTrafficPackages",
+      "product_sub_category_name" : "共享流量包"
     },
     "QueryTheListOfSharedTrafficPackages" : {
       "title" : "queryTheListOfSharedTrafficPackages",
-      "summary" : "queryTheListOfSharedTrafficPackages"
+      "summary" : "queryTheListOfSharedTrafficPackages",
+      "product_sub_category_name" : "共享流量包"
     },
     "ApplyForEip" : {
       "title" : "applyForEip",
-      "summary" : "applyForEip"
+      "summary" : "applyForEip",
+      "product_sub_category_name" : "EIP"
     },
     "EipBandwidthScalingCapacity" : {
       "title" : "eipBandwidthScalingCapacity",
-      "summary" : "eipBandwidthScalingCapacity"
+      "summary" : "eipBandwidthScalingCapacity",
+      "product_sub_category_name" : "EIP"
     },
     "BindEip" : {
       "title" : "bindEip",
-      "summary" : "bindEip"
+      "summary" : "bindEip",
+      "product_sub_category_name" : "EIP"
     },
     "UnbindEip" : {
       "title" : "unbindEip",
-      "summary" : "unbindEip"
+      "summary" : "unbindEip",
+      "product_sub_category_name" : "EIP"
     },
     "ReleaseEip" : {
       "title" : "releaseEip",
-      "summary" : "releaseEip"
+      "summary" : "releaseEip",
+      "product_sub_category_name" : "EIP"
     },
     "EipRenewal" : {
       "title" : "eipRenewal",
-      "summary" : "eipRenewal"
+      "summary" : "eipRenewal",
+      "product_sub_category_name" : "EIP"
     },
     "StartEipAutoRenew" : {
       "title" : "startEipAutoRenew",
-      "summary" : "startEipAutoRenew"
+      "summary" : "startEipAutoRenew",
+      "product_sub_category_name" : "EIP"
     },
     "StopEipAutoRenew" : {
       "title" : "stopEipAutoRenew",
-      "summary" : "stopEipAutoRenew"
+      "summary" : "stopEipAutoRenew",
+      "product_sub_category_name" : "EIP"
     },
     "DirectEip" : {
       "title" : "directEip",
-      "summary" : "directEip"
+      "summary" : "directEip",
+      "product_sub_category_name" : "EIP"
     },
     "UnDirectEip" : {
       "title" : "unDirectEip",
-      "summary" : "unDirectEip"
+      "summary" : "unDirectEip",
+      "product_sub_category_name" : "EIP"
     },
     "ListRecycleEips" : {
       "title" : "listRecycleEips",
-      "summary" : "listRecycleEips"
+      "summary" : "listRecycleEips",
+      "product_sub_category_name" : "EIP"
     },
     "OptionalReleaseEip" : {
       "title" : "optionalReleaseEip",
-      "summary" : "optionalReleaseEip"
+      "summary" : "optionalReleaseEip",
+      "product_sub_category_name" : "EIP"
     },
     "ReleaseEipFromRecycle" : {
       "title" : "releaseEipFromRecycle",
-      "summary" : "releaseEipFromRecycle"
+      "summary" : "releaseEipFromRecycle",
+      "product_sub_category_name" : "EIP"
     },
     "RestoreEipFromRecycle" : {
       "title" : "restoreEipFromRecycle",
-      "summary" : "restoreEipFromRecycle"
+      "summary" : "restoreEipFromRecycle",
+      "product_sub_category_name" : "EIP"
     },
     "RefundEip" : {
       "title" : "refundEip",
-      "summary" : "refundEip"
+      "summary" : "refundEip",
+      "product_sub_category_name" : "EIP"
     },
     "UpdateEipDeleteProtect" : {
       "title" : "updateEipDeleteProtect",
-      "summary" : "updateEipDeleteProtect"
+      "summary" : "updateEipDeleteProtect",
+      "product_sub_category_name" : "EIP"
     },
     "EipPostpaidToPrepaid" : {
       "title" : "eipPostpaidToPrepaid",
-      "summary" : "eipPostpaidToPrepaid"
+      "summary" : "eipPostpaidToPrepaid",
+      "product_sub_category_name" : "EIP"
     },
     "ReceiveEipTransfer" : {
       "title" : "receiveEipTransfer",
-      "summary" : "receiveEipTransfer"
+      "summary" : "receiveEipTransfer",
+      "product_sub_category_name" : "EIP"
     },
     "CreateEipGroup" : {
       "title" : "createEipGroup",
-      "summary" : "createEipGroup"
+      "summary" : "createEipGroup",
+      "product_sub_category_name" : "共享带宽"
     },
     "CancelEipTransfer" : {
       "title" : "cancelEipTransfer",
-      "summary" : "cancelEipTransfer"
+      "summary" : "cancelEipTransfer",
+      "product_sub_category_name" : "EIP"
     },
     "RejectEipTransfer" : {
       "title" : "rejectEipTransfer",
-      "summary" : "rejectEipTransfer"
+      "summary" : "rejectEipTransfer",
+      "product_sub_category_name" : "EIP"
     },
     "ListEipTransfer" : {
       "title" : "listEipTransfer",
-      "summary" : "listEipTransfer"
+      "summary" : "listEipTransfer",
+      "product_sub_category_name" : "EIP"
     },
     "PurchaseReservedEipGroup" : {
       "title" : "purchaseReservedEipGroup",
-      "summary" : "purchaseReservedEipGroup"
+      "summary" : "purchaseReservedEipGroup",
+      "product_sub_category_name" : "共享带宽"
     },
     "CreateTbsp" : {
       "title" : "createTbsp",
-      "summary" : "createTbsp"
+      "summary" : "createTbsp",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "BindTbspProtectionObject" : {
       "title" : "bindTbspProtectionObject",
-      "summary" : "bindTbspProtectionObject"
+      "summary" : "bindTbspProtectionObject",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "UnbindTbspProtectionObject" : {
       "title" : "unbindTbspProtectionObject",
-      "summary" : "unbindTbspProtectionObject"
+      "summary" : "unbindTbspProtectionObject",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "ReleaseEipGroup" : {
       "title" : "releaseEipGroup",
-      "summary" : "releaseEipGroup"
+      "summary" : "releaseEipGroup",
+      "product_sub_category_name" : "共享带宽"
     },
     "ListTbsp" : {
       "title" : "listTbsp",
-      "summary" : "listTbsp"
+      "summary" : "listTbsp",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "MoveInEips" : {
       "title" : "moveInEips",
-      "summary" : "moveInEips"
+      "summary" : "moveInEips",
+      "product_sub_category_name" : "共享带宽"
     },
     "ListUnban" : {
       "title" : "listUnban",
-      "summary" : "listUnban"
+      "summary" : "listUnban",
+      "product_sub_category_name" : "解封中心"
     },
     "DetailTbsp" : {
       "title" : "detailTbsp",
-      "summary" : "detailTbsp"
+      "summary" : "detailTbsp",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "MoveOutEips" : {
       "title" : "moveOutEips",
-      "summary" : "moveOutEips"
+      "summary" : "moveOutEips",
+      "product_sub_category_name" : "共享带宽"
     },
     "ResizeTbsp" : {
       "title" : "resizeTbsp",
-      "summary" : "resizeTbsp"
+      "summary" : "resizeTbsp",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "RefundEipGroup" : {
       "title" : "refundEipGroup",
-      "summary" : "refundEipGroup"
+      "summary" : "refundEipGroup",
+      "product_sub_category_name" : "共享带宽"
     },
     "RenewTbsp" : {
       "title" : "renewTbsp",
-      "summary" : "renewTbsp"
+      "summary" : "renewTbsp",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "ListTbspIpClean" : {
       "title" : "listTbspIpClean",
-      "summary" : "listTbspIpClean"
+      "summary" : "listTbspIpClean",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "UpdateEipGroup" : {
       "title" : "updateEipGroup",
-      "summary" : "updateEipGroup"
+      "summary" : "updateEipGroup",
+      "product_sub_category_name" : "共享带宽"
     },
     "ModifyTbspIpCleanThreshold" : {
       "title" : "modifyTbspIpCleanThreshold",
-      "summary" : "modifyTbspIpCleanThreshold"
+      "summary" : "modifyTbspIpCleanThreshold",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "ResizeEipGroupBandwidth" : {
       "title" : "resizeEipGroupBandwidth",
-      "summary" : "resizeEipGroupBandwidth"
+      "summary" : "resizeEipGroupBandwidth",
+      "product_sub_category_name" : "共享带宽"
     },
     "EnableTbspIpClean" : {
       "title" : "enableTbspIpClean",
-      "summary" : "enableTbspIpClean"
+      "summary" : "enableTbspIpClean",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "AddEipGroupCount" : {
       "title" : "addEipGroupCount",
-      "summary" : "addEipGroupCount"
+      "summary" : "addEipGroupCount",
+      "product_sub_category_name" : "共享带宽"
     },
     "DisableTbspIpClean" : {
       "title" : "disableTbspIpClean",
-      "summary" : "disableTbspIpClean"
+      "summary" : "disableTbspIpClean",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "ListTbspIpWhitelist" : {
       "title" : "listTbspIpWhitelist",
-      "summary" : "listTbspIpWhitelist"
+      "summary" : "listTbspIpWhitelist",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "AddTbspIpWhitelist" : {
       "title" : "addTbspIpWhitelist",
-      "summary" : "addTbspIpWhitelist"
+      "summary" : "addTbspIpWhitelist",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "RemoveTbspIpWhitelist" : {
       "title" : "removeTbspIpWhitelist",
-      "summary" : "removeTbspIpWhitelist"
+      "summary" : "removeTbspIpWhitelist",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "ListTbspAreaBlocking" : {
       "title" : "listTbspAreaBlocking",
-      "summary" : "listTbspAreaBlocking"
+      "summary" : "listTbspAreaBlocking",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "AddTbspAreaBlocking" : {
       "title" : "addTbspAreaBlocking",
-      "summary" : "addTbspAreaBlocking"
+      "summary" : "addTbspAreaBlocking",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "RemoveTbspAreaBlocking" : {
       "title" : "removeTbspAreaBlocking",
-      "summary" : "removeTbspAreaBlocking"
+      "summary" : "removeTbspAreaBlocking",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "ListTbspProtocolBlocking" : {
       "title" : "listTbspProtocolBlocking",
-      "summary" : "listTbspProtocolBlocking"
+      "summary" : "listTbspProtocolBlocking",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "AddTbspProtocolBlocking" : {
       "title" : "addTbspProtocolBlocking",
-      "summary" : "addTbspProtocolBlocking"
+      "summary" : "addTbspProtocolBlocking",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "GetEipGroup" : {
       "title" : "getEipGroup",
-      "summary" : "getEipGroup"
+      "summary" : "getEipGroup",
+      "product_sub_category_name" : "共享带宽"
     },
     "RemoveTbspProtocolBlocking" : {
       "title" : "removeTbspProtocolBlocking",
-      "summary" : "removeTbspProtocolBlocking"
+      "summary" : "removeTbspProtocolBlocking",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "ModifyTbspIpProtectLevel" : {
       "title" : "modifyTbspIpProtectLevel",
-      "summary" : "modifyTbspIpProtectLevel"
+      "summary" : "modifyTbspIpProtectLevel",
+      "product_sub_category_name" : "DDoS增强防护包"
     },
     "BandwidthPackageInquiry" : {
       "title" : "bandwidthPackageInquiry",
-      "summary" : "bandwidthPackageInquiry"
+      "summary" : "bandwidthPackageInquiry",
+      "product_sub_category_name" : "询价"
     },
     "SharedBandwidthInquiry" : {
       "title" : "sharedBandwidthInquiry",
-      "summary" : "sharedBandwidthInquiry"
+      "summary" : "sharedBandwidthInquiry",
+      "product_sub_category_name" : "询价"
     },
     "EipInquiry" : {
       "title" : "eipInquiry",
-      "summary" : "eipInquiry"
+      "summary" : "eipInquiry",
+      "product_sub_category_name" : "询价"
     },
     "SharedDataPackageInquiry" : {
       "title" : "sharedDataPackageInquiry",
-      "summary" : "sharedDataPackageInquiry"
+      "summary" : "sharedDataPackageInquiry",
+      "product_sub_category_name" : "询价"
     },
     "QueryEipList" : {
       "title" : "queryEipList",
-      "summary" : "queryEipList"
+      "summary" : "queryEipList",
+      "product_sub_category_name" : "EIP"
     },
     "CreateEipTransfer" : {
       "title" : "createEipTransfer",
-      "summary" : "createEipTransfer"
+      "summary" : "createEipTransfer",
+      "product_sub_category_name" : "EIP"
     },
     "ListEipGroup" : {
       "title" : "listEipGroup",
-      "summary" : "listEipGroup"
+      "summary" : "listEipGroup",
+      "product_sub_category_name" : "共享带宽"
     },
     "UpdateBaseDdosThreshold" : {
       "title" : "updateBaseDdosThreshold",
-      "summary" : "updateBaseDdosThreshold"
+      "summary" : "updateBaseDdosThreshold",
+      "product_sub_category_name" : "DDoS基础防护包"
     },
     "ListBaseDdos" : {
       "title" : "listBaseDdos",
-      "summary" : "listBaseDdos"
+      "summary" : "listBaseDdos",
+      "product_sub_category_name" : "DDoS基础防护包"
     },
     "ListBaseDdosAttackRecord" : {
       "title" : "listBaseDdosAttackRecord",
-      "summary" : "listBaseDdosAttackRecord"
+      "summary" : "listBaseDdosAttackRecord",
+      "product_sub_category_name" : "DDoS基础防护包"
     },
     "CreateEipBp" : {
       "title" : "createEipBp",
-      "summary" : "createEipBp"
+      "summary" : "createEipBp",
+      "product_sub_category_name" : "带宽包"
     },
     "UpdateEipBpName" : {
       "title" : "updateEipBpName",
-      "summary" : "updateEipBpName"
+      "summary" : "updateEipBpName",
+      "product_sub_category_name" : "带宽包"
     },
     "GetEipBp" : {
       "title" : "getEipBp",
-      "summary" : "getEipBp"
+      "summary" : "getEipBp",
+      "product_sub_category_name" : "带宽包"
     },
     "ReleaseEipBp" : {
       "title" : "releaseEipBp",
-      "summary" : "releaseEipBp"
+      "summary" : "releaseEipBp",
+      "product_sub_category_name" : "带宽包"
     },
     "UpdateEipBpAutoReleaseTime" : {
       "title" : "updateEipBpAutoReleaseTime",
-      "summary" : "updateEipBpAutoReleaseTime"
+      "summary" : "updateEipBpAutoReleaseTime",
+      "product_sub_category_name" : "带宽包"
     },
     "ListEipBp" : {
       "title" : "listEipBp",
-      "summary" : "listEipBp"
+      "summary" : "listEipBp",
+      "product_sub_category_name" : "带宽包"
     }
   }
 }
