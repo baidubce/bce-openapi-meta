@@ -3,12 +3,6 @@
   "method" : "POST",
   "uri" : "/?action=GenerateDataKey",
   "parameters" : [ {
-    "name" : "action",
-    "type" : "String",
-    "required" : true,
-    "position" : "QUERY",
-    "desc_key" : "kms.GenerateDataKey.action"
-  }, {
     "name" : "keyId",
     "type" : "String",
     "required" : true,

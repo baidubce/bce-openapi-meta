@@ -3,12 +3,6 @@
   "method" : "POST",
   "uri" : "/?action=ImportAsymmetricKey",
   "parameters" : [ {
-    "name" : "action",
-    "type" : "String",
-    "required" : true,
-    "position" : "QUERY",
-    "desc_key" : "kms.ImportAsymmetricKey.action"
-  }, {
     "name" : "keyId",
     "type" : "String",
     "required" : true,
@@ -40,16 +34,63 @@
     "desc_key" : "kms.ImportAsymmetricKey.asymmetricKeyUsage"
   }, {
     "name" : "encryptedRsaKey",
-    "type" : "String",
+    "type" : "Object",
     "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.ImportAsymmetricKey.encryptedRsaKey"
+    "desc_key" : "kms.ImportAsymmetricKey.encryptedRsaKey",
+    "sub_parameters" : [ {
+      "name" : "publicKeyDer",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "kms.ImportAsymmetricKey.encryptedRsaKey.publicKeyDer"
+    }, {
+      "name" : "encryptedD",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "kms.ImportAsymmetricKey.encryptedRsaKey.encryptedD"
+    }, {
+      "name" : "encryptedP",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "kms.ImportAsymmetricKey.encryptedRsaKey.encryptedP"
+    }, {
+      "name" : "encryptedQ",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "kms.ImportAsymmetricKey.encryptedRsaKey.encryptedQ"
+    }, {
+      "name" : "encryptedDp",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "kms.ImportAsymmetricKey.encryptedRsaKey.encryptedDp"
+    }, {
+      "name" : "encryptedDq",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "kms.ImportAsymmetricKey.encryptedRsaKey.encryptedDq"
+    }, {
+      "name" : "encryptedQinv",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "kms.ImportAsymmetricKey.encryptedRsaKey.encryptedQinv"
+    } ]
   }, {
     "name" : "encryptedSm2Key",
-    "type" : "String",
-    "required" : true,
+    "type" : "Object",
+    "required" : false,
     "position" : "BODY",
-    "desc_key" : "kms.ImportAsymmetricKey.encryptedSm2Key"
+    "desc_key" : "kms.ImportAsymmetricKey.encryptedSm2Key",
+    "sub_parameters" : [ {
+      "name" : "publicKeyDer",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "kms.ImportAsymmetricKey.encryptedSm2Key.publicKeyDer"
+    }, {
+      "name" : "encryptedPrivateKey",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "kms.ImportAsymmetricKey.encryptedSm2Key.encryptedPrivateKey"
+    } ]
   } ],
   "desc_key" : "kms.ImportAsymmetricKey.desc"
 }

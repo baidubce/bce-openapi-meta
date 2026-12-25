@@ -1,6 +1,5 @@
 {
   "CancelKeyDeletion" : {
-    "action" : "Fixed to `CancelKeyDeletion`.",
     "keyId" : "CMK ID."
   }
 }

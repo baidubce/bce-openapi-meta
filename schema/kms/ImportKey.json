@@ -3,12 +3,6 @@
   "method" : "POST",
   "uri" : "/?action=ImportKey",
   "parameters" : [ {
-    "name" : "action",
-    "type" : "String",
-    "required" : true,
-    "position" : "QUERY",
-    "desc_key" : "kms.ImportKey.action"
-  }, {
     "name" : "keyId",
     "type" : "String",
     "required" : true,

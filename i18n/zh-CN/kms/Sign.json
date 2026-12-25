@@ -1,6 +1,5 @@
 {
   "Sign" : {
-    "action" : "固定为 `Sign`。",
     "keyId" : "非对称 CMK ID。",
     "algorithm" : "签名算法；官网列出 `RSA_PKCS1_SHA_256`、`SM2DSA` 等。",
     "message" : "Base64 编码的消息原文或摘要。原文 Base64 编码后不超过 4096 字节；摘要 Base64 编码前须为 32 字节。",

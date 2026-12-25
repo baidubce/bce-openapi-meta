@@ -1,6 +1,5 @@
 {
   "CalculateDigest" : {
-    "action" : "Fixed as `CalculateDigest`.",
     "keyId" : "CMK ID.",
     "message" : "Base64-encoded message; the official documentation states the length must not exceed 4096.",
     "algorithm" : "Hash algorithm; the official documentation currently supports only `SM3`.",

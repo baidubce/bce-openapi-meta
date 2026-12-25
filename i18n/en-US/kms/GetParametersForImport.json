@@ -1,6 +1,5 @@
 {
   "GetParametersForImport" : {
-    "action" : "Fixed as `GetParametersForImport`.",
     "keyId" : "The CMK ID that has been created and is awaiting import material.",
     "wrappingAlgorithm" : "Wrapping algorithm; the official example is `RSAES_PKCS1_V1_5`.",
     "wrappingKeySpec" : "Wrapping public key spec; the official example is `RSA_2048`.",

@@ -1,6 +1,5 @@
 {
   "ImportKey" : {
-    "action" : "Fixed as `ImportKey`.",
     "keyId" : "CMK ID.",
     "importToken" : "The import token returned by `GetParametersForImport`.",
     "encryptedKey" : "Key material encrypted with the wrapping public key, Base64-encoded.",

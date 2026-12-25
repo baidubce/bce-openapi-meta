@@ -1,6 +1,5 @@
 {
   "DisableKey" : {
-    "action" : "固定为 `DisableKey`。",
     "keyId" : "CMK ID。"
   }
 }

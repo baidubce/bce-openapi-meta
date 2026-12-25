@@ -1,12 +1,20 @@
 {
   "ImportAsymmetricKey" : {
-    "action" : "固定为 `ImportAsymmetricKey`。",
     "keyId" : "CMK ID。",
     "importToken" : "导入令牌。",
     "encryptedKeyEncryptionKey" : "包装密钥加密后的信封密钥密文，Base64 编码。",
     "asymmetricKeySpec" : "非对称密钥规格；官网列出 `RSA_1024`、`RSA_2048`、`RSA_4096`、`SM2_256`。",
     "asymmetricKeyUsage" : "密钥用途；官网示例为 `ENCRYPT_DECRYPT`。",
-    "encryptedRsaKey" : "RSA 密钥材料对象。",
-    "encryptedSm2Key" : "SM2 密钥材料对象。"
+    "encryptedRsaKey" : "导入 RSA 时必填",
+    "encryptedRsaKey.publicKeyDer" : "公钥 DER 编码，Base64",
+    "encryptedRsaKey.encryptedD" : "D 分量经信封密钥 AES-128-ECB 加密后 Base64",
+    "encryptedRsaKey.encryptedP" : "P 分量，加密方式同上",
+    "encryptedRsaKey.encryptedQ" : "Q 分量，加密方式同上",
+    "encryptedRsaKey.encryptedDp" : "Dp 分量，加密方式同上",
+    "encryptedRsaKey.encryptedDq" : "Dq 分量，加密方式同上",
+    "encryptedRsaKey.encryptedQinv" : "Qinv 分量，加密方式同上",
+    "encryptedSm2Key" : "导入 SM2 时必填。",
+    "encryptedSm2Key.publicKeyDer" : "公钥 DER 编码，Base64",
+    "encryptedSm2Key.encryptedPrivateKey" : "私钥经信封密钥 AES-128-ECB 加密后 Base64"
   }
 }

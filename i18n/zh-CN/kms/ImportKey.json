@@ -1,6 +1,5 @@
 {
   "ImportKey" : {
-    "action" : "固定为 `ImportKey`。",
     "keyId" : "CMK ID。",
     "importToken" : "`GetParametersForImport` 返回的导入令牌。",
     "encryptedKey" : "使用包装公钥加密后的密钥材料，Base64 编码。",

@@ -3,12 +3,6 @@
   "method" : "POST",
   "uri" : "/?action=CreateKey",
   "parameters" : [ {
-    "name" : "action",
-    "type" : "String",
-    "required" : true,
-    "position" : "QUERY",
-    "desc_key" : "kms.CreateKey.action"
-  }, {
     "name" : "keySpec",
     "type" : "String",
     "required" : true,
@@ -35,7 +29,7 @@
   }, {
     "name" : "keyUsage",
     "type" : "String",
-    "required" : false,
+    "required" : true,
     "position" : "BODY",
     "desc_key" : "kms.CreateKey.keyUsage"
   }, {

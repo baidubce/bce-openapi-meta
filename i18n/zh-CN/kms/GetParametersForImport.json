@@ -1,6 +1,5 @@
 {
   "GetParametersForImport" : {
-    "action" : "固定为 `GetParametersForImport`。",
     "keyId" : "已创建且等待导入材料的 CMK ID。",
     "wrappingAlgorithm" : "包装算法；官网示例为 `RSAES_PKCS1_V1_5`。",
     "wrappingKeySpec" : "包装公钥规格；官网示例为 `RSA_2048`。",

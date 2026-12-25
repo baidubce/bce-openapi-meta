@@ -3,44 +3,19 @@
   "style" : "rpc",
   "description" : "kms",
   "apis" : {
-    "GetSecretValue" : {
-      "title" : "getSecretValue",
-      "summary" : "getSecretValue",
-      "product_sub_category_name" : "凭据"
-    },
-    "PutSecretValue" : {
-      "title" : "putSecretValue",
-      "summary" : "putSecretValue",
-      "product_sub_category_name" : "凭据"
+    "DisableKey" : {
+      "title" : "disableKey",
+      "summary" : "disableKey",
+      "product_sub_category_name" : "密钥"
     },
     "EnableRotation" : {
       "title" : "enableRotation",
       "summary" : "enableRotation",
       "product_sub_category_name" : "密钥"
     },
-    "DescribeKey" : {
-      "title" : "describeKey",
-      "summary" : "describeKey",
-      "product_sub_category_name" : "密钥"
-    },
-    "CreateKey" : {
-      "title" : "createKey",
-      "summary" : "createKey",
-      "product_sub_category_name" : "密钥"
-    },
     "ScheduleKeyDeletion" : {
       "title" : "scheduleKeyDeletion",
       "summary" : "scheduleKeyDeletion",
-      "product_sub_category_name" : "密钥"
-    },
-    "EnableKey" : {
-      "title" : "enableKey",
-      "summary" : "enableKey",
-      "product_sub_category_name" : "密钥"
-    },
-    "DisableKey" : {
-      "title" : "disableKey",
-      "summary" : "disableKey",
       "product_sub_category_name" : "密钥"
     },
     "CancelKeyDeletion" : {
@@ -56,11 +31,6 @@
     "ImportKey" : {
       "title" : "importKey",
       "summary" : "importKey",
-      "product_sub_category_name" : "密钥"
-    },
-    "ImportAsymmetricKey" : {
-      "title" : "importAsymmetricKey",
-      "summary" : "importAsymmetricKey",
       "product_sub_category_name" : "密钥"
     },
     "Encrypt" : {
@@ -88,14 +58,19 @@
       "summary" : "sign",
       "product_sub_category_name" : "密钥"
     },
-    "Verify" : {
-      "title" : "verify",
-      "summary" : "verify",
-      "product_sub_category_name" : "密钥"
+    "GetSecretInfo" : {
+      "title" : "getSecretInfo",
+      "summary" : "getSecretInfo",
+      "product_sub_category_name" : "凭据"
     },
-    "CreateSecret" : {
-      "title" : "createSecret",
-      "summary" : "createSecret",
+    "GetSecretValue" : {
+      "title" : "getSecretValue",
+      "summary" : "getSecretValue",
+      "product_sub_category_name" : "凭据"
+    },
+    "PutSecretValue" : {
+      "title" : "putSecretValue",
+      "summary" : "putSecretValue",
       "product_sub_category_name" : "凭据"
     },
     "ListSecrets" : {
@@ -103,10 +78,35 @@
       "summary" : "listSecrets",
       "product_sub_category_name" : "凭据"
     },
-    "GetSecretInfo" : {
-      "title" : "getSecretInfo",
-      "summary" : "getSecretInfo",
+    "ImportAsymmetricKey" : {
+      "title" : "importAsymmetricKey",
+      "summary" : "importAsymmetricKey",
+      "product_sub_category_name" : "密钥"
+    },
+    "CreateKey" : {
+      "title" : "createKey",
+      "summary" : "createKey",
+      "product_sub_category_name" : "密钥"
+    },
+    "CreateSecret" : {
+      "title" : "createSecret",
+      "summary" : "createSecret",
       "product_sub_category_name" : "凭据"
+    },
+    "DescribeKey" : {
+      "title" : "describeKey",
+      "summary" : "describeKey",
+      "product_sub_category_name" : "密钥"
+    },
+    "Verify" : {
+      "title" : "verify",
+      "summary" : "verify",
+      "product_sub_category_name" : "密钥"
+    },
+    "EnableKey" : {
+      "title" : "enableKey",
+      "summary" : "enableKey",
+      "product_sub_category_name" : "密钥"
     }
   }
 }

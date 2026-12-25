@@ -3,12 +3,6 @@
   "method" : "POST",
   "uri" : "/?action=Verify",
   "parameters" : [ {
-    "name" : "action",
-    "type" : "String",
-    "required" : true,
-    "position" : "QUERY",
-    "desc_key" : "kms.Verify.action"
-  }, {
     "name" : "keyId",
     "type" : "String",
     "required" : true,
@@ -35,7 +29,7 @@
   }, {
     "name" : "keyVersion",
     "type" : "String",
-    "required" : false,
+    "required" : true,
     "position" : "BODY",
     "desc_key" : "kms.Verify.keyVersion"
   }, {

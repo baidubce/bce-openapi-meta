@@ -1,6 +1,5 @@
 {
   "ScheduleKeyDeletion" : {
-    "action" : "Fixed to `ScheduleKeyDeletion`.",
     "keyId" : "CMK ID.",
     "pendingWindowInDays" : "Pending window, 7–30 days. The official docs mention a default of 30 days, but both the official parameter table and the CLI schema mark it as required, so the CLI does not fill in a default."
   }

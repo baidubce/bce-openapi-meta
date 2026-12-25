@@ -3,12 +3,6 @@
   "method" : "POST",
   "uri" : "/?action=EnableRotation",
   "parameters" : [ {
-    "name" : "action",
-    "type" : "String",
-    "required" : true,
-    "position" : "QUERY",
-    "desc_key" : "kms.EnableRotation.action"
-  }, {
     "name" : "keyId",
     "type" : "String",
     "required" : true,

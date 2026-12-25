@@ -1,6 +1,5 @@
 {
   "Encrypt" : {
-    "action" : "Fixed to `Encrypt`.",
     "keyId" : "CMK ID.",
     "plaintext" : "Plaintext to be encrypted.",
     "algorithmMode" : "`CBC` or `GCM`; defaults to `CBC` if not provided."

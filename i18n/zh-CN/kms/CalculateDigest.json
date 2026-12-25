@@ -1,6 +1,5 @@
 {
   "CalculateDigest" : {
-    "action" : "固定为 `CalculateDigest`。",
     "keyId" : "CMK ID。",
     "message" : "Base64 编码消息，官网说明长度不超过 4096。",
     "algorithm" : "杂凑算法；官网当前仅支持 `SM3`。",

@@ -1,12 +1,20 @@
 {
   "ImportAsymmetricKey" : {
-    "action" : "Fixed to `ImportAsymmetricKey`.",
     "keyId" : "CMK ID.",
     "importToken" : "Import token.",
     "encryptedKeyEncryptionKey" : "Base64-encoded ciphertext of the envelope key encrypted by the wrapping key.",
     "asymmetricKeySpec" : "Asymmetric key spec; the official site lists `RSA_1024`, `RSA_2048`, `RSA_4096`, `SM2_256`.",
     "asymmetricKeyUsage" : "Key usage; the official site example is `ENCRYPT_DECRYPT`.",
-    "encryptedRsaKey" : "RSA key material object.",
-    "encryptedSm2Key" : "SM2 key material object."
+    "encryptedRsaKey" : "Required when importing RSA",
+    "encryptedRsaKey.publicKeyDer" : "Public key, DER-encoded, Base64",
+    "encryptedRsaKey.encryptedD" : "D component, encrypted with the envelope key using AES-128-ECB, then Base64",
+    "encryptedRsaKey.encryptedP" : "P component, encrypted the same way",
+    "encryptedRsaKey.encryptedQ" : "Q component, encrypted the same way",
+    "encryptedRsaKey.encryptedDp" : "Dp component, encrypted the same way",
+    "encryptedRsaKey.encryptedDq" : "Dq component, encrypted the same way",
+    "encryptedRsaKey.encryptedQinv" : "Qinv component, encrypted the same way",
+    "encryptedSm2Key" : "Required when importing SM2",
+    "encryptedSm2Key.publicKeyDer" : "Public key, DER-encoded, Base64",
+    "encryptedSm2Key.encryptedPrivateKey" : "Private key, encrypted with the envelope key using AES-128-ECB, then Base64"
   }
 }
