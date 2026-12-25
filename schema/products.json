@@ -433,7 +433,7 @@
     }
   }, {
     "code" : "kms",
-    "protocol" : "HTTP",
+    "protocol" : "HTTPS",
     "endpoint" : {
       "bj" : "bkm.bj.baidubce.com",
       "gz" : "bkm.gz.baidubce.com",
