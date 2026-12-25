@@ -13,14 +13,9 @@
       "summary" : "修改指定网络型CFW策略",
       "product_sub_category_name" : "默认分组"
     },
-    "UpdateCfwRule" : {
-      "title" : "修改指定应用型CFW规则",
-      "summary" : "修改指定应用型CFW规则",
-      "product_sub_category_name" : "默认分组"
-    },
-    "DeleteCfwRule" : {
-      "title" : "批量删除应用型CFW规则",
-      "summary" : "批量删除应用型CFW规则",
+    "UpdateCfw" : {
+      "title" : "修改指定应用型CFW策略",
+      "summary" : "修改指定应用型CFW策略",
       "product_sub_category_name" : "默认分组"
     },
     "CreateCfw" : {
@@ -28,9 +23,19 @@
       "summary" : "创建应用型CFW策略",
       "product_sub_category_name" : "默认分组"
     },
+    "UpdateCfwRule" : {
+      "title" : "修改指定应用型CFW规则",
+      "summary" : "修改指定应用型CFW规则",
+      "product_sub_category_name" : "默认分组"
+    },
     "DisableCfwProtect" : {
       "title" : "实例关闭CFW保护",
       "summary" : "实例关闭CFW保护",
+      "product_sub_category_name" : "默认分组"
+    },
+    "DeleteCfwRule" : {
+      "title" : "批量删除应用型CFW规则",
+      "summary" : "批量删除应用型CFW规则",
       "product_sub_category_name" : "默认分组"
     },
     "UnbindCfw" : {
@@ -81,11 +86,6 @@
     "CreateCfwRule" : {
       "title" : "批量创建应用型CFW规则",
       "summary" : "批量创建应用型CFW规则",
-      "product_sub_category_name" : "默认分组"
-    },
-    "UpdateCfw" : {
-      "title" : "修改指定应用型CFW策略",
-      "summary" : "修改指定应用型CFW策略",
       "product_sub_category_name" : "默认分组"
     }
   }
