@@ -4,7 +4,7 @@
     "instanceId" : "实例ID，即拉取服务pod列表返回的instanceId",
     "startTime" : "日志的起始时间，RFC3339格式，例如：2026-03-20T01:40:35Z",
     "endTime" : "日志的结束时间，RFC3339格式，例如：2026-03-27T01:40:35Z。不能早于startTime",
-    "keywords" : "关键字，按完整词匹配日志原文，不做子串匹配；例如keywords=probe匹配不到日志中的/ducc-sbx-probe-1。支持*和?通配符，但不能放在开头或结尾；至少包含一个字母或数字",
+    "keywords" : "关键字，在日志原文中匹配。支持*和?通配符，但不能放在开头或结尾；至少包含一个字母或数字",
     "sort" : "按时间排序，asc或desc，默认desc",
     "maxLines" : "返回的最大行数，不能为负数；不填、为0或大于100时按100返回",
     "marker" : "分页标识。第一次请求不填；如果返回的nextMarker不为空，将其作为marker再次请求以获取后续日志，直到nextMarker为空"

@@ -1,5 +1,5 @@
 {
   "DescribeServicePodGroups" : {
-    "serviceId" : "服务id；仅支持workloadType为fed的分布式服务，其他服务返回400，message包含workload: not support"
+    "serviceId" : "服务id"
   }
 }

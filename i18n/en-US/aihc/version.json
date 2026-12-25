@@ -53,11 +53,6 @@
       "summary" : "describeDatasetVersion",
       "product_sub_category_name" : "数据集相关接口"
     },
-    "DescribeServiceWebterminal" : {
-      "title" : "describeServiceWebterminal",
-      "summary" : "describeServiceWebterminal",
-      "product_sub_category_name" : "在线服务部署相关接口"
-    },
     "DescribeDataset" : {
       "title" : "describeDataset",
       "summary" : "describeDataset",
@@ -68,20 +63,10 @@
       "summary" : "modifyModel",
       "product_sub_category_name" : "模型管理相关接口"
     },
-    "DescribeServiceLogs" : {
-      "title" : "describeServiceLogs",
-      "summary" : "describeServiceLogs",
-      "product_sub_category_name" : "在线服务部署相关接口"
-    },
     "DeleteModelVersion" : {
       "title" : "deleteModelVersion",
       "summary" : "deleteModelVersion",
       "product_sub_category_name" : "模型管理相关接口"
-    },
-    "DescribeServicePodGroups" : {
-      "title" : "describeServicePodGroups",
-      "summary" : "describeServicePodGroups",
-      "product_sub_category_name" : "在线服务部署相关接口"
     },
     "DescribeModelVersion" : {
       "title" : "describeModelVersion",
@@ -143,6 +128,16 @@
       "summary" : "describeServicePods",
       "product_sub_category_name" : "在线服务部署相关接口"
     },
+    "DescribeServiceLogs" : {
+      "title" : "describeServiceLogs",
+      "summary" : "describeServiceLogs",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServiceWebterminal" : {
+      "title" : "describeServiceWebterminal",
+      "summary" : "describeServiceWebterminal",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
     "CreateService" : {
       "title" : "createService",
       "summary" : "createService",
@@ -196,6 +191,11 @@
     "DeleteServicePod" : {
       "title" : "deleteServicePod",
       "summary" : "deleteServicePod",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
+    "DescribeServicePodGroups" : {
+      "title" : "describeServicePodGroups",
+      "summary" : "describeServicePodGroups",
       "product_sub_category_name" : "在线服务部署相关接口"
     },
     "CreateGroupService" : {
