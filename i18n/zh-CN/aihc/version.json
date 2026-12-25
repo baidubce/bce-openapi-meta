@@ -53,6 +53,11 @@
       "summary" : "获取数据集版本详情",
       "product_sub_category_name" : "数据集相关接口"
     },
+    "DescribeServiceWebterminal" : {
+      "title" : "获取推理服务WebTerminal地址",
+      "summary" : "获取推理服务WebTerminal地址",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
     "DescribeDataset" : {
       "title" : "获取数据集详情",
       "summary" : "获取数据集详情",
@@ -63,10 +68,20 @@
       "summary" : "修改模型",
       "product_sub_category_name" : "模型管理相关接口"
     },
+    "DescribeServiceLogs" : {
+      "title" : "查询推理服务日志",
+      "summary" : "查询推理服务日志",
+      "product_sub_category_name" : "在线服务部署相关接口"
+    },
     "DeleteModelVersion" : {
       "title" : "删除模型版本",
       "summary" : "删除模型版本",
       "product_sub_category_name" : "模型管理相关接口"
+    },
+    "DescribeServicePodGroups" : {
+      "title" : "获取实例组列表",
+      "summary" : "获取实例组列表",
+      "product_sub_category_name" : "在线服务部署相关接口"
     },
     "DescribeModelVersion" : {
       "title" : "获取模型版本详情",
@@ -128,16 +143,6 @@
       "summary" : "拉取服务pod列表",
       "product_sub_category_name" : "在线服务部署相关接口"
     },
-    "DescribeServiceLogs" : {
-      "title" : "查询推理服务日志",
-      "summary" : "查询推理服务日志",
-      "product_sub_category_name" : "在线服务部署相关接口"
-    },
-    "DescribeServiceWebterminal" : {
-      "title" : "获取推理服务WebTerminal地址",
-      "summary" : "获取推理服务WebTerminal地址",
-      "product_sub_category_name" : "在线服务部署相关接口"
-    },
     "CreateService" : {
       "title" : "创建服务",
       "summary" : "创建服务",
@@ -191,11 +196,6 @@
     "DeleteServicePod" : {
       "title" : "删除Pod并重建",
       "summary" : "删除Pod并重建",
-      "product_sub_category_name" : "在线服务部署相关接口"
-    },
-    "DescribeServicePodGroups" : {
-      "title" : "获取实例组列表",
-      "summary" : "获取实例组列表",
       "product_sub_category_name" : "在线服务部署相关接口"
     },
     "CreateGroupService" : {

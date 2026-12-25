@@ -4,7 +4,7 @@
     "instanceId" : "Instance ID, i.e., the instanceId returned when listing service pods",
     "startTime" : "Start time of the logs in RFC3339 format, e.g., 2026-03-20T01:40:35Z",
     "endTime" : "End time of the logs in RFC3339 format, e.g., 2026-03-27T01:40:35Z. Must not be earlier than startTime",
-    "keywords" : "Keyword to match in the log text. Supports * and ? wildcards, but not at the beginning or end; must contain at least one letter or digit",
+    "keywords" : "Keywords, matched against the log text as whole words rather than substrings; for example, keywords=probe will not match /ducc-sbx-probe-1 in the log. Supports * and ? wildcards, but they cannot be placed at the beginning or end; must contain at least one letter or digit.",
     "sort" : "Sort by time, asc or desc, default desc",
     "maxLines" : "Maximum number of lines returned. Must not be negative; if omitted, 0, or greater than 100, 100 is returned",
     "marker" : "Pagination marker. Omit on the first request; if the returned nextMarker is non-empty, pass it as marker in subsequent requests to get remaining logs until nextMarker is empty"
