@@ -1,7 +1,7 @@
 {
   "name" : "ListStatelessCfw",
   "method" : "GET",
-  "uri" : "/v{version}/cfw/stateless?marker=cfw-egx34bzjj43k&maxKeys=1",
+  "uri" : "/v{version}/cfw/stateless",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

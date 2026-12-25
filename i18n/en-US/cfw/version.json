@@ -3,73 +3,90 @@
   "style" : "rpc",
   "description" : "cfw",
   "apis" : {
-    "ListStatelessCfw" : {
-      "title" : "listStatelessCfw",
-      "summary" : "listStatelessCfw"
-    },
     "CreateStatelessCfw" : {
       "title" : "createStatelessCfw",
-      "summary" : "createStatelessCfw"
+      "summary" : "createStatelessCfw",
+      "product_sub_category_name" : "默认分组"
     },
     "UpdateStatelessCfw" : {
       "title" : "updateStatelessCfw",
-      "summary" : "updateStatelessCfw"
-    },
-    "UpdateCfw" : {
-      "title" : "updateCfw",
-      "summary" : "updateCfw"
-    },
-    "CreateCfw" : {
-      "title" : "createCfw",
-      "summary" : "createCfw"
+      "summary" : "updateStatelessCfw",
+      "product_sub_category_name" : "默认分组"
     },
     "UpdateCfwRule" : {
       "title" : "updateCfwRule",
-      "summary" : "updateCfwRule"
-    },
-    "DisableCfwProtect" : {
-      "title" : "disableCfwProtect",
-      "summary" : "disableCfwProtect"
+      "summary" : "updateCfwRule",
+      "product_sub_category_name" : "默认分组"
     },
     "DeleteCfwRule" : {
       "title" : "deleteCfwRule",
-      "summary" : "deleteCfwRule"
+      "summary" : "deleteCfwRule",
+      "product_sub_category_name" : "默认分组"
+    },
+    "CreateCfw" : {
+      "title" : "createCfw",
+      "summary" : "createCfw",
+      "product_sub_category_name" : "默认分组"
+    },
+    "DisableCfwProtect" : {
+      "title" : "disableCfwProtect",
+      "summary" : "disableCfwProtect",
+      "product_sub_category_name" : "默认分组"
     },
     "UnbindCfw" : {
       "title" : "unbindCfw",
-      "summary" : "unbindCfw"
+      "summary" : "unbindCfw",
+      "product_sub_category_name" : "默认分组"
     },
     "ListProtectInstances" : {
       "title" : "listProtectInstances",
-      "summary" : "listProtectInstances"
+      "summary" : "listProtectInstances",
+      "product_sub_category_name" : "默认分组"
     },
     "DeleteCfw" : {
       "title" : "deleteCfw",
-      "summary" : "deleteCfw"
+      "summary" : "deleteCfw",
+      "product_sub_category_name" : "默认分组"
     },
     "EnableCfwProtect" : {
       "title" : "enableCfwProtect",
-      "summary" : "enableCfwProtect"
+      "summary" : "enableCfwProtect",
+      "product_sub_category_name" : "默认分组"
     },
     "BindCfw" : {
       "title" : "bindCfw",
-      "summary" : "bindCfw"
+      "summary" : "bindCfw",
+      "product_sub_category_name" : "默认分组"
+    },
+    "ListStatelessCfw" : {
+      "title" : "listStatelessCfw",
+      "summary" : "listStatelessCfw",
+      "product_sub_category_name" : "默认分组"
     },
     "GetCfw" : {
       "title" : "getCfw",
-      "summary" : "getCfw"
+      "summary" : "getCfw",
+      "product_sub_category_name" : "默认分组"
     },
     "GetStatelessCfw" : {
       "title" : "getStatelessCfw",
-      "summary" : "getStatelessCfw"
+      "summary" : "getStatelessCfw",
+      "product_sub_category_name" : "默认分组"
     },
     "ListCfw" : {
       "title" : "listCfw",
-      "summary" : "listCfw"
+      "summary" : "listCfw",
+      "product_sub_category_name" : "默认分组"
     },
     "CreateCfwRule" : {
       "title" : "createCfwRule",
-      "summary" : "createCfwRule"
+      "summary" : "createCfwRule",
+      "product_sub_category_name" : "默认分组"
+    },
+    "UpdateCfw" : {
+      "title" : "updateCfw",
+      "summary" : "updateCfw",
+      "product_sub_category_name" : "默认分组"
     }
   }
 }
