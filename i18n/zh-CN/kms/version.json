@@ -8,6 +8,16 @@
       "summary" : "将指定 CMK 置为 disabled",
       "product_sub_category_name" : "密钥"
     },
+    "Verify" : {
+      "title" : "使用指定 CMK 验证签名",
+      "summary" : "使用指定 CMK 验证签名",
+      "product_sub_category_name" : "密钥"
+    },
+    "GetParametersForImport" : {
+      "title" : "获取导入外部密钥材料",
+      "summary" : "获取导入外部密钥材料",
+      "product_sub_category_name" : "密钥"
+    },
     "EnableRotation" : {
       "title" : "设置指定密钥的轮转",
       "summary" : "设置指定密钥的轮转",
@@ -21,11 +31,6 @@
     "CancelKeyDeletion" : {
       "title" : "取消删除指定CMK",
       "summary" : "取消删除指定CMK",
-      "product_sub_category_name" : "密钥"
-    },
-    "GetParametersForImport" : {
-      "title" : "获取导入外部密钥材料",
-      "summary" : "获取导入外部密钥材料",
       "product_sub_category_name" : "密钥"
     },
     "ImportKey" : {
@@ -96,11 +101,6 @@
     "DescribeKey" : {
       "title" : "查询指定CMK元数据",
       "summary" : "查询指定CMK元数据",
-      "product_sub_category_name" : "密钥"
-    },
-    "Verify" : {
-      "title" : "使用指定 CMK 验证签名",
-      "summary" : "使用指定 CMK 验证签名",
       "product_sub_category_name" : "密钥"
     },
     "EnableKey" : {

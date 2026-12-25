@@ -29,7 +29,7 @@
   }, {
     "name" : "keyVersion",
     "type" : "String",
-    "required" : true,
+    "required" : false,
     "position" : "BODY",
     "desc_key" : "kms.Verify.keyVersion"
   }, {

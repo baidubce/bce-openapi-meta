@@ -4,7 +4,7 @@
     "algorithm" : "Signature verification algorithm; the official documentation lists `RSA_PKCS1_SHA_256`, `SM2DSA`, etc.",
     "signature" : "Base64-encoded signature value.",
     "message" : "Base64-encoded original message or digest; length rules are the same as `Sign`.",
-    "keyVersion" : "Key version; use the `keyVersion` returned by Sign.",
+    "keyVersion" : "Key version; if not passed, the current version is used.",
     "messageType" : "`RAW` or `DIGEST`; defaults to `RAW` if omitted."
   }
 }

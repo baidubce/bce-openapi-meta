@@ -8,6 +8,16 @@
       "summary" : "disableKey",
       "product_sub_category_name" : "密钥"
     },
+    "Verify" : {
+      "title" : "verify",
+      "summary" : "verify",
+      "product_sub_category_name" : "密钥"
+    },
+    "GetParametersForImport" : {
+      "title" : "getParametersForImport",
+      "summary" : "getParametersForImport",
+      "product_sub_category_name" : "密钥"
+    },
     "EnableRotation" : {
       "title" : "enableRotation",
       "summary" : "enableRotation",
@@ -21,11 +31,6 @@
     "CancelKeyDeletion" : {
       "title" : "cancelKeyDeletion",
       "summary" : "cancelKeyDeletion",
-      "product_sub_category_name" : "密钥"
-    },
-    "GetParametersForImport" : {
-      "title" : "getParametersForImport",
-      "summary" : "getParametersForImport",
       "product_sub_category_name" : "密钥"
     },
     "ImportKey" : {
@@ -96,11 +101,6 @@
     "DescribeKey" : {
       "title" : "describeKey",
       "summary" : "describeKey",
-      "product_sub_category_name" : "密钥"
-    },
-    "Verify" : {
-      "title" : "verify",
-      "summary" : "verify",
       "product_sub_category_name" : "密钥"
     },
     "EnableKey" : {

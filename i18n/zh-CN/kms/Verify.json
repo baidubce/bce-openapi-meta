@@ -4,7 +4,7 @@
     "algorithm" : "验签算法；官网列出 `RSA_PKCS1_SHA_256`、`SM2DSA` 等。",
     "signature" : "Base64 编码签名值。",
     "message" : "Base64 编码的消息原文或摘要；长度规则同 `Sign`。",
-    "keyVersion" : "密钥版本，取 Sign 返回的 `keyVersion`。",
+    "keyVersion" : "密钥版本；不传则使用当前版本。",
     "messageType" : "`RAW` 或 `DIGEST`；不传默认为 `RAW`。"
   }
 }
