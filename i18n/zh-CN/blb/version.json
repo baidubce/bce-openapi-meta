@@ -73,11 +73,6 @@
       "summary" : "创建集群",
       "product_sub_category_name" : "专属集群"
     },
-    "DescribeAppBlbHttpsListener" : {
-      "title" : "查询HTTPS监听器",
-      "summary" : "查询HTTPS监听器",
-      "product_sub_category_name" : "应用型BLB-监听"
-    },
     "CreateAppBlbServerGroup" : {
       "title" : "创建服务器组",
       "summary" : "创建服务器组",
@@ -192,11 +187,6 @@
       "title" : "释放实例",
       "summary" : "释放实例",
       "product_sub_category_name" : "普通型BLB-实例"
-    },
-    "DescribeServices" : {
-      "title" : "查询服务发布点列表",
-      "summary" : "查询服务发布点列表",
-      "product_sub_category_name" : "服务发布点"
     },
     "UpdateBlbAcl" : {
       "title" : "更新实例ACL功能",
@@ -498,6 +488,11 @@
       "summary" : "修改后端服务器",
       "product_sub_category_name" : "应用型BLB-服务器组"
     },
+    "DescribeServices" : {
+      "title" : "查询服务发布点列表",
+      "summary" : "查询服务发布点列表",
+      "product_sub_category_name" : "服务发布点"
+    },
     "DeleteAppBlbServerGroupRs" : {
       "title" : "移除后端服务器",
       "summary" : "移除后端服务器",
@@ -522,6 +517,11 @@
       "title" : "BLB计费变更-后付费转预付费",
       "summary" : "BLB计费变更-后付费转预付费",
       "product_sub_category_name" : "BLB订单接口"
+    },
+    "DescribeAppBlbHttpsListener" : {
+      "title" : "查询HTTPS监听器",
+      "summary" : "查询HTTPS监听器",
+      "product_sub_category_name" : "应用型BLB-监听"
     },
     "BillingChangePreToPostBlb" : {
       "title" : "BLB计费变更-预付费转后付费",

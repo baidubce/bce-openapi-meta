@@ -1,7 +1,7 @@
 {
   "name" : "DescribeServices",
   "method" : "GET",
-  "uri" : "/v{version}/service?maxKeys=1",
+  "uri" : "/v{version}/service",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",
