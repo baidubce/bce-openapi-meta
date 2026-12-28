@@ -6,7 +6,7 @@
     "name" : "remoteReadUrl",
     "type" : "String",
     "required" : true,
-    "position" : "URL",
+    "position" : "QUERY",
     "desc_key" : "cprom.RemoteRead.remoteReadUrl"
   }, {
     "name" : "query",

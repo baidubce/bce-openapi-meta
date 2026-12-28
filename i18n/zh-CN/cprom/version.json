@@ -5,147 +5,183 @@
   "apis" : {
     "UpdateAlert" : {
       "title" : "更新告警",
-      "summary" : "更新告警"
+      "summary" : "更新告警",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "CreateAlert" : {
       "title" : "创建告警",
-      "summary" : "创建告警"
+      "summary" : "创建告警",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "GetAlertDetail" : {
       "title" : "查询告警",
-      "summary" : "查询告警"
+      "summary" : "查询告警",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "GetAlertEventDetail" : {
       "title" : "查询告警事件详情",
-      "summary" : "查询告警事件详情"
+      "summary" : "查询告警事件详情",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "ListAlertEvents" : {
       "title" : "查询告警事件列表",
-      "summary" : "查询告警事件列表"
+      "summary" : "查询告警事件列表",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "ClaimAlertEvent" : {
       "title" : "认领告警事件",
-      "summary" : "认领告警事件"
+      "summary" : "认领告警事件",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "CreateNotificationPolicy" : {
       "title" : "创建通知策略",
-      "summary" : "创建通知策略"
+      "summary" : "创建通知策略",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "BindCluster" : {
       "title" : "关联CCE集群",
-      "summary" : "关联CCE集群"
+      "summary" : "关联CCE集群",
+      "product_sub_category_name" : "关联集群相关接口"
     },
     "GetClusterBindStatus" : {
       "title" : "查询关联CCE集群状态",
-      "summary" : "查询关联CCE集群状态"
+      "summary" : "查询关联CCE集群状态",
+      "product_sub_category_name" : "关联集群相关接口"
     },
     "CreateInstance" : {
       "title" : "创建监控实例",
-      "summary" : "创建监控实例"
+      "summary" : "创建监控实例",
+      "product_sub_category_name" : "监控实例相关接口"
     },
     "DeleteInstance" : {
       "title" : "释放监控实例",
-      "summary" : "释放监控实例"
+      "summary" : "释放监控实例",
+      "product_sub_category_name" : "监控实例相关接口"
     },
     "GenerateInstanceToken" : {
       "title" : "生成监控实例Token",
-      "summary" : "生成监控实例Token"
+      "summary" : "生成监控实例Token",
+      "product_sub_category_name" : "监控实例相关接口"
     },
     "ListInstances" : {
       "title" : "查询监控实例列表",
-      "summary" : "查询监控实例列表"
+      "summary" : "查询监控实例列表",
+      "product_sub_category_name" : "监控实例相关接口"
     },
     "RemoteRead" : {
       "title" : "远程读",
-      "summary" : "远程读"
+      "summary" : "远程读",
+      "product_sub_category_name" : "远程读写相关接口"
     },
     "ListPodMonitors" : {
       "title" : "查询Pod Monitor列表",
-      "summary" : "查询Pod Monitor列表"
+      "summary" : "查询Pod Monitor列表",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "UpdateRelatedCloudProducts" : {
       "title" : "更新关联云产品列表",
-      "summary" : "更新关联云产品列表"
+      "summary" : "更新关联云产品列表",
+      "product_sub_category_name" : "关联云产品相关接口"
     },
     "ListBindableCloudProducts" : {
       "title" : "查询可关联的云产品列表",
-      "summary" : "查询可关联的云产品列表"
+      "summary" : "查询可关联的云产品列表",
+      "product_sub_category_name" : "关联云产品相关接口"
     },
     "ListRelatedCloudProducts" : {
       "title" : "查询已关联云产品列表",
-      "summary" : "查询已关联云产品列表"
+      "summary" : "查询已关联云产品列表",
+      "product_sub_category_name" : "关联云产品相关接口"
     },
     "TogglePodMonitorService" : {
       "title" : "启停Pod Monitor服务",
-      "summary" : "启停Pod Monitor服务"
+      "summary" : "启停Pod Monitor服务",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "CreateServiceMonitor" : {
       "title" : "创建Service Monitor",
-      "summary" : "创建Service Monitor"
+      "summary" : "创建Service Monitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "ToggleServiceMonitorService" : {
       "title" : "启停Service Monitor服务",
-      "summary" : "启停Service Monitor服务"
+      "summary" : "启停Service Monitor服务",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "UpdateServiceMonitor" : {
       "title" : "更新Service Monitor",
-      "summary" : "更新Service Monitor"
+      "summary" : "更新Service Monitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "DeleteServiceMonitor" : {
       "title" : "删除Service Monitor",
-      "summary" : "删除Service Monitor"
+      "summary" : "删除Service Monitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "UpdatePodMonitor" : {
       "title" : "更新Pod Monitor",
-      "summary" : "更新Pod Monitor"
+      "summary" : "更新Pod Monitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "ListServiceMonitors" : {
       "title" : "查询Service Monitor列表",
-      "summary" : "查询Service Monitor列表"
+      "summary" : "查询Service Monitor列表",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "CreatePodmonitor" : {
       "title" : "创建Pod Monitor",
-      "summary" : "创建Pod Monitor"
+      "summary" : "创建Pod Monitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "DeletePodmonitor" : {
       "title" : "删除Pod Monitor",
-      "summary" : "删除Pod Monitor"
+      "summary" : "删除Pod Monitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "CreateCustomScrapeTask" : {
       "title" : "创建自定义采集任务",
-      "summary" : "创建自定义采集任务"
+      "summary" : "创建自定义采集任务",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "DeleteCustomScrapeTask" : {
       "title" : "删除自定义采集任务",
-      "summary" : "删除自定义采集任务"
+      "summary" : "删除自定义采集任务",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "GetNotificationPolicy" : {
       "title" : "查询通知策略",
-      "summary" : "查询通知策略"
+      "summary" : "查询通知策略",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "UpdateNotificationPolicy" : {
       "title" : "更新通知策略",
-      "summary" : "更新通知策略"
+      "summary" : "更新通知策略",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "DeleteNotificationPolicy" : {
       "title" : "删除通知策略",
-      "summary" : "删除通知策略"
+      "summary" : "删除通知策略",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "ListNotificationPolicies" : {
       "title" : "查询通知策略列表",
-      "summary" : "查询通知策略列表"
+      "summary" : "查询通知策略列表",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "ListAlerts" : {
       "title" : "查询告警列表",
-      "summary" : "查询告警列表"
+      "summary" : "查询告警列表",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "ListAlertTemplates" : {
       "title" : "查询告警模板列表",
-      "summary" : "查询告警模板列表"
+      "summary" : "查询告警模板列表",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "DeleteAlert" : {
       "title" : "删除告警",
-      "summary" : "删除告警"
+      "summary" : "删除告警",
+      "product_sub_category_name" : "告警管理相关接口"
     }
   }
 }

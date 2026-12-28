@@ -5,147 +5,183 @@
   "apis" : {
     "UpdateAlert" : {
       "title" : "updateAlert",
-      "summary" : "updateAlert"
+      "summary" : "updateAlert",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "CreateAlert" : {
       "title" : "createAlert",
-      "summary" : "createAlert"
+      "summary" : "createAlert",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "GetAlertDetail" : {
       "title" : "getAlertDetail",
-      "summary" : "getAlertDetail"
+      "summary" : "getAlertDetail",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "GetAlertEventDetail" : {
       "title" : "getAlertEventDetail",
-      "summary" : "getAlertEventDetail"
+      "summary" : "getAlertEventDetail",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "ListAlertEvents" : {
       "title" : "listAlertEvents",
-      "summary" : "listAlertEvents"
+      "summary" : "listAlertEvents",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "ClaimAlertEvent" : {
       "title" : "claimAlertEvent",
-      "summary" : "claimAlertEvent"
+      "summary" : "claimAlertEvent",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "CreateNotificationPolicy" : {
       "title" : "createNotificationPolicy",
-      "summary" : "createNotificationPolicy"
+      "summary" : "createNotificationPolicy",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "BindCluster" : {
       "title" : "bindCluster",
-      "summary" : "bindCluster"
+      "summary" : "bindCluster",
+      "product_sub_category_name" : "关联集群相关接口"
     },
     "GetClusterBindStatus" : {
       "title" : "getClusterBindStatus",
-      "summary" : "getClusterBindStatus"
+      "summary" : "getClusterBindStatus",
+      "product_sub_category_name" : "关联集群相关接口"
     },
     "CreateInstance" : {
       "title" : "createInstance",
-      "summary" : "createInstance"
+      "summary" : "createInstance",
+      "product_sub_category_name" : "监控实例相关接口"
     },
     "DeleteInstance" : {
       "title" : "deleteInstance",
-      "summary" : "deleteInstance"
+      "summary" : "deleteInstance",
+      "product_sub_category_name" : "监控实例相关接口"
     },
     "GenerateInstanceToken" : {
       "title" : "generateInstanceToken",
-      "summary" : "generateInstanceToken"
+      "summary" : "generateInstanceToken",
+      "product_sub_category_name" : "监控实例相关接口"
     },
     "ListInstances" : {
       "title" : "listInstances",
-      "summary" : "listInstances"
+      "summary" : "listInstances",
+      "product_sub_category_name" : "监控实例相关接口"
     },
     "RemoteRead" : {
       "title" : "remoteRead",
-      "summary" : "remoteRead"
+      "summary" : "remoteRead",
+      "product_sub_category_name" : "远程读写相关接口"
     },
     "ListPodMonitors" : {
       "title" : "listPodMonitors",
-      "summary" : "listPodMonitors"
+      "summary" : "listPodMonitors",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "UpdateRelatedCloudProducts" : {
       "title" : "updateRelatedCloudProducts",
-      "summary" : "updateRelatedCloudProducts"
+      "summary" : "updateRelatedCloudProducts",
+      "product_sub_category_name" : "关联云产品相关接口"
     },
     "ListBindableCloudProducts" : {
       "title" : "listBindableCloudProducts",
-      "summary" : "listBindableCloudProducts"
+      "summary" : "listBindableCloudProducts",
+      "product_sub_category_name" : "关联云产品相关接口"
     },
     "ListRelatedCloudProducts" : {
       "title" : "listRelatedCloudProducts",
-      "summary" : "listRelatedCloudProducts"
+      "summary" : "listRelatedCloudProducts",
+      "product_sub_category_name" : "关联云产品相关接口"
     },
     "TogglePodMonitorService" : {
       "title" : "togglePodMonitorService",
-      "summary" : "togglePodMonitorService"
+      "summary" : "togglePodMonitorService",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "CreateServiceMonitor" : {
       "title" : "createServiceMonitor",
-      "summary" : "createServiceMonitor"
+      "summary" : "createServiceMonitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "ToggleServiceMonitorService" : {
       "title" : "toggleServiceMonitorService",
-      "summary" : "toggleServiceMonitorService"
+      "summary" : "toggleServiceMonitorService",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "UpdateServiceMonitor" : {
       "title" : "updateServiceMonitor",
-      "summary" : "updateServiceMonitor"
+      "summary" : "updateServiceMonitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "DeleteServiceMonitor" : {
       "title" : "deleteServiceMonitor",
-      "summary" : "deleteServiceMonitor"
+      "summary" : "deleteServiceMonitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "UpdatePodMonitor" : {
       "title" : "updatePodMonitor",
-      "summary" : "updatePodMonitor"
+      "summary" : "updatePodMonitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "ListServiceMonitors" : {
       "title" : "listServiceMonitors",
-      "summary" : "listServiceMonitors"
+      "summary" : "listServiceMonitors",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "CreatePodmonitor" : {
       "title" : "createPodmonitor",
-      "summary" : "createPodmonitor"
+      "summary" : "createPodmonitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "DeletePodmonitor" : {
       "title" : "deletePodmonitor",
-      "summary" : "deletePodmonitor"
+      "summary" : "deletePodmonitor",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "CreateCustomScrapeTask" : {
       "title" : "createCustomScrapeTask",
-      "summary" : "createCustomScrapeTask"
+      "summary" : "createCustomScrapeTask",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "DeleteCustomScrapeTask" : {
       "title" : "deleteCustomScrapeTask",
-      "summary" : "deleteCustomScrapeTask"
+      "summary" : "deleteCustomScrapeTask",
+      "product_sub_category_name" : "采集配置相关接口"
     },
     "GetNotificationPolicy" : {
       "title" : "getNotificationPolicy",
-      "summary" : "getNotificationPolicy"
+      "summary" : "getNotificationPolicy",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "UpdateNotificationPolicy" : {
       "title" : "updateNotificationPolicy",
-      "summary" : "updateNotificationPolicy"
+      "summary" : "updateNotificationPolicy",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "DeleteNotificationPolicy" : {
       "title" : "deleteNotificationPolicy",
-      "summary" : "deleteNotificationPolicy"
+      "summary" : "deleteNotificationPolicy",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "ListNotificationPolicies" : {
       "title" : "listNotificationPolicies",
-      "summary" : "listNotificationPolicies"
+      "summary" : "listNotificationPolicies",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "ListAlerts" : {
       "title" : "listAlerts",
-      "summary" : "listAlerts"
+      "summary" : "listAlerts",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "ListAlertTemplates" : {
       "title" : "listAlertTemplates",
-      "summary" : "listAlertTemplates"
+      "summary" : "listAlertTemplates",
+      "product_sub_category_name" : "告警管理相关接口"
     },
     "DeleteAlert" : {
       "title" : "deleteAlert",
-      "summary" : "deleteAlert"
+      "summary" : "deleteAlert",
+      "product_sub_category_name" : "告警管理相关接口"
     }
   }
 }
