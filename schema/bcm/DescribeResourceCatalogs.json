@@ -1,7 +1,7 @@
 {
   "name" : "DescribeResourceCatalogs",
   "method" : "POST",
-  "uri" : "/v3/bcm?action=DescribeResourceCatalogs&locale=zh-cn",
+  "uri" : "/v3/bcm?action=DescribeResourceCatalogs",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",

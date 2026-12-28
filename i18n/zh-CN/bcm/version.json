@@ -143,15 +143,15 @@
       "summary" : "通知对象列表获取",
       "product_sub_category_name" : "云监控-通知模板"
     },
-    "CreateAlarmTemplate" : {
-      "title" : "创建报警模版",
-      "summary" : "创建报警模版",
-      "product_sub_category_name" : "云监控-报警模板"
-    },
     "DescribeResourceCatalogs" : {
       "title" : "查询云产品资源目录",
       "summary" : "查询云产品资源目录",
       "product_sub_category_name" : "云监控-指标元数据"
+    },
+    "CreateAlarmTemplate" : {
+      "title" : "创建报警模版",
+      "summary" : "创建报警模版",
+      "product_sub_category_name" : "云监控-报警模板"
     },
     "DescribeMetricCatalogs" : {
       "title" : "查询指标目录",

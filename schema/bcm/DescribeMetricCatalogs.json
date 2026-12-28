@@ -1,7 +1,7 @@
 {
   "name" : "DescribeMetricCatalogs",
   "method" : "POST",
-  "uri" : "/v3/bcm?action=DescribeMetricCatalogs&locale=zh-cn",
+  "uri" : "/v3/bcm?action=DescribeMetricCatalogs",
   "parameters" : [ {
     "name" : "version",
     "type" : "String",
