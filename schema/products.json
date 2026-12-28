@@ -11,7 +11,9 @@
       "gz" : "bcc.gz.baidubce.com",
       "hhht" : "bcc.hhht.baidubce.com",
       "hkg" : "bcc.hkg.baidubce.com",
-      "su" : "bcc.su.baidubce.com"
+      "nj" : "bcc.nj.baidubce.com",
+      "su" : "bcc.su.baidubce.com",
+      "yq" : "bcc.yq.baidubce.com"
     }
   }, {
     "code" : "blb",
