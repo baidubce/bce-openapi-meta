@@ -1,0 +1,13 @@
+{
+  "name" : "GetInspectionItems",
+  "method" : "GET",
+  "uri" : "/v2/cluster/{clusterID}/inspection_items",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetInspectionItems.clusterID"
+  } ],
+  "desc_key" : "cce.GetInspectionItems.desc"
+}

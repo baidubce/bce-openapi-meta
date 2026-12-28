@@ -1,0 +1,11 @@
+{
+  "GetReportList" : {
+    "clusterID" : "Cluster ID",
+    "pageNo" : "Pagination page number, default 1",
+    "pageSize" : "Number of records returned per page, range 1-100, default 10",
+    "order" : "Sort order, options [ asc, desc ], default desc",
+    "orderBy" : "Sort field, options [ inspectStartTime, inspectEndTime ], default inspectStartTime",
+    "inspectionType" : "Inspection type, options [ manual, automatic ]",
+    "inspectionStatus" : "Inspection status, options [ inspecting, normal, hasRisks, inspectionFailed ]"
+  }
+}

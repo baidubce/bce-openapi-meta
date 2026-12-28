@@ -1,0 +1,10 @@
+{
+  "BatchCreateDiagnosisTasks" : {
+    "clusterID" : "Cluster ID",
+    "type" : "Diagnosis type. Batch diagnosis only supports node",
+    "targets" : "List of diagnosis targets. Each element only needs nodeName. Up to 20",
+    "targets.nodeName" : "Required. Node name, or the name of the node where the Pod is located. Node diagnosis supports selecting multiple nodes in batch, up to 20 at a time",
+    "targets.namespace" : "Required for Pod diagnosis. Namespace of the Pod. Only a single namespace is supported",
+    "targets.podName" : "Required for Pod diagnosis. Pod name. Only a single Pod is supported"
+  }
+}

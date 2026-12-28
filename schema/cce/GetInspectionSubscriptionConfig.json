@@ -1,0 +1,13 @@
+{
+  "name" : "GetInspectionSubscriptionConfig",
+  "method" : "GET",
+  "uri" : "/v2/cluster/{clusterID}/inspection_plan",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetInspectionSubscriptionConfig.clusterID"
+  } ],
+  "desc_key" : "cce.GetInspectionSubscriptionConfig.desc"
+}

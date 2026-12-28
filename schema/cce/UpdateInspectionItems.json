@@ -1,0 +1,13 @@
+{
+  "name" : "UpdateInspectionItems",
+  "method" : "PUT",
+  "uri" : "/v2/cluster/{clusterID}/inspection_items",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.UpdateInspectionItems.clusterID"
+  } ],
+  "desc_key" : "cce.UpdateInspectionItems.desc"
+}

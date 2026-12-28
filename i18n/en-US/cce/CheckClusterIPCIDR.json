@@ -1,0 +1,10 @@
+{
+  "CheckClusterIPCIDR" : {
+    "ipVersion" : "Container network IP address version. Valid values: `ipv4`, `ipv6`, `dualStack`.",
+    "clusterIPCIDR" : "Cluster IPv4 CIDR. Required when the IP version is IPv4.",
+    "clusterIPCIDRIPv6" : "Cluster IPv6 CIDR. Required when the IP version is IPv6.",
+    "vpcID" : "VPC ID.",
+    "vpcCIDR" : "VPC IPv4 CIDR. Required when the IP version is IPv4.",
+    "vpcCIDRIPv6" : "VPC IPv6 CIDR. Required when the IP version is IPv6."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "RecommendClusterIPCIDR" : {
+    "clusterMaxServiceNum" : "Maximum number of Services in the cluster.",
+    "ipVersion" : "IP address version of the container network. Default value is `ipv4`. Valid values are `ipv4`, `ipv6`, and `dualStack`.",
+    "containerCIDR" : "IPv4 CIDR block of the container network. Required when the IP version is IPv4.",
+    "containerCIDRIPv6" : "IPv6 CIDR block of the container network. Required when the IP version is IPv6.",
+    "privateNetCIDRs" : "List of strings with the element type String. IPv4 private network CIDR blocks. Valid values are `10.0.0.0/8`, `172.16.0.0/12`, and `192.168.0.0/16`.",
+    "privateNetCIDRIPv6s" : "List of strings with the element type String. IPv6 private network CIDR blocks. Currently only `fc00::/7` is supported.",
+    "vpcID" : "VPC ID. Used to query the secondary CIDR blocks of the VPC so that conflicting CIDR blocks are excluded during recommendation.",
+    "vpcCIDR" : "IPv4 CIDR block of the VPC. Required when the IP version is IPv4.",
+    "vpcCIDRIPv6" : "IPv6 CIDR block of the VPC. Required when the IP version is IPv6."
+  }
+}

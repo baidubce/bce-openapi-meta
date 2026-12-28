@@ -1,0 +1,49 @@
+{
+  "name" : "ListDiagnosisReports",
+  "method" : "GET",
+  "uri" : "/v2/cluster/{clusterID}/diagnoses",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.ListDiagnosisReports.clusterID"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cce.ListDiagnosisReports.type"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.ListDiagnosisReports.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.ListDiagnosisReports.pageSize"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.ListDiagnosisReports.order"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.ListDiagnosisReports.orderBy"
+  }, {
+    "name" : "resultFilter",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.ListDiagnosisReports.resultFilter"
+  } ],
+  "desc_key" : "cce.ListDiagnosisReports.desc"
+}

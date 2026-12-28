@@ -1,0 +1,43 @@
+{
+  "name" : "CheckClusterIPCIDR",
+  "method" : "POST",
+  "uri" : "/v2/net/check_clusterip_cidr",
+  "parameters" : [ {
+    "name" : "ipVersion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckClusterIPCIDR.ipVersion"
+  }, {
+    "name" : "clusterIPCIDR",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckClusterIPCIDR.clusterIPCIDR"
+  }, {
+    "name" : "clusterIPCIDRIPv6",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckClusterIPCIDR.clusterIPCIDRIPv6"
+  }, {
+    "name" : "vpcID",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckClusterIPCIDR.vpcID"
+  }, {
+    "name" : "vpcCIDR",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckClusterIPCIDR.vpcCIDR"
+  }, {
+    "name" : "vpcCIDRIPv6",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckClusterIPCIDR.vpcCIDRIPv6"
+  } ],
+  "desc_key" : "cce.CheckClusterIPCIDR.desc"
+}

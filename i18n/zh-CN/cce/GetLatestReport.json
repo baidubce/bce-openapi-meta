@@ -1,0 +1,5 @@
+{
+  "GetLatestReport" : {
+    "clusterID" : "集群 ID"
+  }
+}

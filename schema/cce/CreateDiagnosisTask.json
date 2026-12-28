@@ -1,0 +1,58 @@
+{
+  "name" : "CreateDiagnosisTask",
+  "method" : "POST",
+  "uri" : "/v2/cluster/{clusterID}/diagnosis",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.CreateDiagnosisTask.clusterID"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.CreateDiagnosisTask.type"
+  }, {
+    "name" : "target",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.CreateDiagnosisTask.target",
+    "sub_parameters" : [ {
+      "name" : "nodeName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateDiagnosisTask.target.nodeName"
+    }, {
+      "name" : "namespace",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateDiagnosisTask.target.namespace"
+    }, {
+      "name" : "podName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateDiagnosisTask.target.podName"
+    } ]
+  }, {
+    "name" : "existedOption",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.CreateDiagnosisTask.existedOption",
+    "sub_parameters" : [ {
+      "name" : "existedTask",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "cce.CreateDiagnosisTask.existedOption.existedTask"
+    }, {
+      "name" : "taskId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateDiagnosisTask.existedOption.taskId"
+    } ]
+  } ],
+  "desc_key" : "cce.CreateDiagnosisTask.desc"
+}

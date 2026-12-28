@@ -1,0 +1,13 @@
+{
+  "name" : "CreateInspection",
+  "method" : "POST",
+  "uri" : "/v2/cluster/{clusterID}/inspection",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.CreateInspection.clusterID"
+  } ],
+  "desc_key" : "cce.CreateInspection.desc"
+}

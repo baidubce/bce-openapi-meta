@@ -1,0 +1,13 @@
+{
+  "name" : "HasInspectingTask",
+  "method" : "GET",
+  "uri" : "/v2/cluster/{clusterID}/inspection_is_running",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.HasInspectingTask.clusterID"
+  } ],
+  "desc_key" : "cce.HasInspectingTask.desc"
+}

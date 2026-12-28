@@ -1,0 +1,52 @@
+{
+  "name" : "UpdateInspectionSubscriptionConfig",
+  "method" : "PUT",
+  "uri" : "/v2/cluster/{clusterID}/inspection_plan",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.UpdateInspectionSubscriptionConfig.clusterID"
+  }, {
+    "name" : "inspectionConfig",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.UpdateInspectionSubscriptionConfig.inspectionConfig",
+    "sub_parameters" : [ {
+      "name" : "isInspectionEnabled",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "cce.UpdateInspectionSubscriptionConfig.inspectionConfig.isInspectionEnabled"
+    }, {
+      "name" : "inspectionFrequency",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.UpdateInspectionSubscriptionConfig.inspectionConfig.inspectionFrequency"
+    } ]
+  }, {
+    "name" : "subscriptionConfig",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.UpdateInspectionSubscriptionConfig.subscriptionConfig",
+    "sub_parameters" : [ {
+      "name" : "isSubscriptionEnabled",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "cce.UpdateInspectionSubscriptionConfig.subscriptionConfig.isSubscriptionEnabled"
+    }, {
+      "name" : "subscriptionFrequency",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.UpdateInspectionSubscriptionConfig.subscriptionConfig.subscriptionFrequency"
+    }, {
+      "name" : "receiveMethod",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cce.UpdateInspectionSubscriptionConfig.subscriptionConfig.receiveMethod"
+    } ]
+  } ],
+  "desc_key" : "cce.UpdateInspectionSubscriptionConfig.desc"
+}

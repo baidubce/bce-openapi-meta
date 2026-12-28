@@ -1,0 +1,13 @@
+{
+  "RecommendContainerCIDR" : {
+    "clusterMaxNodeNum" : "Maximum number of nodes in the cluster.",
+    "ipVersion" : "IP version of the container network. Default value is `ipv4`. Valid values are `ipv4`, `ipv6`, and `dualStack`.",
+    "k8sVersion" : "Kubernetes version of the cluster.",
+    "maxPodsPerNode" : "Maximum number of pods per node.",
+    "privateNetCIDRs" : "List of strings with element type String. IPv4 private network CIDR blocks. Valid values are `10.0.0.0/8`, `172.16.0.0/12`, and `192.168.0.0/16`.",
+    "privateNetCIDRIPv6s" : "List of strings with element type String. IPv6 private network CIDR blocks. Currently only `fc00::/7` is supported.",
+    "vpcID" : "VPC ID.",
+    "vpcCIDR" : "VPC IPv4 CIDR block. Required when the IP version is IPv4.",
+    "vpcCIDRIPv6" : "VPC IPv6 CIDR block. Required when the IP version is IPv6."
+  }
+}

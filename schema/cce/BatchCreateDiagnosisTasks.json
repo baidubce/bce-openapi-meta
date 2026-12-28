@@ -1,0 +1,41 @@
+{
+  "name" : "BatchCreateDiagnosisTasks",
+  "method" : "POST",
+  "uri" : "/v2/cluster/{clusterID}/diagnoses",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.BatchCreateDiagnosisTasks.clusterID"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.BatchCreateDiagnosisTasks.type"
+  }, {
+    "name" : "targets",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.BatchCreateDiagnosisTasks.targets",
+    "sub_parameters" : [ {
+      "name" : "nodeName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.BatchCreateDiagnosisTasks.targets.nodeName"
+    }, {
+      "name" : "namespace",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.BatchCreateDiagnosisTasks.targets.namespace"
+    }, {
+      "name" : "podName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.BatchCreateDiagnosisTasks.targets.podName"
+    } ]
+  } ],
+  "desc_key" : "cce.BatchCreateDiagnosisTasks.desc"
+}

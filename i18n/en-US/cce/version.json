@@ -3,97 +3,215 @@
   "style" : "rpc",
   "description" : "cce",
   "apis" : {
+    "BatchCreateDiagnosisTasks" : {
+      "title" : "batchCreateDiagnosisTasks",
+      "summary" : "batchCreateDiagnosisTasks",
+      "product_sub_category_name" : "故障诊断"
+    },
+    "GetDiagnosisReportDetail" : {
+      "title" : "getDiagnosisReportDetail",
+      "summary" : "getDiagnosisReportDetail",
+      "product_sub_category_name" : "故障诊断"
+    },
     "CreateAShrinkingNodeGroupTaskV2" : {
       "title" : "createAShrinkingNodeGroupTaskV2",
-      "summary" : "createAShrinkingNodeGroupTaskV2"
+      "summary" : "createAShrinkingNodeGroupTaskV2",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "CreateInspection" : {
+      "title" : "createInspection",
+      "summary" : "createInspection",
+      "product_sub_category_name" : "集群巡检"
     },
     "GetNodeGroupDetailsV2" : {
       "title" : "getNodeGroupDetailsV2",
-      "summary" : "getNodeGroupDetailsV2"
+      "summary" : "getNodeGroupDetailsV2",
+      "product_sub_category_name" : "节点组相关接口"
     },
     "GetNodeDetailsV2" : {
       "title" : "getNodeDetailsV2",
-      "summary" : "getNodeDetailsV2"
-    },
-    "SynchronizeNodeMetadataV2" : {
-      "title" : "synchronizeNodeMetadataV2",
-      "summary" : "synchronizeNodeMetadataV2"
+      "summary" : "getNodeDetailsV2",
+      "product_sub_category_name" : "节点组相关接口"
     },
     "GetPackageListV2" : {
       "title" : "getPackageListV2",
-      "summary" : "getPackageListV2"
+      "summary" : "getPackageListV2",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "HasInspectingTask" : {
+      "title" : "hasInspectingTask",
+      "summary" : "hasInspectingTask",
+      "product_sub_category_name" : "集群巡检"
     },
     "UpdateNodeAttributesV2" : {
       "title" : "updateNodeAttributesV2",
-      "summary" : "updateNodeAttributesV2"
+      "summary" : "updateNodeAttributesV2",
+      "product_sub_category_name" : "节点组相关接口"
     },
-    "ModifyNodeGroupNodeShrinkProtectionStatusV2" : {
-      "title" : "modifyNodeGroupNodeShrinkProtectionStatusV2",
-      "summary" : "modifyNodeGroupNodeShrinkProtectionStatusV2"
+    "GetInspectionItems" : {
+      "title" : "getInspectionItems",
+      "summary" : "getInspectionItems",
+      "product_sub_category_name" : "集群巡检"
     },
     "GetTheListOfClusterNodesV2" : {
       "title" : "getTheListOfClusterNodesV2",
-      "summary" : "getTheListOfClusterNodesV2"
+      "summary" : "getTheListOfClusterNodesV2",
+      "product_sub_category_name" : "节点组相关接口"
     },
-    "CreateNodeGroupV2" : {
-      "title" : "createNodeGroupV2",
-      "summary" : "createNodeGroupV2"
+    "UpdateInspectionItems" : {
+      "title" : "updateInspectionItems",
+      "summary" : "updateInspectionItems",
+      "product_sub_category_name" : "集群巡检"
     },
     "CreateExpansionNodeGroupTaskV2" : {
       "title" : "createExpansionNodeGroupTaskV2",
-      "summary" : "createExpansionNodeGroupTaskV2"
-    },
-    "GetTaskListV2" : {
-      "title" : "getTaskListV2",
-      "summary" : "getTaskListV2"
-    },
-    "UpdateAutoscalerConfigurationV2" : {
-      "title" : "updateAutoscalerConfigurationV2",
-      "summary" : "updateAutoscalerConfigurationV2"
+      "summary" : "createExpansionNodeGroupTaskV2",
+      "product_sub_category_name" : "节点组相关接口"
     },
     "RetrieveTheNodeGroupNodeListV2" : {
       "title" : "retrieveTheNodeGroupNodeListV2",
-      "summary" : "retrieveTheNodeGroupNodeListV2"
+      "summary" : "retrieveTheNodeGroupNodeListV2",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "GetReportConfig" : {
+      "title" : "getReportConfig",
+      "summary" : "getReportConfig",
+      "product_sub_category_name" : "集群巡检"
     },
     "StepsToObtainNodeEventsV2" : {
       "title" : "stepsToObtainNodeEventsV2",
-      "summary" : "stepsToObtainNodeEventsV2"
+      "summary" : "stepsToObtainNodeEventsV2",
+      "product_sub_category_name" : "节点组相关接口"
     },
     "GetTheListOfClusterNodeGroupsV2" : {
       "title" : "getTheListOfClusterNodeGroupsV2",
-      "summary" : "getTheListOfClusterNodeGroupsV2"
+      "summary" : "getTheListOfClusterNodeGroupsV2",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "RecommendClusterIPCIDR" : {
+      "title" : "recommendClusterIPCIDR",
+      "summary" : "recommendClusterIPCIDR",
+      "product_sub_category_name" : "容器网络组相关接口"
     },
     "QueryTheConfigurationOfAutoscalerV2" : {
       "title" : "queryTheConfigurationOfAutoscalerV2",
-      "summary" : "queryTheConfigurationOfAutoscalerV2"
+      "summary" : "queryTheConfigurationOfAutoscalerV2",
+      "product_sub_category_name" : "节点组相关接口"
     },
-    "CreateAnAutoscalerV2" : {
-      "title" : "createAnAutoscalerV2",
-      "summary" : "createAnAutoscalerV2"
+    "CheckAuxiliaryIPCIDR" : {
+      "title" : "checkAuxiliaryIPCIDR",
+      "summary" : "checkAuxiliaryIPCIDR",
+      "product_sub_category_name" : "容器网络组相关接口"
     },
     "ModifyTheNumberOfNodeReplicasInANodeGroupV2" : {
       "title" : "modifyTheNumberOfNodeReplicasInANodeGroupV2",
-      "summary" : "modifyTheNumberOfNodeReplicasInANodeGroupV2"
-    },
-    "ModifyIGAutoScaler" : {
-      "title" : "modifyIGAutoScaler",
-      "summary" : "modifyIGAutoScaler"
-    },
-    "DeleteNodeGroupV2" : {
-      "title" : "deleteNodeGroupV2",
-      "summary" : "deleteNodeGroupV2"
+      "summary" : "modifyTheNumberOfNodeReplicasInANodeGroupV2",
+      "product_sub_category_name" : "节点组相关接口"
     },
     "MoveIntoAnExistingNodeV2" : {
       "title" : "moveIntoAnExistingNodeV2",
-      "summary" : "moveIntoAnExistingNodeV2"
+      "summary" : "moveIntoAnExistingNodeV2",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "GetReportList" : {
+      "title" : "getReportList",
+      "summary" : "getReportList",
+      "product_sub_category_name" : "集群巡检"
+    },
+    "ListDiagnosisReports" : {
+      "title" : "listDiagnosisReports",
+      "summary" : "listDiagnosisReports",
+      "product_sub_category_name" : "故障诊断"
+    },
+    "GetReportByTaskID" : {
+      "title" : "getReportByTaskID",
+      "summary" : "getReportByTaskID",
+      "product_sub_category_name" : "集群巡检"
+    },
+    "GetLatestReport" : {
+      "title" : "getLatestReport",
+      "summary" : "getLatestReport",
+      "product_sub_category_name" : "集群巡检"
+    },
+    "UpdateInspectionSubscriptionConfig" : {
+      "title" : "updateInspectionSubscriptionConfig",
+      "summary" : "updateInspectionSubscriptionConfig",
+      "product_sub_category_name" : "集群巡检"
+    },
+    "CheckClusterIPCIDR" : {
+      "title" : "checkClusterIPCIDR",
+      "summary" : "checkClusterIPCIDR",
+      "product_sub_category_name" : "容器网络组相关接口"
+    },
+    "GetInspectionSubscriptionConfig" : {
+      "title" : "getInspectionSubscriptionConfig",
+      "summary" : "getInspectionSubscriptionConfig",
+      "product_sub_category_name" : "集群巡检"
+    },
+    "CreateDiagnosisTask" : {
+      "title" : "createDiagnosisTask",
+      "summary" : "createDiagnosisTask",
+      "product_sub_category_name" : "故障诊断"
+    },
+    "CheckContainerNetworkCIDR" : {
+      "title" : "checkContainerNetworkCIDR",
+      "summary" : "checkContainerNetworkCIDR",
+      "product_sub_category_name" : "容器网络组相关接口"
+    },
+    "RecommendContainerCIDR" : {
+      "title" : "recommendContainerCIDR",
+      "summary" : "recommendContainerCIDR",
+      "product_sub_category_name" : "容器网络组相关接口"
+    },
+    "SynchronizeNodeMetadataV2" : {
+      "title" : "synchronizeNodeMetadataV2",
+      "summary" : "synchronizeNodeMetadataV2",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "ModifyNodeGroupNodeShrinkProtectionStatusV2" : {
+      "title" : "modifyNodeGroupNodeShrinkProtectionStatusV2",
+      "summary" : "modifyNodeGroupNodeShrinkProtectionStatusV2",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "CreateNodeGroupV2" : {
+      "title" : "createNodeGroupV2",
+      "summary" : "createNodeGroupV2",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "GetTaskListV2" : {
+      "title" : "getTaskListV2",
+      "summary" : "getTaskListV2",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "UpdateAutoscalerConfigurationV2" : {
+      "title" : "updateAutoscalerConfigurationV2",
+      "summary" : "updateAutoscalerConfigurationV2",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "CreateAnAutoscalerV2" : {
+      "title" : "createAnAutoscalerV2",
+      "summary" : "createAnAutoscalerV2",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "ModifyIGAutoScaler" : {
+      "title" : "modifyIGAutoScaler",
+      "summary" : "modifyIGAutoScaler",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "DeleteNodeGroupV2" : {
+      "title" : "deleteNodeGroupV2",
+      "summary" : "deleteNodeGroupV2",
+      "product_sub_category_name" : "节点组相关接口"
     },
     "DeleteNodesClusterScalingV2" : {
       "title" : "deleteNodesClusterScalingV2",
-      "summary" : "deleteNodesClusterScalingV2"
+      "summary" : "deleteNodesClusterScalingV2",
+      "product_sub_category_name" : "节点组相关接口"
     },
     "ViewTaskDetailsV2" : {
       "title" : "viewTaskDetailsV2",
-      "summary" : "viewTaskDetailsV2"
+      "summary" : "viewTaskDetailsV2",
+      "product_sub_category_name" : "节点组相关接口"
     }
   }
 }

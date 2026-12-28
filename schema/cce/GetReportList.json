@@ -1,0 +1,49 @@
+{
+  "name" : "GetReportList",
+  "method" : "GET",
+  "uri" : "/v2/cluster/{clusterID}/inspections",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetReportList.clusterID"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.GetReportList.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.GetReportList.pageSize"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.GetReportList.order"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.GetReportList.orderBy"
+  }, {
+    "name" : "inspectionType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.GetReportList.inspectionType"
+  }, {
+    "name" : "inspectionStatus",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.GetReportList.inspectionStatus"
+  } ],
+  "desc_key" : "cce.GetReportList.desc"
+}

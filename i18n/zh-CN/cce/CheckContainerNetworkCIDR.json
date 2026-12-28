@@ -1,0 +1,13 @@
+{
+  "CheckContainerNetworkCIDR" : {
+    "ipVersion" : "容器网络 IP 地址版本，默认值为 `ipv4`，可选值为 `ipv4`、`ipv6`、`dualStack`。",
+    "clusterIPCIDR" : "Cluster IPv4 网段。IP 版本为 IPv4 时必填。",
+    "clusterIPCIDRIPv6" : "Cluster IPv6 网段。IP 版本为 IPv6 时必填。",
+    "containerCIDR" : "容器网络 IPv4 网段。IP 版本为 IPv4 时必填。",
+    "containerCIDRIPv6" : "容器网络 IPv6 网段。IP 版本为 IPv6 时必填。",
+    "maxPodsPerNode" : "单节点最大容器组数量。",
+    "vpcID" : "VPC ID。",
+    "vpcCIDR" : "VPC IPv4 网段。IP 版本为 IPv4 时必填。",
+    "vpcCIDRIPv6" : "VPC IPv6 网段。IP 版本为 IPv6 时必填。"
+  }
+}

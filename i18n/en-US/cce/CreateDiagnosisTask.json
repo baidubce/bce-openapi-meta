@@ -1,0 +1,13 @@
+{
+  "CreateDiagnosisTask" : {
+    "clusterID" : "Cluster ID",
+    "type" : "Diagnosis type. Options: [ pod, node ]",
+    "target" : "Diagnosis target. For Pod diagnosis, set namespace and podName; for node diagnosis, set nodeName only",
+    "target.nodeName" : "Required. Node name, or the name of the node where the Pod resides. Node diagnosis supports selecting multiple nodes in batch, up to 20 at a time",
+    "target.namespace" : "Required for Pod diagnosis. Namespace of the Pod. Only a single namespace is supported",
+    "target.podName" : "Required for Pod diagnosis. Name of the Pod. Only a single Pod is supported",
+    "existedOption" : "Retry option. existedTask indicates whether to retry, and taskId is the ID of the diagnosis task to retry",
+    "existedOption.existedTask" : "Required. Whether to retry an existing diagnosis task",
+    "existedOption.taskId" : "Required. ID of the diagnosis task to retry"
+  }
+}

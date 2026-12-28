@@ -1,0 +1,19 @@
+{
+  "name" : "GetDiagnosisReportDetail",
+  "method" : "GET",
+  "uri" : "/v2/cluster/{clusterID}/diagnosis/{taskID}/report",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetDiagnosisReportDetail.clusterID"
+  }, {
+    "name" : "taskID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetDiagnosisReportDetail.taskID"
+  } ],
+  "desc_key" : "cce.GetDiagnosisReportDetail.desc"
+}

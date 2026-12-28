@@ -1,0 +1,6 @@
+{
+  "GetReportByTaskID" : {
+    "clusterID" : "Cluster ID",
+    "taskID" : "Inspection task ID"
+  }
+}

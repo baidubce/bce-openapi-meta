@@ -1,0 +1,12 @@
+{
+  "UpdateInspectionSubscriptionConfig" : {
+    "clusterID" : "Cluster ID",
+    "inspectionConfig" : "Automatic inspection configuration",
+    "inspectionConfig.isInspectionEnabled" : "Required. Whether to enable automatic inspection",
+    "inspectionConfig.inspectionFrequency" : "Required. Automatic inspection frequency",
+    "subscriptionConfig" : "Report subscription configuration",
+    "subscriptionConfig.isSubscriptionEnabled" : "Required. Whether to enable report subscription",
+    "subscriptionConfig.subscriptionFrequency" : "Required. Report sending frequency",
+    "subscriptionConfig.receiveMethod" : "Required. List of receiving methods, each element is a [sending method, sending address, description] triplet, e.g. [\"email\", \"123@baidu.com\", \"This is a description\"]"
+  }
+}

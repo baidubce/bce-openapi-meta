@@ -1,0 +1,13 @@
+{
+  "name" : "GetReportConfig",
+  "method" : "GET",
+  "uri" : "/v2/cluster/{clusterID}/inspection_reporter_type",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetReportConfig.clusterID"
+  } ],
+  "desc_key" : "cce.GetReportConfig.desc"
+}

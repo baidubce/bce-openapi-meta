@@ -1,0 +1,6 @@
+{
+  "GetReportByTaskID" : {
+    "clusterID" : "集群 ID",
+    "taskID" : "巡检任务 ID"
+  }
+}

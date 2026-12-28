@@ -1,0 +1,6 @@
+{
+  "GetDiagnosisReportDetail" : {
+    "clusterID" : "Cluster ID",
+    "taskID" : "Diagnosis task ID"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name" : "GetReportByTaskID",
+  "method" : "GET",
+  "uri" : "/v2/cluster/{clusterID}/inspection/{taskID}/report",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetReportByTaskID.clusterID"
+  }, {
+    "name" : "taskID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetReportByTaskID.taskID"
+  } ],
+  "desc_key" : "cce.GetReportByTaskID.desc"
+}

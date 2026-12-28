@@ -1,0 +1,11 @@
+{
+  "ListDiagnosisReports" : {
+    "clusterID" : "集群 ID",
+    "type" : "诊断类型，可选 [ pod, node ]",
+    "pageNo" : "分页页码，默认值为 1",
+    "pageSize" : "每页诊断任务个数，取值范围为 1-100，默认值为 10",
+    "order" : "排序方式，可选 [ asc, desc ]，默认值为 desc",
+    "orderBy" : "排序字段，当前固定为任务开始时间 taskStartTime",
+    "resultFilter" : "按任务结果过滤，可选 [ doing, succeeded, failed ]"
+  }
+}

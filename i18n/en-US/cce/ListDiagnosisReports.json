@@ -1,0 +1,11 @@
+{
+  "ListDiagnosisReports" : {
+    "clusterID" : "Cluster ID",
+    "type" : "Diagnosis type, options [ pod, node ]",
+    "pageNo" : "Page number, default 1",
+    "pageSize" : "Number of diagnosis tasks per page, range 1-100, default 10",
+    "order" : "Sort order, options [ asc, desc ], default desc",
+    "orderBy" : "Sort field, currently fixed to task start time taskStartTime",
+    "resultFilter" : "Filter by task result, options [ doing, succeeded, failed ]"
+  }
+}

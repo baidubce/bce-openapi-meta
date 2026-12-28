@@ -1,0 +1,13 @@
+{
+  "CreateDiagnosisTask" : {
+    "clusterID" : "集群 ID",
+    "type" : "诊断类型，可选 [ pod, node ]",
+    "target" : "诊断对象。Pod 诊断需设置 namespace 与 podName，节点诊断设置 nodeName 即可",
+    "target.nodeName" : "必填。节点名或 Pod 所在节点名。节点诊断支持批量选择多个节点，但每次最多选择 20 个",
+    "target.namespace" : "Pod 诊断时必填。Pod 的命名空间，仅支持单个命名空间",
+    "target.podName" : "Pod 诊断时必填。Pod 名，仅支持单个 Pod",
+    "existedOption" : "重试选项。existedTask 表示是否重试，taskId 为重试的诊断任务 ID",
+    "existedOption.existedTask" : "必填。是否重试已有诊断任务",
+    "existedOption.taskId" : "必填。重试的诊断任务 ID"
+  }
+}

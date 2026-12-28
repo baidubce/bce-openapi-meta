@@ -1,0 +1,49 @@
+{
+  "name" : "CheckAuxiliaryIPCIDR",
+  "method" : "POST",
+  "uri" : "/v2/net/check_auxiliaryip_cidr",
+  "parameters" : [ {
+    "name" : "ipVersion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckAuxiliaryIPCIDR.ipVersion"
+  }, {
+    "name" : "containerCIDR",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckAuxiliaryIPCIDR.containerCIDR"
+  }, {
+    "name" : "containerCIDRIPv6",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckAuxiliaryIPCIDR.containerCIDRIPv6"
+  }, {
+    "name" : "vpcID",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckAuxiliaryIPCIDR.vpcID"
+  }, {
+    "name" : "vpcCIDR",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckAuxiliaryIPCIDR.vpcCIDR"
+  }, {
+    "name" : "vpcCIDRIPv6",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckAuxiliaryIPCIDR.vpcCIDRIPv6"
+  }, {
+    "name" : "isEBPF",
+    "type" : "Boolean",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.CheckAuxiliaryIPCIDR.isEBPF"
+  } ],
+  "desc_key" : "cce.CheckAuxiliaryIPCIDR.desc"
+}

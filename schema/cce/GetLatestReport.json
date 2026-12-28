@@ -1,0 +1,13 @@
+{
+  "name" : "GetLatestReport",
+  "method" : "GET",
+  "uri" : "/v2/cluster/{clusterID}/inspection_latest_report",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetLatestReport.clusterID"
+  } ],
+  "desc_key" : "cce.GetLatestReport.desc"
+}

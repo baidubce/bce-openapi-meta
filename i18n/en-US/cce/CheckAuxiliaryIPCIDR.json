@@ -1,0 +1,11 @@
+{
+  "CheckAuxiliaryIPCIDR" : {
+    "ipVersion" : "IP address version of the container network. Valid values: `ipv4`, `ipv6`, `dualStack`.",
+    "containerCIDR" : "Container IPv4 CIDR. Required when the IP version is IPv4.",
+    "containerCIDRIPv6" : "Container IPv6 CIDR. Required when the IP version is IPv6.",
+    "vpcID" : "VPC ID.",
+    "vpcCIDR" : "VPC IPv4 CIDR. Required when the IP version is IPv4.",
+    "vpcCIDRIPv6" : "VPC IPv6 CIDR. Required when the IP version is IPv6.",
+    "isEBPF" : "Whether DataPath V2 is enabled for the cluster."
+  }
+}

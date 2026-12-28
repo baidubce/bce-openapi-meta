@@ -1,0 +1,61 @@
+{
+  "name" : "RecommendContainerCIDR",
+  "method" : "POST",
+  "uri" : "/v2/net/recommend_container_cidr",
+  "parameters" : [ {
+    "name" : "clusterMaxNodeNum",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.RecommendContainerCIDR.clusterMaxNodeNum"
+  }, {
+    "name" : "ipVersion",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.RecommendContainerCIDR.ipVersion"
+  }, {
+    "name" : "k8sVersion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.RecommendContainerCIDR.k8sVersion"
+  }, {
+    "name" : "maxPodsPerNode",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.RecommendContainerCIDR.maxPodsPerNode"
+  }, {
+    "name" : "privateNetCIDRs",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.RecommendContainerCIDR.privateNetCIDRs"
+  }, {
+    "name" : "privateNetCIDRIPv6s",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.RecommendContainerCIDR.privateNetCIDRIPv6s"
+  }, {
+    "name" : "vpcID",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.RecommendContainerCIDR.vpcID"
+  }, {
+    "name" : "vpcCIDR",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.RecommendContainerCIDR.vpcCIDR"
+  }, {
+    "name" : "vpcCIDRIPv6",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.RecommendContainerCIDR.vpcCIDRIPv6"
+  } ],
+  "desc_key" : "cce.RecommendContainerCIDR.desc"
+}

@@ -1,0 +1,10 @@
+{
+  "BatchCreateDiagnosisTasks" : {
+    "clusterID" : "集群 ID",
+    "type" : "诊断类型，批量诊断仅支持 node",
+    "targets" : "诊断对象列表，每个元素仅需设置 nodeName，最多 20 个",
+    "targets.nodeName" : "必填。节点名或 Pod 所在节点名。节点诊断支持批量选择多个节点，但每次最多选择 20 个",
+    "targets.namespace" : "Pod 诊断时必填。Pod 的命名空间，仅支持单个命名空间",
+    "targets.podName" : "Pod 诊断时必填。Pod 名，仅支持单个 Pod"
+  }
+}

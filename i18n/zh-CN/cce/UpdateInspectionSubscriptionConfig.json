@@ -1,0 +1,12 @@
+{
+  "UpdateInspectionSubscriptionConfig" : {
+    "clusterID" : "集群 ID",
+    "inspectionConfig" : "自动巡检配置",
+    "inspectionConfig.isInspectionEnabled" : "必填。是否开启自动巡检",
+    "inspectionConfig.inspectionFrequency" : "必填。自动巡检频率",
+    "subscriptionConfig" : "报告订阅配置",
+    "subscriptionConfig.isSubscriptionEnabled" : "必填。是否开启报告订阅",
+    "subscriptionConfig.subscriptionFrequency" : "必填。报告发送频率",
+    "subscriptionConfig.receiveMethod" : "必填。接收方式列表，每个元素为 [发送方式, 发送地址, 描述] 三元组，如 [\"email\", \"123@baidu.com\", \"这是描述\"]"
+  }
+}

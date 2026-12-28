@@ -1,0 +1,13 @@
+{
+  "RecommendContainerCIDR" : {
+    "clusterMaxNodeNum" : "集群最大节点数。",
+    "ipVersion" : "容器网络 IP 地址版本，默认值为 `ipv4`，可选值为 `ipv4`、`ipv6`、`dualStack`。",
+    "k8sVersion" : "集群的 Kubernetes 版本。",
+    "maxPodsPerNode" : "单节点最大容器组数量。",
+    "privateNetCIDRs" : "字符串列表，元素类型为 String。IPv4 私有网络地址段，可选值为 `10.0.0.0/8`、`172.16.0.0/12`、`192.168.0.0/16`。",
+    "privateNetCIDRIPv6s" : "字符串列表，元素类型为 String。IPv6 私有网络地址段，目前仅支持 `fc00::/7`。",
+    "vpcID" : "VPC ID。",
+    "vpcCIDR" : "VPC IPv4 网段。IP 版本为 IPv4 时必填。",
+    "vpcCIDRIPv6" : "VPC IPv6 网段。IP 版本为 IPv6 时必填。"
+  }
+}

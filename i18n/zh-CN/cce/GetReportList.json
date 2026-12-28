@@ -1,0 +1,11 @@
+{
+  "GetReportList" : {
+    "clusterID" : "集群 ID",
+    "pageNo" : "分页页码，默认值为 1",
+    "pageSize" : "每页返回的记录数，取值范围为 1-100，默认值为 10",
+    "order" : "排序方式，可选 [ asc, desc ]，默认值为 desc",
+    "orderBy" : "排序字段，可选 [ inspectStartTime, inspectEndTime ]，默认值为 inspectStartTime",
+    "inspectionType" : "巡检类型，可选 [ manual（手动）, automatic（自动） ]",
+    "inspectionStatus" : "巡检状态，可选 [ inspecting（巡检中）, normal（正常）, hasRisks（存在风险）, inspectionFailed（巡检失败） ]"
+  }
+}
