@@ -1,0 +1,7 @@
+{
+  "TableGranularityQueryUserDetailsApi" : {
+    "instanceId" : "RDS instance ID",
+    "user" : "Account name",
+    "host" : "Source host"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "QueryBackupDetails" : {
+    "instanceId" : "Instance ID",
+    "backupId" : "Backup ID"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name" : "ReadOnlyInstanceLeavesReadOnlyGroup",
+  "method" : "PUT",
+  "uri" : "/v{version}/rds/{sourceAppId}/rogroup/{roGroupId}/leave",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "sourceAppId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ReadOnlyInstanceLeavesReadOnlyGroup.sourceAppId"
+  }, {
+    "name" : "roGroupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ReadOnlyInstanceLeavesReadOnlyGroup.roGroupId"
+  }, {
+    "name" : "readReplicaList",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ReadOnlyInstanceLeavesReadOnlyGroup.readReplicaList"
+  } ],
+  "desc_key" : "rds.ReadOnlyInstanceLeavesReadOnlyGroup.desc"
+}

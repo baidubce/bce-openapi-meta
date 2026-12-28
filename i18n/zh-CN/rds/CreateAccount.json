@@ -1,0 +1,13 @@
+{
+  "CreateAccount" : {
+    "instanceId" : "指定实例 ID",
+    "accountName" : "账号名称，不能为保留关键字，由小写字母、数字、下划线组成、字母开头，字母或数字结尾，最长16个字符。",
+    "password" : "账号的密码，由字母、数字或下划线组成，长度6～32位。 密码需要加密传输，禁止明文传输，详情请参考密码加密传输规范定义",
+    "accountType" : "账号权限类型 Common：普通账号,Super：super账号。不传递此参数默认:普通账号详情参考",
+    "databasePrivileges" : "MySQL和SQL Server实例可设置此项",
+    "databasePrivileges.dbName" : "数据库名称",
+    "databasePrivileges.authType" : "授权类型。ReadOnly：只读，ReadWrite：读写",
+    "desc" : "账号的描述信息",
+    "type" : "账号归属类型： OnlyMaster：主实例上使用的账号,RdsProxy：该主实例对应的代理实例上使用的账号，默认为OnlyMaster账号，详情参考"
+  }
+}

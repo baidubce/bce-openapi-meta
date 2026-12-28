@@ -1,0 +1,21 @@
+{
+  "RestoreTheDatabaseTableByTimePoint" : {
+    "instanceId" : "Instance ID",
+    "sourceInstanceId" : "Same as instanceId, leave blank",
+    "targetInstanceId" : "ID of the instance to restore to. Required when restoring to a specified instance; omit when restoring to the original instance",
+    "datetime" : "Backup point in time",
+    "data" : "Data information to restore",
+    "data.dbName" : "Name of the database to restore",
+    "data.newDbname" : "Name of the database after restore. When restoring to the original instance, dbName and newDbname must differ. When restoring to a specified instance, dbName and newDbname may be the same",
+    "data.restoreMode" : "Restore mode, either database or table",
+    "data.tables" : "Collection of table objects. Required when restoreMode is table; optional when restoring to a database target instance",
+    "dbName" : "Name of the database to restore",
+    "newDbname" : "Name of the database after restore. When restoring to the original instance, dbName and newDbname must differ. When restoring to a specified instance, dbName and newDbname may be the same",
+    "restoreMode" : "Restore mode, either database or table",
+    "tables" : "Collection of table objects. Required when restoreMode is table; optional when restoring to a database target instance",
+    "tables.tableName" : "Name of the table to restore",
+    "tables.newTablename" : "Name of the table after restore",
+    "tableName" : "Name of the table to restore",
+    "newTablename" : "Name of the table after restore"
+  }
+}

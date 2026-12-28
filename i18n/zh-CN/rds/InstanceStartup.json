@@ -1,0 +1,5 @@
+{
+  "InstanceStartup" : {
+    "instanceIds" : "存储请求开机的实例ID的数组"
+  }
+}

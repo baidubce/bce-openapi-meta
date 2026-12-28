@@ -1,0 +1,16 @@
+{
+  "CreateReadOnlyGroup" : {
+    "sourceAppId" : "Instance ID",
+    "vpcId" : "VPC ID",
+    "subnetId" : "Subnet ID",
+    "roGroupName" : "Read-only group name",
+    "enableDelayOff" : "Whether to enable delay-based removal. Disabled by default. When enabled, a read-only instance in the group is removed once its delay reaches the threshold, provided the minimum retained instance count is satisfied",
+    "leastAppAmount" : "Minimum number of instances retained in the group, an integer between 0 and 5. Defaults to 1",
+    "balanceReload" : "Whether to enable re-balancing. Disabled by default. When enabled, existing connections are dropped when the weight of a read-only instance in the group is modified",
+    "bgwGroupExclusive" : "Whether to assign to a dedicated cluster instead of a shared cluster. Defaults to false",
+    "bgwGroupId" : "Cluster ID. If specified, the BLB is assigned to that cluster; if omitted, the dedicated cluster with the least configuration is used when available, otherwise the shared cluster with the least configuration",
+    "entryPort" : "Service port. Defaults to 3306 for MySQL",
+    "vnetIp" : "Internal IP",
+    "delayThreshold" : "Delay threshold, a non-negative integer. Defaults to 10"
+  }
+}

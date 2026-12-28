@@ -1,0 +1,32 @@
+{
+  "name" : "ManuallyInitiateFullPhysicalBackup",
+  "method" : "POST",
+  "uri" : "/v{version}/instance/{instanceId}/backup",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ManuallyInitiateFullPhysicalBackup.instanceId"
+  }, {
+    "name" : "effectiveTime",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ManuallyInitiateFullPhysicalBackup.effectiveTime"
+  }, {
+    "name" : "dataBackupType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ManuallyInitiateFullPhysicalBackup.dataBackupType"
+  } ],
+  "desc_key" : "rds.ManuallyInitiateFullPhysicalBackup.desc"
+}

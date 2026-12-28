@@ -1,0 +1,11 @@
+{
+  "ModifyConfigurationParameters" : {
+    "instanceId" : "Instance ID",
+    "effectiveTime" : "Actual effective mode: immediate or timewindow",
+    "parameters" : "List of parameters to modify",
+    "parameters.name" : "Parameter name",
+    "parameters.value" : "Parameter value",
+    "parameters.applyMethod" : "Suggested parameter effective mode: immediate or timewindow. If this parameter is omitted or empty and from is api, the system defaults applyMethod to immediate.",
+    "parameters.etag" : "Version number"
+  }
+}

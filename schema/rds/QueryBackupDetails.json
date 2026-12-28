@@ -1,0 +1,26 @@
+{
+  "name" : "QueryBackupDetails",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/{instanceId}/backup/{backupId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.QueryBackupDetails.instanceId"
+  }, {
+    "name" : "backupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.QueryBackupDetails.backupId"
+  } ],
+  "desc_key" : "rds.QueryBackupDetails.desc"
+}

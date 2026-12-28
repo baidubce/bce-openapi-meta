@@ -1,0 +1,26 @@
+{
+  "name" : "GetPgLogList",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/{instanceId}/pg/list",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.GetPgLogList.instanceId"
+  }, {
+    "name" : "date",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "rds.GetPgLogList.date"
+  } ],
+  "desc_key" : "rds.GetPgLogList.desc"
+}

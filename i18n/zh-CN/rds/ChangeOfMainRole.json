@@ -1,0 +1,6 @@
+{
+  "ChangeOfMainRole" : {
+    "groupId" : "实例组ID",
+    "leaderId" : "主角色ID"
+  }
+}

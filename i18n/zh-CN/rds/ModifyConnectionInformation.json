@@ -1,0 +1,18 @@
+{
+  "ModifyConnectionInformation" : {
+    "sourceAppId" : "指定实例ID",
+    "roGroupId" : "只读组ID",
+    "roGroupName" : "只读组名称",
+    "endpoint" : "连接信息",
+    "endpoint.port" : "端口范围：1024 - 65535",
+    "endpoint.vnetIp" : "内网IP",
+    "endpoint.inetIp" : "外网IP",
+    "endpoint.address" : "address由小写字母、数字或者-组成， 以小写字母开头，长度在3-30之间；不包含后缀",
+    "leastAppAmount" : "组内最少保留实例数目，取值为0~5之间的整数。默认为1",
+    "delayThreshold" : "延迟阈值，取值为大于等于0的整数。默认为10",
+    "port" : "端口范围：1024 - 65535",
+    "vnetIp" : "内网IP",
+    "inetIp" : "外网IP",
+    "address" : "address由小写字母、数字或者-组成， 以小写字母开头，长度在3-30之间；不包含后缀"
+  }
+}

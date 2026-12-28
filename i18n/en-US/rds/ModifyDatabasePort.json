@@ -1,0 +1,6 @@
+{
+  "ModifyDatabasePort" : {
+    "instanceId" : "Instance ID",
+    "entryPort" : "Parameters for modifying the port"
+  }
+}

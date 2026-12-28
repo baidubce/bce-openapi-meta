@@ -1,0 +1,7 @@
+{
+  "ObtainBinlogInformation" : {
+    "instanceId" : "实例ID",
+    "logId" : "binlogId",
+    "downloadValidTimeInSec" : "下载有效时间（S）"
+  }
+}

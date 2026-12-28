@@ -1,0 +1,25 @@
+{
+  "name" : "BatchJoinTheHotActiveInstanceGroup",
+  "method" : "POST",
+  "uri" : "/v1/instance/group/batchjoin",
+  "parameters" : [ {
+    "name" : "leaderId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.BatchJoinTheHotActiveInstanceGroup.leaderId"
+  }, {
+    "name" : "followerIds",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.BatchJoinTheHotActiveInstanceGroup.followerIds"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.BatchJoinTheHotActiveInstanceGroup.name"
+  } ],
+  "desc_key" : "rds.BatchJoinTheHotActiveInstanceGroup.desc"
+}

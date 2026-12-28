@@ -1,0 +1,7 @@
+{
+  "ModifyDescriptionInformation" : {
+    "instanceId" : "Instance ID",
+    "dbName" : "Database name",
+    "remark" : "Description"
+  }
+}

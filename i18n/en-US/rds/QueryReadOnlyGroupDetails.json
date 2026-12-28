@@ -1,0 +1,6 @@
+{
+  "QueryReadOnlyGroupDetails" : {
+    "sourceAppId" : "Specified instance ID",
+    "roGroupId" : "Read-only group ID"
+  }
+}

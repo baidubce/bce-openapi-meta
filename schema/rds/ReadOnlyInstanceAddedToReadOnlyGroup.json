@@ -1,0 +1,83 @@
+{
+  "name" : "ReadOnlyInstanceAddedToReadOnlyGroup",
+  "method" : "PUT",
+  "uri" : "/v{version}/rds/{sourceAppId}/rogroup/{roGroupId}/join",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "sourceAppId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.sourceAppId"
+  }, {
+    "name" : "roGroupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.roGroupId"
+  }, {
+    "name" : "readReplicaList",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.readReplicaList",
+    "sub_parameters" : [ {
+      "name" : "appId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.readReplicaList.appId"
+    }, {
+      "name" : "appName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.readReplicaList.appName"
+    }, {
+      "name" : "weight",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.readReplicaList.weight"
+    }, {
+      "name" : "roGroupId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.readReplicaList.roGroupId"
+    }, {
+      "name" : "sourceAppId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.readReplicaList.sourceAppId"
+    }, {
+      "name" : "status",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.readReplicaList.status"
+    }, {
+      "name" : "createTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.readReplicaList.createTime"
+    }, {
+      "name" : "updateTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.readReplicaList.updateTime"
+    }, {
+      "name" : "appStatus",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.readReplicaList.appStatus"
+    }, {
+      "name" : "appIdShort",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.readReplicaList.appIdShort"
+    } ]
+  } ],
+  "desc_key" : "rds.ReadOnlyInstanceAddedToReadOnlyGroup.desc"
+}

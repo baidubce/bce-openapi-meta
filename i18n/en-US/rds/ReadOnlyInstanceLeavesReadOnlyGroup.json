@@ -1,0 +1,7 @@
+{
+  "ReadOnlyInstanceLeavesReadOnlyGroup" : {
+    "sourceAppId" : "Specified instance ID",
+    "roGroupId" : "Read-only group ID",
+    "readReplicaList" : "List of read replica instance IDs to leave, separated by commas"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name" : "CreateReadOnlyGroup",
+  "method" : "POST",
+  "uri" : "/v{version}/rds/{sourceAppId}/rogroup",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "sourceAppId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.CreateReadOnlyGroup.sourceAppId"
+  }, {
+    "name" : "vpcId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.CreateReadOnlyGroup.vpcId"
+  }, {
+    "name" : "subnetId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.CreateReadOnlyGroup.subnetId"
+  }, {
+    "name" : "roGroupName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.CreateReadOnlyGroup.roGroupName"
+  }, {
+    "name" : "enableDelayOff",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.CreateReadOnlyGroup.enableDelayOff"
+  }, {
+    "name" : "leastAppAmount",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.CreateReadOnlyGroup.leastAppAmount"
+  }, {
+    "name" : "balanceReload",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.CreateReadOnlyGroup.balanceReload"
+  }, {
+    "name" : "bgwGroupExclusive",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.CreateReadOnlyGroup.bgwGroupExclusive"
+  }, {
+    "name" : "bgwGroupId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.CreateReadOnlyGroup.bgwGroupId"
+  }, {
+    "name" : "entryPort",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.CreateReadOnlyGroup.entryPort"
+  }, {
+    "name" : "vnetIp",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.CreateReadOnlyGroup.vnetIp"
+  }, {
+    "name" : "delayThreshold",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.CreateReadOnlyGroup.delayThreshold"
+  } ],
+  "desc_key" : "rds.CreateReadOnlyGroup.desc"
+}

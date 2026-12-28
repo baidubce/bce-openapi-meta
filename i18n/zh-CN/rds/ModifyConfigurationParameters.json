@@ -1,0 +1,11 @@
+{
+  "ModifyConfigurationParameters" : {
+    "instanceId" : "实例ID",
+    "effectiveTime" : "实际生效方式：立即执行（immediate）、维护时间执行（timewindow）",
+    "parameters" : "需要修改的参数列表",
+    "parameters.name" : "参数名",
+    "parameters.value" : "参数取值",
+    "parameters.applyMethod" : "建议参数生效方式：立即执行（immediate）、维护时间执行（timewindow）。 此参数省略或为空并from为api 系统默认applyMethod参数值为immediate参数",
+    "parameters.etag" : "版本号"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "AddAccountApiAtTableGranularity" : {
+    "instanceId" : "RDS instance ID",
+    "user" : "Account name, must match account naming rules",
+    "host" : "Source host",
+    "password" : "Account password",
+    "type" : "Account type",
+    "superUserFlag" : "Whether it is a super user",
+    "remark" : "Remarks",
+    "privilege" : "Privilege definition, see the table below",
+    "privilege.type" : "Privilege type",
+    "privilege.globals" : "List of global privilege items",
+    "privilege.databases" : "List of database-level privileges, see the table below",
+    "privilege.tables" : "List of table-level privileges, see the table below",
+    "privilege.proxys" : "Proxy read/write configuration list, see the table below"
+  }
+}

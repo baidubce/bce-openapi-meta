@@ -1,0 +1,13 @@
+{
+  "name" : "TableGranularityQueryUserListApi",
+  "method" : "GET",
+  "uri" : "/v2/instance/{instanceId}/account/tableLevel/list",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.TableGranularityQueryUserListApi.instanceId"
+  } ],
+  "desc_key" : "rds.TableGranularityQueryUserListApi.desc"
+}

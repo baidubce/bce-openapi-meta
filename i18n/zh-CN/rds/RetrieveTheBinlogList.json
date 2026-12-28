@@ -1,0 +1,6 @@
+{
+  "RetrieveTheBinlogList" : {
+    "instanceId" : "实例 ID",
+    "datetime" : "日志列表备份开始时间,UTC时间"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "InstanceStartup" : {
+    "instanceIds" : "Array of instance IDs requested to start up"
+  }
+}

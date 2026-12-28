@@ -1,0 +1,6 @@
+{
+  "DeleteTheSpecifiedBackupSet" : {
+    "instanceId" : "Instance ID",
+    "snapshotId" : "Manual full backup ID"
+  }
+}

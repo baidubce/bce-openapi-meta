@@ -1,0 +1,32 @@
+{
+  "name" : "ObtainBinlogInformation",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/{instanceId}/binlogs/{logId}/{downloadValidTimeInSec}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ObtainBinlogInformation.instanceId"
+  }, {
+    "name" : "logId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ObtainBinlogInformation.logId"
+  }, {
+    "name" : "downloadValidTimeInSec",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ObtainBinlogInformation.downloadValidTimeInSec"
+  } ],
+  "desc_key" : "rds.ObtainBinlogInformation.desc"
+}

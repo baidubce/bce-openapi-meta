@@ -1,0 +1,31 @@
+{
+  "name" : "TableGranularityUpdateUserDescriptionApi",
+  "method" : "PUT",
+  "uri" : "/v2/instance/account/tableLevel/update_desc",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.TableGranularityUpdateUserDescriptionApi.instanceId"
+  }, {
+    "name" : "user",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.TableGranularityUpdateUserDescriptionApi.user"
+  }, {
+    "name" : "host",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.TableGranularityUpdateUserDescriptionApi.host"
+  }, {
+    "name" : "remark",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.TableGranularityUpdateUserDescriptionApi.remark"
+  } ],
+  "desc_key" : "rds.TableGranularityUpdateUserDescriptionApi.desc"
+}

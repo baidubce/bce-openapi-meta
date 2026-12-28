@@ -1,0 +1,7 @@
+{
+  "SetEncryptionPolicyApi" : {
+    "instanceId" : "Instance ID",
+    "backupPolicy" : "Encryption policy request body",
+    "backupPolicy.encryptStrategy" : "Encryption policy configuration"
+  }
+}

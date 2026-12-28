@@ -1,0 +1,9 @@
+{
+  "ModifyAccountPermissions" : {
+    "instanceId" : "Specifies the instance ID",
+    "accountName" : "Account name",
+    "databasePrivileges" : "Specific database privileges, used to grant privileges for a specific database. This can be set for MySQL and SQL Server instances.",
+    "databasePrivileges.dbName" : "Database name",
+    "databasePrivileges.authType" : "Authorization type. ReadOnly: read-only, ReadWrite: read-write"
+  }
+}

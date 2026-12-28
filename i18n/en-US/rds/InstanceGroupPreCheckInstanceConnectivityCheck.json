@@ -1,0 +1,6 @@
+{
+  "InstanceGroupPreCheckInstanceConnectivityCheck" : {
+    "sourceId" : "Source instance ID (the ID of the instance to add to the instance group)",
+    "targetId" : "Target instance ID (the ID of the primary role instance in the instance group)"
+  }
+}

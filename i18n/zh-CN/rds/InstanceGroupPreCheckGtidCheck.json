@@ -1,0 +1,5 @@
+{
+  "InstanceGroupPreCheckGtidCheck" : {
+    "instanceId" : "实例 ID"
+  }
+}

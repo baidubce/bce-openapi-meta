@@ -1,0 +1,7 @@
+{
+  "ManuallyInitiateFullPhysicalBackup" : {
+    "instanceId" : "Instance ID",
+    "effectiveTime" : "Window field. The operation execution method, with two values: timewindow and immediate. timewindow means execution within the time window, and immediate means immediate execution. Defaults to immediate. The default time window for the instance is 05:00~06:00",
+    "dataBackupType" : "Backup type, supporting physical/snapshot. Value: snapshot. Snapshot backup is not supported when the disk type is SSD"
+  }
+}

@@ -3,105 +3,515 @@
   "style" : "rpc",
   "description" : "rds",
   "apis" : {
-    "BindingTags" : {
-      "title" : "bindingTags",
-      "summary" : "bindingTags"
+    "ChangeOfMainRole" : {
+      "title" : "changeOfMainRole",
+      "summary" : "changeOfMainRole",
+      "product_sub_category_name" : "热活实例组"
     },
-    "RenewalExample" : {
-      "title" : "renewalExample",
-      "summary" : "renewalExample"
+    "ChangeTheNameOfTheHotActiveInstanceGroup" : {
+      "title" : "changeTheNameOfTheHotActiveInstanceGroup",
+      "summary" : "changeTheNameOfTheHotActiveInstanceGroup",
+      "product_sub_category_name" : "热活实例组"
     },
-    "QueryTheListOfAvailableZones" : {
-      "title" : "queryTheListOfAvailableZones",
-      "summary" : "queryTheListOfAvailableZones"
+    "CreateInstanceGroup" : {
+      "title" : "createInstanceGroup",
+      "summary" : "createInstanceGroup",
+      "product_sub_category_name" : "热活实例组"
     },
-    "InstanceEnablesAutomaticRenewal" : {
-      "title" : "instanceEnablesAutomaticRenewal",
-      "summary" : "instanceEnablesAutomaticRenewal"
+    "DeleteHotActiveInstanceGroup" : {
+      "title" : "deleteHotActiveInstanceGroup",
+      "summary" : "deleteHotActiveInstanceGroup",
+      "product_sub_category_name" : "热活实例组"
     },
-    "QuerySubnetList" : {
-      "title" : "querySubnetList",
-      "summary" : "querySubnetList"
+    "JoinAnInstanceGroup" : {
+      "title" : "joinAnInstanceGroup",
+      "summary" : "joinAnInstanceGroup",
+      "product_sub_category_name" : "热活实例组"
     },
-    "ClusterStatusCheck" : {
-      "title" : "clusterStatusCheck",
-      "summary" : "clusterStatusCheck"
+    "InstanceGroupPreCheckInstanceConnectivityCheck" : {
+      "title" : "instanceGroupPreCheckInstanceConnectivityCheck",
+      "summary" : "instanceGroupPreCheckInstanceConnectivityCheck",
+      "product_sub_category_name" : "热活实例组"
     },
-    "BatchConfigurationOfInstances" : {
-      "title" : "batchConfigurationOfInstances",
-      "summary" : "batchConfigurationOfInstances"
+    "MinorVersionPreCheck" : {
+      "title" : "minorVersionPreCheck",
+      "summary" : "minorVersionPreCheck",
+      "product_sub_category_name" : "热活实例组"
     },
-    "QueryInstanceList" : {
-      "title" : "queryInstanceList",
-      "summary" : "queryInstanceList"
+    "ForceSwitchingOfHotActiveInstanceGroups" : {
+      "title" : "forceSwitchingOfHotActiveInstanceGroups",
+      "summary" : "forceSwitchingOfHotActiveInstanceGroups",
+      "product_sub_category_name" : "热活实例组"
     },
-    "CreateAPrimaryInstance" : {
-      "title" : "createAPrimaryInstance",
-      "summary" : "createAPrimaryInstance"
+    "BatchJoinTheHotActiveInstanceGroup" : {
+      "title" : "batchJoinTheHotActiveInstanceGroup",
+      "summary" : "batchJoinTheHotActiveInstanceGroup",
+      "product_sub_category_name" : "热活实例组"
     },
-    "QueryTheDetailsOfTheSpecifiedInstance" : {
-      "title" : "queryTheDetailsOfTheSpecifiedInstance",
-      "summary" : "queryTheDetailsOfTheSpecifiedInstance"
+    "ExitTheHotActiveInstanceGroup" : {
+      "title" : "exitTheHotActiveInstanceGroup",
+      "summary" : "exitTheHotActiveInstanceGroup",
+      "product_sub_category_name" : "热活实例组"
     },
-    "CreateReadOnlyInstance" : {
-      "title" : "createReadOnlyInstance",
-      "summary" : "createReadOnlyInstance"
+    "InstanceGroupPreCheckDataCheck" : {
+      "title" : "instanceGroupPreCheckDataCheck",
+      "summary" : "instanceGroupPreCheckDataCheck",
+      "product_sub_category_name" : "热活实例组"
     },
-    "ReleaseInstance" : {
-      "title" : "releaseInstance",
-      "summary" : "releaseInstance"
+    "InstanceGroupDetails" : {
+      "title" : "instanceGroupDetails",
+      "summary" : "instanceGroupDetails",
+      "product_sub_category_name" : "热活实例组"
     },
-    "CreateAProxyInstance" : {
-      "title" : "createAProxyInstance",
-      "summary" : "createAProxyInstance"
+    "InstanceGroupPreCheckGtidCheck" : {
+      "title" : "instanceGroupPreCheckGtidCheck",
+      "summary" : "instanceGroupPreCheckGtidCheck",
+      "product_sub_category_name" : "热活实例组"
     },
-    "DoesTheInstanceSupportEnablingAutomaticExpansion" : {
-      "title" : "doesTheInstanceSupportEnablingAutomaticExpansion",
-      "summary" : "doesTheInstanceSupportEnablingAutomaticExpansion"
+    "DeleteASingleInstance" : {
+      "title" : "deleteASingleInstance",
+      "summary" : "deleteASingleInstance",
+      "product_sub_category_name" : "回收站管理"
     },
-    "UpdateInstanceConnectionInformation" : {
-      "title" : "updateInstanceConnectionInformation",
-      "summary" : "updateInstanceConnectionInformation"
+    "InstanceStartup" : {
+      "title" : "instanceStartup",
+      "summary" : "instanceStartup",
+      "product_sub_category_name" : "回收站管理"
+    },
+    "DeleteReadOnlyGroup" : {
+      "title" : "deleteReadOnlyGroup",
+      "summary" : "deleteReadOnlyGroup",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "ModifyAccountNotes" : {
+      "title" : "modifyAccountNotes",
+      "summary" : "modifyAccountNotes",
+      "product_sub_category_name" : "账号管理"
+    },
+    "ReadOnlyInstanceLeavesReadOnlyGroup" : {
+      "title" : "readOnlyInstanceLeavesReadOnlyGroup",
+      "summary" : "readOnlyInstanceLeavesReadOnlyGroup",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "ReadOnlyGroupReLoadBalancing" : {
+      "title" : "readOnlyGroupReLoadBalancing",
+      "summary" : "readOnlyGroupReLoadBalancing",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "TableGranularityQueryUserListApi" : {
+      "title" : "tableGranularityQueryUserListApi",
+      "summary" : "tableGranularityQueryUserListApi",
+      "product_sub_category_name" : "账号管理"
+    },
+    "TurnOnOrOffThePublicNetwork" : {
+      "title" : "turnOnOrOffThePublicNetwork",
+      "summary" : "turnOnOrOffThePublicNetwork",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "ChangeAccountPassword" : {
+      "title" : "changeAccountPassword",
+      "summary" : "changeAccountPassword",
+      "product_sub_category_name" : "账号管理"
+    },
+    "DeleteAccount" : {
+      "title" : "deleteAccount",
+      "summary" : "deleteAccount",
+      "product_sub_category_name" : "账号管理"
+    },
+    "ModifyConnectionInformation" : {
+      "title" : "modifyConnectionInformation",
+      "summary" : "modifyConnectionInformation",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "TableGranularityUpdateUserDescriptionApi" : {
+      "title" : "tableGranularityUpdateUserDescriptionApi",
+      "summary" : "tableGranularityUpdateUserDescriptionApi",
+      "product_sub_category_name" : "账号管理"
+    },
+    "CreateAccount" : {
+      "title" : "createAccount",
+      "summary" : "createAccount",
+      "product_sub_category_name" : "账号管理"
+    },
+    "ReadOnlyInstanceAddedToReadOnlyGroup" : {
+      "title" : "readOnlyInstanceAddedToReadOnlyGroup",
+      "summary" : "readOnlyInstanceAddedToReadOnlyGroup",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "QueryAccountDetails" : {
+      "title" : "queryAccountDetails",
+      "summary" : "queryAccountDetails",
+      "product_sub_category_name" : "账号管理"
+    },
+    "PreCheckApiForMajorVersionUpgrade" : {
+      "title" : "preCheckApiForMajorVersionUpgrade",
+      "summary" : "preCheckApiForMajorVersionUpgrade",
+      "product_sub_category_name" : "版本管理"
+    },
+    "TableGranularityQueryUserDetailsApi" : {
+      "title" : "tableGranularityQueryUserDetailsApi",
+      "summary" : "tableGranularityQueryUserDetailsApi",
+      "product_sub_category_name" : "账号管理"
+    },
+    "ModifyAccountPermissions" : {
+      "title" : "modifyAccountPermissions",
+      "summary" : "modifyAccountPermissions",
+      "product_sub_category_name" : "账号管理"
+    },
+    "QueryAccountList" : {
+      "title" : "queryAccountList",
+      "summary" : "queryAccountList",
+      "product_sub_category_name" : "账号管理"
+    },
+    "VersionUpgradeMigrationEvaluationApi" : {
+      "title" : "versionUpgradeMigrationEvaluationApi",
+      "summary" : "versionUpgradeMigrationEvaluationApi",
+      "product_sub_category_name" : "版本管理"
+    },
+    "GetInstanceLargeVersionListApi" : {
+      "title" : "getInstanceLargeVersionListApi",
+      "summary" : "getInstanceLargeVersionListApi",
+      "product_sub_category_name" : "版本管理"
+    },
+    "GetOrderStatus" : {
+      "title" : "getOrderStatus",
+      "summary" : "getOrderStatus",
+      "product_sub_category_name" : "其他"
+    },
+    "HotActiveInstanceGroupStrongCutting" : {
+      "title" : "hotActiveInstanceGroupStrongCutting",
+      "summary" : "hotActiveInstanceGroupStrongCutting",
+      "product_sub_category_name" : "其他"
+    },
+    "GetTheListOfAvailableZones" : {
+      "title" : "getTheListOfAvailableZones",
+      "summary" : "getTheListOfAvailableZones",
+      "product_sub_category_name" : "其他"
+    },
+    "ExampleGroupList" : {
+      "title" : "exampleGroupList",
+      "summary" : "exampleGroupList",
+      "product_sub_category_name" : "热活实例组"
+    },
+    "QueryParameterList" : {
+      "title" : "queryParameterList",
+      "summary" : "queryParameterList",
+      "product_sub_category_name" : "参数管理"
+    },
+    "GetParameterTemplateList" : {
+      "title" : "getParameterTemplateList",
+      "summary" : "getParameterTemplateList",
+      "product_sub_category_name" : "参数管理"
+    },
+    "ViewInstanceUpgradableMinorVersions" : {
+      "title" : "viewInstanceUpgradableMinorVersions",
+      "summary" : "viewInstanceUpgradableMinorVersions",
+      "product_sub_category_name" : "版本管理"
+    },
+    "QueryTheListOfRecycleBinInstances" : {
+      "title" : "queryTheListOfRecycleBinInstances",
+      "summary" : "queryTheListOfRecycleBinInstances",
+      "product_sub_category_name" : "回收站管理"
+    },
+    "GetSubnetList" : {
+      "title" : "getSubnetList",
+      "summary" : "getSubnetList",
+      "product_sub_category_name" : "其他"
+    },
+    "InstanceUpgradeMiniVersion" : {
+      "title" : "instanceUpgradeMiniVersion",
+      "summary" : "instanceUpgradeMiniVersion",
+      "product_sub_category_name" : "版本管理"
+    },
+    "InitiateAMajorVersionUpgradeApi" : {
+      "title" : "initiateAMajorVersionUpgradeApi",
+      "summary" : "initiateAMajorVersionUpgradeApi",
+      "product_sub_category_name" : "版本管理"
     },
     "RetrieveInstanceAutoScalingConfig" : {
       "title" : "retrieveInstanceAutoScalingConfig",
-      "summary" : "retrieveInstanceAutoScalingConfig"
+      "summary" : "retrieveInstanceAutoScalingConfig",
+      "product_sub_category_name" : "实例管理"
     },
-    "DialTestInterface" : {
-      "title" : "dialTestInterface",
-      "summary" : "dialTestInterface"
+    "SetEncryptionPolicyApi" : {
+      "title" : "setEncryptionPolicyApi",
+      "summary" : "setEncryptionPolicyApi",
+      "product_sub_category_name" : "备份管理"
     },
-    "UpdateTimeWindow" : {
-      "title" : "updateTimeWindow",
-      "summary" : "updateTimeWindow"
+    "TargetRegionMappingListApi" : {
+      "title" : "targetRegionMappingListApi",
+      "summary" : "targetRegionMappingListApi",
+      "product_sub_category_name" : "备份管理"
+    },
+    "ModifyBackupStrategy" : {
+      "title" : "modifyBackupStrategy",
+      "summary" : "modifyBackupStrategy",
+      "product_sub_category_name" : "备份管理"
+    },
+    "DeleteTheSpecifiedBackupSet" : {
+      "title" : "deleteTheSpecifiedBackupSet",
+      "summary" : "deleteTheSpecifiedBackupSet",
+      "product_sub_category_name" : "备份管理"
+    },
+    "ManuallyInitiateFullPhysicalBackup" : {
+      "title" : "manuallyInitiateFullPhysicalBackup",
+      "summary" : "manuallyInitiateFullPhysicalBackup",
+      "product_sub_category_name" : "备份管理"
+    },
+    "GetPgLogList" : {
+      "title" : "getPgLogList",
+      "summary" : "getPgLogList",
+      "product_sub_category_name" : "日志管理"
+    },
+    "RestoreTheDatabaseTableByTimePoint" : {
+      "title" : "restoreTheDatabaseTableByTimePoint",
+      "summary" : "restoreTheDatabaseTableByTimePoint",
+      "product_sub_category_name" : "备份管理"
+    },
+    "QueryBackupList" : {
+      "title" : "queryBackupList",
+      "summary" : "queryBackupList",
+      "product_sub_category_name" : "备份管理"
+    },
+    "GetPgLogDetails" : {
+      "title" : "getPgLogDetails",
+      "summary" : "getPgLogDetails",
+      "product_sub_category_name" : "日志管理"
+    },
+    "ObtainBinlogInformation" : {
+      "title" : "obtainBinlogInformation",
+      "summary" : "obtainBinlogInformation",
+      "product_sub_category_name" : "备份管理"
+    },
+    "SlowLogList" : {
+      "title" : "slowLogList",
+      "summary" : "slowLogList",
+      "product_sub_category_name" : "日志管理"
+    },
+    "QueryBackupDetails" : {
+      "title" : "queryBackupDetails",
+      "summary" : "queryBackupDetails",
+      "product_sub_category_name" : "备份管理"
+    },
+    "RetrieveTheBinlogList" : {
+      "title" : "retrieveTheBinlogList",
+      "summary" : "retrieveTheBinlogList",
+      "product_sub_category_name" : "备份管理"
+    },
+    "ErrorLogList" : {
+      "title" : "errorLogList",
+      "summary" : "errorLogList",
+      "product_sub_category_name" : "日志管理"
+    },
+    "CheckTheWhitelist" : {
+      "title" : "checkTheWhitelist",
+      "summary" : "checkTheWhitelist",
+      "product_sub_category_name" : "安全管理"
+    },
+    "ObtainSslEncryptionCertificate" : {
+      "title" : "obtainSslEncryptionCertificate",
+      "summary" : "obtainSslEncryptionCertificate",
+      "product_sub_category_name" : "安全管理"
+    },
+    "ObtainSslEncryptionInformation" : {
+      "title" : "obtainSslEncryptionInformation",
+      "summary" : "obtainSslEncryptionInformation",
+      "product_sub_category_name" : "安全管理"
+    },
+    "UpdateWhitelist" : {
+      "title" : "updateWhitelist",
+      "summary" : "updateWhitelist",
+      "product_sub_category_name" : "安全管理"
+    },
+    "CopyParameterTemplate" : {
+      "title" : "copyParameterTemplate",
+      "summary" : "copyParameterTemplate",
+      "product_sub_category_name" : "参数管理"
+    },
+    "QueryAndModifyHistory" : {
+      "title" : "queryAndModifyHistory",
+      "summary" : "queryAndModifyHistory",
+      "product_sub_category_name" : "参数管理"
+    },
+    "GetParameterTemplateDetails" : {
+      "title" : "getParameterTemplateDetails",
+      "summary" : "getParameterTemplateDetails",
+      "product_sub_category_name" : "参数管理"
+    },
+    "ModifyConfigurationParameters" : {
+      "title" : "modifyConfigurationParameters",
+      "summary" : "modifyConfigurationParameters",
+      "product_sub_category_name" : "参数管理"
+    },
+    "ModifyDescriptionInformation" : {
+      "title" : "modifyDescriptionInformation",
+      "summary" : "modifyDescriptionInformation",
+      "product_sub_category_name" : "数据库管理"
+    },
+    "ModifyDatabasePort" : {
+      "title" : "modifyDatabasePort",
+      "summary" : "modifyDatabasePort",
+      "product_sub_category_name" : "数据库管理"
+    },
+    "DeleteTheDatabase" : {
+      "title" : "deleteTheDatabase",
+      "summary" : "deleteTheDatabase",
+      "product_sub_category_name" : "数据库管理"
+    },
+    "RestoreLibraryTablesBasedOnBackupSets" : {
+      "title" : "restoreLibraryTablesBasedOnBackupSets",
+      "summary" : "restoreLibraryTablesBasedOnBackupSets",
+      "product_sub_category_name" : "备份管理"
+    },
+    "RetrieveDatabaseList" : {
+      "title" : "retrieveDatabaseList",
+      "summary" : "retrieveDatabaseList",
+      "product_sub_category_name" : "数据库管理"
+    },
+    "CreateADatabase" : {
+      "title" : "createADatabase",
+      "summary" : "createADatabase",
+      "product_sub_category_name" : "数据库管理"
     },
     "QueryTaskList" : {
       "title" : "queryTaskList",
-      "summary" : "queryTaskList"
-    },
-    "UpdateInstancePublicNetworkAccessStatus" : {
-      "title" : "updateInstancePublicNetworkAccessStatus",
-      "summary" : "updateInstancePublicNetworkAccessStatus"
-    },
-    "UpdateInstanceSynchronizationMode" : {
-      "title" : "updateInstanceSynchronizationMode",
-      "summary" : "updateInstanceSynchronizationMode"
+      "summary" : "queryTaskList",
+      "product_sub_category_name" : "任务管理"
     },
     "UpdateInstanceName" : {
       "title" : "updateInstanceName",
-      "summary" : "updateInstanceName"
+      "summary" : "updateInstanceName",
+      "product_sub_category_name" : "实例管理"
     },
     "RestartTheInstance" : {
       "title" : "restartTheInstance",
-      "summary" : "restartTheInstance"
+      "summary" : "restartTheInstance",
+      "product_sub_category_name" : "实例管理"
     },
     "UpdateAutomaticStorageExpansionConfiguration" : {
       "title" : "updateAutomaticStorageExpansionConfiguration",
-      "summary" : "updateAutomaticStorageExpansionConfiguration"
+      "summary" : "updateAutomaticStorageExpansionConfiguration",
+      "product_sub_category_name" : "实例管理"
     },
     "TransformationExample" : {
       "title" : "transformationExample",
-      "summary" : "transformationExample"
+      "summary" : "transformationExample",
+      "product_sub_category_name" : "实例管理"
+    },
+    "BindingTags" : {
+      "title" : "bindingTags",
+      "summary" : "bindingTags",
+      "product_sub_category_name" : "实例管理"
+    },
+    "RenewalExample" : {
+      "title" : "renewalExample",
+      "summary" : "renewalExample",
+      "product_sub_category_name" : "实例管理"
+    },
+    "QueryTheListOfAvailableZones" : {
+      "title" : "queryTheListOfAvailableZones",
+      "summary" : "queryTheListOfAvailableZones",
+      "product_sub_category_name" : "实例管理"
+    },
+    "InstanceEnablesAutomaticRenewal" : {
+      "title" : "instanceEnablesAutomaticRenewal",
+      "summary" : "instanceEnablesAutomaticRenewal",
+      "product_sub_category_name" : "实例管理"
+    },
+    "QuerySubnetList" : {
+      "title" : "querySubnetList",
+      "summary" : "querySubnetList",
+      "product_sub_category_name" : "实例管理"
+    },
+    "ClusterStatusCheck" : {
+      "title" : "clusterStatusCheck",
+      "summary" : "clusterStatusCheck",
+      "product_sub_category_name" : "实例管理"
+    },
+    "BatchConfigurationOfInstances" : {
+      "title" : "batchConfigurationOfInstances",
+      "summary" : "batchConfigurationOfInstances",
+      "product_sub_category_name" : "实例管理"
+    },
+    "ReleaseInstance" : {
+      "title" : "releaseInstance",
+      "summary" : "releaseInstance",
+      "product_sub_category_name" : "实例管理"
+    },
+    "CreateReadOnlyInstance" : {
+      "title" : "createReadOnlyInstance",
+      "summary" : "createReadOnlyInstance",
+      "product_sub_category_name" : "实例管理"
+    },
+    "CreateAProxyInstance" : {
+      "title" : "createAProxyInstance",
+      "summary" : "createAProxyInstance",
+      "product_sub_category_name" : "实例管理"
+    },
+    "CreateAPrimaryInstance" : {
+      "title" : "createAPrimaryInstance",
+      "summary" : "createAPrimaryInstance",
+      "product_sub_category_name" : "实例管理"
+    },
+    "DoesTheInstanceSupportEnablingAutomaticExpansion" : {
+      "title" : "doesTheInstanceSupportEnablingAutomaticExpansion",
+      "summary" : "doesTheInstanceSupportEnablingAutomaticExpansion",
+      "product_sub_category_name" : "实例管理"
+    },
+    "CreateReadOnlyGroup" : {
+      "title" : "createReadOnlyGroup",
+      "summary" : "createReadOnlyGroup",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "UpdateInstanceConnectionInformation" : {
+      "title" : "updateInstanceConnectionInformation",
+      "summary" : "updateInstanceConnectionInformation",
+      "product_sub_category_name" : "实例管理"
+    },
+    "QueryReadOnlyGroupDetails" : {
+      "title" : "queryReadOnlyGroupDetails",
+      "summary" : "queryReadOnlyGroupDetails",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "DialTestInterface" : {
+      "title" : "dialTestInterface",
+      "summary" : "dialTestInterface",
+      "product_sub_category_name" : "实例管理"
+    },
+    "UpdateTimeWindow" : {
+      "title" : "updateTimeWindow",
+      "summary" : "updateTimeWindow",
+      "product_sub_category_name" : "实例管理"
+    },
+    "QueryTheDetailsOfTheSpecifiedInstance" : {
+      "title" : "queryTheDetailsOfTheSpecifiedInstance",
+      "summary" : "queryTheDetailsOfTheSpecifiedInstance",
+      "product_sub_category_name" : "实例管理"
+    },
+    "UpdateInstancePublicNetworkAccessStatus" : {
+      "title" : "updateInstancePublicNetworkAccessStatus",
+      "summary" : "updateInstancePublicNetworkAccessStatus",
+      "product_sub_category_name" : "实例管理"
+    },
+    "QueryInstanceList" : {
+      "title" : "queryInstanceList",
+      "summary" : "queryInstanceList",
+      "product_sub_category_name" : "实例管理"
+    },
+    "ListAssociatedReadOnlyGroups" : {
+      "title" : "listAssociatedReadOnlyGroups",
+      "summary" : "listAssociatedReadOnlyGroups",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "UpdateInstanceSynchronizationMode" : {
+      "title" : "updateInstanceSynchronizationMode",
+      "summary" : "updateInstanceSynchronizationMode",
+      "product_sub_category_name" : "实例管理"
+    },
+    "AddAccountApiAtTableGranularity" : {
+      "title" : "addAccountApiAtTableGranularity",
+      "summary" : "addAccountApiAtTableGranularity",
+      "product_sub_category_name" : "账号管理"
     }
   }
 }

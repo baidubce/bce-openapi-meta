@@ -1,0 +1,6 @@
+{
+  "MinorVersionPreCheck" : {
+    "leaderId" : "主地域的主实例ID",
+    "followerId" : "从地域的主实例ID"
+  }
+}

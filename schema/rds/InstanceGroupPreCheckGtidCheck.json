@@ -1,0 +1,20 @@
+{
+  "name" : "InstanceGroupPreCheckGtidCheck",
+  "method" : "POST",
+  "uri" : "/v{version}/instance/group/checkGtid",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.InstanceGroupPreCheckGtidCheck.instanceId"
+  } ],
+  "desc_key" : "rds.InstanceGroupPreCheckGtidCheck.desc"
+}

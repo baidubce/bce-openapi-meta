@@ -1,0 +1,7 @@
+{
+  "CopyParameterTemplate" : {
+    "name" : "The name of the copied template.",
+    "desc" : "The description of the copied template.",
+    "templateId" : "The ID of the copied template."
+  }
+}

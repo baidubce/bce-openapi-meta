@@ -1,0 +1,13 @@
+{
+  "name" : "TargetRegionMappingListApi",
+  "method" : "GET",
+  "uri" : "/v1/instance/{instanceId}/backup/target/region",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.TargetRegionMappingListApi.instanceId"
+  } ],
+  "desc_key" : "rds.TargetRegionMappingListApi.desc"
+}

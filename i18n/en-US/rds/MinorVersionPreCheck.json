@@ -1,0 +1,6 @@
+{
+  "MinorVersionPreCheck" : {
+    "leaderId" : "Primary instance ID of the primary region",
+    "followerId" : "Primary instance ID of the follower region"
+  }
+}

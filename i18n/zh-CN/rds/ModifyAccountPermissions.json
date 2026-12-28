@@ -1,0 +1,9 @@
+{
+  "ModifyAccountPermissions" : {
+    "instanceId" : "指定实例ID",
+    "accountName" : "账号名称",
+    "databasePrivileges" : "具体的数据库权，为具体的一个库添加权限。MySQL和SQL Server实例可设置此项。",
+    "databasePrivileges.dbName" : "数据库名称",
+    "databasePrivileges.authType" : "授权类型。ReadOnly：只读，ReadWrite：读写"
+  }
+}

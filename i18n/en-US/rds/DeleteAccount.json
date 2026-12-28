@@ -1,0 +1,6 @@
+{
+  "DeleteAccount" : {
+    "instanceId" : "Specified instance ID",
+    "accountName" : "Account name"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "RestoreLibraryTablesBasedOnBackupSets" : {
+    "instanceId" : "Instance ID",
+    "sourceInstanceId" : "Source instance ID. Same as the URL parameter instanceId and can be omitted",
+    "targetInstanceId" : "ID of the target instance to restore to. If omitted, the restore defaults to the original instance",
+    "snapshotId" : "Backup ID",
+    "data" : "Data information to restore",
+    "data.dbName" : "Name of the database to restore",
+    "data.newDbname" : "Name of the database after restore. When restoring to the original instance, dbName and newDbname must differ. When restoring to a specified instance, dbName and newDbname may be the same",
+    "data.restoreMode" : "Restore mode, either database or table",
+    "data.tables" : "Collection of table objects. Required when restoreMode is table; optional when the restore target is a database",
+    "dbName" : "Name of the database to restore",
+    "newDbname" : "Name of the database after restore. When restoring to the original instance, dbName and newDbname must differ. When restoring to a specified instance, dbName and newDbname may be the same",
+    "restoreMode" : "Restore mode, either database or table",
+    "tables" : "Collection of table objects. Required when restoreMode is table; optional when the restore target is a database",
+    "tables.tableName" : "Name of the table to restore",
+    "tables.newTablename" : "Name of the table after restore",
+    "tableName" : "Name of the table to restore",
+    "newTablename" : "Name of the table after restore"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name" : "GetTheListOfAvailableZones",
+  "method" : "GET",
+  "uri" : "/v{version}/zone",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  } ],
+  "desc_key" : "rds.GetTheListOfAvailableZones.desc"
+}

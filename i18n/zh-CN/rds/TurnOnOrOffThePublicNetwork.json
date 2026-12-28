@@ -1,0 +1,7 @@
+{
+  "TurnOnOrOffThePublicNetwork" : {
+    "sourceAppId" : "指定实例ID",
+    "roGroupId" : "只读组ID",
+    "publiclyAccessible" : "是否开启状态，true：开启，false：关闭"
+  }
+}

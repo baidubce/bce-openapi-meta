@@ -1,0 +1,21 @@
+{
+  "RestoreLibraryTablesBasedOnBackupSets" : {
+    "instanceId" : "实例ID",
+    "sourceInstanceId" : "源实例ID,与URL参数instanceId一样，可以不写",
+    "targetInstanceId" : "恢复指定的实例ID，忽略此参数默认恢复到原实例",
+    "snapshotId" : "备份 ID",
+    "data" : "要恢复的数据信息",
+    "data.dbName" : "需要恢复的库名称",
+    "data.newDbname" : "恢复后库名称。恢复至原实例时，dbName和newDbname不一样。恢复至指定实例时，dbName和newDbname可以一样",
+    "data.restoreMode" : "恢复模式，database（数据库），table（表）任选其一",
+    "data.tables" : "表的对象集合，当restoreMode为table必填项，恢复目标实例 为database必项为非填项",
+    "dbName" : "需要恢复的库名称",
+    "newDbname" : "恢复后库名称。恢复至原实例时，dbName和newDbname不一样。恢复至指定实例时，dbName和newDbname可以一样",
+    "restoreMode" : "恢复模式，database（数据库），table（表）任选其一",
+    "tables" : "表的对象集合，当restoreMode为table必填项，恢复目标实例 为database必项为非填项",
+    "tables.tableName" : "需要恢复的表名",
+    "tables.newTablename" : "恢复后表名",
+    "tableName" : "需要恢复的表名",
+    "newTablename" : "恢复后表名"
+  }
+}

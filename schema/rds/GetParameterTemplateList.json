@@ -1,0 +1,44 @@
+{
+  "name" : "GetParameterTemplateList",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/paraTemplate",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "rds.GetParameterTemplateList.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "rds.GetParameterTemplateList.pageSize"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.GetParameterTemplateList.type"
+  }, {
+    "name" : "dbType",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.GetParameterTemplateList.dbType"
+  }, {
+    "name" : "dbVersion",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.GetParameterTemplateList.dbVersion"
+  } ],
+  "desc_key" : "rds.GetParameterTemplateList.desc"
+}

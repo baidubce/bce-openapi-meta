@@ -1,0 +1,26 @@
+{
+  "name" : "QueryParameterList",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/{instanceId}/parameter",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.QueryParameterList.instanceId"
+  }, {
+    "name" : "keyword",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.QueryParameterList.keyword"
+  } ],
+  "desc_key" : "rds.QueryParameterList.desc"
+}

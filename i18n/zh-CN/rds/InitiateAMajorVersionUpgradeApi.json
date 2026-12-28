@@ -1,0 +1,7 @@
+{
+  "InitiateAMajorVersionUpgradeApi" : {
+    "instanceId" : "实例ID",
+    "targetMajorVersion" : "目标大版本",
+    "effectiveTime" : "任务类型， immediate - 立即升级 timewindow - 时间窗口"
+  }
+}

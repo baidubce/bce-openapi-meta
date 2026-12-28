@@ -1,0 +1,9 @@
+{
+  "GetParameterTemplateList" : {
+    "pageNo" : "页号。",
+    "pageSize" : "页的大小。",
+    "type" : "模板类型，支持user/system，不传默认为user。user：返回自定义参数列表；system：返回系统参数列表。",
+    "dbType" : "数据库类型。",
+    "dbVersion" : "数据库版本。"
+  }
+}

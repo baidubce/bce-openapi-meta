@@ -1,0 +1,7 @@
+{
+  "ModifyDescriptionInformation" : {
+    "instanceId" : "实例ID",
+    "dbName" : "数据库名称",
+    "remark" : "描述信息"
+  }
+}

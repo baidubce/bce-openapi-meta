@@ -1,0 +1,95 @@
+{
+  "name" : "ModifyConnectionInformation",
+  "method" : "PUT",
+  "uri" : "/v{version}/rds/{sourceAppId}/rogroup/{roGroupId}/updateEndpoint",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "sourceAppId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ModifyConnectionInformation.sourceAppId"
+  }, {
+    "name" : "roGroupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ModifyConnectionInformation.roGroupId"
+  }, {
+    "name" : "roGroupName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyConnectionInformation.roGroupName"
+  }, {
+    "name" : "endpoint",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyConnectionInformation.endpoint",
+    "sub_parameters" : [ {
+      "name" : "port",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "rds.ModifyConnectionInformation.endpoint.port"
+    }, {
+      "name" : "vnetIp",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ModifyConnectionInformation.endpoint.vnetIp"
+    }, {
+      "name" : "inetIp",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ModifyConnectionInformation.endpoint.inetIp"
+    }, {
+      "name" : "address",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ModifyConnectionInformation.endpoint.address"
+    } ]
+  }, {
+    "name" : "leastAppAmount",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyConnectionInformation.leastAppAmount"
+  }, {
+    "name" : "delayThreshold",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyConnectionInformation.delayThreshold"
+  }, {
+    "name" : "port",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyConnectionInformation.port"
+  }, {
+    "name" : "vnetIp",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyConnectionInformation.vnetIp"
+  }, {
+    "name" : "inetIp",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyConnectionInformation.inetIp"
+  }, {
+    "name" : "address",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyConnectionInformation.address"
+  } ],
+  "desc_key" : "rds.ModifyConnectionInformation.desc"
+}

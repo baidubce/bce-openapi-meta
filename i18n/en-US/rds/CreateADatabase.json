@@ -1,0 +1,14 @@
+{
+  "CreateADatabase" : {
+    "instanceId" : "Specify the instance ID",
+    "characterSetName" : "Character sets supported by PostgreSQL (UTF8, LATIN1, SQL_ASCII); character sets supported by SQL Server (Chinese_PRC_CI_AS, Chinese_PRC_CS_AS, SQL_Latin1_General_CP1_CI_AS, SQL_Latin1_General_CP1_CS_AS, Chinese_PRC_BIN)",
+    "dbName" : "Database name, composed of Chinese characters, Korean characters, letters, periods, and underscores; must start with a Chinese character, Korean character, or letter and end with a Chinese character, Korean character, letter, or digit; 2-64 characters supported",
+    "remark" : "Remarks",
+    "accountPrivileges" : "Account privileges, composed of AccountPrivilege objects",
+    "accountPrivileges.accountName" : "Account name",
+    "accountPrivileges.authType" : "Authorization type. ReadOnly: read-only; ReadWrite: read-write",
+    "ctype" : "Character classification: required for PostgreSQL databases and optional for other databases; when characterSetName is utf-8, set to zh_CN.utf-8; when it is LATIN1, set to en_US; when it is SQL_ASCII, set to C",
+    "collate" : "Collation: required for PostgreSQL databases and optional for other databases; when characterSetName is utf-8, set to zh_CN.utf-8; when it is LATIN1, set to en_US; when it is SQL_ASCII, set to C",
+    "owner" : "Authorized account"
+  }
+}

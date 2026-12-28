@@ -1,0 +1,53 @@
+{
+  "name" : "ModifyConfigurationParameters",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{instanceId}/parameter",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ModifyConfigurationParameters.instanceId"
+  }, {
+    "name" : "effectiveTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyConfigurationParameters.effectiveTime"
+  }, {
+    "name" : "parameters",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyConfigurationParameters.parameters",
+    "sub_parameters" : [ {
+      "name" : "name",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ModifyConfigurationParameters.parameters.name"
+    }, {
+      "name" : "value",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ModifyConfigurationParameters.parameters.value"
+    }, {
+      "name" : "applyMethod",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ModifyConfigurationParameters.parameters.applyMethod"
+    }, {
+      "name" : "etag",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ModifyConfigurationParameters.parameters.etag"
+    } ]
+  } ],
+  "desc_key" : "rds.ModifyConfigurationParameters.desc"
+}

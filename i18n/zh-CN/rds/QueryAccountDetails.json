@@ -1,0 +1,6 @@
+{
+  "QueryAccountDetails" : {
+    "instanceId" : "实例ID",
+    "accountName" : "账号名"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name" : "ObtainSslEncryptionCertificate",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/ssl/static/ca",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  } ],
+  "desc_key" : "rds.ObtainSslEncryptionCertificate.desc"
+}

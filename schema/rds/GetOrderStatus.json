@@ -1,0 +1,20 @@
+{
+  "name" : "GetOrderStatus",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/order/{orderId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "orderId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.GetOrderStatus.orderId"
+  } ],
+  "desc_key" : "rds.GetOrderStatus.desc"
+}

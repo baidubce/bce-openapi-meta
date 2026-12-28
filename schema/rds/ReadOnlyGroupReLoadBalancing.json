@@ -1,0 +1,26 @@
+{
+  "name" : "ReadOnlyGroupReLoadBalancing",
+  "method" : "PUT",
+  "uri" : "/v{version}/rds/{sourceAppId}/rogroup/{roGroupId}/reload",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "sourceAppId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ReadOnlyGroupReLoadBalancing.sourceAppId"
+  }, {
+    "name" : "roGroupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ReadOnlyGroupReLoadBalancing.roGroupId"
+  } ],
+  "desc_key" : "rds.ReadOnlyGroupReLoadBalancing.desc"
+}

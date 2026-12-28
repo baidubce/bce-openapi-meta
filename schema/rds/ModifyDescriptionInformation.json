@@ -1,0 +1,32 @@
+{
+  "name" : "ModifyDescriptionInformation",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{instanceId}/databases/{dbName}/remark",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ModifyDescriptionInformation.instanceId"
+  }, {
+    "name" : "dbName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ModifyDescriptionInformation.dbName"
+  }, {
+    "name" : "remark",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyDescriptionInformation.remark"
+  } ],
+  "desc_key" : "rds.ModifyDescriptionInformation.desc"
+}

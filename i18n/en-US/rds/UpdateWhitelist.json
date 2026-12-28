@@ -1,0 +1,8 @@
+{
+  "UpdateWhitelist" : {
+    "instanceId" : "Instance ID",
+    "action" : "Action type. Required when version is 2. Values: update (update the specified whitelist group), create (create the specified whitelist group), delete (delete the specified whitelist group)",
+    "securityIps" : "Whitelist IP list",
+    "tag" : "Specified whitelist group name. Required when version is 2"
+  }
+}

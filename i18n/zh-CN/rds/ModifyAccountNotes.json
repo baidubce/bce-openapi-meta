@@ -1,0 +1,7 @@
+{
+  "ModifyAccountNotes" : {
+    "instanceId" : "指定实例ID",
+    "accountName" : "账号名称",
+    "remark" : "账号的描述信息"
+  }
+}

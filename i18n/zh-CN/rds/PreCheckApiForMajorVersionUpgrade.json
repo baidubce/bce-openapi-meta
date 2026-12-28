@@ -1,0 +1,6 @@
+{
+  "PreCheckApiForMajorVersionUpgrade" : {
+    "instanceId" : "实例ID",
+    "checkType" : "检查类型 ，枚举值为以下情况。**返回值包含（yes/no）** tdeStatus - 检查实例是否开启TDE sysdb - 检查实例是否存在sys库 gtid - 检查实例是否开启GTID noninnodb - 检查实例是否存在非InnoDB表 fts - 检查实例数据库是否有Fts索引 event - 检查实例数据库是否有event trigger - 检查实例数据库是否有trigger"
+  }
+}

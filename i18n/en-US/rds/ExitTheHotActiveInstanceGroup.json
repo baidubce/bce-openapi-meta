@@ -1,0 +1,6 @@
+{
+  "ExitTheHotActiveInstanceGroup" : {
+    "groupId" : "Hot active instance group ID",
+    "instanceId" : "Instance ID"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "ErrorLogList" : {
+    "instanceId" : "Instance ID",
+    "datetime" : "UTC datetime (for example, to query logs for 2023-07-28, set this parameter to 2023-07-28 16:43:39)"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name" : "SetEncryptionPolicyApi",
+  "method" : "PUT",
+  "uri" : "/v1/instance/{instanceId}?updateEncryptPolicy",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.SetEncryptionPolicyApi.instanceId"
+  }, {
+    "name" : "backupPolicy",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.SetEncryptionPolicyApi.backupPolicy",
+    "sub_parameters" : [ {
+      "name" : "encryptStrategy",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "rds.SetEncryptionPolicyApi.backupPolicy.encryptStrategy",
+      "sub_parameters" : [ {
+        "name" : "encryptEnable",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "rds.SetEncryptionPolicyApi.backupPolicy.encryptStrategy.encryptEnable"
+      }, {
+        "name" : "keyManagementType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rds.SetEncryptionPolicyApi.backupPolicy.encryptStrategy.keyManagementType"
+      }, {
+        "name" : "keyManagementServiceName",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rds.SetEncryptionPolicyApi.backupPolicy.encryptStrategy.keyManagementServiceName"
+      }, {
+        "name" : "secretKeyID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rds.SetEncryptionPolicyApi.backupPolicy.encryptStrategy.secretKeyID"
+      } ]
+    } ]
+  } ],
+  "desc_key" : "rds.SetEncryptionPolicyApi.desc"
+}

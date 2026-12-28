@@ -1,0 +1,7 @@
+{
+  "InitiateAMajorVersionUpgradeApi" : {
+    "instanceId" : "Instance ID",
+    "targetMajorVersion" : "Target major version",
+    "effectiveTime" : "Task type, immediate - upgrade immediately, timewindow - time window"
+  }
+}

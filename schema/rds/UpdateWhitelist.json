@@ -1,0 +1,38 @@
+{
+  "name" : "UpdateWhitelist",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{instanceId}/securityIp",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.UpdateWhitelist.instanceId"
+  }, {
+    "name" : "action",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.UpdateWhitelist.action"
+  }, {
+    "name" : "securityIps",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.UpdateWhitelist.securityIps"
+  }, {
+    "name" : "tag",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.UpdateWhitelist.tag"
+  } ],
+  "desc_key" : "rds.UpdateWhitelist.desc"
+}

@@ -1,0 +1,6 @@
+{
+  "GetSubnetList" : {
+    "vpcId" : "ID of the VPC it belongs to",
+    "zoneName" : "Name of the availability zone it belongs to"
+  }
+}

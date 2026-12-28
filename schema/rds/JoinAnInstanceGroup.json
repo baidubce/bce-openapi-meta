@@ -1,0 +1,26 @@
+{
+  "name" : "JoinAnInstanceGroup",
+  "method" : "POST",
+  "uri" : "/v{version}/instance/group/{groupId}/instance",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "groupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.JoinAnInstanceGroup.groupId"
+  }, {
+    "name" : "followerId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.JoinAnInstanceGroup.followerId"
+  } ],
+  "desc_key" : "rds.JoinAnInstanceGroup.desc"
+}

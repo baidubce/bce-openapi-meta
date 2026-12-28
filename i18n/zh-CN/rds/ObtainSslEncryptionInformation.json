@@ -1,0 +1,5 @@
+{
+  "ObtainSslEncryptionInformation" : {
+    "instanceId" : "实例 ID (长实例ID，短实例ID不可用）"
+  }
+}

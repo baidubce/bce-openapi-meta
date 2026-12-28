@@ -1,0 +1,5 @@
+{
+  "DeleteHotActiveInstanceGroup" : {
+    "groupId" : "实例组ID"
+  }
+}

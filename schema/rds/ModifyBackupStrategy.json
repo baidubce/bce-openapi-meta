@@ -1,0 +1,104 @@
+{
+  "name" : "ModifyBackupStrategy",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{instanceId}?modifyBackupPolicy",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ModifyBackupStrategy.instanceId"
+  }, {
+    "name" : "backupDays",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.backupDays"
+  }, {
+    "name" : "backupTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.backupTime"
+  }, {
+    "name" : "persistent",
+    "type" : "Boolean",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.persistent"
+  }, {
+    "name" : "expireInDays",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.expireInDays"
+  }, {
+    "name" : "logBackupRetainDays",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.logBackupRetainDays"
+  }, {
+    "name" : "dataBackupType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.dataBackupType"
+  }, {
+    "name" : "incrementalDataBackupEnable",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.incrementalDataBackupEnable"
+  }, {
+    "name" : "incrementalDataBackupInterval",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.incrementalDataBackupInterval"
+  }, {
+    "name" : "latestDataBackupRetainDays",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.latestDataBackupRetainDays"
+  }, {
+    "name" : "retentionPeriod",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.retentionPeriod"
+  }, {
+    "name" : "timeUnit",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.timeUnit"
+  }, {
+    "name" : "dataBackupCopyEnable",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.dataBackupCopyEnable"
+  }, {
+    "name" : "dataBackupCopyStoragesRegions",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.dataBackupCopyStoragesRegions"
+  }, {
+    "name" : "dataBackupCopyRetainDays",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyBackupStrategy.dataBackupCopyRetainDays"
+  } ],
+  "desc_key" : "rds.ModifyBackupStrategy.desc"
+}

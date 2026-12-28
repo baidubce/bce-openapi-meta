@@ -1,0 +1,11 @@
+{
+  "ExampleGroupList" : {
+    "manner" : "默认为page",
+    "order" : "排序规则：asc(升序)/desc（降序）",
+    "orderBy" : "排序字段，例如name",
+    "pageNo" : "当前页",
+    "pageSize" : "每页的数量",
+    "filterMapStr" : "筛选符合当前字符串json，从groupId、groupName、instanceStatus 三个字段筛选数据  filter\\_map\\_str = \"{\"groupId\":\"rdcqzga9i4s\"}\" filter\\_map\\_str = \"{\"groupName\":\"acount-test\"}\" filter\\_map\\_str = \"{\"instanceStatus\":\"topoModifying\"}\"",
+    "daysToExpiration" : "截止日期， 默认为-1"
+  }
+}

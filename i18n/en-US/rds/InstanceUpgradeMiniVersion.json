@@ -1,0 +1,7 @@
+{
+  "InstanceUpgradeMiniVersion" : {
+    "instanceId" : "Instance ID",
+    "targetMinorVersion" : "The target minor version to upgrade to. This value can be obtained from the list of minor versions available for upgrade for the current instance",
+    "effectiveTime" : "The switch time for the minor version upgrade. Supports \"immediate\" and \"timewindow\", defaults to \"immediate\". \"immediate\" means switch immediately, \"timewindow\" means switch within a time window"
+  }
+}

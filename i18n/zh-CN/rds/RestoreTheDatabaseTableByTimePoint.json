@@ -1,0 +1,21 @@
+{
+  "RestoreTheDatabaseTableByTimePoint" : {
+    "instanceId" : "实例ID",
+    "sourceInstanceId" : "与instanceId是一样的，此项不用填写",
+    "targetInstanceId" : "要恢复的实例ID。 恢复到指定实例时，必填，值为指定的实例ID，如果恢复到原有实例，可以不写",
+    "datetime" : "备份时间点",
+    "data" : "要恢复的数据信息",
+    "data.dbName" : "需要恢复的库名称",
+    "data.newDbname" : "恢复后库名称。恢复至原实例时，dbName和newDbname不一样。恢复至指定实例时，dbName和newDbname可以一样",
+    "data.restoreMode" : "恢复模式，database（数据库），table（表）任选其一",
+    "data.tables" : "表的对象集合，当restoreMode为table必填项，恢复目标实例为database时为非必填项",
+    "dbName" : "需要恢复的库名称",
+    "newDbname" : "恢复后库名称。恢复至原实例时，dbName和newDbname不一样。恢复至指定实例时，dbName和newDbname可以一样",
+    "restoreMode" : "恢复模式，database（数据库），table（表）任选其一",
+    "tables" : "表的对象集合，当restoreMode为table必填项，恢复目标实例 为database必项为非填项",
+    "tables.tableName" : "需要恢复的表名",
+    "tables.newTablename" : "恢复后表名",
+    "tableName" : "需要恢复的表名",
+    "newTablename" : "恢复后表名"
+  }
+}

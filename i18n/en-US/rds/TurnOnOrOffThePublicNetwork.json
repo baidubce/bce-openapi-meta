@@ -1,0 +1,7 @@
+{
+  "TurnOnOrOffThePublicNetwork" : {
+    "sourceAppId" : "Specifies the instance ID",
+    "roGroupId" : "Read-only group ID",
+    "publiclyAccessible" : "Whether it is enabled; true: enabled, false: disabled"
+  }
+}

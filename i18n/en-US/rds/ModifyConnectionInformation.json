@@ -1,0 +1,18 @@
+{
+  "ModifyConnectionInformation" : {
+    "sourceAppId" : "Specifies the instance ID",
+    "roGroupId" : "Read-only group ID",
+    "roGroupName" : "Read-only group name",
+    "endpoint" : "Connection information",
+    "endpoint.port" : "Port range: 1024 - 65535",
+    "endpoint.vnetIp" : "Private IP",
+    "endpoint.inetIp" : "Public IP",
+    "endpoint.address" : "address consists of lowercase letters, digits, or hyphens, starts with a lowercase letter, is 3-30 characters long, and excludes the suffix",
+    "leastAppAmount" : "Minimum number of instances to retain in the group, an integer from 0 to 5. Default is 1",
+    "delayThreshold" : "Delay threshold, an integer greater than or equal to 0. Default is 10",
+    "port" : "Port range: 1024 - 65535",
+    "vnetIp" : "Private IP",
+    "inetIp" : "Public IP",
+    "address" : "address consists of lowercase letters, digits, or hyphens, starts with a lowercase letter, is 3-30 characters long, and excludes the suffix"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "PreCheckApiForMajorVersionUpgrade" : {
+    "instanceId" : "Instance ID",
+    "checkType" : "Check type. The enumeration values are as follows. The return value includes (yes/no). tdeStatus - Check whether TDE is enabled for the instance. sysdb - Check whether the instance has a sys database. gtid - Check whether GTID is enabled for the instance. noninnodb - Check whether the instance has non-InnoDB tables. fts - Check whether the instance database has FTS indexes. event - Check whether the instance database has events. trigger - Check whether the instance database has triggers."
+  }
+}

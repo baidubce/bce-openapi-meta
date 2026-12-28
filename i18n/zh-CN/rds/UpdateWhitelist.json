@@ -1,0 +1,8 @@
+{
+  "UpdateWhitelist" : {
+    "instanceId" : "实例 ID",
+    "action" : "操作类型，当 version 取值为2时，必填。取值有三种，分别为：update（更新指定的白名单分组信息）、create（创建指定的白名单分组信息）、delete（删除指定的白名单分组信息）",
+    "securityIps" : "白名单IP列表",
+    "tag" : "指定的白名单分组名称，当 version 取值为2时，必填"
+  }
+}

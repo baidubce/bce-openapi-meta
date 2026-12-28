@@ -1,0 +1,56 @@
+{
+  "name" : "ExampleGroupList",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/group",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "manner",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "rds.ExampleGroupList.manner"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.ExampleGroupList.order"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.ExampleGroupList.orderBy"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.ExampleGroupList.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.ExampleGroupList.pageSize"
+  }, {
+    "name" : "filterMapStr",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.ExampleGroupList.filterMapStr"
+  }, {
+    "name" : "daysToExpiration",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.ExampleGroupList.daysToExpiration"
+  } ],
+  "desc_key" : "rds.ExampleGroupList.desc"
+}

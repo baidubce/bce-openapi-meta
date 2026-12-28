@@ -1,0 +1,8 @@
+{
+  "ForceSwitchingOfHotActiveInstanceGroups" : {
+    "groupId" : "实例组ID",
+    "leaderId" : "实例组中要切换为主角色的实例ID",
+    "force" : "0 - 非故障（非故障状态时使用）1 - 故障",
+    "maxBehind" : "最大允许备库Behind\\_Master值（0 表示要求备库和故障主库数据完全一致，建议业务从0开始逐步增加，直至最大容忍值，force=0时，该参数不生效 ）"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "QueryReadOnlyGroupDetails" : {
+    "sourceAppId" : "指定实例ID",
+    "roGroupId" : "只读组ID"
+  }
+}

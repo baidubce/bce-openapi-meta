@@ -1,0 +1,17 @@
+{
+  "ReadOnlyInstanceAddedToReadOnlyGroup" : {
+    "sourceAppId" : "指定实例Id",
+    "roGroupId" : "只读组Id",
+    "readReplicaList" : "要加入的只读实例列表 其中readReplica字段： 1）appId String 只读实例ID 2）weight Int 权重",
+    "readReplicaList.appId" : "只读实例短ID",
+    "readReplicaList.appName" : "只读实例名称",
+    "readReplicaList.weight" : "权重",
+    "readReplicaList.roGroupId" : "只读组ID",
+    "readReplicaList.sourceAppId" : "资源ID",
+    "readReplicaList.status" : "只读组实例状态：joining(正在加入RO组), online(已加入RO组), leaving(正在离开RO组), offline(已离开RO组), weightUpdating(在更新权重),delay\\_offline(正在更新权重)，这里是只读组加入所以设置为online",
+    "readReplicaList.createTime" : "创建时间 格式：年-月-日 时:分:秒",
+    "readReplicaList.updateTime" : "更新时间 格式：年-月-日 时:分:秒",
+    "readReplicaList.appStatus" : "只读实例状态，参见实例状态表， 这里因为是加入只读组状态设置为 available",
+    "readReplicaList.appIdShort" : "只读实例短ID"
+  }
+}

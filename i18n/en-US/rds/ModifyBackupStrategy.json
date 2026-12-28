@@ -1,0 +1,19 @@
+{
+  "ModifyBackupStrategy" : {
+    "instanceId" : "Specifies the instance ID",
+    "backupDays" : "Backup days separated by English half-width commas, with Sunday as the first day; values start at 0, e.g. \"0,1,2,3,5,6\"",
+    "backupTime" : "Backup start time in UTC",
+    "persistent" : "Whether to enable backup data persistence",
+    "expireInDays" : "Data backup retention period in days, range 1-730; 0 or empty if not enabled",
+    "logBackupRetainDays" : "Log backup retention period in days, range 1-730; 0 or empty if not enabled",
+    "dataBackupType" : "Type: physical or snapshot, MySQL only",
+    "incrementalDataBackupEnable" : "Whether to enable high-frequency backup, defaults to false",
+    "incrementalDataBackupInterval" : "Incremental data backup interval in seconds, minimum granularity of one hour; required when high-frequency backup is enabled, value must be divisible by 3600",
+    "latestDataBackupRetainDays" : "Retention days for the latest data backup after instance deletion, in days; defaults to 0 if not provided",
+    "retentionPeriod" : "Incremental backup retention period",
+    "timeUnit" : "Time unit for the incremental backup retention policy: week or month, defaults to week",
+    "dataBackupCopyEnable" : "Whether to enable cross-region backup, defaults to false",
+    "dataBackupCopyStoragesRegions" : "List of regions supported for cross-region backup; currently only one region is supported, if multiple are specified the first is used. Allowed values include: [\"bj\",\"gz\",\"bd\",\"su\",\"hkg\",\"fwh\",\"yq\",\"cd\",\"nj\"]",
+    "dataBackupCopyRetainDays" : "Cross-region backup retention period, range 1-730 days"
+  }
+}

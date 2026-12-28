@@ -1,0 +1,32 @@
+{
+  "name" : "InitiateAMajorVersionUpgradeApi",
+  "method" : "PUT",
+  "uri" : "/v{version}/rds/instance/{instanceId}?upgradeMajorVersion",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.InitiateAMajorVersionUpgradeApi.instanceId"
+  }, {
+    "name" : "targetMajorVersion",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.InitiateAMajorVersionUpgradeApi.targetMajorVersion"
+  }, {
+    "name" : "effectiveTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.InitiateAMajorVersionUpgradeApi.effectiveTime"
+  } ],
+  "desc_key" : "rds.InitiateAMajorVersionUpgradeApi.desc"
+}

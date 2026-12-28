@@ -1,0 +1,17 @@
+{
+  "ReadOnlyInstanceAddedToReadOnlyGroup" : {
+    "sourceAppId" : "Specified instance ID",
+    "roGroupId" : "Read-only group ID",
+    "readReplicaList" : "List of read-only replicas to add, where the readReplica field contains: 1) appId String: read-only replica ID; 2) weight Int: weight",
+    "readReplicaList.appId" : "Read-only replica short ID",
+    "readReplicaList.appName" : "Read-only replica name",
+    "readReplicaList.weight" : "Weight",
+    "readReplicaList.roGroupId" : "Read-only group ID",
+    "readReplicaList.sourceAppId" : "Resource ID",
+    "readReplicaList.status" : "Read-only group instance status: joining (joining RO group), online (joined RO group), leaving (leaving RO group), offline (left RO group), weightUpdating (updating weight), delay_offline (updating weight). Set to online here because the instance is being added to a read-only group.",
+    "readReplicaList.createTime" : "Creation time, format: yyyy-MM-dd HH:mm:ss",
+    "readReplicaList.updateTime" : "Update time, format: yyyy-MM-dd HH:mm:ss",
+    "readReplicaList.appStatus" : "Read-only replica status. See the instance status table. Set to available here because the instance is joining a read-only group.",
+    "readReplicaList.appIdShort" : "Read-only replica short ID"
+  }
+}

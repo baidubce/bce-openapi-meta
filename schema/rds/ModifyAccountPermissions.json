@@ -1,0 +1,43 @@
+{
+  "name" : "ModifyAccountPermissions",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{instanceId}/account/{accountName}/privileges",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ModifyAccountPermissions.instanceId"
+  }, {
+    "name" : "accountName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ModifyAccountPermissions.accountName"
+  }, {
+    "name" : "databasePrivileges",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyAccountPermissions.databasePrivileges",
+    "sub_parameters" : [ {
+      "name" : "dbName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ModifyAccountPermissions.databasePrivileges.dbName"
+    }, {
+      "name" : "authType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.ModifyAccountPermissions.databasePrivileges.authType"
+    } ]
+  } ],
+  "desc_key" : "rds.ModifyAccountPermissions.desc"
+}

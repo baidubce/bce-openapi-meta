@@ -1,0 +1,32 @@
+{
+  "name" : "TurnOnOrOffThePublicNetwork",
+  "method" : "PUT",
+  "uri" : "/v{version}/rds/{sourceAppId}/rogroup/{roGroupId}/updatePubliclyAccessible",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "sourceAppId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.TurnOnOrOffThePublicNetwork.sourceAppId"
+  }, {
+    "name" : "roGroupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.TurnOnOrOffThePublicNetwork.roGroupId"
+  }, {
+    "name" : "publiclyAccessible",
+    "type" : "Boolean",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.TurnOnOrOffThePublicNetwork.publiclyAccessible"
+  } ],
+  "desc_key" : "rds.TurnOnOrOffThePublicNetwork.desc"
+}

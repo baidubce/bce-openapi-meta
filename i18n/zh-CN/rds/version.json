@@ -3,105 +3,515 @@
   "style" : "rpc",
   "description" : "云数据库 RDS",
   "apis" : {
-    "BindingTags" : {
-      "title" : "绑定标签",
-      "summary" : "绑定标签"
+    "ChangeOfMainRole" : {
+      "title" : "主角色变更",
+      "summary" : "主角色变更",
+      "product_sub_category_name" : "热活实例组"
     },
-    "RenewalExample" : {
-      "title" : "续费实例",
-      "summary" : "续费实例"
+    "ChangeTheNameOfTheHotActiveInstanceGroup" : {
+      "title" : "修改热活实例组的名称",
+      "summary" : "修改热活实例组的名称",
+      "product_sub_category_name" : "热活实例组"
     },
-    "QueryTheListOfAvailableZones" : {
-      "title" : "查询可用区列表",
-      "summary" : "查询可用区列表"
+    "CreateInstanceGroup" : {
+      "title" : "创建实例组",
+      "summary" : "创建实例组",
+      "product_sub_category_name" : "热活实例组"
     },
-    "InstanceEnablesAutomaticRenewal" : {
-      "title" : "实例开启自动续费",
-      "summary" : "实例开启自动续费"
+    "DeleteHotActiveInstanceGroup" : {
+      "title" : "删除热活实例组",
+      "summary" : "删除热活实例组",
+      "product_sub_category_name" : "热活实例组"
     },
-    "QuerySubnetList" : {
-      "title" : "查询子网列表",
-      "summary" : "查询子网列表"
+    "JoinAnInstanceGroup" : {
+      "title" : "加入某个实例组",
+      "summary" : "加入某个实例组",
+      "product_sub_category_name" : "热活实例组"
     },
-    "ClusterStatusCheck" : {
-      "title" : "集群状态检查",
-      "summary" : "集群状态检查"
+    "InstanceGroupPreCheckInstanceConnectivityCheck" : {
+      "title" : "实例组前置检查（实例连通性检查）",
+      "summary" : "实例组前置检查（实例连通性检查）",
+      "product_sub_category_name" : "热活实例组"
     },
-    "BatchConfigurationOfInstances" : {
-      "title" : "实例批量变配",
-      "summary" : "实例批量变配"
+    "MinorVersionPreCheck" : {
+      "title" : "小版本前置检查",
+      "summary" : "小版本前置检查",
+      "product_sub_category_name" : "热活实例组"
     },
-    "QueryInstanceList" : {
-      "title" : "查询实例列表",
-      "summary" : "查询实例列表"
+    "ForceSwitchingOfHotActiveInstanceGroups" : {
+      "title" : "强制切换热活实例组",
+      "summary" : "强制切换热活实例组",
+      "product_sub_category_name" : "热活实例组"
     },
-    "CreateAPrimaryInstance" : {
-      "title" : "创建主实例",
-      "summary" : "创建主实例"
+    "BatchJoinTheHotActiveInstanceGroup" : {
+      "title" : "批量加入热活实例组",
+      "summary" : "批量加入热活实例组",
+      "product_sub_category_name" : "热活实例组"
     },
-    "QueryTheDetailsOfTheSpecifiedInstance" : {
-      "title" : "查询指定实例详情",
-      "summary" : "查询指定实例详情"
+    "ExitTheHotActiveInstanceGroup" : {
+      "title" : "退出热活实例组",
+      "summary" : "退出热活实例组",
+      "product_sub_category_name" : "热活实例组"
     },
-    "CreateReadOnlyInstance" : {
-      "title" : "创建只读实例",
-      "summary" : "创建只读实例"
+    "InstanceGroupPreCheckDataCheck" : {
+      "title" : "实例组前置检查（数据检查）",
+      "summary" : "实例组前置检查（数据检查）",
+      "product_sub_category_name" : "热活实例组"
     },
-    "ReleaseInstance" : {
-      "title" : "释放实例",
-      "summary" : "释放实例"
+    "InstanceGroupDetails" : {
+      "title" : "实例组详情",
+      "summary" : "实例组详情",
+      "product_sub_category_name" : "热活实例组"
     },
-    "CreateAProxyInstance" : {
-      "title" : "创建代理实例",
-      "summary" : "创建代理实例"
+    "InstanceGroupPreCheckGtidCheck" : {
+      "title" : "实例组前置检查（GTID检查）",
+      "summary" : "实例组前置检查（GTID检查）",
+      "product_sub_category_name" : "热活实例组"
     },
-    "DoesTheInstanceSupportEnablingAutomaticExpansion" : {
-      "title" : "实例是否支持启用自动扩容",
-      "summary" : "实例是否支持启用自动扩容"
+    "DeleteASingleInstance" : {
+      "title" : "删除单个实例",
+      "summary" : "删除单个实例",
+      "product_sub_category_name" : "回收站管理"
     },
-    "UpdateInstanceConnectionInformation" : {
-      "title" : "更新实例连接信息",
-      "summary" : "更新实例连接信息"
+    "InstanceStartup" : {
+      "title" : "实例开机",
+      "summary" : "实例开机",
+      "product_sub_category_name" : "回收站管理"
+    },
+    "DeleteReadOnlyGroup" : {
+      "title" : "删除只读组",
+      "summary" : "删除只读组",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "ModifyAccountNotes" : {
+      "title" : "修改账号备注",
+      "summary" : "修改账号备注",
+      "product_sub_category_name" : "账号管理"
+    },
+    "ReadOnlyInstanceLeavesReadOnlyGroup" : {
+      "title" : "只读实例离开只读组",
+      "summary" : "只读实例离开只读组",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "ReadOnlyGroupReLoadBalancing" : {
+      "title" : "只读组重新负载均衡",
+      "summary" : "只读组重新负载均衡",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "TableGranularityQueryUserListApi" : {
+      "title" : "表粒度查询用户列表API",
+      "summary" : "表粒度查询用户列表API",
+      "product_sub_category_name" : "账号管理"
+    },
+    "TurnOnOrOffThePublicNetwork" : {
+      "title" : "开启或关闭公网",
+      "summary" : "开启或关闭公网",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "ChangeAccountPassword" : {
+      "title" : "修改账号密码",
+      "summary" : "修改账号密码",
+      "product_sub_category_name" : "账号管理"
+    },
+    "DeleteAccount" : {
+      "title" : "删除账号",
+      "summary" : "删除账号",
+      "product_sub_category_name" : "账号管理"
+    },
+    "ModifyConnectionInformation" : {
+      "title" : "修改连接信息",
+      "summary" : "修改连接信息",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "TableGranularityUpdateUserDescriptionApi" : {
+      "title" : "表粒度更新用户描述API",
+      "summary" : "表粒度更新用户描述API",
+      "product_sub_category_name" : "账号管理"
+    },
+    "CreateAccount" : {
+      "title" : "创建账号",
+      "summary" : "创建账号",
+      "product_sub_category_name" : "账号管理"
+    },
+    "ReadOnlyInstanceAddedToReadOnlyGroup" : {
+      "title" : "只读实例加入只读组",
+      "summary" : "只读实例加入只读组",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "QueryAccountDetails" : {
+      "title" : "查询账号详情",
+      "summary" : "查询账号详情",
+      "product_sub_category_name" : "账号管理"
+    },
+    "PreCheckApiForMajorVersionUpgrade" : {
+      "title" : "大版本升级前置检查API",
+      "summary" : "大版本升级前置检查API",
+      "product_sub_category_name" : "版本管理"
+    },
+    "TableGranularityQueryUserDetailsApi" : {
+      "title" : "表粒度查询用户详情API",
+      "summary" : "表粒度查询用户详情API",
+      "product_sub_category_name" : "账号管理"
+    },
+    "ModifyAccountPermissions" : {
+      "title" : "修改账号权限",
+      "summary" : "修改账号权限",
+      "product_sub_category_name" : "账号管理"
+    },
+    "QueryAccountList" : {
+      "title" : "查询账号列表",
+      "summary" : "查询账号列表",
+      "product_sub_category_name" : "账号管理"
+    },
+    "VersionUpgradeMigrationEvaluationApi" : {
+      "title" : "版本升级迁移评估API",
+      "summary" : "版本升级迁移评估API",
+      "product_sub_category_name" : "版本管理"
+    },
+    "GetInstanceLargeVersionListApi" : {
+      "title" : "获取实例大版本列表API",
+      "summary" : "获取实例大版本列表API",
+      "product_sub_category_name" : "版本管理"
+    },
+    "GetOrderStatus" : {
+      "title" : "获取订单状态",
+      "summary" : "获取订单状态",
+      "product_sub_category_name" : "其他"
+    },
+    "HotActiveInstanceGroupStrongCutting" : {
+      "title" : "热活实例组强切",
+      "summary" : "热活实例组强切",
+      "product_sub_category_name" : "其他"
+    },
+    "GetTheListOfAvailableZones" : {
+      "title" : "获取可用区列表",
+      "summary" : "获取可用区列表",
+      "product_sub_category_name" : "其他"
+    },
+    "ExampleGroupList" : {
+      "title" : "实例组列表",
+      "summary" : "实例组列表",
+      "product_sub_category_name" : "热活实例组"
+    },
+    "QueryParameterList" : {
+      "title" : "查询参数列表",
+      "summary" : "查询参数列表",
+      "product_sub_category_name" : "参数管理"
+    },
+    "GetParameterTemplateList" : {
+      "title" : "获取参数模板列表",
+      "summary" : "获取参数模板列表",
+      "product_sub_category_name" : "参数管理"
+    },
+    "ViewInstanceUpgradableMinorVersions" : {
+      "title" : "查看实例允许升级的小版本列表",
+      "summary" : "查看实例允许升级的小版本列表",
+      "product_sub_category_name" : "版本管理"
+    },
+    "QueryTheListOfRecycleBinInstances" : {
+      "title" : "查询回收站实例列表",
+      "summary" : "查询回收站实例列表",
+      "product_sub_category_name" : "回收站管理"
+    },
+    "GetSubnetList" : {
+      "title" : "获取子网列表",
+      "summary" : "获取子网列表",
+      "product_sub_category_name" : "其他"
+    },
+    "InstanceUpgradeMiniVersion" : {
+      "title" : "实例升级小版本",
+      "summary" : "实例升级小版本",
+      "product_sub_category_name" : "版本管理"
+    },
+    "InitiateAMajorVersionUpgradeApi" : {
+      "title" : "发起大版本升级API",
+      "summary" : "发起大版本升级API",
+      "product_sub_category_name" : "版本管理"
     },
     "RetrieveInstanceAutoScalingConfig" : {
       "title" : "获取指定实例的自动扩容配置信息",
-      "summary" : "获取指定实例的自动扩容配置信息"
+      "summary" : "获取指定实例的自动扩容配置信息",
+      "product_sub_category_name" : "实例管理"
     },
-    "DialTestInterface" : {
-      "title" : "拨测接口",
-      "summary" : "拨测接口"
+    "SetEncryptionPolicyApi" : {
+      "title" : "设置加密策略API",
+      "summary" : "设置加密策略API",
+      "product_sub_category_name" : "备份管理"
     },
-    "UpdateTimeWindow" : {
-      "title" : "更新时间窗口",
-      "summary" : "更新时间窗口"
+    "TargetRegionMappingListApi" : {
+      "title" : "目标地域映射列表API",
+      "summary" : "目标地域映射列表API",
+      "product_sub_category_name" : "备份管理"
+    },
+    "ModifyBackupStrategy" : {
+      "title" : "修改备份策略",
+      "summary" : "修改备份策略",
+      "product_sub_category_name" : "备份管理"
+    },
+    "DeleteTheSpecifiedBackupSet" : {
+      "title" : "删除指定的备份集",
+      "summary" : "删除指定的备份集",
+      "product_sub_category_name" : "备份管理"
+    },
+    "ManuallyInitiateFullPhysicalBackup" : {
+      "title" : "手动发起全量的物理备份",
+      "summary" : "手动发起全量的物理备份",
+      "product_sub_category_name" : "备份管理"
+    },
+    "GetPgLogList" : {
+      "title" : "获取pg日志列表",
+      "summary" : "获取pg日志列表",
+      "product_sub_category_name" : "日志管理"
+    },
+    "RestoreTheDatabaseTableByTimePoint" : {
+      "title" : "按时间点进行库表恢复",
+      "summary" : "按时间点进行库表恢复",
+      "product_sub_category_name" : "备份管理"
+    },
+    "QueryBackupList" : {
+      "title" : "查询备份列表",
+      "summary" : "查询备份列表",
+      "product_sub_category_name" : "备份管理"
+    },
+    "GetPgLogDetails" : {
+      "title" : "获取pg日志详情",
+      "summary" : "获取pg日志详情",
+      "product_sub_category_name" : "日志管理"
+    },
+    "ObtainBinlogInformation" : {
+      "title" : "获取binlog信息",
+      "summary" : "获取binlog信息",
+      "product_sub_category_name" : "备份管理"
+    },
+    "SlowLogList" : {
+      "title" : "慢日志列表",
+      "summary" : "慢日志列表",
+      "product_sub_category_name" : "日志管理"
+    },
+    "QueryBackupDetails" : {
+      "title" : "查询备份详情",
+      "summary" : "查询备份详情",
+      "product_sub_category_name" : "备份管理"
+    },
+    "RetrieveTheBinlogList" : {
+      "title" : "获取binlog列表",
+      "summary" : "获取binlog列表",
+      "product_sub_category_name" : "备份管理"
+    },
+    "ErrorLogList" : {
+      "title" : "错误日志列表",
+      "summary" : "错误日志列表",
+      "product_sub_category_name" : "日志管理"
+    },
+    "CheckTheWhitelist" : {
+      "title" : "查询白名单",
+      "summary" : "查询白名单",
+      "product_sub_category_name" : "安全管理"
+    },
+    "ObtainSslEncryptionCertificate" : {
+      "title" : "获取SSL加密证书",
+      "summary" : "获取SSL加密证书",
+      "product_sub_category_name" : "安全管理"
+    },
+    "ObtainSslEncryptionInformation" : {
+      "title" : "获取SSL加密信息",
+      "summary" : "获取SSL加密信息",
+      "product_sub_category_name" : "安全管理"
+    },
+    "UpdateWhitelist" : {
+      "title" : "更新白名单",
+      "summary" : "更新白名单",
+      "product_sub_category_name" : "安全管理"
+    },
+    "CopyParameterTemplate" : {
+      "title" : "复制参数模板",
+      "summary" : "复制参数模板",
+      "product_sub_category_name" : "参数管理"
+    },
+    "QueryAndModifyHistory" : {
+      "title" : "查询修改历史",
+      "summary" : "查询修改历史",
+      "product_sub_category_name" : "参数管理"
+    },
+    "GetParameterTemplateDetails" : {
+      "title" : "获取参数模板详情",
+      "summary" : "获取参数模板详情",
+      "product_sub_category_name" : "参数管理"
+    },
+    "ModifyConfigurationParameters" : {
+      "title" : "修改配置参数",
+      "summary" : "修改配置参数",
+      "product_sub_category_name" : "参数管理"
+    },
+    "ModifyDescriptionInformation" : {
+      "title" : "修改描述信息",
+      "summary" : "修改描述信息",
+      "product_sub_category_name" : "数据库管理"
+    },
+    "ModifyDatabasePort" : {
+      "title" : "修改数据库端口",
+      "summary" : "修改数据库端口",
+      "product_sub_category_name" : "数据库管理"
+    },
+    "DeleteTheDatabase" : {
+      "title" : "删除数据库",
+      "summary" : "删除数据库",
+      "product_sub_category_name" : "数据库管理"
+    },
+    "RestoreLibraryTablesBasedOnBackupSets" : {
+      "title" : "按备份集进行库表恢复",
+      "summary" : "按备份集进行库表恢复",
+      "product_sub_category_name" : "备份管理"
+    },
+    "RetrieveDatabaseList" : {
+      "title" : "获取数据库列表",
+      "summary" : "获取数据库列表",
+      "product_sub_category_name" : "数据库管理"
+    },
+    "CreateADatabase" : {
+      "title" : "创建数据库",
+      "summary" : "创建数据库",
+      "product_sub_category_name" : "数据库管理"
     },
     "QueryTaskList" : {
       "title" : "查询任务列表",
-      "summary" : "查询任务列表"
-    },
-    "UpdateInstancePublicNetworkAccessStatus" : {
-      "title" : "更新实例公网访问状态",
-      "summary" : "更新实例公网访问状态"
-    },
-    "UpdateInstanceSynchronizationMode" : {
-      "title" : "更新实例同步模式",
-      "summary" : "更新实例同步模式"
+      "summary" : "查询任务列表",
+      "product_sub_category_name" : "任务管理"
     },
     "UpdateInstanceName" : {
       "title" : "更新实例名称",
-      "summary" : "更新实例名称"
+      "summary" : "更新实例名称",
+      "product_sub_category_name" : "实例管理"
     },
     "RestartTheInstance" : {
       "title" : "重启实例",
-      "summary" : "重启实例"
+      "summary" : "重启实例",
+      "product_sub_category_name" : "实例管理"
     },
     "UpdateAutomaticStorageExpansionConfiguration" : {
       "title" : "更新存储自动扩容配置",
-      "summary" : "更新存储自动扩容配置"
+      "summary" : "更新存储自动扩容配置",
+      "product_sub_category_name" : "实例管理"
     },
     "TransformationExample" : {
       "title" : "变配实例",
-      "summary" : "变配实例"
+      "summary" : "变配实例",
+      "product_sub_category_name" : "实例管理"
+    },
+    "BindingTags" : {
+      "title" : "绑定标签",
+      "summary" : "绑定标签",
+      "product_sub_category_name" : "实例管理"
+    },
+    "RenewalExample" : {
+      "title" : "续费实例",
+      "summary" : "续费实例",
+      "product_sub_category_name" : "实例管理"
+    },
+    "QueryTheListOfAvailableZones" : {
+      "title" : "查询可用区列表",
+      "summary" : "查询可用区列表",
+      "product_sub_category_name" : "实例管理"
+    },
+    "InstanceEnablesAutomaticRenewal" : {
+      "title" : "实例开启自动续费",
+      "summary" : "实例开启自动续费",
+      "product_sub_category_name" : "实例管理"
+    },
+    "QuerySubnetList" : {
+      "title" : "查询子网列表",
+      "summary" : "查询子网列表",
+      "product_sub_category_name" : "实例管理"
+    },
+    "ClusterStatusCheck" : {
+      "title" : "集群状态检查",
+      "summary" : "集群状态检查",
+      "product_sub_category_name" : "实例管理"
+    },
+    "BatchConfigurationOfInstances" : {
+      "title" : "实例批量变配",
+      "summary" : "实例批量变配",
+      "product_sub_category_name" : "实例管理"
+    },
+    "ReleaseInstance" : {
+      "title" : "释放实例",
+      "summary" : "释放实例",
+      "product_sub_category_name" : "实例管理"
+    },
+    "CreateReadOnlyInstance" : {
+      "title" : "创建只读实例",
+      "summary" : "创建只读实例",
+      "product_sub_category_name" : "实例管理"
+    },
+    "CreateAProxyInstance" : {
+      "title" : "创建代理实例",
+      "summary" : "创建代理实例",
+      "product_sub_category_name" : "实例管理"
+    },
+    "CreateAPrimaryInstance" : {
+      "title" : "创建主实例",
+      "summary" : "创建主实例",
+      "product_sub_category_name" : "实例管理"
+    },
+    "DoesTheInstanceSupportEnablingAutomaticExpansion" : {
+      "title" : "实例是否支持启用自动扩容",
+      "summary" : "实例是否支持启用自动扩容",
+      "product_sub_category_name" : "实例管理"
+    },
+    "CreateReadOnlyGroup" : {
+      "title" : "创建只读组",
+      "summary" : "创建只读组",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "UpdateInstanceConnectionInformation" : {
+      "title" : "更新实例连接信息",
+      "summary" : "更新实例连接信息",
+      "product_sub_category_name" : "实例管理"
+    },
+    "QueryReadOnlyGroupDetails" : {
+      "title" : "查询只读组详情",
+      "summary" : "查询只读组详情",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "DialTestInterface" : {
+      "title" : "拨测接口",
+      "summary" : "拨测接口",
+      "product_sub_category_name" : "实例管理"
+    },
+    "UpdateTimeWindow" : {
+      "title" : "更新时间窗口",
+      "summary" : "更新时间窗口",
+      "product_sub_category_name" : "实例管理"
+    },
+    "QueryTheDetailsOfTheSpecifiedInstance" : {
+      "title" : "查询指定实例详情",
+      "summary" : "查询指定实例详情",
+      "product_sub_category_name" : "实例管理"
+    },
+    "UpdateInstancePublicNetworkAccessStatus" : {
+      "title" : "更新实例公网访问状态",
+      "summary" : "更新实例公网访问状态",
+      "product_sub_category_name" : "实例管理"
+    },
+    "QueryInstanceList" : {
+      "title" : "查询实例列表",
+      "summary" : "查询实例列表",
+      "product_sub_category_name" : "实例管理"
+    },
+    "ListAssociatedReadOnlyGroups" : {
+      "title" : "展示主实例关联的只读组列表",
+      "summary" : "展示主实例关联的只读组列表",
+      "product_sub_category_name" : "只读组管理"
+    },
+    "UpdateInstanceSynchronizationMode" : {
+      "title" : "更新实例同步模式",
+      "summary" : "更新实例同步模式",
+      "product_sub_category_name" : "实例管理"
+    },
+    "AddAccountApiAtTableGranularity" : {
+      "title" : "表粒度新增账号API",
+      "summary" : "表粒度新增账号API",
+      "product_sub_category_name" : "账号管理"
     }
   }
 }

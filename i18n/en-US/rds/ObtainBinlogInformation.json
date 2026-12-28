@@ -1,0 +1,7 @@
+{
+  "ObtainBinlogInformation" : {
+    "instanceId" : "Instance ID",
+    "logId" : "binlogId",
+    "downloadValidTimeInSec" : "Download validity period (s)"
+  }
+}

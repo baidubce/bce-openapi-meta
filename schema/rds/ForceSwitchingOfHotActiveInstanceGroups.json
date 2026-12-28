@@ -1,0 +1,38 @@
+{
+  "name" : "ForceSwitchingOfHotActiveInstanceGroups",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/group/{groupId}/forceChange",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "groupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ForceSwitchingOfHotActiveInstanceGroups.groupId"
+  }, {
+    "name" : "leaderId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ForceSwitchingOfHotActiveInstanceGroups.leaderId"
+  }, {
+    "name" : "force",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ForceSwitchingOfHotActiveInstanceGroups.force"
+  }, {
+    "name" : "maxBehind",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.ForceSwitchingOfHotActiveInstanceGroups.maxBehind"
+  } ],
+  "desc_key" : "rds.ForceSwitchingOfHotActiveInstanceGroups.desc"
+}

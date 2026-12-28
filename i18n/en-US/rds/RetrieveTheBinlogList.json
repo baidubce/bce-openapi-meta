@@ -1,0 +1,6 @@
+{
+  "RetrieveTheBinlogList" : {
+    "instanceId" : "Instance ID",
+    "datetime" : "Backup start time of the log list, UTC time"
+  }
+}

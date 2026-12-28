@@ -1,0 +1,26 @@
+{
+  "name" : "ChangeTheNameOfTheHotActiveInstanceGroup",
+  "method" : "POST",
+  "uri" : "/v{version}/instance/group/{groupId}/name",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "groupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ChangeTheNameOfTheHotActiveInstanceGroup.groupId"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ChangeTheNameOfTheHotActiveInstanceGroup.name"
+  } ],
+  "desc_key" : "rds.ChangeTheNameOfTheHotActiveInstanceGroup.desc"
+}

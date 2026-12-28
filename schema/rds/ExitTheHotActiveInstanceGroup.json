@@ -1,0 +1,26 @@
+{
+  "name" : "ExitTheHotActiveInstanceGroup",
+  "method" : "DELETE",
+  "uri" : "/v{version}/instance/group/{groupId}/instance/{instanceId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "groupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ExitTheHotActiveInstanceGroup.groupId"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ExitTheHotActiveInstanceGroup.instanceId"
+  } ],
+  "desc_key" : "rds.ExitTheHotActiveInstanceGroup.desc"
+}

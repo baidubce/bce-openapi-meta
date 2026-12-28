@@ -1,0 +1,25 @@
+{
+  "name" : "TableGranularityQueryUserDetailsApi",
+  "method" : "POST",
+  "uri" : "/v2/instance/account/tableLevel/detail",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.TableGranularityQueryUserDetailsApi.instanceId"
+  }, {
+    "name" : "user",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.TableGranularityQueryUserDetailsApi.user"
+  }, {
+    "name" : "host",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.TableGranularityQueryUserDetailsApi.host"
+  } ],
+  "desc_key" : "rds.TableGranularityQueryUserDetailsApi.desc"
+}

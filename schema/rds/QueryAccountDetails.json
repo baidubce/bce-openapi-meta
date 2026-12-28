@@ -1,0 +1,26 @@
+{
+  "name" : "QueryAccountDetails",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/{instanceId}/account/{accountName}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.QueryAccountDetails.instanceId"
+  }, {
+    "name" : "accountName",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.QueryAccountDetails.accountName"
+  } ],
+  "desc_key" : "rds.QueryAccountDetails.desc"
+}

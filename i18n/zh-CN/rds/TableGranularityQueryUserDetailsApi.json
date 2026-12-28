@@ -1,0 +1,7 @@
+{
+  "TableGranularityQueryUserDetailsApi" : {
+    "instanceId" : "RDS 实例 ID",
+    "user" : "账号名",
+    "host" : "来源主机"
+  }
+}

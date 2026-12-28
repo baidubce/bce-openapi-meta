@@ -1,0 +1,7 @@
+{
+  "SetEncryptionPolicyApi" : {
+    "instanceId" : "实例ID",
+    "backupPolicy" : "加密策略请求体",
+    "backupPolicy.encryptStrategy" : "加密策略配置"
+  }
+}

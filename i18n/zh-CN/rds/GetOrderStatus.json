@@ -1,0 +1,5 @@
+{
+  "GetOrderStatus" : {
+    "orderId" : "订单ID"
+  }
+}

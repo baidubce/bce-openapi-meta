@@ -1,0 +1,7 @@
+{
+  "GetPgLogDetails" : {
+    "instanceId" : "实例ID",
+    "pglogId" : "pg 日志ID",
+    "downloadValidTimeInSec" : "下载链接有效期，单位是秒。默认值3600"
+  }
+}

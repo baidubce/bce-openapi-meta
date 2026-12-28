@@ -1,0 +1,6 @@
+{
+  "DeleteTheSpecifiedBackupSet" : {
+    "instanceId" : "实例 ID",
+    "snapshotId" : "手动全量备份 ID"
+  }
+}

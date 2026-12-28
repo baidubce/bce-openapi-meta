@@ -1,0 +1,26 @@
+{
+  "name" : "ModifyDatabasePort",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{instanceId}/port",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ModifyDatabasePort.instanceId"
+  }, {
+    "name" : "entryPort",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.ModifyDatabasePort.entryPort"
+  } ],
+  "desc_key" : "rds.ModifyDatabasePort.desc"
+}

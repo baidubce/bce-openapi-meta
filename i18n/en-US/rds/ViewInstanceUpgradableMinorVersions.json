@@ -1,0 +1,6 @@
+{
+  "ViewInstanceUpgradableMinorVersions" : {
+    "instanceId" : "Instance ID",
+    "locale" : "Used to determine the language of internationalized exception messages. When set to en-us, exception messages are displayed in English; when set to zh-cn, exception messages are displayed in Chinese. The default is Chinese."
+  }
+}

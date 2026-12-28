@@ -1,0 +1,8 @@
+{
+  "HotActiveInstanceGroupStrongCutting" : {
+    "groupId" : "Instance group ID",
+    "leaderId" : "ID of the instance in the group to be switched to the primary role",
+    "force" : "0 - non-failure (used in non-failure state), 1 - failure",
+    "maxBehind" : "Maximum allowed Behind_Master value of the standby instance (0 means the standby data must be fully consistent with the failed primary; it is recommended to start from 0 and increase gradually up to the maximum tolerable value; this parameter does not take effect when force=0)"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "ModifyAccountNotes" : {
+    "instanceId" : "Specifies the instance ID",
+    "accountName" : "Account name",
+    "remark" : "Description of the account"
+  }
+}

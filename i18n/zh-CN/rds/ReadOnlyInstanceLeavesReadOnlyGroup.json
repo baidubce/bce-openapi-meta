@@ -1,0 +1,7 @@
+{
+  "ReadOnlyInstanceLeavesReadOnlyGroup" : {
+    "sourceAppId" : "指定实例ID",
+    "roGroupId" : "只读组ID",
+    "readReplicaList" : "要离开的只读实例ID列表 ,多个逗号分隔"
+  }
+}

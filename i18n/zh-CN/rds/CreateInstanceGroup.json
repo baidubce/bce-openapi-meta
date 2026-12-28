@@ -1,0 +1,6 @@
+{
+  "CreateInstanceGroup" : {
+    "name" : "实例组名称",
+    "leaderId" : "实例ID"
+  }
+}

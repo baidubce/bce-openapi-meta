@@ -1,0 +1,14 @@
+{
+  "CreateADatabase" : {
+    "instanceId" : "指定实例ID",
+    "characterSetName" : "pg支持字符集（UTF8，LATIN1，SQL\\_ASCII），sqlserver支持字符集：（Chinese\\_PRC\\_CI\\_AS、Chinese\\_PRC\\_CS\\_AS、SQL\\_Latin1\\_General\\_CP1\\_CI\\_AS、SQL\\_Latin1\\_General\\_CP1\\_CS\\_AS、Chinese\\_PRC\\_BIN）",
+    "dbName" : "数据库名称，由中文、韩文、字母、小数点、下划线组成，中文、韩文或字母开头，中文、韩文、字母、数字结尾，支持2-64个字符.",
+    "remark" : "备注",
+    "accountPrivileges" : "账户权限由 [AccountPrivilege](#AccountPrivilege) 对象组成",
+    "accountPrivileges.accountName" : "账户名称",
+    "accountPrivileges.authType" : "授权类型。ReadOnly：只读，ReadWrite：读写",
+    "ctype" : "字符分类：  **PostgreSQL数据库必填参数，其他数据库非必填此参数**  characterSetName参数为：utf-8,此参数为:zh\\_CN.utf-8  characterSetNam参数为：LATIN1，此参数为:en\\_US  characterSetNam参数为：SQL\\_ASCII，此参数为:C",
+    "collate" : "字符分类：  **PostgreSQL数据库必填参数，其他数据库非必填此参数**  characterSetName参数为：utf-8,此参数为:zh\\_CN.utf-8  characterSetNam参数为：LATIN1，此参数为:en\\_US  characterSetNam参数为：SQL\\_ASCII，此参数为:C",
+    "owner" : "授权账号"
+  }
+}

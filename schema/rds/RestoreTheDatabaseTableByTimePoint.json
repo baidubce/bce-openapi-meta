@@ -1,0 +1,123 @@
+{
+  "name" : "RestoreTheDatabaseTableByTimePoint",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/{instanceId}/recoveryToSourceInstanceByDatetime",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.instanceId"
+  }, {
+    "name" : "sourceInstanceId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.sourceInstanceId"
+  }, {
+    "name" : "targetInstanceId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.targetInstanceId"
+  }, {
+    "name" : "datetime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.datetime"
+  }, {
+    "name" : "data",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.data",
+    "sub_parameters" : [ {
+      "name" : "dbName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.data.dbName"
+    }, {
+      "name" : "newDbname",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.data.newDbname"
+    }, {
+      "name" : "restoreMode",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.data.restoreMode"
+    }, {
+      "name" : "tables",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.data.tables",
+      "sub_parameters" : [ {
+        "name" : "tableName",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.data.tables.tableName"
+      }, {
+        "name" : "newTablename",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.data.tables.newTablename"
+      } ]
+    } ]
+  }, {
+    "name" : "dbName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.dbName"
+  }, {
+    "name" : "newDbname",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.newDbname"
+  }, {
+    "name" : "restoreMode",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.restoreMode"
+  }, {
+    "name" : "tables",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.tables",
+    "sub_parameters" : [ {
+      "name" : "tableName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.tables.tableName"
+    }, {
+      "name" : "newTablename",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.tables.newTablename"
+    } ]
+  }, {
+    "name" : "tableName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.tableName"
+  }, {
+    "name" : "newTablename",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.newTablename"
+  } ],
+  "desc_key" : "rds.RestoreTheDatabaseTableByTimePoint.desc"
+}

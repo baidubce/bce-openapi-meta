@@ -1,0 +1,5 @@
+{
+  "TableGranularityQueryUserListApi" : {
+    "instanceId" : "RDS instance ID"
+  }
+}

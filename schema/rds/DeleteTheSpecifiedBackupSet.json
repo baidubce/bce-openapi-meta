@@ -1,0 +1,26 @@
+{
+  "name" : "DeleteTheSpecifiedBackupSet",
+  "method" : "DELETE",
+  "uri" : "/v{version}/instance/{instanceId}/backup/{snapshotId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.DeleteTheSpecifiedBackupSet.instanceId"
+  }, {
+    "name" : "snapshotId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.DeleteTheSpecifiedBackupSet.snapshotId"
+  } ],
+  "desc_key" : "rds.DeleteTheSpecifiedBackupSet.desc"
+}

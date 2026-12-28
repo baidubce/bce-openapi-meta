@@ -1,0 +1,6 @@
+{
+  "CreateInstanceGroup" : {
+    "name" : "Instance group name",
+    "leaderId" : "Instance ID"
+  }
+}

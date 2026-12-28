@@ -1,0 +1,6 @@
+{
+  "DeleteReadOnlyGroup" : {
+    "sourceAppId" : "Specifies the instance ID",
+    "roGroupId" : "Read-only group ID"
+  }
+}

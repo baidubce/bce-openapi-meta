@@ -1,0 +1,8 @@
+{
+  "ForceSwitchingOfHotActiveInstanceGroups" : {
+    "groupId" : "Instance group ID",
+    "leaderId" : "ID of the instance in the group to be switched to the primary role",
+    "force" : "0 - Non-fault (used in non-fault state); 1 - Fault",
+    "maxBehind" : "Maximum allowed Behind_Master value of the standby instance (0 means the standby and the faulty primary must be exactly consistent; it is recommended to gradually increase from 0 to the maximum tolerated value; when force=0, this parameter does not take effect)"
+  }
+}

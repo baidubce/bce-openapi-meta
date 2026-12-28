@@ -1,0 +1,7 @@
+{
+  "BatchJoinTheHotActiveInstanceGroup" : {
+    "leaderId" : "主实例ID",
+    "followerIds" : "从实例数组",
+    "name" : "热活实例组名称"
+  }
+}

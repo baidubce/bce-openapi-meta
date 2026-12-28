@@ -1,0 +1,6 @@
+{
+  "JoinAnInstanceGroup" : {
+    "groupId" : "实例组ID",
+    "followerId" : "实例ID"
+  }
+}

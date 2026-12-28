@@ -1,0 +1,13 @@
+{
+  "CreateAccount" : {
+    "instanceId" : "The ID of the instance.",
+    "accountName" : "Account name. Must not be a reserved keyword. Composed of lowercase letters, digits, and underscores; starts with a letter and ends with a letter or digit; up to 16 characters.",
+    "password" : "Account password, composed of letters, digits, or underscores, 6-32 characters long. The password must be encrypted in transit; plaintext is prohibited. For details, see the password encryption transmission specification.",
+    "accountType" : "Account privilege type. Common: normal account, Super: super account. Defaults to Common if not passed.",
+    "databasePrivileges" : "Can be set for MySQL and SQL Server instances.",
+    "databasePrivileges.dbName" : "Database name.",
+    "databasePrivileges.authType" : "Authorization type. ReadOnly: read-only, ReadWrite: read-write.",
+    "desc" : "Description of the account.",
+    "type" : "Account ownership type. OnlyMaster: account used on the primary instance; RdsProxy: account used on the proxy instance of the primary instance. Defaults to OnlyMaster."
+  }
+}

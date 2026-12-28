@@ -1,0 +1,26 @@
+{
+  "name" : "PreCheckApiForMajorVersionUpgrade",
+  "method" : "GET",
+  "uri" : "/v{version}/rds/instance/{instanceId}/majorVersion/preCheck",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.PreCheckApiForMajorVersionUpgrade.instanceId"
+  }, {
+    "name" : "checkType",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "rds.PreCheckApiForMajorVersionUpgrade.checkType"
+  } ],
+  "desc_key" : "rds.PreCheckApiForMajorVersionUpgrade.desc"
+}

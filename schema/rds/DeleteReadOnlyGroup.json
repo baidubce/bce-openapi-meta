@@ -1,0 +1,26 @@
+{
+  "name" : "DeleteReadOnlyGroup",
+  "method" : "DELETE",
+  "uri" : "/v{version}/rds/{sourceAppId}/rogroup/{roGroupId}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "sourceAppId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.DeleteReadOnlyGroup.sourceAppId"
+  }, {
+    "name" : "roGroupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.DeleteReadOnlyGroup.roGroupId"
+  } ],
+  "desc_key" : "rds.DeleteReadOnlyGroup.desc"
+}

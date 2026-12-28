@@ -1,0 +1,6 @@
+{
+  "ExitTheHotActiveInstanceGroup" : {
+    "groupId" : "热活实例组ID",
+    "instanceId" : "实例ID"
+  }
+}

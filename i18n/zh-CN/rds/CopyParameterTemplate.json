@@ -1,0 +1,7 @@
+{
+  "CopyParameterTemplate" : {
+    "name" : "复制后模板的名称。",
+    "desc" : "复制后模板的备注。",
+    "templateId" : "复制的模板 ID。"
+  }
+}

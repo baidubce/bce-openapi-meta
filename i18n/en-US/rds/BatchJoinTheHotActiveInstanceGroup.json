@@ -1,0 +1,7 @@
+{
+  "BatchJoinTheHotActiveInstanceGroup" : {
+    "leaderId" : "Primary instance ID",
+    "followerIds" : "Follower instance array",
+    "name" : "Hot-active instance group name"
+  }
+}

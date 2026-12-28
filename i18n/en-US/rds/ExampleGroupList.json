@@ -1,0 +1,11 @@
+{
+  "ExampleGroupList" : {
+    "manner" : "Default is page",
+    "order" : "Sort order: asc (ascending) / desc (descending)",
+    "orderBy" : "Sort field, e.g. name",
+    "pageNo" : "Current page",
+    "pageSize" : "Number of items per page",
+    "filterMapStr" : "Filter data by the given JSON string, filtering on the three fields groupId, groupName, instanceStatus. e.g. filter_map_str = \"{\"groupId\":\"rdcqzga9i4s\"}\", filter_map_str = \"{\"groupName\":\"acount-test\"}\", filter_map_str = \"{\"instanceStatus\":\"topoModifying\"}\"",
+    "daysToExpiration" : "Expiration date, default -1"
+  }
+}

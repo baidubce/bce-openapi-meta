@@ -1,0 +1,20 @@
+{
+  "name" : "RetrieveDatabaseList",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/{instanceId}/databases",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.RetrieveDatabaseList.instanceId"
+  } ],
+  "desc_key" : "rds.RetrieveDatabaseList.desc"
+}

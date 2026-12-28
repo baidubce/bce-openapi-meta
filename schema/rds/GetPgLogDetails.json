@@ -1,0 +1,32 @@
+{
+  "name" : "GetPgLogDetails",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/{instanceId}/pg/download",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.GetPgLogDetails.instanceId"
+  }, {
+    "name" : "pglogId",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "rds.GetPgLogDetails.pglogId"
+  }, {
+    "name" : "downloadValidTimeInSec",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "rds.GetPgLogDetails.downloadValidTimeInSec"
+  } ],
+  "desc_key" : "rds.GetPgLogDetails.desc"
+}

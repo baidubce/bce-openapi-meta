@@ -1,0 +1,6 @@
+{
+  "DeleteAccount" : {
+    "instanceId" : "指定实例ID",
+    "accountName" : "账号名称"
+  }
+}

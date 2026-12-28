@@ -1,0 +1,7 @@
+{
+  "GetPgLogDetails" : {
+    "instanceId" : "Instance ID",
+    "pglogId" : "pg log ID",
+    "downloadValidTimeInSec" : "Validity period of the download link, in seconds. Default: 3600"
+  }
+}

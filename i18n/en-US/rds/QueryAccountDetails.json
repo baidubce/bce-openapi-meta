@@ -1,0 +1,6 @@
+{
+  "QueryAccountDetails" : {
+    "instanceId" : "Instance ID",
+    "accountName" : "Account name"
+  }
+}

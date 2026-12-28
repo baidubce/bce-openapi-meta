@@ -1,0 +1,6 @@
+{
+  "ViewInstanceUpgradableMinorVersions" : {
+    "instanceId" : "实例ID",
+    "locale" : "用于判断国际化异常提示信息。当取值为en-us异常提示为英文，取值为zh-cn 异常提示为中文。默认是中文"
+  }
+}

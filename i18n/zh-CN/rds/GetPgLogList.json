@@ -1,0 +1,6 @@
+{
+  "GetPgLogList" : {
+    "instanceId" : "实例ID",
+    "date" : "日期，格式如：2023-06-14"
+  }
+}

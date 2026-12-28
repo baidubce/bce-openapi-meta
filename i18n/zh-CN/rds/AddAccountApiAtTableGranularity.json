@@ -1,0 +1,17 @@
+{
+  "AddAccountApiAtTableGranularity" : {
+    "instanceId" : "RDS 实例 ID",
+    "user" : "账号名，需匹配账号名规则",
+    "host" : "来源主机",
+    "password" : "账号密码",
+    "type" : "账号类型",
+    "superUserFlag" : "是否超级用户",
+    "remark" : "备注",
+    "privilege" : "权限定义，见下表",
+    "privilege.type" : "权限类型",
+    "privilege.globals" : "全局权限项列表",
+    "privilege.databases" : "库级权限列表，见下表",
+    "privilege.tables" : "表级权限列表，见下表",
+    "privilege.proxys" : "Proxy 读写配置列表，见下表"
+  }
+}

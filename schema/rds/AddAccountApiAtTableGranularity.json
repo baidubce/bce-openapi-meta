@@ -1,0 +1,124 @@
+{
+  "name" : "AddAccountApiAtTableGranularity",
+  "method" : "POST",
+  "uri" : "/v2/instance/{instanceId}/account/tableLevel/create",
+  "parameters" : [ {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.AddAccountApiAtTableGranularity.instanceId"
+  }, {
+    "name" : "user",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.AddAccountApiAtTableGranularity.user"
+  }, {
+    "name" : "host",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.AddAccountApiAtTableGranularity.host"
+  }, {
+    "name" : "password",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.AddAccountApiAtTableGranularity.password"
+  }, {
+    "name" : "type",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.AddAccountApiAtTableGranularity.type"
+  }, {
+    "name" : "superUserFlag",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.AddAccountApiAtTableGranularity.superUserFlag"
+  }, {
+    "name" : "remark",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.AddAccountApiAtTableGranularity.remark"
+  }, {
+    "name" : "privilege",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege",
+    "sub_parameters" : [ {
+      "name" : "type",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.type"
+    }, {
+      "name" : "globals",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.globals"
+    }, {
+      "name" : "databases",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.databases",
+      "sub_parameters" : [ {
+        "name" : "db",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.databases.db"
+      }, {
+        "name" : "privs",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.databases.privs"
+      } ]
+    }, {
+      "name" : "tables",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.tables",
+      "sub_parameters" : [ {
+        "name" : "db",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.tables.db"
+      }, {
+        "name" : "table",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.tables.table"
+      }, {
+        "name" : "privs",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.tables.privs"
+      } ]
+    }, {
+      "name" : "proxys",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.proxys",
+      "sub_parameters" : [ {
+        "name" : "appId",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.proxys.appId"
+      }, {
+        "name" : "account",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.proxys.account"
+      }, {
+        "name" : "wrFlag",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "rds.AddAccountApiAtTableGranularity.privilege.proxys.wrFlag"
+      } ]
+    } ]
+  } ],
+  "desc_key" : "rds.AddAccountApiAtTableGranularity.desc"
+}

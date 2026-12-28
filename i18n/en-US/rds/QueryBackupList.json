@@ -1,0 +1,7 @@
+{
+  "QueryBackupList" : {
+    "instanceId" : "Instance ID list",
+    "marker" : "Backup ID used for pagination; default value is -1, indicating the first page",
+    "maxKeys" : "Number of entries per page; default value is 1000"
+  }
+}

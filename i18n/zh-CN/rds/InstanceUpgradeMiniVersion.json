@@ -1,0 +1,7 @@
+{
+  "InstanceUpgradeMiniVersion" : {
+    "instanceId" : "实例ID",
+    "targetMinorVersion" : "要升级的目标小版本。此值可通过查询当前实例支持升级的小版本列表拿到",
+    "effectiveTime" : "小版本升级的切换时间，支持immediate和timewindow，默认为immediate。immediate表示立即切换 timewindow表示时间窗口切换"
+  }
+}

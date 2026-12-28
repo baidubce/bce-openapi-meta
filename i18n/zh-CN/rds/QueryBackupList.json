@@ -1,0 +1,7 @@
+{
+  "QueryBackupList" : {
+    "instanceId" : "实例ID列表",
+    "marker" : "查找的分页的backupId，默认值为-1，表示第一页",
+    "maxKeys" : "每一页的分页条数，默认值为1000"
+  }
+}

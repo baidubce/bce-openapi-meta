@@ -1,0 +1,26 @@
+{
+  "name" : "ErrorLogList",
+  "method" : "GET",
+  "uri" : "/v{version}/instance/{instanceId}/errorlogs/logList/{datetime}",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "instanceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ErrorLogList.instanceId"
+  }, {
+    "name" : "datetime",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.ErrorLogList.datetime"
+  } ],
+  "desc_key" : "rds.ErrorLogList.desc"
+}

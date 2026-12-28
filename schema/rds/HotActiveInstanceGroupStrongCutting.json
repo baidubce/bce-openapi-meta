@@ -1,0 +1,38 @@
+{
+  "name" : "HotActiveInstanceGroupStrongCutting",
+  "method" : "PUT",
+  "uri" : "/v{version}/instance/group/{groupId}/forceChange",
+  "parameters" : [ {
+    "name" : "version",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "default" : "1",
+    "desc_key" : "common.version"
+  }, {
+    "name" : "groupId",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "rds.HotActiveInstanceGroupStrongCutting.groupId"
+  }, {
+    "name" : "leaderId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "rds.HotActiveInstanceGroupStrongCutting.leaderId"
+  }, {
+    "name" : "force",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.HotActiveInstanceGroupStrongCutting.force"
+  }, {
+    "name" : "maxBehind",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "rds.HotActiveInstanceGroupStrongCutting.maxBehind"
+  } ],
+  "desc_key" : "rds.HotActiveInstanceGroupStrongCutting.desc"
+}
