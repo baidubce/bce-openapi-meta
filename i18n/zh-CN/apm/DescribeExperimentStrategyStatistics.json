@@ -1,0 +1,7 @@
+{
+  "DescribeExperimentStrategyStatistics" : {
+    "id" : "实验策略 ID。",
+    "beginTimestamp" : "筛选开始时间，UTC时间。",
+    "endTimestamp" : "筛选结束时间，UTC时间。"
+  }
+}

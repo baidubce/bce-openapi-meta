@@ -1,0 +1,37 @@
+{
+  "name" : "DescribeAgentApis",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DescribeAgentApis",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentApis.name"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentApis.orderBy"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentApis.order"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentApis.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentApis.pageSize"
+  } ],
+  "desc_key" : "apm.DescribeAgentApis.desc"
+}

@@ -1,0 +1,49 @@
+{
+  "name" : "DescribeAnnotationQueues",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DescribeAnnotationQueues",
+  "parameters" : [ {
+    "name" : "queueId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueues.queueId"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueues.name"
+  }, {
+    "name" : "scoreConfigIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueues.scoreConfigIds"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueues.orderBy"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueues.order"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueues.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueues.pageSize"
+  } ],
+  "desc_key" : "apm.DescribeAnnotationQueues.desc"
+}

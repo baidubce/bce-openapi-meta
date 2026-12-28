@@ -1,0 +1,12 @@
+{
+  "CreateScoreConfig" : {
+    "name" : "The following lists the fields of each type; pass parameters by dataType when calling. Required. Name of the score item, 1–20 characters, supporting only Chinese characters, letters, digits, hyphens, and underscores. Unique within the same tenant and instance, case-sensitive, including archived items.",
+    "dataType" : "Score type. enum for enumeration, number for numeric, boolean for boolean, text for text.",
+    "enumValues" : "Provides 1–32 string options when creating an enum score item. Duplicate values are deduplicated; empty strings, strings containing whitespace or BLS delimiters, or options differing only by case are invalid.",
+    "multiSelect" : "Only for enum. false for single-select (default), true for multi-select.",
+    "min" : "Lower bound of numeric score, applicable only to number type.",
+    "max" : "Upper bound of numeric score, applicable only to number type.",
+    "description" : "Description of the score item, up to 200 characters.",
+    "rule" : "Judgment logic, up to 200 characters, supports multiple lines."
+  }
+}

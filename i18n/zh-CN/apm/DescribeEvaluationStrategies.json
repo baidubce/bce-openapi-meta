@@ -1,0 +1,11 @@
+{
+  "DescribeEvaluationStrategies" : {
+    "name" : "按策略名称筛选，部分匹配。",
+    "datasource" : "按数据源筛选。",
+    "datasource.granule" : "按数据粒度筛选，选填，可选项为 TRACE - 单轮对话 SESSION - 多轮会话。",
+    "orderBy" : "排序字段，可选项为 createdTimestamp - 创建时间 updatedTimestamp - 更新时间（默认）。",
+    "order" : "排序方向为选填，可选项为 asc - 升序 desc - 降序（默认）。",
+    "pageNo" : "页码，从1开始计数。",
+    "pageSize" : "每页数量，取值[1, 100]。"
+  }
+}

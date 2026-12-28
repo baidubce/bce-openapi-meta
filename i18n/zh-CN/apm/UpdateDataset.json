@@ -1,0 +1,7 @@
+{
+  "UpdateDataset" : {
+    "id" : "数据集 ID。",
+    "name" : "数据集名称。",
+    "description" : "描述，最多300字符。"
+  }
+}

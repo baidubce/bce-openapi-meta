@@ -1,0 +1,6 @@
+{
+  "DeleteDatasetRecords" : {
+    "id" : "Dataset ID.",
+    "recordIds" : "List of record IDs, up to 100."
+  }
+}

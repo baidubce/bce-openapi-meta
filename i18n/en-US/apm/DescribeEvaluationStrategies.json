@@ -1,0 +1,11 @@
+{
+  "DescribeEvaluationStrategies" : {
+    "name" : "Filter by strategy name, partial match.",
+    "datasource" : "Filter by data source.",
+    "datasource.granule" : "Filter by data granularity, optional, options: TRACE - single-turn conversation, SESSION - multi-turn conversation.",
+    "orderBy" : "Sort field, options: createdTimestamp - creation time, updatedTimestamp - update time (default).",
+    "order" : "Sort direction, optional, options: asc - ascending, desc - descending (default).",
+    "pageNo" : "Page number, starts from 1.",
+    "pageSize" : "Page size, range [1, 100]."
+  }
+}

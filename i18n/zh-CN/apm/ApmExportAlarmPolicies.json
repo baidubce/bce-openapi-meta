@@ -1,0 +1,12 @@
+{
+  "ApmExportAlarmPolicies" : {
+    "policyName" : "按策略名称筛选。",
+    "policyIds" : "指定策略 ID 列表。匹配其中任一 ID 即可，空列表表示不按 ID 筛选。",
+    "state" : "策略状态。ENABLED 表示启用，DISABLED 表示禁用。",
+    "level" : "报警等级。NOTICE、WARNING、MAJOR、CRITICAL 分别表示通知、警告、重要、严重。",
+    "metricKind" : "指标类别，例如 SERVER、CLIENT、DB、JVM 或 EXCEPTION。与 scope 同时指定时取交集。",
+    "scope" : "APM 表示应用性能监控，LLM 表示大模型监控。不传时查询两类策略。",
+    "notifyId" : "按关联的通知模板 ID 筛选。",
+    "format" : "小写 csv 或 json，默认 csv。CSV 使用带 BOM 的 UTF-8 编码，JSON 文件为策略对象数组。"
+  }
+}

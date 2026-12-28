@@ -1,0 +1,9 @@
+{
+  "DescribeAgentApis" : {
+    "name" : "Filters by service name.",
+    "orderBy" : "Sorts by creation time createdTimestamp or update time updatedTimestamp, defaulting to createdTimestamp.",
+    "order" : "asc for ascending order, desc for descending order, default desc.",
+    "pageNo" : "Page number, starting from 1.",
+    "pageSize" : "Number of results returned per page, ranging from 1 to 100."
+  }
+}

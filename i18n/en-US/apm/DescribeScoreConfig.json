@@ -1,0 +1,5 @@
+{
+  "DescribeScoreConfig" : {
+    "scoreConfigId" : "Scoring item configuration ID."
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "DescribeAnnotationQueueAnnotators" : {
+    "queueId" : "Annotation queue ID."
+  }
+}

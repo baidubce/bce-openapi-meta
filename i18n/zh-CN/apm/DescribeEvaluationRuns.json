@@ -1,0 +1,13 @@
+{
+  "DescribeEvaluationRuns" : {
+    "evaluationStrategyId" : "按评估策略ID过滤。不传时查询当前用户默认APM实例下所有任务。",
+    "name" : "按任务自身名称搜索，部分匹配。",
+    "state" : "按任务状态过滤，选填为RUNNING / COMPLETED / FAILED / TERMINATED。",
+    "llmApiIds" : "按任务引用的LLM API过滤，多值之间为或，最多16个，重复项去重。",
+    "mode" : "按运行模式筛选，可选项为 CONTINUOUS - 持续评估 BACKFILL - 评估历史数据。",
+    "orderBy" : "排序字段，可选项为 createdTimestamp - 创建时间（默认）。",
+    "order" : "排序方向为选填，可选项为 asc - 升序 desc - 降序（默认）。",
+    "pageNo" : "页码，从1开始计数，默认值为1。",
+    "pageSize" : "每页数量，取值[1, 100]，默认值为10。"
+  }
+}

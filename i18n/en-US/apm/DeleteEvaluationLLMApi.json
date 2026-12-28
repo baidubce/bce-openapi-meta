@@ -1,0 +1,5 @@
+{
+  "DeleteEvaluationLLMApi" : {
+    "id" : "Evaluation model service ID."
+  }
+}

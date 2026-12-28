@@ -1,0 +1,5 @@
+{
+  "DescribeAnnotation" : {
+    "traceId" : "The Trace ID to query."
+  }
+}

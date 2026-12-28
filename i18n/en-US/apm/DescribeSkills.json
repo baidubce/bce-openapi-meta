@@ -1,0 +1,11 @@
+{
+  "DescribeSkills" : {
+    "name" : "Search by name, partial match.",
+    "ids" : "Query skills by skill IDs in batch, multiple values are ORed.",
+    "source" : "Search by skill source. Options: BUILTIN - system preset, CUSTOM - user defined.",
+    "orderBy" : "Sort field. Options: createdTimestamp - creation time, updatedTimestamp - update time (default).",
+    "order" : "Sort order, optional. Options: asc - ascending, desc - descending (default).",
+    "pageNo" : "Page number, starts from 1.",
+    "pageSize" : "Number of items per page, range [1, 100]."
+  }
+}

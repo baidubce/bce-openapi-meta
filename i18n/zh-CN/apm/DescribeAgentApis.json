@@ -1,0 +1,9 @@
+{
+  "DescribeAgentApis" : {
+    "name" : "按服务名称过滤。",
+    "orderBy" : "按创建时间 createdTimestamp 或更新时间 updatedTimestamp 排序，默认 createdTimestamp。",
+    "order" : "asc 为升序，desc 为降序，默认 desc。",
+    "pageNo" : "页码，从 1 开始。",
+    "pageSize" : "每页返回数量，范围为 1 至 100。"
+  }
+}

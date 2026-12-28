@@ -1,0 +1,15 @@
+{
+  "CreateDataset" : {
+    "name" : "数据集名称，用户下唯一，支持中英文数字，下划线。",
+    "description" : "描述，最多100字。",
+    "pipeline" : "选填。填充时表示「从 Trace 导入」，同步创建一条写入该数据集的 Pipeline。",
+    "pipeline.name" : "数据处理管道名称。",
+    "pipeline.granule" : "过滤粒度，必填 SPAN 粒度为trace中任意span命中则命中 TRACE 粒度为trace需要命中。",
+    "pipeline.serviceNames" : "按应用名称过滤，选填，留空表示全部应用。",
+    "pipeline.query" : "按 BLS 检索语法过滤，选填，留空表示不过滤。",
+    "pipeline.mode" : "执行模式，必填，可选项为 CONTINUOUS - 持续执行 BACKFILL - 历史回溯。",
+    "pipeline.beginTimestamp" : "mode=BACKFILL 时必填，UTC 时间。",
+    "pipeline.endTimestamp" : "mode=BACKFILL 时必填，UTC 时间。",
+    "pipeline.columnMapping" : "字段映射配置，必填 规则为 1. input 必填（至少映射1个源字段），expectedOutput / metadata 选填 2. 单个源字段映射到 input / expectedOutput 时保留原值。多个源字段映射时合并为 JSON 对象 3. 映射到 metadata 的源字段统一合并为 JSON 对象 4. 未在映射中声明的源字段将被忽略。缺少某个目标字段时写入空值。"
+  }
+}

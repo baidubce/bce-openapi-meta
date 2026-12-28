@@ -1,0 +1,6 @@
+{
+  "DeleteDatasetRecords" : {
+    "id" : "数据集 ID。",
+    "recordIds" : "记录ID列表，最大100个。"
+  }
+}

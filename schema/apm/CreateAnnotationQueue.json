@@ -1,0 +1,43 @@
+{
+  "name" : "CreateAnnotationQueue",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=CreateAnnotationQueue",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateAnnotationQueue.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateAnnotationQueue.description"
+  }, {
+    "name" : "scoreConfigIds",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateAnnotationQueue.scoreConfigIds"
+  }, {
+    "name" : "requiredScoreConfigIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateAnnotationQueue.requiredScoreConfigIds"
+  }, {
+    "name" : "reasonEnabledScoreConfigIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateAnnotationQueue.reasonEnabledScoreConfigIds"
+  }, {
+    "name" : "reasonRequiredScoreConfigIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateAnnotationQueue.reasonRequiredScoreConfigIds"
+  } ],
+  "desc_key" : "apm.CreateAnnotationQueue.desc"
+}

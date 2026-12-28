@@ -1,0 +1,13 @@
+{
+  "UpdateScoreConfig" : {
+    "scoreConfigId" : "Scoring item configuration ID.",
+    "state" : "ARCHIVED (archive) or ACTIVE (restore); keep the current state if omitted. To toggle state only, pass scoreConfigId and state. If the scoring item is still referenced by a queue, archiving returns 400 InvalidParameter. Archived scoring items retain their historical annotations and can be reused for annotation and queue binding after restoration.",
+    "name" : "New name, 1–20 characters; supports Chinese characters, English letters, digits, hyphens, and underscores only. Scoring item names are unique within the same tenant and instance, case-sensitive, including archived items.",
+    "description" : "Scoring item description, up to 200 characters; pass null or an empty string to clear.",
+    "rule" : "New judgment logic, up to 200 characters. Keep the original value if omitted; pass null, an empty string, or whitespace-only to clear.",
+    "enumValues" : "Only applicable to enum type; replaces all options entirely, with at least one option retained.",
+    "multiSelect" : "Only applicable to enum type; true for multi-select, false for single-select.",
+    "min" : "Lower bound of numeric score; only applicable to the number type.",
+    "max" : "Upper bound of numeric score; only applicable to the number type."
+  }
+}

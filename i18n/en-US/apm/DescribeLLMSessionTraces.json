@@ -1,0 +1,8 @@
+{
+  "DescribeLLMSessionTraces" : {
+    "beginDatetime" : "Query start time, UTC, precise to seconds, e.g. 2026-12-01T08:00:00Z.",
+    "endDatetime" : "Query end time, UTC, same format as beginDatetime. Recommended to be later than the start time.",
+    "sessionID" : "Session ID, taken from the sessionId returned by the session list. Request fields of this API end with uppercase ID.",
+    "marker" : "Pagination cursor. Omit on the first page; for subsequent pages, pass the nextMarker returned by the previous page, keeping the time and filter conditions unchanged."
+  }
+}

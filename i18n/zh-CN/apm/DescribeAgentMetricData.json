@@ -1,0 +1,18 @@
+{
+  "DescribeAgentMetricData" : {
+    "beginDatetime" : "查询开始时间，使用 UTC 时间。评估指标按被评估数据的时间分桶，回溯任务应覆盖回溯数据的时间范围。",
+    "endDatetime" : "结束时间，UTC时间。",
+    "metrics" : "查询的指标，同一请求只能查询同一数据源的指标，可选项为 pipline_output_bytes - 数据集加工输出字节数之和 eval_normalized_score_avg - 成功NUMBER结果的归一化得分均值，取值[0, 1] eval_score_value_count - 成功BOOLEAN / ENUM结果按单个取值统计出现次数，必须单独请求。",
+    "metrics.name" : "指标名，与 metrics 中列出的取值一致。",
+    "filters" : "各条件取交集。评估指标须以 = 指定 evaluationRunId。均分指标的 scoreType 只能是 NUMBER，取值计数指标须指定 BOOLEAN 或 ENUM。加工量可按 pipelineId 筛选。",
+    "filters.key" : "过滤字段，例如 evaluationRunId、evaluatorId 或 scoreType。",
+    "filters.op" : "支持 =、!=、in、not in。前两种传 value，后两种传 values。",
+    "filters.value" : "单值过滤条件的目标值。",
+    "filters.values" : "使用 in 操作时指定的候选值列表。",
+    "groupBy" : "加工量支持 pipelineId，平均分支持 evaluatorId，按值计数须包含 scoreValue，还可加入 evaluatorId。",
+    "periodSeconds" : "时间桶宽度，单位为秒。省略或传0时整个时间范围聚合为一个点。",
+    "orderBy" : "排序字段，取值为本次请求中的指标名。",
+    "order" : "排序方向，可选项为 asc - 升序 desc - 降序（默认）。",
+    "limit" : "返回数量限制。"
+  }
+}

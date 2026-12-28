@@ -1,0 +1,10 @@
+{
+  "CreateExperimentStrategy" : {
+    "name" : "Strategy name.",
+    "description" : "Description.",
+    "datasetId" : "Input dataset ID.",
+    "evaluation" : "Evaluation; an experiment may have no evaluation bound.",
+    "evaluation.evaluators" : "Bound evaluators, optional.",
+    "evaluation.llmApiId" : "Judge model ID, required when the bound evaluators include method=LLM_AS_A_JUDGE."
+  }
+}

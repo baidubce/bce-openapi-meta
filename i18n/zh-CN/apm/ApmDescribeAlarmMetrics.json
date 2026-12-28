@@ -1,0 +1,6 @@
+{
+  "ApmDescribeAlarmMetrics" : {
+    "locale" : "指标展示名称的语言。默认 zh-cn，支持 zh-cn、zh、en-us 和 en。",
+    "id" : "报警事件 ID，可从 DescribeAlarms 的报警事件列表获取。"
+  }
+}

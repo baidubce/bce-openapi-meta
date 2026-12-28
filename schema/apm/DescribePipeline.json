@@ -1,0 +1,13 @@
+{
+  "name" : "DescribePipeline",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribePipeline",
+  "parameters" : [ {
+    "name" : "id",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribePipeline.id"
+  } ],
+  "desc_key" : "apm.DescribePipeline.desc"
+}

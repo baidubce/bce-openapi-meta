@@ -1,0 +1,13 @@
+{
+  "name" : "DeletePipelines",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DeletePipelines",
+  "parameters" : [ {
+    "name" : "ids",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DeletePipelines.ids"
+  } ],
+  "desc_key" : "apm.DeletePipelines.desc"
+}

@@ -1,0 +1,67 @@
+{
+  "name" : "UpdateEvaluationLLMApi",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=UpdateEvaluationLLMApi",
+  "parameters" : [ {
+    "name" : "id",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateEvaluationLLMApi.id"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateEvaluationLLMApi.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateEvaluationLLMApi.description"
+  }, {
+    "name" : "protocol",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateEvaluationLLMApi.protocol"
+  }, {
+    "name" : "endpoint",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateEvaluationLLMApi.endpoint"
+  }, {
+    "name" : "apiKey",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateEvaluationLLMApi.apiKey"
+  }, {
+    "name" : "modelName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateEvaluationLLMApi.modelName"
+  }, {
+    "name" : "timeoutSeconds",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateEvaluationLLMApi.timeoutSeconds"
+  }, {
+    "name" : "maxPromptTokenCount",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateEvaluationLLMApi.maxPromptTokenCount"
+  }, {
+    "name" : "maxCompletionTokenCount",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateEvaluationLLMApi.maxCompletionTokenCount"
+  } ],
+  "desc_key" : "apm.UpdateEvaluationLLMApi.desc"
+}

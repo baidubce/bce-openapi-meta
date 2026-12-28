@@ -1,0 +1,17 @@
+{
+  "CreateAgentApi" : {
+    "name" : "Agent service name; must not be empty or contain only whitespace.",
+    "description" : "Description of the service's purpose.",
+    "endpoint" : "HTTP or HTTPS address including the hostname. Port range is 1 to 65535, defaulting to 80 and 443 respectively.",
+    "networkType" : "Network type. PUBLIC means public network, PRIVATE means VPC private network.",
+    "privateNetwork" : "Private network configuration. Required when using PRIVATE; ignored when using PUBLIC.",
+    "privateNetwork.region" : "Region where the VPC resides, e.g. bj. Required when using a private network.",
+    "privateNetwork.vpcId" : "VPC ID. Required when using a private network.",
+    "headers" : "HTTP request headers attached when calling the Agent.",
+    "headers.key" : "Valid HTTP header field name, e.g. Accept.",
+    "headers.value" : "Corresponding HTTP header field value, e.g. application/json.",
+    "maxRequestsPerSecond" : "Maximum requests per second; must not be negative. Default 0, meaning no rate limit.",
+    "timeoutMilliSeconds" : "Timeout for a single request, in milliseconds; must be greater than 0.",
+    "maxRetries" : "Maximum number of retries; must not be negative. Default 0, meaning no retry."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name" : "DescribeAnnotation",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeAnnotation",
+  "parameters" : [ {
+    "name" : "traceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotation.traceId"
+  } ],
+  "desc_key" : "apm.DescribeAnnotation.desc"
+}

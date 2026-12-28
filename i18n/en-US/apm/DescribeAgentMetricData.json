@@ -1,0 +1,18 @@
+{
+  "DescribeAgentMetricData" : {
+    "beginDatetime" : "Query start time in UTC. Evaluation metrics are bucketed by the time of the evaluated data; backfill tasks should cover the time range of the backfilled data.",
+    "endDatetime" : "End time in UTC.",
+    "metrics" : "Metrics to query. Only metrics from the same data source can be queried in a single request. Options: pipline_output_bytes - the sum of dataset processing output bytes; eval_normalized_score_avg - the average normalized score of successful NUMBER results, in range [0, 1]; eval_score_value_count - counts occurrences of successful BOOLEAN / ENUM results per individual value, and must be requested separately.",
+    "metrics.name" : "Metric name, consistent with the values listed in metrics.",
+    "filters" : "Conditions are combined with AND. Evaluation metrics must specify evaluationRunId using =. For the average-score metric, scoreType can only be NUMBER; for the value-count metric, BOOLEAN or ENUM must be specified. Processing volume can be filtered by pipelineId.",
+    "filters.key" : "Filter field, such as evaluationRunId, evaluatorId, or scoreType.",
+    "filters.op" : "Supports =, !=, in, not in. The first two take value, the latter two take values.",
+    "filters.value" : "Target value for single-value filter conditions.",
+    "filters.values" : "List of candidate values used with the in operator.",
+    "groupBy" : "Processing volume supports pipelineId; average score supports evaluatorId; value counting must include scoreValue and may also include evaluatorId.",
+    "periodSeconds" : "Time bucket width in seconds. When omitted or 0, the entire time range is aggregated into a single point.",
+    "orderBy" : "Sort field, taking the metric name in this request.",
+    "order" : "Sort direction. Options: asc - ascending; desc - descending (default).",
+    "limit" : "Maximum number of results to return."
+  }
+}

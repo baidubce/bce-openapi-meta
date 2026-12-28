@@ -1,0 +1,11 @@
+{
+  "UpdateAnnotationQueue" : {
+    "queueId" : "Annotation queue ID. At least one of the following fields is required; omitted fields keep their original values.",
+    "name" : "New queue name, 1–20 characters, allowing only Chinese characters, letters, digits, hyphens, and underscores. Queue names are unique within the same tenant and instance, and are case-sensitive.",
+    "description" : "New queue description, up to 200 characters; null or an empty string clears it.",
+    "scoreConfigIds" : "Replaces the form scoring items and their order. At least one valid scoring item must remain; duplicates and [] are not allowed.",
+    "requiredScoreConfigIds" : "Replaces the required scoring items; must be a subset of scoreConfigIds. All three arrays below can be set to [] to clear them.",
+    "reasonEnabledScoreConfigIds" : "Scoring items that show a judgment-reason input box; must be a subset of scoreConfigIds.",
+    "reasonRequiredScoreConfigIds" : "Scoring item IDs that require a judgment reason; must be a subset of reasonEnabledScoreConfigIds."
+  }
+}

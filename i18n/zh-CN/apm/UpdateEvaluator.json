@@ -1,0 +1,15 @@
+{
+  "UpdateEvaluator" : {
+    "id" : "评估器 ID。",
+    "name" : "评估器名称，不传保留原名，传了按新名重新校验唯一性。",
+    "description" : "评估器描述，整体覆盖。",
+    "tags" : "评估器标签（评估方向），最多16个，单个最多64个字符，重复项自动去重。本次提交会覆盖原配置。",
+    "method" : "评估方法，可选项为 LLM_AS_A_JUDGE - 使用LLM进行评估 AGENT_AS_A_JUDGE - 使用Agent进行评估 CODE_AS_A_JUDGE - 使用代码进行评估。",
+    "granules" : "评估器支持粒度，不传保留原值，可选项为 TRACE - 单轮对话 SESSION - 多轮会话。",
+    "judgement" : "评估器信息。本次提交会覆盖原配置。",
+    "judgement.prompt" : "提示词，method=LLM_AS_A_JUDGE/AGENT_AS_A_JUDGE 时必填，支持 {{参数名}} 占位符。CODE_AS_A_JUDGE 时忽略并清空。",
+    "judgement.skillIds" : "挂载的skill ID列表，选填，最多16个，每个ID必须存在。CODE_AS_A_JUDGE 时忽略并清空。",
+    "judgement.code" : "代码评估配置，评估方法为 CODE_AS_A_JUDGE 时必填。",
+    "judgement.score" : "评分规则和数据类型，必填。"
+  }
+}

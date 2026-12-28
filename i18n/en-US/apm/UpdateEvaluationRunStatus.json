@@ -1,0 +1,6 @@
+{
+  "UpdateEvaluationRunStatus" : {
+    "id" : "Evaluation task ID.",
+    "state" : "Target state. Options: TERMINATED - terminate."
+  }
+}

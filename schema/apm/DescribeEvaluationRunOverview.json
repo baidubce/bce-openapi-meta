@@ -1,0 +1,25 @@
+{
+  "name" : "DescribeEvaluationRunOverview",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeEvaluationRunOverview",
+  "parameters" : [ {
+    "name" : "evaluationRunId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRunOverview.evaluationRunId"
+  }, {
+    "name" : "beginTimestamp",
+    "type" : "Long",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRunOverview.beginTimestamp"
+  }, {
+    "name" : "endTimestamp",
+    "type" : "Long",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRunOverview.endTimestamp"
+  } ],
+  "desc_key" : "apm.DescribeEvaluationRunOverview.desc"
+}

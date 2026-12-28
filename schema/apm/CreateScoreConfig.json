@@ -1,0 +1,55 @@
+{
+  "name" : "CreateScoreConfig",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=CreateScoreConfig",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateScoreConfig.name"
+  }, {
+    "name" : "dataType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateScoreConfig.dataType"
+  }, {
+    "name" : "enumValues",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateScoreConfig.enumValues"
+  }, {
+    "name" : "multiSelect",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateScoreConfig.multiSelect"
+  }, {
+    "name" : "min",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateScoreConfig.min"
+  }, {
+    "name" : "max",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateScoreConfig.max"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateScoreConfig.description"
+  }, {
+    "name" : "rule",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateScoreConfig.rule"
+  } ],
+  "desc_key" : "apm.CreateScoreConfig.desc"
+}

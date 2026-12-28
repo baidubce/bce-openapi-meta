@@ -1,0 +1,13 @@
+{
+  "DescribeScoreConfigs" : {
+    "source" : "Source of the configuration. BUILTIN (system preset) or CUSTOM (custom). When omitted, both sources are included.",
+    "state" : "Filter by status. ACTIVE (active) or ARCHIVED (archived). Default is ACTIVE.",
+    "dataType" : "Score type. enum for enumeration, number for numeric, boolean for boolean, text for text.",
+    "name" : "Filter the score item list by partial name match.",
+    "keyword" : "Queue option search; matches when the name or description contains the keyword. When passed with name, both conditions must be met.",
+    "orderBy" : "Pass updatedTimestamp to sort by configuration update time. When no sorting parameter is passed, items are sorted by creation time in descending order, with new items first.",
+    "order" : "asc for ascending, desc for descending (default). When order is passed alone, items are sorted by update time.",
+    "pageNo" : "Page number, starting from 1.",
+    "pageSize" : "Number of items per page, ranging from 1 to 100."
+  }
+}

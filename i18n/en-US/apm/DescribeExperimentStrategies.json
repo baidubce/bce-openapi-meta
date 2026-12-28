@@ -1,0 +1,11 @@
+{
+  "DescribeExperimentStrategies" : {
+    "name" : "Filter by strategy name.",
+    "datasetId" : "Filter by dataset ID.",
+    "evaluationLlmApiId" : "Filter by the evaluation item's judgment model ID.",
+    "orderBy" : "Sort field. Options: createdTimestamp - creation time (default), updatedTimestamp - update time.",
+    "order" : "Sort direction (optional). Options: asc - ascending, desc - descending (default).",
+    "pageNo" : "Page number, starting from 1.",
+    "pageSize" : "Number of items per page, ranging from 1 to 100."
+  }
+}

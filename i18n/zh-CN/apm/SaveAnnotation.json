@@ -1,0 +1,13 @@
+{
+  "SaveAnnotation" : {
+    "traceId" : "待标注的 Trace ID。",
+    "startTime" : "源 Trace 开始时间，UTC，精确到毫秒。从队列提交时取队列项的 startTime。",
+    "endTime" : "源 Trace 结束时间，不能早于开始时间。清空答案时也要传入两个时间。",
+    "queueId" : "从队列提交时传当前队列 ID，同时记录本队列项的完成人和提交时间。Trace 详情页提交时省略。",
+    "scores" : "完整的评分项列表，同一 scoreConfigId 只能出现一次。保存时全量覆盖，未传的评分项会被清除。",
+    "scores.scoreConfigId" : "评分项配置 ID。",
+    "scores.dataType" : "评分类型。enum 为枚举，number 为数值，boolean 为布尔，text 为文本。",
+    "scores.value" : "评分值。boolean 使用布尔值，number 使用数值，text 使用字符串，enum 单选使用字符串，多选使用字符串数组。",
+    "scores.reason" : "选填，判定理由。"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "DescribeEvaluationResults" : {
+    "evaluationRunId" : "评估任务ID，仅查询此任务内的结果。",
+    "service" : "以下筛选条件均为选填，按整串精确匹配，多个条件之间为「且」 评估对象，即被评估的应用名。",
+    "evaluatorName" : "评估器名称。",
+    "sessionId" : "目标会话ID。",
+    "traceId" : "目标链路ID。",
+    "datasetRecordId" : "数据集记录ID，数据来源为数据集时可用，按单个ID精确匹配。",
+    "dataInput" : "被评估数据的输入。",
+    "scoreValues" : "得分取值列表，按数组元素转小写后整值匹配，忽略顺序，命中任一即可，最多10个 用于查看得分分布（5.2）中某一项对应的结果，如[\"true\"]、[\"不完整\"]。",
+    "state" : "评估状态，可选项为 SUCCESS - 成功 FAILED - 失败。",
+    "beginTimestamp" : "开始时间，Unix 毫秒时间戳。",
+    "endTimestamp" : "结束时间，Unix 毫秒时间戳。",
+    "minNormalizedScore" : "归一化得分区间，闭区间，取值[0, 1]，可只传一端 按单条评估结果的normalizedScore筛选。传了区间时只返回state=SUCCESS且scoreType=NUMBER的结果。",
+    "maxNormalizedScore" : "归一化得分上限，包含边界，取值范围为 0 到 1。",
+    "limit" : "每页数量，取值[1, 100]，默认值为20。",
+    "marker" : "翻页游标，首次请求可省略，后续请求原样传入上一页的 nextMarker。"
+  }
+}

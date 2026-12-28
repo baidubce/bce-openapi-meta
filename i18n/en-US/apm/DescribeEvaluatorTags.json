@@ -1,0 +1,9 @@
+{
+  "DescribeEvaluatorTags" : {
+    "name" : "Search by tag name, partial match.",
+    "evaluatorName" : "Search by evaluator name, partial match; only evaluators whose names match are counted.",
+    "source" : "Source. BUILTIN means preset, CUSTOM means custom.",
+    "pageNo" : "Page number, counting from 1.",
+    "pageSize" : "Number of items per page, range [1, 100]."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "CreateExperimentRun" : {
+    "experimentStrategyId" : "Experiment strategy ID.",
+    "name" : "Experiment run name.",
+    "executeType" : "Execution method. Options: PLATFORM - platform execution, LOCAL - local execution.",
+    "target" : "Required for PLATFORM execution; specify only one of agent or llm. Optional for LOCAL execution.",
+    "target.agent" : "Agent information, when the experiment target is an agent.",
+    "target.llm" : "LLM information, when the experiment target is a large language model."
+  }
+}

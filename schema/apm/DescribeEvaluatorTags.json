@@ -1,0 +1,37 @@
+{
+  "name" : "DescribeEvaluatorTags",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DescribeEvaluatorTags",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluatorTags.name"
+  }, {
+    "name" : "evaluatorName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluatorTags.evaluatorName"
+  }, {
+    "name" : "source",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluatorTags.source"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluatorTags.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluatorTags.pageSize"
+  } ],
+  "desc_key" : "apm.DescribeEvaluatorTags.desc"
+}

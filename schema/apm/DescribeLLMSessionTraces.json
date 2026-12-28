@@ -1,0 +1,31 @@
+{
+  "name" : "DescribeLLMSessionTraces",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeLLMSessionTraces",
+  "parameters" : [ {
+    "name" : "beginDatetime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeLLMSessionTraces.beginDatetime"
+  }, {
+    "name" : "endDatetime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeLLMSessionTraces.endDatetime"
+  }, {
+    "name" : "sessionID",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeLLMSessionTraces.sessionID"
+  }, {
+    "name" : "marker",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeLLMSessionTraces.marker"
+  } ],
+  "desc_key" : "apm.DescribeLLMSessionTraces.desc"
+}

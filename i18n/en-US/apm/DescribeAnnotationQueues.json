@@ -1,0 +1,11 @@
+{
+  "DescribeAnnotationQueues" : {
+    "queueId" : "Filter exactly by queue ID.",
+    "name" : "Filter by partial match on queue name. Omit or pass an empty string for no name filter; applies together with queue ID and scoring-item filters.",
+    "scoreConfigIds" : "Matches if the queue is bound to any selected scoring item. Omit or pass [] for no scoring-item filter.",
+    "orderBy" : "updatedTimestamp (default, config update time), completedCount (annotated count), or pendingCount (pending annotation count).",
+    "order" : "asc for ascending, desc for descending (default). Equal values are ordered by queueId ascending, then paginated.",
+    "pageNo" : "Page number, starting from 1.",
+    "pageSize" : "Number of items per page, in the range [1, 100]."
+  }
+}

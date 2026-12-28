@@ -1,0 +1,9 @@
+{
+  "CreateDatasetRecords" : {
+    "datasetIds" : "数据集IDs。最多20个。当填多个时，records 会依次追加进每个数据集。",
+    "records" : "新增记录列表。最多100。",
+    "records.input" : "样本输入，支持字符串或 JSON 对象，必填。",
+    "records.expectedOutput" : "期望输出，支持字符串或 JSON 对象。",
+    "records.metadata" : "自定义 JSON 对象，键为元数据字段名，值可为字符串、数字或布尔值。"
+  }
+}

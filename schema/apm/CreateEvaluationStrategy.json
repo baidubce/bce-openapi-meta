@@ -1,0 +1,63 @@
+{
+  "name" : "CreateEvaluationStrategy",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=CreateEvaluationStrategy",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluationStrategy.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluationStrategy.description"
+  }, {
+    "name" : "datasource",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluationStrategy.datasource",
+    "sub_parameters" : [ {
+      "name" : "granule",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationStrategy.datasource.granule"
+    }, {
+      "name" : "sessionIdleTimeoutSeconds",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationStrategy.datasource.sessionIdleTimeoutSeconds"
+    }, {
+      "name" : "services",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationStrategy.datasource.services"
+    }, {
+      "name" : "filter",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationStrategy.datasource.filter"
+    }, {
+      "name" : "filterTarget",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationStrategy.datasource.filterTarget"
+    } ]
+  }, {
+    "name" : "evaluators",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluationStrategy.evaluators",
+    "sub_parameters" : [ {
+      "name" : "id",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationStrategy.evaluators.id"
+    } ]
+  } ],
+  "desc_key" : "apm.CreateEvaluationStrategy.desc"
+}

@@ -1,0 +1,21 @@
+{
+  "DescribeEvaluationResultGroups" : {
+    "evaluationRunId" : "Evaluation task ID; only results within this task are queried.",
+    "service" : "All filters below are optional; matched by exact whole-string match; multiple conditions are combined with AND. The evaluation target, i.e., the name of the evaluated application.",
+    "evaluatorName" : "Evaluator name.",
+    "sessionId" : "Target session ID.",
+    "traceId" : "Target trace ID.",
+    "datasetRecordId" : "Dataset record ID, available when the data source is a dataset; matched by exact single ID.",
+    "dataInput" : "Input of the evaluated data.",
+    "scoreValues" : "List of BOOLEAN/ENUM score values; matched by complete element after lowercasing; matching any one is sufficient; up to 10. Same as state, applies to the inner evaluationResults; items with no results after filtering do not appear in the outer list.",
+    "state" : "Evaluation status; applies to the inner evaluationResults; items with no results after filtering do not appear in the outer list. Options: SUCCESS - success, FAILED - failure.",
+    "beginTimestamp" : "Start time, Unix timestamp in milliseconds.",
+    "endTimestamp" : "End time, Unix timestamp in milliseconds.",
+    "minNormalizedScore" : "Single normalized score range, closed interval, value [0, 1]; either endpoint may be omitted. Filters successful NUMBER details before aggregation. When passed together with scoreValues, matching either type of score condition is sufficient.",
+    "maxNormalizedScore" : "Upper bound of normalized score, inclusive, ranging from 0 to 1.",
+    "minNormalizedScoreAvg" : "Comprehensive score range, closed interval, value [0, 1]; either endpoint may be omitted. Filters the outer data by the grouped normalizedScoreAvg; the average counts only successful NUMBER details retained after pre-aggregation filtering. When a range is passed, items whose group has no such evaluations do not appear in the outer list (even if min=0).",
+    "maxNormalizedScoreAvg" : "Upper bound of normalized average score, inclusive, ranging from 0 to 1.",
+    "pageNo" : "Pagination applies to the outer data. Page number, starting from 1; default value is 1.",
+    "pageSize" : "Number of items per page, value [1, 100]; default value is 20."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name" : "UpdateExperimentRun",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=UpdateExperimentRun",
+  "parameters" : [ {
+    "name" : "id",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateExperimentRun.id"
+  }, {
+    "name" : "state",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateExperimentRun.state"
+  }, {
+    "name" : "reason",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateExperimentRun.reason"
+  }, {
+    "name" : "statistics",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateExperimentRun.statistics",
+    "sub_parameters" : [ {
+      "name" : "successResultCount",
+      "type" : "Long",
+      "required" : false,
+      "desc_key" : "apm.UpdateExperimentRun.statistics.successResultCount"
+    }, {
+      "name" : "failedResultCount",
+      "type" : "Long",
+      "required" : false,
+      "desc_key" : "apm.UpdateExperimentRun.statistics.failedResultCount"
+    }, {
+      "name" : "inputTokenCount",
+      "type" : "Long",
+      "required" : false,
+      "desc_key" : "apm.UpdateExperimentRun.statistics.inputTokenCount"
+    }, {
+      "name" : "outputTokenCount",
+      "type" : "Long",
+      "required" : false,
+      "desc_key" : "apm.UpdateExperimentRun.statistics.outputTokenCount"
+    } ]
+  } ],
+  "desc_key" : "apm.UpdateExperimentRun.desc"
+}

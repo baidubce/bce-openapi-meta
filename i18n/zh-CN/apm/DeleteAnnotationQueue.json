@@ -1,0 +1,5 @@
+{
+  "DeleteAnnotationQueue" : {
+    "queueId" : "待删除的标注队列 ID。"
+  }
+}

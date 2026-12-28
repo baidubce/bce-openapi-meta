@@ -1,0 +1,58 @@
+{
+  "name" : "SaveAnnotation",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=SaveAnnotation",
+  "parameters" : [ {
+    "name" : "traceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.SaveAnnotation.traceId"
+  }, {
+    "name" : "startTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.SaveAnnotation.startTime"
+  }, {
+    "name" : "endTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.SaveAnnotation.endTime"
+  }, {
+    "name" : "queueId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.SaveAnnotation.queueId"
+  }, {
+    "name" : "scores",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.SaveAnnotation.scores",
+    "sub_parameters" : [ {
+      "name" : "scoreConfigId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.SaveAnnotation.scores.scoreConfigId"
+    }, {
+      "name" : "dataType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.SaveAnnotation.scores.dataType"
+    }, {
+      "name" : "value",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.SaveAnnotation.scores.value"
+    }, {
+      "name" : "reason",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.SaveAnnotation.scores.reason"
+    } ]
+  } ],
+  "desc_key" : "apm.SaveAnnotation.desc"
+}

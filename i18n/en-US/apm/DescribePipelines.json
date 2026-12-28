@@ -1,0 +1,12 @@
+{
+  "DescribePipelines" : {
+    "name" : "Filter by pipeline name using fuzzy matching.",
+    "datasetName" : "Filter by target dataset name.",
+    "mode" : "Filter by execution mode. Options: CONTINUOUS - continuous execution; BACKFILL - backfill.",
+    "state" : "Filter by execution status. Options: RUNNING - running; PAUSED - paused; SUCCESS - succeeded; FAILED - failed; TERMINATED - terminated.",
+    "orderBy" : "Sort field. Options: createdTimestamp - creation time (default); updatedTimestamp - update time.",
+    "order" : "Sort order. Options: asc - ascending; desc - descending (default).",
+    "pageNo" : "Page number, starting from 1.",
+    "pageSize" : "Number of items per page, ranging from 1 to 100."
+  }
+}

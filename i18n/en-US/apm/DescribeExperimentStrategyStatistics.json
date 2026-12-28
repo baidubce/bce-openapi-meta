@@ -1,0 +1,7 @@
+{
+  "DescribeExperimentStrategyStatistics" : {
+    "id" : "Experiment strategy ID.",
+    "beginTimestamp" : "Filter start time, UTC.",
+    "endTimestamp" : "Filter end time, UTC."
+  }
+}

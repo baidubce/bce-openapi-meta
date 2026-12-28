@@ -1,0 +1,19 @@
+{
+  "name" : "DeleteDatasetRecords",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DeleteDatasetRecords",
+  "parameters" : [ {
+    "name" : "id",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DeleteDatasetRecords.id"
+  }, {
+    "name" : "recordIds",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DeleteDatasetRecords.recordIds"
+  } ],
+  "desc_key" : "apm.DeleteDatasetRecords.desc"
+}

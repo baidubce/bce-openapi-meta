@@ -1,0 +1,25 @@
+{
+  "ExportCompareExperimentResults" : {
+    "baseExperimentRunId" : "ID of the baseline experiment run.",
+    "compareExprimentRunIds" : "List of comparison experiment run IDs, pass 1 to 4. IDs must be unique and must not match the baseline experiment.",
+    "datasetRecordId" : "Dataset record ID, exact match.",
+    "state" : "Execution state of the baseline experiment, SUCCESS / FAILED.",
+    "evaluationState" : "Evaluation state of the baseline experiment, SUCCESS / FAILED.",
+    "evaluationResults" : "Filter by the baseline experiment's evaluation scores. Multiple conditions must all be met.",
+    "evaluationResults.id" : "Evaluator ID. Omit for numeric conditions, which then use the composite normalized score. Required when filtering by boolean or enum values.",
+    "evaluationResults.minScore" : "Inclusive lower bound of the normalized numeric score. Fill in together with maxScore, ranging from 0 to 1.",
+    "evaluationResults.maxScore" : "Inclusive upper bound of the normalized numeric score, must not be less than minScore.",
+    "evaluationResults.scoreValues" : "Boolean values as the strings \"true\" or \"false\"; enum values use defined options. Pass 1 to 10 non-empty strings, matching any one value; cannot be combined with a numeric range.",
+    "evaluationResultsDelta" : "Filter by numeric normalized score difference. A comparison result matches only if at least one comparison experiment meets all difference conditions simultaneously.",
+    "evaluationResultsDelta.id" : "Evaluator ID; when omitted, compares the composite normalized score.",
+    "evaluationResultsDelta.delta" : "Required. Threshold of the comparison experiment's normalized score minus the baseline's normalized score, ranging from -1 to 1.",
+    "evaluationResultsDelta.op" : "Required. > means the difference is greater than the threshold, < means less than the threshold.",
+    "datasetRecords" : "Filter by the baseline experiment's dataset fields. Multiple conditions must all be met.",
+    "datasetRecords.key" : "Record field; supports input, expected_output, metadata, steps.",
+    "datasetRecords.op" : "Required. = means equals, : means contains, in means matches any candidate value. steps also supports size comparison.",
+    "datasetRecords.value" : "String used for single-value comparison; use a numeric string when comparing steps.",
+    "datasetRecords.values" : "Required when using in; pass a non-empty array.",
+    "exportFormat" : "Download file format. Supports CSV and JSONL, case-sensitive.",
+    "exportContents" : "Select from DATASET, EXPERIMENT_INPUT_OUTPUT, EVALUATION_RESULTS as needed, representing dataset, experiment input/output, and evaluation results respectively. Do not duplicate; omit to export all."
+  }
+}

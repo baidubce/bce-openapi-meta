@@ -1,0 +1,10 @@
+{
+  "UpdateDatasetRecords" : {
+    "id" : "Dataset ID.",
+    "records" : "List of records to update.",
+    "records.id" : "Dataset record ID, required.",
+    "records.input" : "Sample input, supports string or JSON object, required.",
+    "records.expectedOutput" : "Expected output, supports string or JSON object.",
+    "records.metadata" : "Custom JSON object, keys are metadata field names, values can be string, number, or boolean."
+  }
+}

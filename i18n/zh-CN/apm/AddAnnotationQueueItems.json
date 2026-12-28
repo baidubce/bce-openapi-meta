@@ -1,0 +1,10 @@
+{
+  "AddAnnotationQueueItems" : {
+    "queueId" : "目标标注队列 ID。",
+    "objectType" : "标注对象类型，取 TRACE。",
+    "items" : "Trace 列表中勾选的对象，至少一条。按传入的 ID 和起止时间入队，日志过期也可添加。",
+    "items.traceId" : "必填。",
+    "items.startTime" : "必填，该 Trace 的开始时间。",
+    "items.endTime" : "必填，该 Trace 的结束时间。"
+  }
+}

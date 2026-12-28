@@ -1,0 +1,35 @@
+{
+  "name" : "CreateDatasetRecords",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=CreateDatasetRecords",
+  "parameters" : [ {
+    "name" : "datasetIds",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateDatasetRecords.datasetIds"
+  }, {
+    "name" : "records",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateDatasetRecords.records",
+    "sub_parameters" : [ {
+      "name" : "input",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateDatasetRecords.records.input"
+    }, {
+      "name" : "expectedOutput",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateDatasetRecords.records.expectedOutput"
+    }, {
+      "name" : "metadata",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateDatasetRecords.records.metadata"
+    } ]
+  } ],
+  "desc_key" : "apm.CreateDatasetRecords.desc"
+}

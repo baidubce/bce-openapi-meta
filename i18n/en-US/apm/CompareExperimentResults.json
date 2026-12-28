@@ -1,0 +1,25 @@
+{
+  "CompareExperimentResults" : {
+    "baseExperimentRunId" : "Baseline experiment run ID.",
+    "compareExprimentRunIds" : "List of comparison experiment run IDs, 1 to 4. IDs must be unique and different from the baseline experiment.",
+    "state" : "Filter by experiment status. Options: SUCCESS, FAILED.",
+    "evaluationState" : "Filter by evaluation status. Options: SUCCESS, FAILED.",
+    "evaluationResults" : "Filter by evaluation result.",
+    "evaluationResults.id" : "Evaluator ID. May be omitted for numeric conditions, in which case the composite normalized score is used. Required when filtering by boolean or enum values.",
+    "evaluationResults.minScore" : "Normalized lower bound for numeric score, inclusive. Provide together with maxScore, range 0 to 1.",
+    "evaluationResults.maxScore" : "Normalized upper bound for numeric score, inclusive. Cannot be less than minScore.",
+    "evaluationResults.scoreValues" : "Booleans correspond to strings \"true\" or \"false\"; enums use defined options. Provide 1 to 10 non-empty strings; matches any value. Cannot be combined with a numeric range.",
+    "evaluationResultsDelta" : "Filter by score difference from baseline.",
+    "evaluationResultsDelta.id" : "Evaluator ID. When omitted, compares composite normalized scores.",
+    "evaluationResultsDelta.op" : "Required. \">\" means score difference greater than threshold, \"<\" means less than threshold.",
+    "evaluationResultsDelta.delta" : "Threshold of comparison normalized score minus baseline normalized score. Required, range -1 to 1.",
+    "datasetRecords" : "Filter by dataset.",
+    "datasetRecords.key" : "Record field. Supports input, expected_output, metadata, steps.",
+    "datasetRecords.op" : "Required. \"=\" means equal, \":\" means contains, \"in\" means matches any candidate value. steps also supports magnitude comparison.",
+    "datasetRecords.value" : "String for single-value comparison. Use numeric string when comparing steps.",
+    "datasetRecords.values" : "Required when using \"in\". Provide a non-empty array.",
+    "pageNo" : "Page number, starting from 1.",
+    "pageSize" : "Number of items per page, in [1, 100].",
+    "datasetRecordId" : "Dataset record ID, exact match."
+  }
+}

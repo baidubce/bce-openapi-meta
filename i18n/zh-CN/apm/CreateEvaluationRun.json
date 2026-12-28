@@ -1,0 +1,15 @@
+{
+  "CreateEvaluationRun" : {
+    "name" : "任务名称，最多128个字符，不能包含控制字符，首尾不能有空格，同一APM实例下唯一。",
+    "evaluationStrategyId" : "当前用户默认APM实例下的策略。",
+    "llmApiId" : "绑定评估器中存在LLM_AS_A_JUDGE时必填。引用可访问的LLM API。",
+    "runStrategy" : "运行配置，结构与4.2响应中的runStrategy一致，一个任务只有一种模式。",
+    "runStrategy.mode" : "运行模式，必填。CONTINUOUS 表示持续评估，BACKFILL 表示历史回溯。",
+    "runStrategy.sampleRate" : "必填，取值(0, 1]，1表示全量。0会被拒绝。",
+    "runStrategy.totalSampleCount" : "选填，总采样条数。CONTINUOUS取值[0, 1000000]，BACKFILL取值[0, 10000]。不传或0不限制。",
+    "runStrategy.sampleCount" : "CONTINUOUS选填，单周期最大采样条数，取值[0, 10000]，不传或0不限制。",
+    "runStrategy.samplePeriodSeconds" : "CONTINUOUS必填，取值[10, 86400]。",
+    "runStrategy.beginTimestamp" : "回溯开始时间，使用 UTC 时间。BACKFILL 模式需成对提供，数据集来源可同时省略，CONTINUOUS 模式请省略。",
+    "runStrategy.endTimestamp" : "回溯结束时间，使用 UTC 时间。BACKFILL 模式需成对提供，数据集来源可同时省略，CONTINUOUS 模式请省略。"
+  }
+}

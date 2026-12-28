@@ -1,0 +1,5 @@
+{
+  "UpdateTrajectoryPipelineState" : {
+    "state" : "trajectory采集任务状态，可选项为 RUNNING - 启动 PAUSED - 暂停。"
+  }
+}

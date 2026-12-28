@@ -1,0 +1,7 @@
+{
+  "name" : "DescribeDatasourceSchemas",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DescribeDatasourceSchemas",
+  "parameters" : [ ],
+  "desc_key" : "apm.DescribeDatasourceSchemas.desc"
+}

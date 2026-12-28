@@ -1,0 +1,5 @@
+{
+  "DeletePipelines" : {
+    "ids" : "Pipeline ID list, allowing batch deletion."
+  }
+}

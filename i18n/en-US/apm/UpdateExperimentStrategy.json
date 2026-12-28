@@ -1,0 +1,11 @@
+{
+  "UpdateExperimentStrategy" : {
+    "id" : "Experiment strategy ID.",
+    "name" : "Plan name.",
+    "description" : "Description.",
+    "datasetId" : "Input dataset ID.",
+    "evaluation" : "Evaluation task.",
+    "evaluation.evaluators" : "Bound evaluators (optional).",
+    "evaluation.llmApiId" : "Judge model ID. Required when any bound evaluator has method=LLM_AS_A_JUDGE."
+  }
+}

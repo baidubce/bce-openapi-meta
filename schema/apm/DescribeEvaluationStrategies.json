@@ -1,0 +1,49 @@
+{
+  "name" : "DescribeEvaluationStrategies",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DescribeEvaluationStrategies",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationStrategies.name"
+  }, {
+    "name" : "datasource",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationStrategies.datasource",
+    "sub_parameters" : [ {
+      "name" : "granule",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.DescribeEvaluationStrategies.datasource.granule"
+    } ]
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationStrategies.orderBy"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationStrategies.order"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationStrategies.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationStrategies.pageSize"
+  } ],
+  "desc_key" : "apm.DescribeEvaluationStrategies.desc"
+}

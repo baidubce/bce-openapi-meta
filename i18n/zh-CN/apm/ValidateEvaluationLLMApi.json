@@ -1,0 +1,9 @@
+{
+  "ValidateEvaluationLLMApi" : {
+    "protocol" : "协议，可选项为 OPEN_AI - OpenAI兼容协议。",
+    "endpoint" : "API endpoint，必须以http://或https://开头。",
+    "apiKey" : "模型服务的访问密钥。请替换为有效的密钥，更新时须重新提供。",
+    "modelName" : "模型名称。",
+    "timeoutSeconds" : "调用超时阈值，单位为秒，取值(0, 300]，不传或传0取默认值30。"
+  }
+}

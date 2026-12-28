@@ -1,0 +1,49 @@
+{
+  "name" : "DescribeSkills",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DescribeSkills",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeSkills.name"
+  }, {
+    "name" : "ids",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeSkills.ids"
+  }, {
+    "name" : "source",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeSkills.source"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeSkills.orderBy"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeSkills.order"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeSkills.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeSkills.pageSize"
+  } ],
+  "desc_key" : "apm.DescribeSkills.desc"
+}

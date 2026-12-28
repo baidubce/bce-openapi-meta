@@ -1,0 +1,9 @@
+{
+  "CreateDatasetRecords" : {
+    "datasetIds" : "Dataset IDs. Up to 20. When multiple are provided, records are appended to each dataset in turn.",
+    "records" : "List of records to add. Up to 100.",
+    "records.input" : "Sample input, supports string or JSON object. Required.",
+    "records.expectedOutput" : "Expected output, supports string or JSON object.",
+    "records.metadata" : "Custom JSON object, keys are metadata field names and values can be string, number, or boolean."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "UpdatePipelineState" : {
+    "id" : "Data processing pipeline ID.",
+    "state" : "Target state. Options: RUNNING - enabled, PAUSED - paused."
+  }
+}

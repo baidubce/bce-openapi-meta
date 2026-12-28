@@ -1,0 +1,20 @@
+{
+  "ExportExperimentResults" : {
+    "experimentRunId" : "Experiment record ID.",
+    "datasetRecordId" : "Dataset record ID, exact match.",
+    "state" : "Experiment execution state, SUCCESS / FAILED.",
+    "evaluationState" : "Evaluation state, SUCCESS / FAILED.",
+    "evaluationResults" : "Filter by evaluation score. Multiple conditions must all be satisfied.",
+    "evaluationResults.id" : "Evaluator ID. For numeric conditions it can be omitted, in which case the composite normalized score is used. Required when filtering by boolean or enum values.",
+    "evaluationResults.minScore" : "Normalized lower bound of the numeric score, inclusive. Fill in together with maxScore, ranging from 0 to 1.",
+    "evaluationResults.maxScore" : "Normalized upper bound of the numeric score, inclusive, must not be less than minScore.",
+    "evaluationResults.scoreValues" : "Boolean values correspond to the strings true or false; enum values use the defined options. Pass 1 to 10 non-empty strings, matching any one value suffices. Cannot be specified together with a numeric range.",
+    "datasetRecords" : "Filter by dataset fields. Multiple conditions must all be satisfied.",
+    "datasetRecords.key" : "Record field, supports input, expected_output, metadata, steps, id.",
+    "datasetRecords.op" : "Required. = means equal, : means contains, in means matches any candidate value. steps also supports size comparison.",
+    "datasetRecords.value" : "String used for single-value comparison; use numeric strings when comparing steps.",
+    "datasetRecords.values" : "Required when using in. Pass a non-empty array.",
+    "exportFormat" : "Download file format. Supports CSV and JSONL, case-sensitive.",
+    "exportContents" : "Select DATASET, EXPERIMENT_INPUT_OUTPUT, EVALUATION_RESULTS as needed, corresponding to dataset, experiment input/output, and evaluation results respectively. Do not repeat; when omitted, export all."
+  }
+}

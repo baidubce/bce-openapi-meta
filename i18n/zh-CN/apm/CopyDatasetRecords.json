@@ -1,0 +1,8 @@
+{
+  "CopyDatasetRecords" : {
+    "sourceDatasetId" : "源数据集ID。",
+    "targetDatasetIds" : "目标数据集ID列表，支持多选。",
+    "recordIds" : "勾选的记录ID列表。与 query 二选一（均不传表示复制源数据集全部记录）。",
+    "query" : "按检索条件批量复制时的 BLS query。"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "DescribeAnnotation" : {
+    "traceId" : "要查询的 Trace ID。"
+  }
+}

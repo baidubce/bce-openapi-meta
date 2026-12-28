@@ -1,0 +1,8 @@
+{
+  "DescribeDatasetRecords" : {
+    "id" : "数据集 ID。",
+    "query" : "BLS 检索表达式，例如 input:\"订单\"。支持中文分词。",
+    "limit" : "每页数量，默认20，取值[1, 100]。",
+    "marker" : "翻页游标，首次请求可省略，后续请求原样传入上一页的 nextMarker。"
+  }
+}

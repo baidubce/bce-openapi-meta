@@ -1,0 +1,6 @@
+{
+  "UpdatePipelineState" : {
+    "id" : "数据处理管道 ID。",
+    "state" : "目标状态，可选项为 RUNNING - 启用 PAUSED - 停用。"
+  }
+}

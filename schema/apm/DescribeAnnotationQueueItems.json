@@ -1,0 +1,100 @@
+{
+  "name" : "DescribeAnnotationQueueItems",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeAnnotationQueueItems",
+  "parameters" : [ {
+    "name" : "queueId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.queueId"
+  }, {
+    "name" : "status",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.status"
+  }, {
+    "name" : "traceIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.traceIds"
+  }, {
+    "name" : "annotator",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.annotator"
+  }, {
+    "name" : "inputOutputKeyword",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.inputOutputKeyword"
+  }, {
+    "name" : "minNormalizedScoreAvg",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.minNormalizedScoreAvg"
+  }, {
+    "name" : "maxNormalizedScoreAvg",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.maxNormalizedScoreAvg"
+  }, {
+    "name" : "scoreFilters",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.scoreFilters",
+    "sub_parameters" : [ {
+      "name" : "scoreConfigId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.DescribeAnnotationQueueItems.scoreFilters.scoreConfigId"
+    }, {
+      "name" : "minScore",
+      "type" : "Double",
+      "required" : false,
+      "desc_key" : "apm.DescribeAnnotationQueueItems.scoreFilters.minScore"
+    }, {
+      "name" : "maxScore",
+      "type" : "Double",
+      "required" : false,
+      "desc_key" : "apm.DescribeAnnotationQueueItems.scoreFilters.maxScore"
+    }, {
+      "name" : "scoreValues",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "apm.DescribeAnnotationQueueItems.scoreFilters.scoreValues"
+    } ]
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.orderBy"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.order"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueItems.pageSize"
+  } ],
+  "desc_key" : "apm.DescribeAnnotationQueueItems.desc"
+}

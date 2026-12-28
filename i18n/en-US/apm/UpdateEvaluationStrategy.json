@@ -1,0 +1,8 @@
+{
+  "UpdateEvaluationStrategy" : {
+    "id" : "Evaluation strategy ID.",
+    "datasource" : "Evaluation data source configuration.",
+    "datasource.services" : "Full replacement. Omit or use [] to mean no application restriction.",
+    "datasource.filter" : "Full replacement. Omit or use an empty string to mean no filtering."
+  }
+}

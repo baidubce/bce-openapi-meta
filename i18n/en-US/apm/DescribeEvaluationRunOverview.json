@@ -1,0 +1,7 @@
+{
+  "DescribeEvaluationRunOverview" : {
+    "evaluationRunId" : "Evaluation task ID.",
+    "beginTimestamp" : "Start time, Unix timestamp in milliseconds.",
+    "endTimestamp" : "End time, Unix timestamp in milliseconds."
+  }
+}

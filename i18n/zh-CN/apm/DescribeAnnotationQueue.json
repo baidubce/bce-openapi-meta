@@ -1,0 +1,5 @@
+{
+  "DescribeAnnotationQueue" : {
+    "queueId" : "标注队列 ID。"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name" : "DescribeEvaluationRun",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeEvaluationRun",
+  "parameters" : [ {
+    "name" : "id",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRun.id"
+  } ],
+  "desc_key" : "apm.DescribeEvaluationRun.desc"
+}

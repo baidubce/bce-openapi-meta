@@ -1,0 +1,12 @@
+{
+  "ApmExportAlarmPolicies" : {
+    "policyName" : "Filter by policy name.",
+    "policyIds" : "List of policy IDs. Matches if any ID in the list matches; an empty list means no filtering by ID.",
+    "state" : "Policy state. ENABLED means enabled, DISABLED means disabled.",
+    "level" : "Alarm level. NOTICE, WARNING, MAJOR, and CRITICAL represent notice, warning, major, and critical respectively.",
+    "metricKind" : "Metric category, e.g. SERVER, CLIENT, DB, JVM, or EXCEPTION. When specified together with scope, the intersection is applied.",
+    "scope" : "APM means application performance monitoring, LLM means large model monitoring. When not provided, queries policies of both types.",
+    "notifyId" : "Filter by the associated notification template ID.",
+    "format" : "Lowercase csv or json, default csv. CSV uses UTF-8 encoding with BOM; JSON file is an array of policy objects."
+  }
+}

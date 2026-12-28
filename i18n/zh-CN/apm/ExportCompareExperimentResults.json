@@ -1,0 +1,25 @@
+{
+  "ExportCompareExperimentResults" : {
+    "baseExperimentRunId" : "基准实验记录 ID。",
+    "compareExprimentRunIds" : "对比实验记录 ID 列表，传入 1 到 4 个。各 ID 互不重复，且不能与基准实验相同。",
+    "datasetRecordId" : "数据集记录 ID，精确匹配。",
+    "state" : "基准实验执行状态，SUCCESS / FAILED。",
+    "evaluationState" : "基准实验评估状态，SUCCESS / FAILED。",
+    "evaluationResults" : "基准实验评估得分筛选。多个条件需同时满足。",
+    "evaluationResults.id" : "评估器 ID。数值条件可省略，此时按综合归一化得分计算。按布尔或枚举值筛选时必填。",
+    "evaluationResults.minScore" : "数值评分的归一化下限，含边界。与 maxScore 同时填写，范围为 0 到 1。",
+    "evaluationResults.maxScore" : "数值评分的归一化上限，含边界，不能小于 minScore。",
+    "evaluationResults.scoreValues" : "布尔值对应字符串 true 或 false，枚举值使用已定义选项。传 1 到 10 个非空字符串，匹配任一值即可，不能同时指定数值区间。",
+    "evaluationResultsDelta" : "数值型归一化分差筛选。至少一个对比实验同时满足全部分差条件，整条对比结果才命中。",
+    "evaluationResultsDelta.id" : "评估器 ID，省略时比较综合归一化得分。",
+    "evaluationResultsDelta.delta" : "对比实验归一化得分减去基准实验归一化得分的阈值，必填，范围为 -1 到 1。",
+    "evaluationResultsDelta.op" : "必填，> 表示分差大于阈值，< 表示分差小于阈值。",
+    "datasetRecords" : "按基准实验的数据集字段筛选。多个条件需同时满足。",
+    "datasetRecords.key" : "记录字段，支持 input、expected_output、metadata、steps。",
+    "datasetRecords.op" : "必填，= 表示相等，: 表示包含，in 表示匹配任一候选值。steps 还支持大小比较。",
+    "datasetRecords.value" : "单值比较使用的字符串，比较 steps 时使用数字字符串。",
+    "datasetRecords.values" : "使用 in 时必填，传入非空数组。",
+    "exportFormat" : "下载文件格式。支持 CSV 和 JSONL，区分大小写。",
+    "exportContents" : "按需选取 DATASET、EXPERIMENT_INPUT_OUTPUT、EVALUATION_RESULTS，依次为数据集、实验输入输出、评估结果。请勿重复，省略时导出全部。"
+  }
+}

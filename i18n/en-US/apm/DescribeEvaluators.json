@@ -1,0 +1,15 @@
+{
+  "DescribeEvaluators" : {
+    "name" : "Search by name, partial match.",
+    "source" : "Source. BUILTIN means preset, CUSTOM means custom.",
+    "tag" : "Search by evaluation direction (tag), exact match, values from 2.6.",
+    "granules" : "Search by supported granularity. Multiple values are OR'd. Options: TRACE - single-turn conversation, SESSION - multi-turn conversation.",
+    "skillIds" : "Search by mounted skill. Multiple values are OR'd, up to 16.",
+    "method" : "Search by evaluation method. Options: LLM_AS_A_JUDGE - evaluate using LLM, AGENT_AS_A_JUDGE - evaluate using Agent, CODE_AS_A_JUDGE - evaluate using code.",
+    "scoreTypes" : "Search by score data type, single select. Options: number - numeric, boolean - boolean, enum - enum, string - short label.",
+    "orderBy" : "Sort field. Options: createdTimestamp - creation time, updatedTimestamp - update time (default).",
+    "order" : "Sort direction, optional. Options: asc - ascending, desc - descending (default).",
+    "pageNo" : "Page number, starts from 1.",
+    "pageSize" : "Page size, range [1, 100]."
+  }
+}

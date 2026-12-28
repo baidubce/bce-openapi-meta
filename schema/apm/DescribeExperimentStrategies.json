@@ -1,0 +1,49 @@
+{
+  "name" : "DescribeExperimentStrategies",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DescribeExperimentStrategies",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentStrategies.name"
+  }, {
+    "name" : "datasetId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentStrategies.datasetId"
+  }, {
+    "name" : "evaluationLlmApiId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentStrategies.evaluationLlmApiId"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentStrategies.orderBy"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentStrategies.order"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentStrategies.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentStrategies.pageSize"
+  } ],
+  "desc_key" : "apm.DescribeExperimentStrategies.desc"
+}

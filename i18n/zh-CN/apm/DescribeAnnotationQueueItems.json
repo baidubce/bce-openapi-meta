@@ -1,0 +1,20 @@
+{
+  "DescribeAnnotationQueueItems" : {
+    "queueId" : "标注队列 ID。",
+    "status" : "筛选 PENDING 或 COMPLETED，省略查全部。",
+    "traceIds" : "按 Trace ID 精确匹配。",
+    "annotator" : "标注人的 IAM 用户 ID，可用于筛选队列项。",
+    "inputOutputKeyword" : "按 BLS 分词匹配，Trace 的输入或输出任一命中即可。去掉首尾空白后为空则忽略。",
+    "minNormalizedScoreAvg" : "综合评分下限，含此值。上下限取值均为 [0, 1]，可单独传。传任一端时，未计分的 Trace 不命中。",
+    "maxNormalizedScoreAvg" : "综合评分上限，含此值。两端都传时，上限不得小于下限。",
+    "scoreFilters" : "按本队列评分项及取值筛选，只匹配已完成项。各条件取交集，先筛选再分页。",
+    "scoreFilters.scoreConfigId" : "评分项配置 ID。",
+    "scoreFilters.minScore" : "选填，数值项原始分值下限，含此值。上下限至少传一项。",
+    "scoreFilters.maxScore" : "选填，原始分值上限，含此值，不小于下限。",
+    "scoreFilters.scoreValues" : "非数值项必填。枚举单选或多选命中任一选项即可。布尔传字符串 \"true\" 或 \"false\"。文本传一个关键词，按子串匹配。",
+    "orderBy" : "默认 annotationTime，待标注在前，已完成项按本队列提交时间排序。也支持 updatedTimestamp、normalizedScoreAvg（无分项排最后）。",
+    "order" : "asc 升序，desc 降序，默认 desc。",
+    "pageNo" : "页码，从1开始计数。",
+    "pageSize" : "每页数量，取值[1, 100]。"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "DescribeExperimentStrategies" : {
+    "name" : "按策略名称筛选。",
+    "datasetId" : "按数据集id筛选。",
+    "evaluationLlmApiId" : "按评估项目判定模型id筛选。",
+    "orderBy" : "排序字段，可选项为 createdTimestamp - 创建时间（默认） updatedTimestamp - 更新时间。",
+    "order" : "排序方向为选填，可选项为 asc - 升序 desc - 降序（默认）。",
+    "pageNo" : "页码，从1开始计数。",
+    "pageSize" : "每页数量，取值[1, 100]。"
+  }
+}

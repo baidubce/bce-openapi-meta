@@ -1,0 +1,17 @@
+{
+  "CreateAgentApi" : {
+    "name" : "Agent 服务名称，不能为空或仅包含空白。",
+    "description" : "服务用途说明。",
+    "endpoint" : "包含主机名的 HTTP 或 HTTPS 地址。端口范围为 1 至 65535，默认分别为 80 和 443。",
+    "networkType" : "网络类型。PUBLIC 表示公网，PRIVATE 表示 VPC 私网。",
+    "privateNetwork" : "私网配置。使用 PRIVATE 时必填，使用 PUBLIC 时忽略。",
+    "privateNetwork.region" : "VPC 所在地域，例如 bj。使用私网时必填。",
+    "privateNetwork.vpcId" : "VPC ID。使用私网时必填。",
+    "headers" : "调用 Agent 时附加的 HTTP 请求头。",
+    "headers.key" : "合法的 HTTP 头域名，例如 Accept。",
+    "headers.value" : "对应的 HTTP 头域值，例如 application/json。",
+    "maxRequestsPerSecond" : "每秒最大请求数，不能为负数。默认 0，表示不限速。",
+    "timeoutMilliSeconds" : "单次请求超时时间，单位为毫秒，必须大于 0。",
+    "maxRetries" : "最大重试次数，不能为负数。默认 0，表示不重试。"
+  }
+}

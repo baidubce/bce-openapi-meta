@@ -1,0 +1,25 @@
+{
+  "name" : "CreateSkill",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=CreateSkill",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateSkill.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateSkill.description"
+  }, {
+    "name" : "file",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateSkill.file"
+  } ],
+  "desc_key" : "apm.CreateSkill.desc"
+}

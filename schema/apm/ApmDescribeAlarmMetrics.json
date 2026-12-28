@@ -1,0 +1,19 @@
+{
+  "name" : "ApmDescribeAlarmMetrics",
+  "method" : "POST",
+  "uri" : "/v1/apm/alarm?action=DescribeAlarmMetrics",
+  "parameters" : [ {
+    "name" : "locale",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "apm.ApmDescribeAlarmMetrics.locale"
+  }, {
+    "name" : "id",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.ApmDescribeAlarmMetrics.id"
+  } ],
+  "desc_key" : "apm.ApmDescribeAlarmMetrics.desc"
+}

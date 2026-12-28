@@ -1,0 +1,41 @@
+{
+  "name" : "AddAnnotationQueueItems",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=AddAnnotationQueueItems",
+  "parameters" : [ {
+    "name" : "queueId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.AddAnnotationQueueItems.queueId"
+  }, {
+    "name" : "objectType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.AddAnnotationQueueItems.objectType"
+  }, {
+    "name" : "items",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.AddAnnotationQueueItems.items",
+    "sub_parameters" : [ {
+      "name" : "traceId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.AddAnnotationQueueItems.items.traceId"
+    }, {
+      "name" : "startTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.AddAnnotationQueueItems.items.startTime"
+    }, {
+      "name" : "endTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.AddAnnotationQueueItems.items.endTime"
+    } ]
+  } ],
+  "desc_key" : "apm.AddAnnotationQueueItems.desc"
+}

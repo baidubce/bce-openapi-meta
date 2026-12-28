@@ -1,0 +1,61 @@
+{
+  "name" : "UpdateScoreConfig",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=UpdateScoreConfig",
+  "parameters" : [ {
+    "name" : "scoreConfigId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateScoreConfig.scoreConfigId"
+  }, {
+    "name" : "state",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateScoreConfig.state"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateScoreConfig.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateScoreConfig.description"
+  }, {
+    "name" : "rule",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateScoreConfig.rule"
+  }, {
+    "name" : "enumValues",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateScoreConfig.enumValues"
+  }, {
+    "name" : "multiSelect",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateScoreConfig.multiSelect"
+  }, {
+    "name" : "min",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateScoreConfig.min"
+  }, {
+    "name" : "max",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateScoreConfig.max"
+  } ],
+  "desc_key" : "apm.UpdateScoreConfig.desc"
+}

@@ -1,0 +1,13 @@
+{
+  "DescribeTrajectories" : {
+    "beginTime" : "Start time, in UTC.",
+    "endTime" : "End time, in UTC.",
+    "filters" : "List of filters.",
+    "filters.key" : "Filter field name, required. Options: traceId - Trace ID, sessionId - Session ID, service - Service name, model - Model name, tool - Tool name, stepCount - Number of steps, input - User input text, output - Agent output text.",
+    "filters.op" : "= means equal, : means contains, in means matches any value. Step count supports >, >=, <, <=.",
+    "filters.values" : "List of filter values, optional, can be used with the operator: in.",
+    "orderBy" : "Sort field. Options: startTime - Start time.",
+    "order" : "Sort order: desc (descending) / asc (ascending).",
+    "marker" : "Pagination cursor, can be omitted on the first request; pass back the nextMarker from the previous page as-is on subsequent requests."
+  }
+}

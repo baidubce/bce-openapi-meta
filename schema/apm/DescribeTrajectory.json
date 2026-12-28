@@ -1,0 +1,19 @@
+{
+  "name" : "DescribeTrajectory",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeTrajectory",
+  "parameters" : [ {
+    "name" : "startTime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeTrajectory.startTime"
+  }, {
+    "name" : "traceId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeTrajectory.traceId"
+  } ],
+  "desc_key" : "apm.DescribeTrajectory.desc"
+}

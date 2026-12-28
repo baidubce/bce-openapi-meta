@@ -1,0 +1,15 @@
+{
+  "DescribeLLMUsers" : {
+    "beginDatetime" : "Query start time, UTC, accurate to seconds, e.g. 2026-12-01T08:00:00Z.",
+    "endDatetime" : "Query end time, UTC, same format as beginDatetime. Recommended to be later than the start time.",
+    "filters" : "Filter and aggregate by fields such as service, userId, sessionId, or traceId. When omitted, all records with a user ID are queried.",
+    "filters.key" : "Required. Filter field name. See the filters request parameter for allowed values.",
+    "filters.op" : "Required. Common operators are =, in, not in; numeric values support >, >=, <, <=. Choose based on the field type.",
+    "filters.value" : "Fill in for single-value comparison, e.g. an app name or numeric string.",
+    "filters.values" : "Fill in a non-empty list for multi-value comparison, e.g. multiple app names when using in.",
+    "orderBy" : "Sort field. Options: userId, sessionCount, traceCount, spanCount, llmCallCount, inputTokens, outputTokens, totalTokens, durationSeconds, lastActiveTime. Default: lastActiveTime.",
+    "order" : "Sort direction. asc for ascending, desc for descending. Default: desc.",
+    "pageNo" : "Page number, starting from 1. Uses 1 if omitted or less than 1.",
+    "pageSize" : "Items per page, default 20. Uses 20 if less than 1, capped at 100 if greater than 100."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name" : "DeleteAnnotationQueue",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DeleteAnnotationQueue",
+  "parameters" : [ {
+    "name" : "queueId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DeleteAnnotationQueue.queueId"
+  } ],
+  "desc_key" : "apm.DeleteAnnotationQueue.desc"
+}

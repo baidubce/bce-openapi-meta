@@ -1,0 +1,11 @@
+{
+  "UpdateAnnotationQueue" : {
+    "queueId" : "标注队列 ID。以下字段至少传一项，省略时保留原值。",
+    "name" : "新的队列名称，1–20 个字符，仅支持汉字、英文字母、数字、短横线和下划线。同租户同实例内队列名称唯一，区分大小写。",
+    "description" : "新的队列说明，最多 200 个字符，null 或空串清除。",
+    "scoreConfigIds" : "替换表单评分项及顺序。至少保留一个有效评分项，不能重复或传 []。",
+    "requiredScoreConfigIds" : "替换必填评分项，须为 scoreConfigIds 的子集。以下三个数组均可传 [] 清空。",
+    "reasonEnabledScoreConfigIds" : "展示判定理由输入框的评分项，须为 scoreConfigIds 的子集。",
+    "reasonRequiredScoreConfigIds" : "要求填写判定理由的评分项 ID，必须是 reasonEnabledScoreConfigIds 的子集。"
+  }
+}

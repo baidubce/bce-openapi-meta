@@ -1,0 +1,19 @@
+{
+  "DescribeEvaluationResults" : {
+    "evaluationRunId" : "Evaluation run ID; queries results only within this run.",
+    "service" : "The following filters are all optional, matched as exact full strings, and combined with AND. The evaluation target, i.e., the name of the evaluated application.",
+    "evaluatorName" : "Evaluator name.",
+    "sessionId" : "Target session ID.",
+    "traceId" : "Target trace ID.",
+    "datasetRecordId" : "Dataset record ID, available when the data source is a dataset; matched exactly by a single ID.",
+    "dataInput" : "Input of the evaluated data.",
+    "scoreValues" : "List of score values; matched by whole value after lowercasing array elements, order ignored, any match counts, up to 10 items. Used to view results corresponding to an item in the score distribution (5.2), e.g., [\"true\"], [\"incomplete\"].",
+    "state" : "Evaluation state; options: SUCCESS - success, FAILED - failed.",
+    "beginTimestamp" : "Start time, Unix millisecond timestamp.",
+    "endTimestamp" : "End time, Unix millisecond timestamp.",
+    "minNormalizedScore" : "Normalized score interval, closed interval, value in [0, 1], one end may be omitted. Filters by the normalizedScore of each evaluation result. When an interval is passed, only results with state=SUCCESS and scoreType=NUMBER are returned.",
+    "maxNormalizedScore" : "Upper bound of the normalized score, inclusive, ranging from 0 to 1.",
+    "limit" : "Number of results per page, value in [1, 100], default 20.",
+    "marker" : "Pagination cursor; can be omitted for the first request, and passed back unchanged as the nextMarker of the previous page for subsequent requests."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "DescribeTrajectory" : {
+    "startTime" : "Trajectory start time, in UTC, accurate to milliseconds.",
+    "traceId" : "Trajectory ID."
+  }
+}

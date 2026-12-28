@@ -1,0 +1,9 @@
+{
+  "DescribeDatasets" : {
+    "name" : "Fuzzy filter by dataset name.",
+    "orderBy" : "Sort field. Options: createdTimestamp - creation time, updatedTimestamp - update time (default).",
+    "order" : "Sort direction. Options: asc - ascending, desc - descending (default).",
+    "pageNo" : "Page number, starting from 1.",
+    "pageSize" : "Number of items per page, in the range [1, 100]."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "DescribeDatasetRecords" : {
+    "id" : "Dataset ID.",
+    "query" : "BLS query expression, e.g. input:\"订单\". Supports Chinese word segmentation.",
+    "limit" : "Number of items per page, default 20, range [1, 100].",
+    "marker" : "Pagination cursor. Omit for the first request; pass the previous page's nextMarker unchanged for subsequent requests."
+  }
+}

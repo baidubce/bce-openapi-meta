@@ -1,0 +1,14 @@
+{
+  "CreateEvaluationStrategy" : {
+    "name" : "策略名称，最多128个字符，不能包含控制字符，首尾不能有空格，同一APM实例下唯一。",
+    "description" : "策略描述。",
+    "datasource" : "数据源。",
+    "datasource.granule" : "数据粒度，必填，可选项为 TRACE - 单轮对话 SESSION - 多轮会话。",
+    "datasource.sessionIdleTimeoutSeconds" : "Session空闲超时时间，单位为秒，超过该时间没有新数据则认为Session已结束 granule=SESSION时必填，取值[10, 86400]。其他粒度忽略。",
+    "datasource.services" : "按应用过滤，选填，最多100个，重复项自动去重 每项不能为空，最多128个字符，不能包含控制字符，首尾不能有空格。",
+    "datasource.filter" : "过滤条件，选填，最多4096字节。",
+    "datasource.filterTarget" : "过滤粒度，选填，默认值为span，可选项为 span - 按span过滤，条件作用于单个span的字段 trace - 按trace过滤，条件作用于整条轨迹的字段。",
+    "evaluators" : "绑定的评估器，1~20个，不能重复。",
+    "evaluators.id" : "评估器 ID，必填。"
+  }
+}

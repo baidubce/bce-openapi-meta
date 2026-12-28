@@ -1,0 +1,97 @@
+{
+  "name" : "DescribeExperimentRuns",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeExperimentRuns",
+  "parameters" : [ {
+    "name" : "experimentStrategyId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.experimentStrategyId"
+  }, {
+    "name" : "executeType",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.executeType"
+  }, {
+    "name" : "datasetId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.datasetId"
+  }, {
+    "name" : "state",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.state"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.name"
+  }, {
+    "name" : "evaluatorId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.evaluatorId"
+  }, {
+    "name" : "targetLlmId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.targetLlmId"
+  }, {
+    "name" : "targetAgentId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.targetAgentId"
+  }, {
+    "name" : "ids",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.ids"
+  }, {
+    "name" : "beginTimestamp",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.beginTimestamp"
+  }, {
+    "name" : "endTimestamp",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.endTimestamp"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.orderBy"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.order"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentRuns.pageSize"
+  } ],
+  "desc_key" : "apm.DescribeExperimentRuns.desc"
+}

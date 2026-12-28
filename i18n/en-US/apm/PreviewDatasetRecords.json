@@ -1,0 +1,16 @@
+{
+  "PreviewDatasetRecords" : {
+    "serviceNames" : "Filter by application name; leave empty for all.",
+    "query" : "Filter by BLS search syntax.",
+    "granule" : "Filter granularity, required. SPAN granularity: a hit on any span in the trace counts as a hit. TRACE granularity: the trace must match.",
+    "beginTimestamp" : "Start time, default the last hour. UTC time.",
+    "endTimestamp" : "End time, default the last hour. UTC time.",
+    "columnMapping" : "Field mapping configuration.",
+    "columnMapping.input" : "Input mapping; at least one source field must be specified.",
+    "columnMapping.expectedOutput" : "List of source fields used for expected output.",
+    "columnMapping.metadata" : "List of source fields written to metadata.",
+    "limit" : "Number of preview records returned, default 3, max 100.",
+    "traceId" : "Trace ID to restrict the preview.",
+    "traceStartTimestamp" : "UTC start time of the source trace. When specified, traceId must also be provided; the preview window is determined by this time."
+  }
+}

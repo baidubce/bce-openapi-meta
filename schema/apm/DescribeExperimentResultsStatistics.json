@@ -1,0 +1,19 @@
+{
+  "name" : "DescribeExperimentResultsStatistics",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeExperimentResultsStatistics",
+  "parameters" : [ {
+    "name" : "experimentRunId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentResultsStatistics.experimentRunId"
+  }, {
+    "name" : "evaluatorId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentResultsStatistics.evaluatorId"
+  } ],
+  "desc_key" : "apm.DescribeExperimentResultsStatistics.desc"
+}

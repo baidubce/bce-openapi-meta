@@ -1,0 +1,13 @@
+{
+  "name" : "DescribeScoreConfig",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DescribeScoreConfig",
+  "parameters" : [ {
+    "name" : "scoreConfigId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeScoreConfig.scoreConfigId"
+  } ],
+  "desc_key" : "apm.DescribeScoreConfig.desc"
+}

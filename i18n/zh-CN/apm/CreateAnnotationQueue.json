@@ -1,0 +1,10 @@
+{
+  "CreateAnnotationQueue" : {
+    "name" : "队列名称，1–20 个字符，仅支持汉字、英文字母、数字、短横线和下划线。同租户同实例内队列名称唯一，区分大小写。",
+    "description" : "队列说明，最多 200 个字符，null 或空字符串表示未填写。",
+    "scoreConfigIds" : "至少绑定一个当前实例的有效评分项。ID 不得重复，数组顺序即表单顺序。",
+    "requiredScoreConfigIds" : "完成审核时必须填写的评分项，默认 []。",
+    "reasonEnabledScoreConfigIds" : "展示判定理由输入框的评分项，须为 scoreConfigIds 的子集，默认 []。",
+    "reasonRequiredScoreConfigIds" : "要求填写判定理由的评分项 ID，必须是 reasonEnabledScoreConfigIds 的子集。"
+  }
+}

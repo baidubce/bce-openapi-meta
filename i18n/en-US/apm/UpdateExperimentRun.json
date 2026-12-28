@@ -1,0 +1,12 @@
+{
+  "UpdateExperimentRun" : {
+    "id" : "Experiment run ID.",
+    "state" : "Experiment state. Supports RUNNING, CANCELED, EVALUATING, COMPLETED, FAILED. Can be omitted when only updating statistics.",
+    "reason" : "Reason for being in this state.",
+    "statistics" : "Update the total experiment statistics (not an incremental update).",
+    "statistics.successResultCount" : "Number of successful results. Required.",
+    "statistics.failedResultCount" : "Number of failed results. Required.",
+    "statistics.inputTokenCount" : "Number of input tokens. Required.",
+    "statistics.outputTokenCount" : "Number of output tokens. Required."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "UpdateExperimentStrategy" : {
+    "id" : "实验策略 ID。",
+    "name" : "计划名称。",
+    "description" : "描述。",
+    "datasetId" : "输入数据集ID。",
+    "evaluation" : "评估任务。",
+    "evaluation.evaluators" : "绑定评估器，选填。",
+    "evaluation.llmApiId" : "判定模型ID，绑定的评估器中存在 method=LLM_AS_A_JUDGE 时必填。"
+  }
+}

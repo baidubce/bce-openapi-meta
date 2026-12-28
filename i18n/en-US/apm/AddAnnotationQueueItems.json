@@ -1,0 +1,10 @@
+{
+  "AddAnnotationQueueItems" : {
+    "queueId" : "Target annotation queue ID.",
+    "objectType" : "Annotation object type, set to TRACE.",
+    "items" : "Objects selected in the Trace list, at least one. Enqueued by the provided ID and start/end time; can be added even if the log has expired.",
+    "items.traceId" : "Required.",
+    "items.startTime" : "Required. The start time of the Trace.",
+    "items.endTime" : "Required. The end time of the Trace."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "name" : "PreviewDatasetRecords",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=PreviewDatasetRecords",
+  "parameters" : [ {
+    "name" : "serviceNames",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.PreviewDatasetRecords.serviceNames"
+  }, {
+    "name" : "query",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.PreviewDatasetRecords.query"
+  }, {
+    "name" : "granule",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.PreviewDatasetRecords.granule"
+  }, {
+    "name" : "beginTimestamp",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.PreviewDatasetRecords.beginTimestamp"
+  }, {
+    "name" : "endTimestamp",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.PreviewDatasetRecords.endTimestamp"
+  }, {
+    "name" : "columnMapping",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.PreviewDatasetRecords.columnMapping",
+    "sub_parameters" : [ {
+      "name" : "input",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "apm.PreviewDatasetRecords.columnMapping.input"
+    }, {
+      "name" : "expectedOutput",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "apm.PreviewDatasetRecords.columnMapping.expectedOutput"
+    }, {
+      "name" : "metadata",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "apm.PreviewDatasetRecords.columnMapping.metadata"
+    } ]
+  }, {
+    "name" : "limit",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.PreviewDatasetRecords.limit"
+  }, {
+    "name" : "traceId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.PreviewDatasetRecords.traceId"
+  }, {
+    "name" : "traceStartTimestamp",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.PreviewDatasetRecords.traceStartTimestamp"
+  } ],
+  "desc_key" : "apm.PreviewDatasetRecords.desc"
+}

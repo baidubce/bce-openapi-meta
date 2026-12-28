@@ -1,0 +1,125 @@
+{
+  "name" : "CompareExperimentResults",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=CompareExperimentResults",
+  "parameters" : [ {
+    "name" : "baseExperimentRunId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CompareExperimentResults.baseExperimentRunId"
+  }, {
+    "name" : "compareExprimentRunIds",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CompareExperimentResults.compareExprimentRunIds"
+  }, {
+    "name" : "state",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CompareExperimentResults.state"
+  }, {
+    "name" : "evaluationState",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CompareExperimentResults.evaluationState"
+  }, {
+    "name" : "evaluationResults",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CompareExperimentResults.evaluationResults",
+    "sub_parameters" : [ {
+      "name" : "id",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CompareExperimentResults.evaluationResults.id"
+    }, {
+      "name" : "minScore",
+      "type" : "Double",
+      "required" : false,
+      "desc_key" : "apm.CompareExperimentResults.evaluationResults.minScore"
+    }, {
+      "name" : "maxScore",
+      "type" : "Double",
+      "required" : false,
+      "desc_key" : "apm.CompareExperimentResults.evaluationResults.maxScore"
+    }, {
+      "name" : "scoreValues",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "apm.CompareExperimentResults.evaluationResults.scoreValues"
+    } ]
+  }, {
+    "name" : "evaluationResultsDelta",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CompareExperimentResults.evaluationResultsDelta",
+    "sub_parameters" : [ {
+      "name" : "id",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CompareExperimentResults.evaluationResultsDelta.id"
+    }, {
+      "name" : "op",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CompareExperimentResults.evaluationResultsDelta.op"
+    }, {
+      "name" : "delta",
+      "type" : "Double",
+      "required" : false,
+      "desc_key" : "apm.CompareExperimentResults.evaluationResultsDelta.delta"
+    } ]
+  }, {
+    "name" : "datasetRecords",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CompareExperimentResults.datasetRecords",
+    "sub_parameters" : [ {
+      "name" : "key",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CompareExperimentResults.datasetRecords.key"
+    }, {
+      "name" : "op",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CompareExperimentResults.datasetRecords.op"
+    }, {
+      "name" : "value",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CompareExperimentResults.datasetRecords.value"
+    }, {
+      "name" : "values",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "apm.CompareExperimentResults.datasetRecords.values"
+    } ]
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CompareExperimentResults.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CompareExperimentResults.pageSize"
+  }, {
+    "name" : "datasetRecordId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CompareExperimentResults.datasetRecordId"
+  } ],
+  "desc_key" : "apm.CompareExperimentResults.desc"
+}

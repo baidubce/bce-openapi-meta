@@ -1,0 +1,13 @@
+{
+  "SaveAnnotation" : {
+    "traceId" : "Trace ID to be annotated.",
+    "startTime" : "Start time of the source trace, UTC, in milliseconds. When submitting from the queue, use the queue item's startTime.",
+    "endTime" : "End time of the source trace, must not be earlier than the start time. Both times are required even when clearing the answer.",
+    "queueId" : "Current queue ID when submitting from the queue; also records the completer and submit time of this queue item. Omit when submitting from the trace detail page.",
+    "scores" : "Complete list of score items; each scoreConfigId may appear only once. Saving overwrites fully, and omitted score items are cleared.",
+    "scores.scoreConfigId" : "Score item config ID.",
+    "scores.dataType" : "Score type. enum for enumeration, number for numeric, boolean for boolean, text for text.",
+    "scores.value" : "Score value. boolean uses a boolean, number uses a number, text uses a string, enum single-select uses a string, multi-select uses a string array.",
+    "scores.reason" : "Optional. Reason for the judgment."
+  }
+}

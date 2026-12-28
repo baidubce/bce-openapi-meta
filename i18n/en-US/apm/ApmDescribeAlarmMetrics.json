@@ -1,0 +1,6 @@
+{
+  "ApmDescribeAlarmMetrics" : {
+    "locale" : "Language of the metric display name. Default: zh-cn. Supports zh-cn, zh, en-us, and en.",
+    "id" : "ID of the alarm event, which can be obtained from the alarm event list of DescribeAlarms."
+  }
+}

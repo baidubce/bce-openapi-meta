@@ -1,0 +1,37 @@
+{
+  "name" : "ValidateEvaluationLLMApi",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=ValidateEvaluationLLMApi",
+  "parameters" : [ {
+    "name" : "protocol",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.ValidateEvaluationLLMApi.protocol"
+  }, {
+    "name" : "endpoint",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.ValidateEvaluationLLMApi.endpoint"
+  }, {
+    "name" : "apiKey",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.ValidateEvaluationLLMApi.apiKey"
+  }, {
+    "name" : "modelName",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.ValidateEvaluationLLMApi.modelName"
+  }, {
+    "name" : "timeoutSeconds",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.ValidateEvaluationLLMApi.timeoutSeconds"
+  } ],
+  "desc_key" : "apm.ValidateEvaluationLLMApi.desc"
+}

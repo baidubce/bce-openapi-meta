@@ -1,0 +1,13 @@
+{
+  "name" : "DescribeAnnotationQueueAnnotators",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DescribeAnnotationQueueAnnotators",
+  "parameters" : [ {
+    "name" : "queueId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAnnotationQueueAnnotators.queueId"
+  } ],
+  "desc_key" : "apm.DescribeAnnotationQueueAnnotators.desc"
+}

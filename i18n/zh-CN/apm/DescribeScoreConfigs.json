@@ -1,0 +1,13 @@
+{
+  "DescribeScoreConfigs" : {
+    "source" : "配置来源。BUILTIN（系统预置）、CUSTOM（自定义）。省略时包含两种来源。",
+    "state" : "按状态筛选。ACTIVE（正常）、ARCHIVED（已归档），默认 ACTIVE。",
+    "dataType" : "评分类型。enum 为枚举，number 为数值，boolean 为布尔，text 为文本。",
+    "name" : "评分项列表按名称部分匹配。",
+    "keyword" : "队列选项搜索，名称或描述包含关键词即命中。与 name 同传时须同时满足。",
+    "orderBy" : "按配置更新时间排序时传 updatedTimestamp。不传排序参数时按创建顺序倒序，新建项在最前。",
+    "order" : "asc 升序，desc 降序（默认）。单传 order 时按更新时间排序。",
+    "pageNo" : "页码，从1开始计数。",
+    "pageSize" : "每页数量，取值[1, 100]。"
+  }
+}

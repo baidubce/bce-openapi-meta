@@ -1,0 +1,19 @@
+{
+  "DescribeExperimentRuns" : {
+    "experimentStrategyId" : "按实验策略 ID 筛选。",
+    "executeType" : "按执行方式筛选。",
+    "datasetId" : "按数据集ID筛选。",
+    "state" : "按执行状态筛选，可选项为 PENDING - 待运行 RUNNING - 运行中 COMPLETED - 已完成 FAILED - 失败 CANCELED - 已取消。",
+    "name" : "按实验记录名称筛选。",
+    "evaluatorId" : "按评估器ID筛选。",
+    "targetLlmId" : "按实验对象LLM ID筛选。",
+    "targetAgentId" : "按实验对象Agent ID筛选。",
+    "ids" : "按实验记录ID筛选，最多填写5个记录ID。",
+    "beginTimestamp" : "筛选开始时间，UTC时间。",
+    "endTimestamp" : "筛选结束时间，UTC时间。",
+    "orderBy" : "排序字段，可选项为 createdTimestamp - 创建时间（默认） updatedTimestamp - 更新时间 evaluationNormalizedScore - 归一化得分 duration - 耗时 totalTokens - 总token数。",
+    "order" : "排序方向为选填，可选项为 asc - 升序 desc - 降序（默认）。",
+    "pageNo" : "页码，从1开始计数。",
+    "pageSize" : "每页数量，取值[1, 100]。"
+  }
+}

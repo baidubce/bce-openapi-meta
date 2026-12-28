@@ -1,0 +1,9 @@
+{
+  "DescribeEvaluatorTags" : {
+    "name" : "按标签名称搜索，部分匹配。",
+    "evaluatorName" : "按评估器名称搜索，部分匹配，只统计名称命中的评估器。",
+    "source" : "来源。BUILTIN 表示预置，CUSTOM 表示自定义。",
+    "pageNo" : "页码，从1开始计数。",
+    "pageSize" : "每页数量，取值[1, 100]。"
+  }
+}

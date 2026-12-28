@@ -1,0 +1,126 @@
+{
+  "name" : "CreateExperimentRun",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=CreateExperimentRun",
+  "parameters" : [ {
+    "name" : "experimentStrategyId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateExperimentRun.experimentStrategyId"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateExperimentRun.name"
+  }, {
+    "name" : "executeType",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateExperimentRun.executeType"
+  }, {
+    "name" : "target",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateExperimentRun.target",
+    "sub_parameters" : [ {
+      "name" : "agent",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "apm.CreateExperimentRun.target.agent",
+      "sub_parameters" : [ {
+        "name" : "id",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "apm.CreateExperimentRun.target.agent.id"
+      }, {
+        "name" : "method",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "apm.CreateExperimentRun.target.agent.method"
+      }, {
+        "name" : "headers",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "apm.CreateExperimentRun.target.agent.headers"
+      }, {
+        "name" : "body",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "apm.CreateExperimentRun.target.agent.body"
+      } ]
+    }, {
+      "name" : "llm",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "apm.CreateExperimentRun.target.llm",
+      "sub_parameters" : [ {
+        "name" : "id",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "apm.CreateExperimentRun.target.llm.id"
+      }, {
+        "name" : "modelParameters",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "apm.CreateExperimentRun.target.llm.modelParameters",
+        "sub_parameters" : [ {
+          "name" : "temperature",
+          "type" : "Double",
+          "required" : false,
+          "desc_key" : "apm.CreateExperimentRun.target.llm.modelParameters.temperature"
+        }, {
+          "name" : "topP",
+          "type" : "Double",
+          "required" : false,
+          "desc_key" : "apm.CreateExperimentRun.target.llm.modelParameters.topP"
+        }, {
+          "name" : "presencePenalty",
+          "type" : "Double",
+          "required" : false,
+          "desc_key" : "apm.CreateExperimentRun.target.llm.modelParameters.presencePenalty"
+        }, {
+          "name" : "frequencyPenalty",
+          "type" : "Double",
+          "required" : false,
+          "desc_key" : "apm.CreateExperimentRun.target.llm.modelParameters.frequencyPenalty"
+        }, {
+          "name" : "maxTokens",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "apm.CreateExperimentRun.target.llm.modelParameters.maxTokens"
+        }, {
+          "name" : "topK",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "apm.CreateExperimentRun.target.llm.modelParameters.topK"
+        }, {
+          "name" : "stopSequences",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "apm.CreateExperimentRun.target.llm.modelParameters.stopSequences"
+        } ]
+      }, {
+        "name" : "promptTemplate",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "apm.CreateExperimentRun.target.llm.promptTemplate",
+        "sub_parameters" : [ {
+          "name" : "role",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "apm.CreateExperimentRun.target.llm.promptTemplate.role"
+        }, {
+          "name" : "content",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "apm.CreateExperimentRun.target.llm.promptTemplate.content"
+        } ]
+      } ]
+    } ]
+  } ],
+  "desc_key" : "apm.CreateExperimentRun.desc"
+}

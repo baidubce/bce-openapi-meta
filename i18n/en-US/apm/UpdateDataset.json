@@ -1,0 +1,7 @@
+{
+  "UpdateDataset" : {
+    "id" : "Dataset ID.",
+    "name" : "Dataset name.",
+    "description" : "Description, up to 300 characters."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "DescribeSkills" : {
+    "name" : "按名称搜索，部分匹配。",
+    "ids" : "按skill ID批量查询，多值之间为「或」。",
+    "source" : "按skill来源搜索，可选项为 BUILTIN - 系统预置 CUSTOM - 用户自定义。",
+    "orderBy" : "排序字段，可选项为 createdTimestamp - 创建时间 updatedTimestamp - 更新时间（默认）。",
+    "order" : "排序方向为选填，可选项为 asc - 升序 desc - 降序（默认）。",
+    "pageNo" : "页码，从1开始计数。",
+    "pageSize" : "每页数量，取值[1, 100]。"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "CreateEvaluationRun" : {
+    "name" : "Task name. Up to 128 characters, no control characters, no leading or trailing spaces, unique within the same APM instance.",
+    "evaluationStrategyId" : "The strategy under the current user's default APM instance.",
+    "llmApiId" : "Required when the bound evaluator has LLM_AS_A_JUDGE. References an accessible LLM API.",
+    "runStrategy" : "Run configuration, same structure as runStrategy in section 4.2 response. A task has only one mode.",
+    "runStrategy.mode" : "Run mode, required. CONTINUOUS for continuous evaluation, BACKFILL for historical backfill.",
+    "runStrategy.sampleRate" : "Required, value in (0, 1], 1 means full sampling. 0 is rejected.",
+    "runStrategy.totalSampleCount" : "Optional, total sample count. CONTINUOUS: [0, 1000000], BACKFILL: [0, 10000]. Omitted or 0 means no limit.",
+    "runStrategy.sampleCount" : "Optional for CONTINUOUS, maximum samples per cycle, value in [0, 10000]. Omitted or 0 means no limit.",
+    "runStrategy.samplePeriodSeconds" : "Required for CONTINUOUS, value in [10, 86400].",
+    "runStrategy.beginTimestamp" : "Backfill start time, in UTC. Provide as a pair in BACKFILL mode; the dataset source may be omitted at the same time. Omit in CONTINUOUS mode.",
+    "runStrategy.endTimestamp" : "Backfill end time, in UTC. Provide as a pair in BACKFILL mode; the dataset source may be omitted at the same time. Omit in CONTINUOUS mode."
+  }
+}

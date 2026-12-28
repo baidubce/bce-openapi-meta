@@ -1,0 +1,7 @@
+{
+  "name" : "DescribeTrajectoryPipeline",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeTrajectoryPipeline",
+  "parameters" : [ ],
+  "desc_key" : "apm.DescribeTrajectoryPipeline.desc"
+}

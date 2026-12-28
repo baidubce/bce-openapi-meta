@@ -1,0 +1,6 @@
+{
+  "DescribeExperimentResultsStatistics" : {
+    "experimentRunId" : "实验记录ID。",
+    "evaluatorId" : "评估器ID，若未设置，表示归一化分数。"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "name" : "DescribeAgentMetricData",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeAgentMetricData",
+  "parameters" : [ {
+    "name" : "beginDatetime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentMetricData.beginDatetime"
+  }, {
+    "name" : "endDatetime",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentMetricData.endDatetime"
+  }, {
+    "name" : "metrics",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentMetricData.metrics",
+    "sub_parameters" : [ {
+      "name" : "name",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.DescribeAgentMetricData.metrics.name"
+    } ]
+  }, {
+    "name" : "filters",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentMetricData.filters",
+    "sub_parameters" : [ {
+      "name" : "key",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.DescribeAgentMetricData.filters.key"
+    }, {
+      "name" : "op",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.DescribeAgentMetricData.filters.op"
+    }, {
+      "name" : "value",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.DescribeAgentMetricData.filters.value"
+    }, {
+      "name" : "values",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "apm.DescribeAgentMetricData.filters.values"
+    } ]
+  }, {
+    "name" : "groupBy",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentMetricData.groupBy"
+  }, {
+    "name" : "periodSeconds",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentMetricData.periodSeconds"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentMetricData.orderBy"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentMetricData.order"
+  }, {
+    "name" : "limit",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeAgentMetricData.limit"
+  } ],
+  "desc_key" : "apm.DescribeAgentMetricData.desc"
+}

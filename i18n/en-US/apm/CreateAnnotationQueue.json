@@ -1,0 +1,10 @@
+{
+  "CreateAnnotationQueue" : {
+    "name" : "Queue name, 1–20 characters, only Chinese characters, letters, digits, hyphens, and underscores allowed. Must be unique within the same tenant and instance, case-sensitive.",
+    "description" : "Queue description, up to 200 characters; null or an empty string means not provided.",
+    "scoreConfigIds" : "At least one valid scoring item of the current instance must be bound. IDs must not be duplicated; array order is the form order.",
+    "requiredScoreConfigIds" : "Scoring items that must be filled in when completing review; defaults to [].",
+    "reasonEnabledScoreConfigIds" : "Scoring items that show the judgment-reason input box; must be a subset of scoreConfigIds; defaults to [].",
+    "reasonRequiredScoreConfigIds" : "Scoring item IDs that require a judgment reason; must be a subset of reasonEnabledScoreConfigIds."
+  }
+}

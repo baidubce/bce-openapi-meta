@@ -1,0 +1,21 @@
+{
+  "DescribeEvaluationResultGroups" : {
+    "evaluationRunId" : "评估任务ID，仅查询此任务内的结果。",
+    "service" : "以下筛选条件均为选填，按整串精确匹配，多个条件之间为「且」 评估对象，即被评估的应用名。",
+    "evaluatorName" : "评估器名称。",
+    "sessionId" : "目标会话ID。",
+    "traceId" : "目标链路ID。",
+    "datasetRecordId" : "数据集记录ID，数据来源为数据集时可用，按单个ID精确匹配。",
+    "dataInput" : "被评估数据的输入。",
+    "scoreValues" : "BOOLEAN / ENUM 得分取值列表，转小写后按完整元素匹配，命中任一即可，最多10个 与state一样作用于内层evaluationResults，过滤后无结果的数据不出现在外层列表中。",
+    "state" : "评估状态，作用于内层evaluationResults，过滤后无结果的数据不出现在外层列表中，可选项为 SUCCESS - 成功 FAILED - 失败。",
+    "beginTimestamp" : "开始时间，Unix 毫秒时间戳。",
+    "endTimestamp" : "结束时间，Unix 毫秒时间戳。",
+    "minNormalizedScore" : "单条归一化得分区间，闭区间，取值[0, 1]，可只传一端 聚合前筛选成功的NUMBER明细。和scoreValues同时传时，两类得分条件任一命中即可。",
+    "maxNormalizedScore" : "归一化得分上限，包含边界，取值范围为 0 到 1。",
+    "minNormalizedScoreAvg" : "综合评分区间，闭区间，取值[0, 1]，可只传一端 按分组后的normalizedScoreAvg筛选外层数据，均分仅计聚合前筛选后保留的成功NUMBER明细。 传了区间时，组内没有这类评估的数据不出现在外层列表中（即使传min=0）。",
+    "maxNormalizedScoreAvg" : "归一化平均分上限，包含边界，取值范围为 0 到 1。",
+    "pageNo" : "分页作用于外层数据 页码，从1开始计数，默认值为1。",
+    "pageSize" : "每页数量，取值[1, 100]，默认值为20。"
+  }
+}

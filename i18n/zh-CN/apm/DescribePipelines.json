@@ -1,0 +1,12 @@
+{
+  "DescribePipelines" : {
+    "name" : "按任务名称模糊筛选。",
+    "datasetName" : "按目标数据集名称筛选。",
+    "mode" : "按执行模式筛选，可选项为 CONTINUOUS - 持续执行 BACKFILL - 历史回溯。",
+    "state" : "按执行状态筛选，可选项为 RUNNING - 运行中 PAUSED - 暂停 SUCCESS - 已完成 FAILED - 失败 TERMINATED - 终止。",
+    "orderBy" : "排序字段，可选项为 createdTimestamp - 创建时间（默认） updatedTimestamp - 更新时间。",
+    "order" : "排序方向，可选项为 asc - 升序 desc - 降序（默认）。",
+    "pageNo" : "页码，从1开始计数。",
+    "pageSize" : "每页数量，取值[1, 100]。"
+  }
+}

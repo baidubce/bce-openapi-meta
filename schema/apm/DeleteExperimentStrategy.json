@@ -1,0 +1,13 @@
+{
+  "name" : "DeleteExperimentStrategy",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DeleteExperimentStrategy",
+  "parameters" : [ {
+    "name" : "id",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DeleteExperimentStrategy.id"
+  } ],
+  "desc_key" : "apm.DeleteExperimentStrategy.desc"
+}

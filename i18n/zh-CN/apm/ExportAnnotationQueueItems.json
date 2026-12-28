@@ -1,0 +1,7 @@
+{
+  "ExportAnnotationQueueItems" : {
+    "queueId" : "标注队列 ID。",
+    "traceIds" : "只导出勾选的 Trace。省略时导出整个队列，传 []、null 或空白 ID 返回 400。",
+    "exportFormat" : "下载文件格式。支持 CSV 和 JSONL，区分大小写。"
+  }
+}

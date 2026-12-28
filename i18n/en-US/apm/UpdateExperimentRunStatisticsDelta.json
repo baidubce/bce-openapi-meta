@@ -1,0 +1,9 @@
+{
+  "UpdateExperimentRunStatisticsDelta" : {
+    "id" : "Experiment record ID.",
+    "successResultCount" : "Number of successful results. The following statistics are *increment* updates; the results are added to the totals.",
+    "failedResultCount" : "Number of failed results.",
+    "inputTokenCount" : "Number of input tokens.",
+    "outputTokenCount" : "Number of output tokens."
+  }
+}

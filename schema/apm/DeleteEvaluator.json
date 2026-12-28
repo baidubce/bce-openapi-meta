@@ -1,0 +1,13 @@
+{
+  "name" : "DeleteEvaluator",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DeleteEvaluator",
+  "parameters" : [ {
+    "name" : "id",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DeleteEvaluator.id"
+  } ],
+  "desc_key" : "apm.DeleteEvaluator.desc"
+}

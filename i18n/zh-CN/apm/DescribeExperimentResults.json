@@ -1,0 +1,19 @@
+{
+  "DescribeExperimentResults" : {
+    "experimentRunId" : "实验记录ID。",
+    "state" : "按实验状态筛选，可选项为 SUCCESS - 成功 FAILED - 失败。",
+    "evaluationState" : "按评估状态筛选，可选项为 SUCCESS - 成功 FAILED - 失败。",
+    "evaluationResults" : "按评估结果筛选。",
+    "evaluationResults.id" : "评估器 ID。数值条件可省略，此时按综合归一化得分计算。按布尔或枚举值筛选时必填。",
+    "evaluationResults.minScore" : "数值评分的归一化下限，含边界。与 maxScore 同时填写，范围为 0 到 1。",
+    "evaluationResults.maxScore" : "数值评分的归一化上限，含边界，不能小于 minScore。",
+    "evaluationResults.scoreValues" : "布尔值对应字符串 true 或 false，枚举值使用已定义选项。传 1 到 10 个非空字符串，匹配任一值即可，不能同时指定数值区间。",
+    "datasetRecords" : "按数据集筛选。",
+    "datasetRecords.key" : "记录字段，支持 input、expected_output、metadata、steps、id。",
+    "datasetRecords.op" : "必填，= 表示相等，: 表示包含，in 表示匹配任一候选值。steps 还支持大小比较。",
+    "datasetRecords.value" : "单值比较使用的字符串，比较 steps 时使用数字字符串。",
+    "datasetRecords.values" : "使用 in 时必填，传入非空数组。",
+    "marker" : "翻页游标，首次请求可省略，后续请求原样传入上一页的 nextMarker。",
+    "datasetRecordId" : "数据集记录 ID，精确匹配。"
+  }
+}

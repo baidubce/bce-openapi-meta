@@ -1,0 +1,11 @@
+{
+  "DescribeEvaluationLLMApis" : {
+    "name" : "Search by name, partial match.",
+    "source" : "Search by LLM API source. Options: BUILTIN - system built-in, CUSTOM - user-defined.",
+    "modelName" : "Search by model name, exact match.",
+    "orderBy" : "Sort field. Options: createdTimestamp - creation time, updatedTimestamp - update time (default).",
+    "order" : "Sort direction (optional). Options: asc - ascending, desc - descending (default).",
+    "pageNo" : "Page number, starting from 1.",
+    "pageSize" : "Number of items per page, range [1, 100]."
+  }
+}

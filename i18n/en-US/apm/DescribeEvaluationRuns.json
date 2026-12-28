@@ -1,0 +1,13 @@
+{
+  "DescribeEvaluationRuns" : {
+    "evaluationStrategyId" : "Filter by evaluation strategy ID. When omitted, queries all tasks under the current user's default APM instance.",
+    "name" : "Search by task name, partial match.",
+    "state" : "Filter by task state. Optional values: RUNNING / COMPLETED / FAILED / TERMINATED.",
+    "llmApiIds" : "Filter by the LLM APIs referenced by the task. Multiple values are ORed, up to 16, duplicates deduplicated.",
+    "mode" : "Filter by run mode. Optional values: CONTINUOUS - continuous evaluation, BACKFILL - evaluate historical data.",
+    "orderBy" : "Sort field. Optional values: createdTimestamp - creation time (default).",
+    "order" : "Sort direction (optional). Optional values: asc - ascending, desc - descending (default).",
+    "pageNo" : "Page number, starts from 1, default is 1.",
+    "pageSize" : "Page size, range [1, 100], default is 10."
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "UpdateTrajectoryPipelineState" : {
+    "state" : "Trajectory collection task state; options: RUNNING - started, PAUSED - paused."
+  }
+}

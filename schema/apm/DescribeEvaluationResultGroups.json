@@ -1,0 +1,109 @@
+{
+  "name" : "DescribeEvaluationResultGroups",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeEvaluationResultGroups",
+  "parameters" : [ {
+    "name" : "evaluationRunId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.evaluationRunId"
+  }, {
+    "name" : "service",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.service"
+  }, {
+    "name" : "evaluatorName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.evaluatorName"
+  }, {
+    "name" : "sessionId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.sessionId"
+  }, {
+    "name" : "traceId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.traceId"
+  }, {
+    "name" : "datasetRecordId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.datasetRecordId"
+  }, {
+    "name" : "dataInput",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.dataInput"
+  }, {
+    "name" : "scoreValues",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.scoreValues"
+  }, {
+    "name" : "state",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.state"
+  }, {
+    "name" : "beginTimestamp",
+    "type" : "Long",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.beginTimestamp"
+  }, {
+    "name" : "endTimestamp",
+    "type" : "Long",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.endTimestamp"
+  }, {
+    "name" : "minNormalizedScore",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.minNormalizedScore"
+  }, {
+    "name" : "maxNormalizedScore",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.maxNormalizedScore"
+  }, {
+    "name" : "minNormalizedScoreAvg",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.minNormalizedScoreAvg"
+  }, {
+    "name" : "maxNormalizedScoreAvg",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.maxNormalizedScoreAvg"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResultGroups.pageSize"
+  } ],
+  "desc_key" : "apm.DescribeEvaluationResultGroups.desc"
+}

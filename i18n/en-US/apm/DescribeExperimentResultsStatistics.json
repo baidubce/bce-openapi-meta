@@ -1,0 +1,6 @@
+{
+  "DescribeExperimentResultsStatistics" : {
+    "experimentRunId" : "Experiment record ID.",
+    "evaluatorId" : "Evaluator ID. If not set, it indicates the normalized score."
+  }
+}

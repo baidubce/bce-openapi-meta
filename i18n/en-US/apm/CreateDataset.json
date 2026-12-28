@@ -1,0 +1,15 @@
+{
+  "CreateDataset" : {
+    "name" : "Dataset name, unique per user; supports Chinese characters, letters, digits, and underscores.",
+    "description" : "Description, up to 100 characters.",
+    "pipeline" : "Optional. When provided, indicates \"import from Trace\" and synchronously creates a Pipeline that writes to this dataset.",
+    "pipeline.name" : "Data processing pipeline name.",
+    "pipeline.granule" : "Filter granularity, required. SPAN: a trace matches if any span matches. TRACE: the trace itself must match.",
+    "pipeline.serviceNames" : "Filter by application name, optional; empty means all applications.",
+    "pipeline.query" : "Filter by BLS search syntax, optional; empty means no filtering.",
+    "pipeline.mode" : "Execution mode, required. Options: CONTINUOUS - continuous execution, BACKFILL - historical backfill.",
+    "pipeline.beginTimestamp" : "Required when mode=BACKFILL, UTC time.",
+    "pipeline.endTimestamp" : "Required when mode=BACKFILL, UTC time.",
+    "pipeline.columnMapping" : "Field mapping configuration, required. Rules: 1. input is required (map at least one source field); expectedOutput / metadata are optional. 2. A single source field mapped to input / expectedOutput keeps its original value; multiple source fields are merged into a JSON object. 3. Source fields mapped to metadata are merged into a single JSON object. 4. Source fields not declared in the mapping are ignored. Missing target fields are written as empty values."
+  }
+}

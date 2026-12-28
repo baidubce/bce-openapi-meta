@@ -1,0 +1,97 @@
+{
+  "name" : "DescribeEvaluationResults",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeEvaluationResults",
+  "parameters" : [ {
+    "name" : "evaluationRunId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.evaluationRunId"
+  }, {
+    "name" : "service",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.service"
+  }, {
+    "name" : "evaluatorName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.evaluatorName"
+  }, {
+    "name" : "sessionId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.sessionId"
+  }, {
+    "name" : "traceId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.traceId"
+  }, {
+    "name" : "datasetRecordId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.datasetRecordId"
+  }, {
+    "name" : "dataInput",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.dataInput"
+  }, {
+    "name" : "scoreValues",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.scoreValues"
+  }, {
+    "name" : "state",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.state"
+  }, {
+    "name" : "beginTimestamp",
+    "type" : "Long",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.beginTimestamp"
+  }, {
+    "name" : "endTimestamp",
+    "type" : "Long",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.endTimestamp"
+  }, {
+    "name" : "minNormalizedScore",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.minNormalizedScore"
+  }, {
+    "name" : "maxNormalizedScore",
+    "type" : "Double",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.maxNormalizedScore"
+  }, {
+    "name" : "limit",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.limit"
+  }, {
+    "name" : "marker",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationResults.marker"
+  } ],
+  "desc_key" : "apm.DescribeEvaluationResults.desc"
+}

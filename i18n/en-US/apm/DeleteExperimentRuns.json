@@ -1,0 +1,5 @@
+{
+  "DeleteExperimentRuns" : {
+    "ids" : "List of experiment run IDs."
+  }
+}

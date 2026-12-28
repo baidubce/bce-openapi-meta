@@ -1,0 +1,16 @@
+{
+  "PreviewDatasetRecords" : {
+    "serviceNames" : "按应用名称过滤，留空表示全部。",
+    "query" : "按 BLS 检索语法过滤。",
+    "granule" : "过滤粒度，必填 SPAN 粒度为trace中任意span命中则命中 TRACE 粒度为trace需要命中。",
+    "beginTimestamp" : "开始时间，默认最近一小时。UTC 时间。",
+    "endTimestamp" : "结束时间，默认最近一小时。UTC 时间。",
+    "columnMapping" : "字段映射配置。",
+    "columnMapping.input" : "输入映射，至少指定一个源字段。",
+    "columnMapping.expectedOutput" : "期望输出所用的源字段列表。",
+    "columnMapping.metadata" : "写入元数据的源字段列表。",
+    "limit" : "预览返回条数，默认3条，最大100。",
+    "traceId" : "限定预览的 Trace ID。",
+    "traceStartTimestamp" : "源 Trace 的 UTC 开始时间。指定时必须同时提供 traceId，按该时间确定预览窗口。"
+  }
+}

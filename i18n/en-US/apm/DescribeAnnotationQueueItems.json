@@ -1,0 +1,20 @@
+{
+  "DescribeAnnotationQueueItems" : {
+    "queueId" : "Annotation queue ID.",
+    "status" : "Filter by PENDING or COMPLETED; omit to query all.",
+    "traceIds" : "Exact match by Trace ID.",
+    "annotator" : "IAM user ID of the annotator, used to filter queue items.",
+    "inputOutputKeyword" : "Match by BLS tokenization; a Trace matches if either its input or output hits. Ignored if empty after trimming whitespace.",
+    "minNormalizedScoreAvg" : "Lower bound of the composite score, inclusive. Both bounds range in [0, 1] and may be passed independently. When either bound is passed, unscored Traces do not match.",
+    "maxNormalizedScoreAvg" : "Upper bound of the composite score, inclusive. When both bounds are passed, the upper bound must not be less than the lower bound.",
+    "scoreFilters" : "Filter by this queue's scoring items and values; matches completed items only. All conditions are intersected, and filtering is applied before pagination.",
+    "scoreFilters.scoreConfigId" : "Scoring item configuration ID.",
+    "scoreFilters.minScore" : "Optional. Lower bound of the numeric item's raw score, inclusive. At least one of the bounds is required.",
+    "scoreFilters.maxScore" : "Optional. Upper bound of the raw score, inclusive, not less than the lower bound.",
+    "scoreFilters.scoreValues" : "Required for non-numeric items. Matches if any option of the enum single/multiple selection is hit. For booleans, pass the string \"true\" or \"false\". For text, pass one keyword matched by substring.",
+    "orderBy" : "Defaults to annotationTime; pending items come first, and completed items are ordered by this queue's submission time. Also supports updatedTimestamp and normalizedScoreAvg (items without sub-scores are placed last).",
+    "order" : "asc for ascending, desc for descending; defaults to desc.",
+    "pageNo" : "Page number, starting from 1.",
+    "pageSize" : "Number of items per page, in the range [1, 100]."
+  }
+}

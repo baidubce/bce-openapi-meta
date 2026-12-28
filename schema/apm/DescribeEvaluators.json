@@ -1,0 +1,73 @@
+{
+  "name" : "DescribeEvaluators",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=DescribeEvaluators",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluators.name"
+  }, {
+    "name" : "source",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluators.source"
+  }, {
+    "name" : "tag",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluators.tag"
+  }, {
+    "name" : "granules",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluators.granules"
+  }, {
+    "name" : "skillIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluators.skillIds"
+  }, {
+    "name" : "method",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluators.method"
+  }, {
+    "name" : "scoreTypes",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluators.scoreTypes"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluators.orderBy"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluators.order"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluators.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluators.pageSize"
+  } ],
+  "desc_key" : "apm.DescribeEvaluators.desc"
+}

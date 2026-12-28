@@ -1,0 +1,18 @@
+{
+  "UpdateAgentApi" : {
+    "id" : "Agent service ID.",
+    "name" : "Agent service name, which cannot be empty or contain only whitespace.",
+    "description" : "Description of the service purpose.",
+    "endpoint" : "HTTP or HTTPS address including the hostname. The port ranges from 1 to 65535, defaulting to 80 and 443 respectively.",
+    "networkType" : "Network type. PUBLIC indicates the public network, and PRIVATE indicates the VPC private network.",
+    "privateNetwork" : "Private network configuration. Required when using PRIVATE, and ignored when using PUBLIC.",
+    "privateNetwork.region" : "Region where the VPC is located, for example bj. Required when using the private network.",
+    "privateNetwork.vpcId" : "VPC ID. Required when using the private network.",
+    "headers" : "Additional HTTP request headers attached when calling the Agent.",
+    "headers.key" : "Valid HTTP header field name, for example Accept.",
+    "headers.value" : "Corresponding HTTP header field value, for example application/json.",
+    "maxRequestsPerSecond" : "Maximum requests per second, which cannot be negative. Default 0, meaning no rate limit.",
+    "timeoutMilliSeconds" : "Timeout for a single request in milliseconds, which must be greater than 0.",
+    "maxRetries" : "Maximum number of retries, which cannot be negative. Default 0, meaning no retry."
+  }
+}

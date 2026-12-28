@@ -1,0 +1,5 @@
+{
+  "DeleteAgentApi" : {
+    "id" : "Agent service ID."
+  }
+}

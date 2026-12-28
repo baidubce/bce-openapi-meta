@@ -1,0 +1,6 @@
+{
+  "UpdateEvaluationRunStatus" : {
+    "id" : "评估任务 ID。",
+    "state" : "目标状态，可选项为 TERMINATED - 终止。"
+  }
+}

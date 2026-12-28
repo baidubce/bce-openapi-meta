@@ -1,0 +1,19 @@
+{
+  "DescribeExperimentResults" : {
+    "experimentRunId" : "Experiment record ID.",
+    "state" : "Filter by experiment status. Options: SUCCESS - successful, FAILED - failed.",
+    "evaluationState" : "Filter by evaluation status. Options: SUCCESS - successful, FAILED - failed.",
+    "evaluationResults" : "Filter by evaluation results.",
+    "evaluationResults.id" : "Evaluator ID. The value condition can be omitted, in which case the combined normalized score is used. Required when filtering by boolean or enum values.",
+    "evaluationResults.minScore" : "Normalized lower bound of the numeric score, inclusive. Fill in together with maxScore, range 0 to 1.",
+    "evaluationResults.maxScore" : "Normalized upper bound of the numeric score, inclusive, and cannot be less than minScore.",
+    "evaluationResults.scoreValues" : "Boolean values use the strings \"true\" or \"false\"; enum values use the defined options. Pass 1 to 10 non-empty strings; matching any value suffices, and cannot be specified together with a numeric range.",
+    "datasetRecords" : "Filter by dataset records.",
+    "datasetRecords.key" : "Record field, supports input, expected_output, metadata, steps, id.",
+    "datasetRecords.op" : "Required. \"=\" means equal, \":\" means contains, \"in\" means matches any candidate value. steps also supports magnitude comparison.",
+    "datasetRecords.value" : "String used for single-value comparison; use numeric strings when comparing steps.",
+    "datasetRecords.values" : "Required when using \"in\"; pass a non-empty array.",
+    "marker" : "Pagination cursor. May be omitted on the first request; on subsequent requests pass back the nextMarker from the previous page as-is.",
+    "datasetRecordId" : "Dataset record ID, exact match."
+  }
+}

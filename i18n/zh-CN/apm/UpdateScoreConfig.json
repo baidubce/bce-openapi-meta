@@ -1,0 +1,13 @@
+{
+  "UpdateScoreConfig" : {
+    "scoreConfigId" : "评分项配置 ID。",
+    "state" : "ARCHIVED（归档）或 ACTIVE（恢复），省略时保持原状态 仅切换状态时传 scoreConfigId 和 state 即可。评分项仍被队列引用时，归档返回 400 InvalidParameter 已归档的评分项保留历史标注，恢复后可重新用于标注和绑定队列。",
+    "name" : "新名称，1–20 个字符，仅支持汉字、英文字母、数字、短横线和下划线。同租户同实例内评分项名称唯一，区分大小写，含已归档项。",
+    "description" : "评分项说明，最多 200 个字符，传 null 或空字符串可清除。",
+    "rule" : "新的判定逻辑，最多 200 个字符。省略保留原值，传 null、空字符串或纯空白可清除。",
+    "enumValues" : "仅 enum 可传，整体替换选项，至少保留一项。",
+    "multiSelect" : "仅 enum 可传，true 为多选，false 为单选。",
+    "min" : "数值评分下限，仅 number 类型适用。",
+    "max" : "数值评分上限，仅 number 类型适用。"
+  }
+}

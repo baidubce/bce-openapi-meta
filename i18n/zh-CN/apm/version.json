@@ -3,153 +3,670 @@
   "style" : "rpc",
   "description" : "可观测",
   "apis" : {
-    "DescribeSpans" : {
-      "title" : "查询 span 列表",
-      "summary" : "查询 span 列表"
+    "DescribeLLMSessionTraces" : {
+      "title" : "查询 LLM 会话 Trace 列表",
+      "summary" : "查询 LLM 会话 Trace 列表",
+      "product_sub_category_name" : "LLM-会话管理"
     },
-    "DescribeTrace" : {
-      "title" : "查询 trace 详情",
-      "summary" : "查询 trace 详情"
+    "DescribeLLMUsers" : {
+      "title" : "查询 LLM 用户列表",
+      "summary" : "查询 LLM 用户列表",
+      "product_sub_category_name" : "LLM-可观测查询"
     },
-    "DescribeTraceMetricData" : {
-      "title" : "查询 Trace 指标",
-      "summary" : "查询 Trace 指标"
+    "ApmDescribeAlarmMetrics" : {
+      "title" : "报警事件指标列表",
+      "summary" : "报警事件指标列表",
+      "product_sub_category_name" : "APM-报警"
     },
-    "DescribeSpanFieldValues" : {
-      "title" : "查询 span 属性值",
-      "summary" : "查询 span 属性值"
+    "ApmExportAlarmPolicies" : {
+      "title" : "下载报警策略",
+      "summary" : "下载报警策略",
+      "product_sub_category_name" : "APM-报警"
     },
-    "ApmCreateAlarmPolicy" : {
-      "title" : "创建报警策略",
-      "summary" : "创建报警策略"
+    "CreateAgentApi" : {
+      "title" : "创建 Agent 服务",
+      "summary" : "创建 Agent 服务",
+      "product_sub_category_name" : "AC-Agent服务"
     },
-    "ApmDescribeAlarmPolicies" : {
-      "title" : "报警策略列表",
-      "summary" : "报警策略列表"
+    "UpdateAgentApi" : {
+      "title" : "更新 Agent 服务",
+      "summary" : "更新 Agent 服务",
+      "product_sub_category_name" : "AC-Agent服务"
     },
-    "ApmDescribeAlarmPolicy" : {
-      "title" : "报警策略详情",
-      "summary" : "报警策略详情"
+    "DescribeAgentApi" : {
+      "title" : "查询 Agent 服务详情",
+      "summary" : "查询 Agent 服务详情",
+      "product_sub_category_name" : "AC-Agent服务"
     },
-    "ApmUpdateAlarmPolicy" : {
-      "title" : "更新报警策略",
-      "summary" : "更新报警策略"
+    "DescribeAgentApis" : {
+      "title" : "查询 Agent 服务列表",
+      "summary" : "查询 Agent 服务列表",
+      "product_sub_category_name" : "AC-Agent服务"
     },
-    "ApmUpdateAlarmPolicyState" : {
-      "title" : "更新报警策略状态",
-      "summary" : "更新报警策略状态"
+    "DeleteAgentApi" : {
+      "title" : "删除 Agent 服务",
+      "summary" : "删除 Agent 服务",
+      "product_sub_category_name" : "AC-Agent服务"
     },
-    "ApmUpdateAlarmPolicyAction" : {
-      "title" : "更新报警策略动作",
-      "summary" : "更新报警策略动作"
+    "ExportTrajectories" : {
+      "title" : "轨迹导出",
+      "summary" : "轨迹导出",
+      "product_sub_category_name" : "AC-轨迹与指标"
     },
-    "ApmDeleteAlarmPolicy" : {
-      "title" : "删除报警策略",
-      "summary" : "删除报警策略"
+    "ExportAnnotationQueueItems" : {
+      "title" : "导出标注队列项",
+      "summary" : "导出标注队列项",
+      "product_sub_category_name" : "AC-标注管理"
     },
-    "DescribeServicesMetrics" : {
-      "title" : "应用列表-指标",
-      "summary" : "应用列表-指标"
+    "ExportCompareExperimentResults" : {
+      "title" : "实验结果对比导出",
+      "summary" : "实验结果对比导出",
+      "product_sub_category_name" : "AC-实验管理"
     },
-    "ApmDescribeAlarms" : {
-      "title" : "报警事件列表",
-      "summary" : "报警事件列表"
+    "CreateDataset" : {
+      "title" : "创建数据集",
+      "summary" : "创建数据集",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "CreateSkill" : {
+      "title" : "创建Skill",
+      "summary" : "创建Skill",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "ExportDatasetRecords" : {
+      "title" : "导出数据集记录",
+      "summary" : "导出数据集记录",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "ExportExperimentResults" : {
+      "title" : "实验结果导出",
+      "summary" : "实验结果导出",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "DeleteEvaluator" : {
+      "title" : "删除评估器",
+      "summary" : "删除评估器",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeEvaluator" : {
+      "title" : "评估器详情",
+      "summary" : "评估器详情",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "UpdateEvaluator" : {
+      "title" : "更新评估器",
+      "summary" : "更新评估器",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "UpdateSkill" : {
+      "title" : "更新Skill",
+      "summary" : "更新Skill",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "CreateEvaluator" : {
+      "title" : "创建评估器",
+      "summary" : "创建评估器",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "UpdateEvaluationStrategy" : {
+      "title" : "更新评估策略",
+      "summary" : "更新评估策略",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DeleteEvaluationStrategy" : {
+      "title" : "删除评估策略",
+      "summary" : "删除评估策略",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeEvaluatorTags" : {
+      "title" : "评估器方向列表",
+      "summary" : "评估器方向列表",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "CreateEvaluationStrategy" : {
+      "title" : "创建评估策略",
+      "summary" : "创建评估策略",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeEvaluationStrategy" : {
+      "title" : "评估策略详情",
+      "summary" : "评估策略详情",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "UpdateEvaluationRunStatus" : {
+      "title" : "终止评估任务",
+      "summary" : "终止评估任务",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeEvaluationResults" : {
+      "title" : "评估结果列表",
+      "summary" : "评估结果列表",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "CreateEvaluationRun" : {
+      "title" : "创建评估任务",
+      "summary" : "创建评估任务",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeEvaluationRuns" : {
+      "title" : "评估任务列表",
+      "summary" : "评估任务列表",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeEvaluationResultGroups" : {
+      "title" : "按数据对象查询评估结果",
+      "summary" : "按数据对象查询评估结果",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeEvaluationResult" : {
+      "title" : "评估结果详情",
+      "summary" : "评估结果详情",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeEvaluationRun" : {
+      "title" : "评估任务详情",
+      "summary" : "评估任务详情",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeEvaluationRunOverview" : {
+      "title" : "评估任务统计概览",
+      "summary" : "评估任务统计概览",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeSkill" : {
+      "title" : "Skill详情",
+      "summary" : "Skill详情",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DeleteSkill" : {
+      "title" : "删除Skill",
+      "summary" : "删除Skill",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeSkills" : {
+      "title" : "查询Skill列表",
+      "summary" : "查询Skill列表",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DeleteDataset" : {
+      "title" : "删除数据集",
+      "summary" : "删除数据集",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "UpdateDataset" : {
+      "title" : "更新数据集",
+      "summary" : "更新数据集",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "DeletePipelines" : {
+      "title" : "删除数据处理管道",
+      "summary" : "删除数据处理管道",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "UpdatePipelineState" : {
+      "title" : "启停数据处理管道",
+      "summary" : "启停数据处理管道",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "CopyDatasetRecords" : {
+      "title" : "复制数据集记录",
+      "summary" : "复制数据集记录",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "DescribePipelineStat" : {
+      "title" : "数据处理管道统计信息",
+      "summary" : "数据处理管道统计信息",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "DeleteDatasetRecords" : {
+      "title" : "删除数据集记录",
+      "summary" : "删除数据集记录",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "DescribePipelines" : {
+      "title" : "数据处理管道列表",
+      "summary" : "数据处理管道列表",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "DescribeTrajectoryPipeline" : {
+      "title" : "查询轨迹采集",
+      "summary" : "查询轨迹采集",
+      "product_sub_category_name" : "AC-轨迹与指标"
+    },
+    "DescribeExperimentStrategy" : {
+      "title" : "实验策略详情",
+      "summary" : "实验策略详情",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "DescribeTrajectory" : {
+      "title" : "轨迹详情",
+      "summary" : "轨迹详情",
+      "product_sub_category_name" : "AC-轨迹与指标"
+    },
+    "DescribeTrajectories" : {
+      "title" : "轨迹列表",
+      "summary" : "轨迹列表",
+      "product_sub_category_name" : "AC-轨迹与指标"
+    },
+    "CreateExperimentStrategy" : {
+      "title" : "创建实验策略",
+      "summary" : "创建实验策略",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "DescribeAgentMetricData" : {
+      "title" : "查询Agent指标",
+      "summary" : "查询Agent指标",
+      "product_sub_category_name" : "AC-轨迹与指标"
+    },
+    "UpdateTrajectoryPipelineState" : {
+      "title" : "启停轨迹采集",
+      "summary" : "启停轨迹采集",
+      "product_sub_category_name" : "AC-轨迹与指标"
+    },
+    "DeleteExperimentStrategy" : {
+      "title" : "删除实验策略",
+      "summary" : "删除实验策略",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "UpdateExperimentRun" : {
+      "title" : "更新实验记录",
+      "summary" : "更新实验记录",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "DescribeExperimentStrategyStatistics" : {
+      "title" : "查询实验策略统计信息",
+      "summary" : "查询实验策略统计信息",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "UpdateExperimentStrategy" : {
+      "title" : "更新实验策略",
+      "summary" : "更新实验策略",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "UpdateExperimentRunStatisticsDelta" : {
+      "title" : "增量更新实验记录统计",
+      "summary" : "增量更新实验记录统计",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "DescribeExperimentResultsStatistics" : {
+      "title" : "实验结果统计",
+      "summary" : "实验结果统计",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "UpdateScoreConfig" : {
+      "title" : "更新评分项配置",
+      "summary" : "更新评分项配置",
+      "product_sub_category_name" : "AC-标注管理"
+    },
+    "DeleteExperimentRuns" : {
+      "title" : "删除实验记录",
+      "summary" : "删除实验记录",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "CreateScoreConfig" : {
+      "title" : "创建评分项配置",
+      "summary" : "创建评分项配置",
+      "product_sub_category_name" : "AC-标注管理"
+    },
+    "DescribeScoreConfigs" : {
+      "title" : "评分项配置列表",
+      "summary" : "评分项配置列表",
+      "product_sub_category_name" : "AC-标注管理"
+    },
+    "DescribeScoreConfig" : {
+      "title" : "评分项配置详情",
+      "summary" : "评分项配置详情",
+      "product_sub_category_name" : "AC-标注管理"
     },
     "DescribeServicesNames" : {
-      "title" : "应用列表-名称",
-      "summary" : "应用列表-名称"
+      "title" : "DescribeServicesNames",
+      "summary" : "DescribeServicesNames",
+      "product_sub_category_name" : "APM-应用接口"
+    },
+    "DescribeServicesMetrics" : {
+      "title" : "DescribeServicesMetrics",
+      "summary" : "DescribeServicesMetrics",
+      "product_sub_category_name" : "APM-应用接口"
     },
     "DescribeDefaultConfig" : {
-      "title" : "查询默认配置",
-      "summary" : "查询默认配置"
+      "title" : "DescribeDefaultConfig",
+      "summary" : "DescribeDefaultConfig",
+      "product_sub_category_name" : "APM-应用接口"
     },
-    "ApmDescribeAlarm" : {
-      "title" : "报警事件详情",
-      "summary" : "报警事件详情"
+    "UpdateAnnotationQueue" : {
+      "title" : "更新标注队列",
+      "summary" : "更新标注队列",
+      "product_sub_category_name" : "AC-标注管理"
     },
     "DescribeRetentionLimit" : {
-      "title" : "查询配额限制",
-      "summary" : "查询配额限制"
+      "title" : "DescribeRetentionLimit",
+      "summary" : "DescribeRetentionLimit",
+      "product_sub_category_name" : "APM-应用接口"
     },
-    "DescribeExceptions" : {
-      "title" : "批量查询异常详情",
-      "summary" : "批量查询异常详情"
+    "AddAnnotationQueueItems" : {
+      "title" : "添加标注队列项",
+      "summary" : "添加标注队列项",
+      "product_sub_category_name" : "AC-标注管理"
     },
     "DescribeServiceConfig" : {
-      "title" : "查询应用配置",
-      "summary" : "查询应用配置"
+      "title" : "DescribeServiceConfig",
+      "summary" : "DescribeServiceConfig",
+      "product_sub_category_name" : "APM-应用接口"
     },
-    "DescribeDbStatement" : {
-      "title" : "批量查询数据库操作",
-      "summary" : "批量查询数据库操作"
+    "DeleteAnnotationQueueItems" : {
+      "title" : "删除标注队列项",
+      "summary" : "删除标注队列项",
+      "product_sub_category_name" : "AC-标注管理"
     },
     "UpdateServiceConfig" : {
-      "title" : "更新应用配置",
-      "summary" : "更新应用配置"
+      "title" : "UpdateServiceConfig",
+      "summary" : "UpdateServiceConfig",
+      "product_sub_category_name" : "APM-应用接口"
+    },
+    "DescribeAnnotationQueueItems" : {
+      "title" : "查询标注队列项",
+      "summary" : "查询标注队列项",
+      "product_sub_category_name" : "AC-标注管理"
     },
     "DescribeEnv" : {
-      "title" : "查询环境列表",
-      "summary" : "查询环境列表"
+      "title" : "DescribeEnv",
+      "summary" : "DescribeEnv",
+      "product_sub_category_name" : "APM-应用接口"
     },
-    "DescribeLLMTraces" : {
-      "title" : "查询 LLM trace 列表",
-      "summary" : "查询 LLM trace 列表"
+    "DeleteAnnotationQueue" : {
+      "title" : "删除标注队列",
+      "summary" : "删除标注队列",
+      "product_sub_category_name" : "AC-标注管理"
     },
     "DeleteServices" : {
-      "title" : "删除应用",
-      "summary" : "删除应用"
+      "title" : "DeleteServices",
+      "summary" : "DeleteServices",
+      "product_sub_category_name" : "APM-应用接口"
+    },
+    "DescribeAnnotationQueues" : {
+      "title" : "查询标注队列列表",
+      "summary" : "查询标注队列列表",
+      "product_sub_category_name" : "AC-标注管理"
     },
     "BindServiceTag" : {
-      "title" : "绑定标签",
-      "summary" : "绑定标签"
+      "title" : "BindServiceTag",
+      "summary" : "BindServiceTag",
+      "product_sub_category_name" : "APM-应用接口"
     },
-    "DescribeLLMTrace" : {
-      "title" : "查询 LLM trace 详情",
-      "summary" : "查询 LLM trace 详情"
-    },
-    "DescribeDimensionValues" : {
-      "title" : "查询指标维度",
-      "summary" : "查询指标维度"
-    },
-    "DescribeLLMTracesStatistics" : {
-      "title" : "查询 LLM trace 统计信息",
-      "summary" : "查询 LLM trace 统计信息"
-    },
-    "DescribeMetricData" : {
-      "title" : "查询指标值",
-      "summary" : "查询指标值"
-    },
-    "DescribeLLMServices" : {
-      "title" : "查询 LLM 应用列表",
-      "summary" : "查询 LLM 应用列表"
+    "CreateAnnotationQueue" : {
+      "title" : "创建标注队列",
+      "summary" : "创建标注队列",
+      "product_sub_category_name" : "AC-标注管理"
     },
     "DescribeTopology" : {
-      "title" : "查询拓扑详情",
-      "summary" : "查询拓扑详情"
+      "title" : "DescribeTopology",
+      "summary" : "DescribeTopology",
+      "product_sub_category_name" : "APM-应用拓扑"
+    },
+    "DescribeAnnotationQueue" : {
+      "title" : "查询标注队列详情",
+      "summary" : "查询标注队列详情",
+      "product_sub_category_name" : "AC-标注管理"
+    },
+    "DescribeSpanFieldValues" : {
+      "title" : "DescribeSpanFieldValues",
+      "summary" : "DescribeSpanFieldValues",
+      "product_sub_category_name" : "APM-调用链查询"
+    },
+    "SaveAnnotation" : {
+      "title" : "保存标注",
+      "summary" : "保存标注",
+      "product_sub_category_name" : "AC-标注管理"
+    },
+    "DescribeSpans" : {
+      "title" : "DescribeSpans",
+      "summary" : "DescribeSpans",
+      "product_sub_category_name" : "APM-调用链查询"
+    },
+    "DescribeAnnotationQueueAnnotators" : {
+      "title" : "查询标注人列表",
+      "summary" : "查询标注人列表",
+      "product_sub_category_name" : "AC-标注管理"
+    },
+    "DescribeTrace" : {
+      "title" : "DescribeTrace",
+      "summary" : "DescribeTrace",
+      "product_sub_category_name" : "APM-调用链查询"
+    },
+    "DescribeAnnotation" : {
+      "title" : "查询标注详情",
+      "summary" : "查询标注详情",
+      "product_sub_category_name" : "AC-标注管理"
+    },
+    "DescribeTraceMetricData" : {
+      "title" : "DescribeTraceMetricData",
+      "summary" : "DescribeTraceMetricData",
+      "product_sub_category_name" : "APM-调用链查询"
+    },
+    "DescribeEvaluators" : {
+      "title" : "评估器列表",
+      "summary" : "评估器列表",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "ApmCreateAlarmPolicy" : {
+      "title" : "APMCreateAlarmPolicy",
+      "summary" : "APMCreateAlarmPolicy",
+      "product_sub_category_name" : "APM-报警"
+    },
+    "CreateDatasetRecords" : {
+      "title" : "新增数据集记录",
+      "summary" : "新增数据集记录",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "ApmDescribeAlarmPolicies" : {
+      "title" : "APMDescribeAlarmPolicies",
+      "summary" : "APMDescribeAlarmPolicies",
+      "product_sub_category_name" : "APM-报警"
+    },
+    "DescribeDatasetRecords" : {
+      "title" : "查询数据集记录",
+      "summary" : "查询数据集记录",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "ApmDescribeAlarmPolicy" : {
+      "title" : "APMDescribeAlarmPolicy",
+      "summary" : "APMDescribeAlarmPolicy",
+      "product_sub_category_name" : "APM-报警"
+    },
+    "CreateExperimentRun" : {
+      "title" : "创建实验记录",
+      "summary" : "创建实验记录",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "ApmUpdateAlarmPolicy" : {
+      "title" : "APMUpdateAlarmPolicy",
+      "summary" : "APMUpdateAlarmPolicy",
+      "product_sub_category_name" : "APM-报警"
+    },
+    "UpdateDatasetRecords" : {
+      "title" : "更新数据集记录",
+      "summary" : "更新数据集记录",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "DescribeExperimentRuns" : {
+      "title" : "实验记录列表",
+      "summary" : "实验记录列表",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "ApmUpdateAlarmPolicyState" : {
+      "title" : "APMUpdateAlarmPolicyState",
+      "summary" : "APMUpdateAlarmPolicyState",
+      "product_sub_category_name" : "APM-报警"
+    },
+    "DescribeEvaluationStrategies" : {
+      "title" : "评估策略列表",
+      "summary" : "评估策略列表",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "ApmUpdateAlarmPolicyAction" : {
+      "title" : "APMUpdateAlarmPolicyAction",
+      "summary" : "APMUpdateAlarmPolicyAction",
+      "product_sub_category_name" : "APM-报警"
+    },
+    "DescribeExperimentRun" : {
+      "title" : "实验记录详情",
+      "summary" : "实验记录详情",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "ApmDeleteAlarmPolicy" : {
+      "title" : "APMDeleteAlarmPolicy",
+      "summary" : "APMDeleteAlarmPolicy",
+      "product_sub_category_name" : "APM-报警"
+    },
+    "PreviewDatasetRecords" : {
+      "title" : "预览数据集记录",
+      "summary" : "预览数据集记录",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "DescribeExperimentStrategies" : {
+      "title" : "实验策略列表",
+      "summary" : "实验策略列表",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "ApmDescribeAlarms" : {
+      "title" : "APMDescribeAlarms",
+      "summary" : "APMDescribeAlarms",
+      "product_sub_category_name" : "APM-报警"
+    },
+    "DescribeExperimentResults" : {
+      "title" : "实验结果列表",
+      "summary" : "实验结果列表",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "CompareExperimentResults" : {
+      "title" : "实验结果对比",
+      "summary" : "实验结果对比",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "ApmDescribeAlarm" : {
+      "title" : "APMDescribeAlarm",
+      "summary" : "APMDescribeAlarm",
+      "product_sub_category_name" : "APM-报警"
+    },
+    "DescribeExceptions" : {
+      "title" : "DescribeExceptions",
+      "summary" : "DescribeExceptions",
+      "product_sub_category_name" : "APM-异常查询"
+    },
+    "CreateEvaluationLLMApi" : {
+      "title" : "创建评估模型服务",
+      "summary" : "创建评估模型服务",
+      "product_sub_category_name" : "AC-LLM API 管理"
+    },
+    "DescribeDbStatement" : {
+      "title" : "DescribeDbStatement",
+      "summary" : "DescribeDbStatement",
+      "product_sub_category_name" : "APM-数据库查询"
+    },
+    "DeleteEvaluationLLMApi" : {
+      "title" : "删除评估模型服务",
+      "summary" : "删除评估模型服务",
+      "product_sub_category_name" : "AC-LLM API 管理"
+    },
+    "DescribeLLMTraces" : {
+      "title" : "DescribeLLMTraces",
+      "summary" : "DescribeLLMTraces",
+      "product_sub_category_name" : "LLM-可观测查询"
+    },
+    "UpdateEvaluationLLMApi" : {
+      "title" : "更新评估模型服务",
+      "summary" : "更新评估模型服务",
+      "product_sub_category_name" : "AC-LLM API 管理"
+    },
+    "DescribeLLMTrace" : {
+      "title" : "DescribeLLMTrace",
+      "summary" : "DescribeLLMTrace",
+      "product_sub_category_name" : "LLM-可观测查询"
+    },
+    "DescribeEvaluationLLMApis" : {
+      "title" : "评估模型服务列表",
+      "summary" : "评估模型服务列表",
+      "product_sub_category_name" : "AC-LLM API 管理"
+    },
+    "DescribeLLMTracesStatistics" : {
+      "title" : "DescribeLLMTracesStatistics",
+      "summary" : "DescribeLLMTracesStatistics",
+      "product_sub_category_name" : "LLM-可观测查询"
+    },
+    "DescribeEvaluationLLMApi" : {
+      "title" : "评估模型服务详情",
+      "summary" : "评估模型服务详情",
+      "product_sub_category_name" : "AC-LLM API 管理"
+    },
+    "DescribeDimensionValues" : {
+      "title" : "DescribeDimensionValues",
+      "summary" : "DescribeDimensionValues",
+      "product_sub_category_name" : "APM-指标查询"
+    },
+    "DescribeLLMServices" : {
+      "title" : "DescribeLLMServices",
+      "summary" : "DescribeLLMServices",
+      "product_sub_category_name" : "LLM-可观测查询"
+    },
+    "ValidateEvaluationLLMApi" : {
+      "title" : "校验评估模型服务连通性",
+      "summary" : "校验评估模型服务连通性",
+      "product_sub_category_name" : "AC-LLM API 管理"
     },
     "DescribeLLMSpans" : {
-      "title" : "查询 LLM span 列表",
-      "summary" : "查询 LLM span 列表"
+      "title" : "DescribeLLMSpans",
+      "summary" : "DescribeLLMSpans",
+      "product_sub_category_name" : "LLM-可观测查询"
+    },
+    "DescribeMetricData" : {
+      "title" : "DescribeMetricData",
+      "summary" : "DescribeMetricData",
+      "product_sub_category_name" : "APM-指标查询"
     },
     "DescribeLLMDimensionValues" : {
-      "title" : "查询 LLM 维度列表",
-      "summary" : "查询 LLM 维度列表"
+      "title" : "DescribeLLMDimensionValues",
+      "summary" : "DescribeLLMDimensionValues",
+      "product_sub_category_name" : "LLM-可观测查询"
+    },
+    "DescribeDataset" : {
+      "title" : "数据集详情",
+      "summary" : "数据集详情",
+      "product_sub_category_name" : "AC-数据集与管道"
     },
     "DescribeLLMMetricData" : {
-      "title" : "查询 LLM 指标数据",
-      "summary" : "查询 LLM 指标数据"
+      "title" : "DescribeLLMMetricData",
+      "summary" : "DescribeLLMMetricData",
+      "product_sub_category_name" : "LLM-可观测查询"
+    },
+    "DescribeDatasets" : {
+      "title" : "数据集列表",
+      "summary" : "数据集列表",
+      "product_sub_category_name" : "AC-数据集与管道"
     },
     "DescribeLLMSession" : {
-      "title" : "查询 LLM 会话详情",
-      "summary" : "查询 LLM 会话详情"
+      "title" : "DescribeLLMSession",
+      "summary" : "DescribeLLMSession",
+      "product_sub_category_name" : "LLM-会话管理"
+    },
+    "DescribeDatasourceSchemas" : {
+      "title" : "获取 Trace 数据源字段",
+      "summary" : "获取 Trace 数据源字段",
+      "product_sub_category_name" : "AC-数据集与管道"
     },
     "DescribeLLMSessions" : {
-      "title" : "查询 LLM 会话列表",
-      "summary" : "查询 LLM 会话列表"
+      "title" : "DescribeLLMSessions",
+      "summary" : "DescribeLLMSessions",
+      "product_sub_category_name" : "LLM-会话管理"
+    },
+    "DescribePipeline" : {
+      "title" : "数据处理管道详情",
+      "summary" : "数据处理管道详情",
+      "product_sub_category_name" : "AC-数据集与管道"
     },
     "DescribeLLMSessionsStatistics" : {
-      "title" : "查询 LLM 会话统计",
-      "summary" : "查询 LLM 会话统计"
+      "title" : "DescribeLLMSessionsStatistics",
+      "summary" : "DescribeLLMSessionsStatistics",
+      "product_sub_category_name" : "LLM-会话管理"
     }
   }
 }

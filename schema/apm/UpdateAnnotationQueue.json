@@ -1,0 +1,49 @@
+{
+  "name" : "UpdateAnnotationQueue",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=UpdateAnnotationQueue",
+  "parameters" : [ {
+    "name" : "queueId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateAnnotationQueue.queueId"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateAnnotationQueue.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateAnnotationQueue.description"
+  }, {
+    "name" : "scoreConfigIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateAnnotationQueue.scoreConfigIds"
+  }, {
+    "name" : "requiredScoreConfigIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateAnnotationQueue.requiredScoreConfigIds"
+  }, {
+    "name" : "reasonEnabledScoreConfigIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateAnnotationQueue.reasonEnabledScoreConfigIds"
+  }, {
+    "name" : "reasonRequiredScoreConfigIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.UpdateAnnotationQueue.reasonRequiredScoreConfigIds"
+  } ],
+  "desc_key" : "apm.UpdateAnnotationQueue.desc"
+}

@@ -1,0 +1,82 @@
+{
+  "name" : "CreateDataset",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=CreateDataset",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateDataset.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateDataset.description"
+  }, {
+    "name" : "pipeline",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateDataset.pipeline",
+    "sub_parameters" : [ {
+      "name" : "name",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateDataset.pipeline.name"
+    }, {
+      "name" : "granule",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateDataset.pipeline.granule"
+    }, {
+      "name" : "serviceNames",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "apm.CreateDataset.pipeline.serviceNames"
+    }, {
+      "name" : "query",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateDataset.pipeline.query"
+    }, {
+      "name" : "mode",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateDataset.pipeline.mode"
+    }, {
+      "name" : "beginTimestamp",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateDataset.pipeline.beginTimestamp"
+    }, {
+      "name" : "endTimestamp",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateDataset.pipeline.endTimestamp"
+    }, {
+      "name" : "columnMapping",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "apm.CreateDataset.pipeline.columnMapping",
+      "sub_parameters" : [ {
+        "name" : "input",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "apm.CreateDataset.pipeline.columnMapping.input"
+      }, {
+        "name" : "expectedOutput",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "apm.CreateDataset.pipeline.columnMapping.expectedOutput"
+      }, {
+        "name" : "metadata",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "apm.CreateDataset.pipeline.columnMapping.metadata"
+      } ]
+    } ]
+  } ],
+  "desc_key" : "apm.CreateDataset.desc"
+}

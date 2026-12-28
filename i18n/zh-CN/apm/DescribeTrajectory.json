@@ -1,0 +1,6 @@
+{
+  "DescribeTrajectory" : {
+    "startTime" : "轨迹开始时间，使用 UTC 时间，精确到毫秒。",
+    "traceId" : "轨迹ID。"
+  }
+}

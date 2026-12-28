@@ -1,0 +1,19 @@
+{
+  "DescribeExperimentRuns" : {
+    "experimentStrategyId" : "Filter by experiment strategy ID.",
+    "executeType" : "Filter by execution type.",
+    "datasetId" : "Filter by dataset ID.",
+    "state" : "Filter by execution state. Options: PENDING - pending, RUNNING - running, COMPLETED - completed, FAILED - failed, CANCELED - canceled.",
+    "name" : "Filter by experiment run name.",
+    "evaluatorId" : "Filter by evaluator ID.",
+    "targetLlmId" : "Filter by target LLM ID.",
+    "targetAgentId" : "Filter by target agent ID.",
+    "ids" : "Filter by experiment run ID. Up to 5 run IDs.",
+    "beginTimestamp" : "Filter start time (UTC).",
+    "endTimestamp" : "Filter end time (UTC).",
+    "orderBy" : "Sort field. Options: createdTimestamp - creation time (default), updatedTimestamp - update time, evaluationNormalizedScore - normalized score, duration - duration, totalTokens - total tokens.",
+    "order" : "Sort order (optional). Options: asc - ascending, desc - descending (default).",
+    "pageNo" : "Page number, starting from 1.",
+    "pageSize" : "Page size, range [1, 100]."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name" : "CreateEvaluator",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=CreateEvaluator",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluator.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluator.description"
+  }, {
+    "name" : "tags",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluator.tags"
+  }, {
+    "name" : "method",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluator.method"
+  }, {
+    "name" : "granules",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluator.granules"
+  }, {
+    "name" : "judgement",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluator.judgement",
+    "sub_parameters" : [ {
+      "name" : "prompt",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluator.judgement.prompt"
+    }, {
+      "name" : "skillIds",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluator.judgement.skillIds"
+    }, {
+      "name" : "code",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluator.judgement.code",
+      "sub_parameters" : [ {
+        "name" : "language",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "apm.CreateEvaluator.judgement.code.language"
+      }, {
+        "name" : "source",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "apm.CreateEvaluator.judgement.code.source"
+      }, {
+        "name" : "timeoutSeconds",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "apm.CreateEvaluator.judgement.code.timeoutSeconds"
+      } ]
+    }, {
+      "name" : "score",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluator.judgement.score",
+      "sub_parameters" : [ {
+        "name" : "dataType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "apm.CreateEvaluator.judgement.score.dataType"
+      }, {
+        "name" : "min",
+        "type" : "Double",
+        "required" : false,
+        "desc_key" : "apm.CreateEvaluator.judgement.score.min"
+      }, {
+        "name" : "max",
+        "type" : "Double",
+        "required" : false,
+        "desc_key" : "apm.CreateEvaluator.judgement.score.max"
+      }, {
+        "name" : "enumValues",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "apm.CreateEvaluator.judgement.score.enumValues"
+      }, {
+        "name" : "multiSelect",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "apm.CreateEvaluator.judgement.score.multiSelect"
+      }, {
+        "name" : "rule",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "apm.CreateEvaluator.judgement.score.rule"
+      } ]
+    } ]
+  } ],
+  "desc_key" : "apm.CreateEvaluator.desc"
+}

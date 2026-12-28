@@ -1,0 +1,12 @@
+{
+  "UpdateExperimentRun" : {
+    "id" : "实验记录 ID。",
+    "state" : "实验状态。支持 RUNNING、CANCELED、EVALUATING、COMPLETED、FAILED。仅更新统计时可省略。",
+    "reason" : "处于该状态的原因。",
+    "statistics" : "更新实验统计值总量（非增量更新）。",
+    "statistics.successResultCount" : "成功结果数，必填。",
+    "statistics.failedResultCount" : "失败结果数，必填。",
+    "statistics.inputTokenCount" : "输入token数，必填。",
+    "statistics.outputTokenCount" : "输出token数，必填。"
+  }
+}

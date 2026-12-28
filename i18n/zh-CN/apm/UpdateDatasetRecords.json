@@ -1,0 +1,10 @@
+{
+  "UpdateDatasetRecords" : {
+    "id" : "数据集 ID。",
+    "records" : "更新记录列表。",
+    "records.id" : "数据集记录 ID，必填。",
+    "records.input" : "样本输入，支持字符串或 JSON 对象，必填。",
+    "records.expectedOutput" : "期望输出，支持字符串或 JSON 对象。",
+    "records.metadata" : "自定义 JSON 对象，键为元数据字段名，值可为字符串、数字或布尔值。"
+  }
+}

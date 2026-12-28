@@ -1,0 +1,15 @@
+{
+  "UpdateEvaluator" : {
+    "id" : "Evaluator ID.",
+    "name" : "Evaluator name. Keep the original if omitted; re-validate uniqueness if provided.",
+    "description" : "Evaluator description. Overwrites entirely.",
+    "tags" : "Evaluator tags (evaluation directions), up to 16, each up to 64 characters, duplicates auto-deduplicated. This submission overwrites the original config.",
+    "method" : "Evaluation method. Options: LLM_AS_A_JUDGE - evaluate with LLM; AGENT_AS_A_JUDGE - evaluate with Agent; CODE_AS_A_JUDGE - evaluate with code.",
+    "granules" : "Supported granularity. Keep the original if omitted. Options: TRACE - single-turn conversation; SESSION - multi-turn session.",
+    "judgement" : "Evaluator information. This submission overwrites the original config.",
+    "judgement.prompt" : "Prompt. Required when method=LLM_AS_A_JUDGE/AGENT_AS_A_JUDGE; supports {{param}} placeholders. Ignored and cleared when CODE_AS_A_JUDGE.",
+    "judgement.skillIds" : "List of mounted skill IDs, optional, up to 16, each must exist. Ignored and cleared when CODE_AS_A_JUDGE.",
+    "judgement.code" : "Code evaluation config. Required when method is CODE_AS_A_JUDGE.",
+    "judgement.score" : "Scoring rules and data type, required."
+  }
+}

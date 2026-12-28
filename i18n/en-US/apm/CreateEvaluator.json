@@ -1,0 +1,14 @@
+{
+  "CreateEvaluator" : {
+    "name" : "Evaluator name, up to 128 characters, no control characters, no leading or trailing spaces.",
+    "description" : "Evaluator description.",
+    "tags" : "Evaluator tags (evaluation dimensions), up to 16 tags, each up to 64 characters, duplicates auto-deduplicated.",
+    "method" : "Evaluation method. Options: LLM_AS_A_JUDGE - evaluate using LLM, AGENT_AS_A_JUDGE - evaluate using Agent, CODE_AS_A_JUDGE - evaluate using code.",
+    "granules" : "Evaluator supported granularity, at least one, multiple allowed: TRACE - single-turn conversation, SESSION - multi-turn session.",
+    "judgement" : "Evaluator information.",
+    "judgement.prompt" : "Prompt, required when method=LLM_AS_A_JUDGE/AGENT_AS_A_JUDGE, supports {{parameter}} placeholders. Ignored and cleared when CODE_AS_A_JUDGE.",
+    "judgement.skillIds" : "List of mounted skill IDs, optional, up to 16, each ID must exist. Ignored and cleared when CODE_AS_A_JUDGE.",
+    "judgement.code" : "Code evaluation configuration, required when method is CODE_AS_A_JUDGE.",
+    "judgement.score" : "Scoring rules and data type, required."
+  }
+}

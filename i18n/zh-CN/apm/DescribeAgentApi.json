@@ -1,0 +1,5 @@
+{
+  "DescribeAgentApi" : {
+    "id" : "Agent 服务 ID。"
+  }
+}

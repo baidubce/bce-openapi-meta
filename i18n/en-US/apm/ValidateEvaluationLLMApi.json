@@ -1,0 +1,9 @@
+{
+  "ValidateEvaluationLLMApi" : {
+    "protocol" : "Protocol, with the option OPEN_AI for the OpenAI-compatible protocol.",
+    "endpoint" : "API endpoint, which must start with http:// or https://.",
+    "apiKey" : "Access key for the model service. Replace it with a valid key; it must be provided again when updating.",
+    "modelName" : "Model name.",
+    "timeoutSeconds" : "Call timeout threshold in seconds, in the range (0, 300]. If not passed or 0 is passed, the default value 30 is used."
+  }
+}

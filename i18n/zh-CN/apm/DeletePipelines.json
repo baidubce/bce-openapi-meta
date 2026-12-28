@@ -1,0 +1,5 @@
+{
+  "DeletePipelines" : {
+    "ids" : "Pipeline ID 列表，允许批量删除。"
+  }
+}

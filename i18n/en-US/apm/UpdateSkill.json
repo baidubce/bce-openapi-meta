@@ -1,0 +1,7 @@
+{
+  "UpdateSkill" : {
+    "id" : "Skill ID.",
+    "description" : "Skill description, up to 1000 bytes, fully overwritten on update.",
+    "file" : "Skill archive, upload as a ZIP binary file, up to 10 MB, file extension is case-insensitive. This field is the binary file content."
+  }
+}

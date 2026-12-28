@@ -1,0 +1,25 @@
+{
+  "name" : "DescribeExperimentStrategyStatistics",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeExperimentStrategyStatistics",
+  "parameters" : [ {
+    "name" : "id",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentStrategyStatistics.id"
+  }, {
+    "name" : "beginTimestamp",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentStrategyStatistics.beginTimestamp"
+  }, {
+    "name" : "endTimestamp",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeExperimentStrategyStatistics.endTimestamp"
+  } ],
+  "desc_key" : "apm.DescribeExperimentStrategyStatistics.desc"
+}

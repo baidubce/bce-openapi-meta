@@ -1,0 +1,14 @@
+{
+  "UpdateEvaluationLLMApi" : {
+    "id" : "ID of the evaluation model service.",
+    "name" : "API name. If omitted, the original name is kept; if provided, uniqueness is re-validated against the new name.",
+    "description" : "API description.",
+    "protocol" : "Protocol. Valid option: OPEN_AI - OpenAI-compatible protocol.",
+    "endpoint" : "API endpoint. Must start with http:// or https://.",
+    "apiKey" : "Access key for the model service. Replace it with a valid key; it must be provided again when updating.",
+    "modelName" : "Model name.",
+    "timeoutSeconds" : "Call timeout threshold in seconds, in the range (0, 300]. If omitted or 0, the default 30 is used.",
+    "maxPromptTokenCount" : "Maximum input token count. Must be greater than 0; if omitted or 0, the default 4000 is used.",
+    "maxCompletionTokenCount" : "Maximum output token count. Must be greater than 0; if omitted or 0, the default 1000 is used."
+  }
+}

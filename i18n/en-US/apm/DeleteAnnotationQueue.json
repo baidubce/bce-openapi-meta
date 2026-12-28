@@ -1,0 +1,5 @@
+{
+  "DeleteAnnotationQueue" : {
+    "queueId" : "ID of the annotation queue to be deleted."
+  }
+}

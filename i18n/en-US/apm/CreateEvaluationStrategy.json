@@ -1,0 +1,14 @@
+{
+  "CreateEvaluationStrategy" : {
+    "name" : "Strategy name. Maximum 128 characters, cannot contain control characters, no leading or trailing spaces, unique within the same APM instance.",
+    "description" : "Strategy description.",
+    "datasource" : "Data source.",
+    "datasource.granule" : "Data granularity. Required. Options: TRACE - single-turn conversation; SESSION - multi-turn conversation.",
+    "datasource.sessionIdleTimeoutSeconds" : "Session idle timeout in seconds. A session is considered ended if no new data arrives within this time. Required when granule=SESSION, range [10, 86400]. Ignored for other granularities.",
+    "datasource.services" : "Filter by application. Optional. Up to 100 items, duplicates removed automatically. Each item must not be empty, maximum 128 characters, cannot contain control characters, no leading or trailing spaces.",
+    "datasource.filter" : "Filter condition. Optional. Up to 4096 bytes.",
+    "datasource.filterTarget" : "Filter granularity. Optional. Default: span. Options: span - filter by span, condition applies to fields of a single span; trace - filter by trace, condition applies to fields of the entire trace.",
+    "evaluators" : "Bound evaluators. 1 to 20, cannot be duplicated.",
+    "evaluators.id" : "Evaluator ID. Required."
+  }
+}

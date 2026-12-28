@@ -1,0 +1,6 @@
+{
+  "DeleteAnnotationQueueItems" : {
+    "queueId" : "Queue ID.",
+    "itemIds" : "Queue item IDs."
+  }
+}

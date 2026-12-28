@@ -1,0 +1,10 @@
+{
+  "CreateExperimentRun" : {
+    "experimentStrategyId" : "实验策略ID。",
+    "name" : "实验记录名称。",
+    "executeType" : "执行方式，可选项为 PLATFORM - 平台执行 LOCAL - 本地执行。",
+    "target" : "PLATFORM 执行时必填，agent 和 llm 只能指定一个。LOCAL 执行时可省略。",
+    "target.agent" : "实验目标是智能体时，填写智能体信息。",
+    "target.llm" : "实验目标是大模型时，填写大模型信息。"
+  }
+}

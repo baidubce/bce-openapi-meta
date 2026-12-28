@@ -1,0 +1,6 @@
+{
+  "DeleteAnnotationQueueItems" : {
+    "queueId" : "队列 ID。",
+    "itemIds" : "队列项id。"
+  }
+}

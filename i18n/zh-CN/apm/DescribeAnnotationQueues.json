@@ -1,0 +1,11 @@
+{
+  "DescribeAnnotationQueues" : {
+    "queueId" : "按队列 ID 精确筛选。",
+    "name" : "按队列名称部分匹配。省略或传空字符串时不限名称，与队列 ID、评分项筛选同时生效。",
+    "scoreConfigIds" : "队列绑定任意一个所选评分项即命中。省略或传 [] 不限评分项。",
+    "orderBy" : "updatedTimestamp（默认，配置更新时间）、completedCount（已标注数）或 pendingCount（待标注数）。",
+    "order" : "asc 升序，desc 降序（默认）。同值按 queueId 升序，排序后分页。",
+    "pageNo" : "页码，从1开始计数。",
+    "pageSize" : "每页数量，取值[1, 100]。"
+  }
+}

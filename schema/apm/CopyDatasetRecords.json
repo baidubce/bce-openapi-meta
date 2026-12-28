@@ -1,0 +1,31 @@
+{
+  "name" : "CopyDatasetRecords",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=CopyDatasetRecords",
+  "parameters" : [ {
+    "name" : "sourceDatasetId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CopyDatasetRecords.sourceDatasetId"
+  }, {
+    "name" : "targetDatasetIds",
+    "type" : "List",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CopyDatasetRecords.targetDatasetIds"
+  }, {
+    "name" : "recordIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CopyDatasetRecords.recordIds"
+  }, {
+    "name" : "query",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CopyDatasetRecords.query"
+  } ],
+  "desc_key" : "apm.CopyDatasetRecords.desc"
+}

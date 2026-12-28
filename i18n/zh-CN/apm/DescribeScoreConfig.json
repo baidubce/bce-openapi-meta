@@ -1,0 +1,5 @@
+{
+  "DescribeScoreConfig" : {
+    "scoreConfigId" : "评分项配置 ID。"
+  }
+}

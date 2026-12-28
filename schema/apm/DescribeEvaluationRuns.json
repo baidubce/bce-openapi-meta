@@ -1,0 +1,61 @@
+{
+  "name" : "DescribeEvaluationRuns",
+  "method" : "POST",
+  "uri" : "/v1/apm/query?action=DescribeEvaluationRuns",
+  "parameters" : [ {
+    "name" : "evaluationStrategyId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRuns.evaluationStrategyId"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRuns.name"
+  }, {
+    "name" : "state",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRuns.state"
+  }, {
+    "name" : "llmApiIds",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRuns.llmApiIds"
+  }, {
+    "name" : "mode",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRuns.mode"
+  }, {
+    "name" : "orderBy",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRuns.orderBy"
+  }, {
+    "name" : "order",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRuns.order"
+  }, {
+    "name" : "pageNo",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRuns.pageNo"
+  }, {
+    "name" : "pageSize",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.DescribeEvaluationRuns.pageSize"
+  } ],
+  "desc_key" : "apm.DescribeEvaluationRuns.desc"
+}

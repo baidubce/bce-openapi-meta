@@ -1,0 +1,8 @@
+{
+  "DescribeLLMSessionTraces" : {
+    "beginDatetime" : "查询开始时间，UTC，精确到秒，例如 2026-12-01T08:00:00Z。",
+    "endDatetime" : "查询结束时间，UTC，格式与 beginDatetime 相同。建议晚于开始时间。",
+    "sessionID" : "会话 ID，取自会话列表返回的 sessionId。本接口的请求字段以大写 ID 结尾。",
+    "marker" : "翻页游标。首页省略，后续页传入前一页返回的 nextMarker，并保持时间和筛选条件不变。"
+  }
+}

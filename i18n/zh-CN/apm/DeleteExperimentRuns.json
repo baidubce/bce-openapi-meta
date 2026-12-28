@@ -1,0 +1,5 @@
+{
+  "DeleteExperimentRuns" : {
+    "ids" : "实验记录ID列表。"
+  }
+}

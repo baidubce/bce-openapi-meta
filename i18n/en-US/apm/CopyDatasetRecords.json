@@ -1,0 +1,8 @@
+{
+  "CopyDatasetRecords" : {
+    "sourceDatasetId" : "Source dataset ID.",
+    "targetDatasetIds" : "List of target dataset IDs, supports multiple selection.",
+    "recordIds" : "List of selected record IDs. Mutually exclusive with query (if neither is provided, all records in the source dataset are copied).",
+    "query" : "BLS query used when copying in bulk by search criteria."
+  }
+}

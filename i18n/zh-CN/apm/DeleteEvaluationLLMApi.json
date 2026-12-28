@@ -1,0 +1,5 @@
+{
+  "DeleteEvaluationLLMApi" : {
+    "id" : "评估模型服务 ID。"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name" : "CreateEvaluationRun",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=CreateEvaluationRun",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluationRun.name"
+  }, {
+    "name" : "evaluationStrategyId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluationRun.evaluationStrategyId"
+  }, {
+    "name" : "llmApiId",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluationRun.llmApiId"
+  }, {
+    "name" : "runStrategy",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateEvaluationRun.runStrategy",
+    "sub_parameters" : [ {
+      "name" : "mode",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationRun.runStrategy.mode"
+    }, {
+      "name" : "sampleRate",
+      "type" : "Double",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationRun.runStrategy.sampleRate"
+    }, {
+      "name" : "totalSampleCount",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationRun.runStrategy.totalSampleCount"
+    }, {
+      "name" : "sampleCount",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationRun.runStrategy.sampleCount"
+    }, {
+      "name" : "samplePeriodSeconds",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationRun.runStrategy.samplePeriodSeconds"
+    }, {
+      "name" : "beginTimestamp",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationRun.runStrategy.beginTimestamp"
+    }, {
+      "name" : "endTimestamp",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateEvaluationRun.runStrategy.endTimestamp"
+    } ]
+  } ],
+  "desc_key" : "apm.CreateEvaluationRun.desc"
+}

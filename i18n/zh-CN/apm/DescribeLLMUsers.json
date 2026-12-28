@@ -1,0 +1,15 @@
+{
+  "DescribeLLMUsers" : {
+    "beginDatetime" : "查询开始时间，UTC，精确到秒，例如 2026-12-01T08:00:00Z。",
+    "endDatetime" : "查询结束时间，UTC，格式与 beginDatetime 相同。建议晚于开始时间。",
+    "filters" : "按 service、userId、sessionId 或 traceId 等字段筛选后统计。未传时查询全部有用户 ID 的记录。",
+    "filters.key" : "必填。过滤字段名，取值见请求参数 filters。",
+    "filters.op" : "必填。常用操作为 =、in、not in，数值可用 >、>=、<、<=。请按字段类型选择。",
+    "filters.value" : "单值比较时填写，例如应用名称或数值字符串。",
+    "filters.values" : "多值比较时填写非空列表，例如使用 in 时传入多个应用名。",
+    "orderBy" : "排序字段，可选 userId、sessionCount、traceCount、spanCount、llmCallCount、inputTokens、outputTokens、totalTokens、durationSeconds、lastActiveTime。默认 lastActiveTime。",
+    "order" : "排序方向。asc 为升序，desc 为降序，默认 desc。",
+    "pageNo" : "页码，从 1 开始。未传或小于 1 时使用 1。",
+    "pageSize" : "每页条数，默认 20。小于 1 时使用 20，超过 100 时按 100 处理。"
+  }
+}

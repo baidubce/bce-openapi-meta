@@ -1,0 +1,15 @@
+{
+  "DescribeEvaluators" : {
+    "name" : "按名称进行搜索，部分匹配。",
+    "source" : "来源。BUILTIN 表示预置，CUSTOM 表示自定义。",
+    "tag" : "按评估方向（标签）搜索，精确匹配，取值来自2.6。",
+    "granules" : "按评估器支持粒度搜索，多值之间为「或」，可选项为 TRACE - 单轮对话 SESSION - 多轮会话。",
+    "skillIds" : "按挂载的skill搜索，多值之间为「或」，最多16个。",
+    "method" : "按评估方法搜索，可选项为 LLM_AS_A_JUDGE - 使用LLM进行评估 AGENT_AS_A_JUDGE - 使用Agent进行评估 CODE_AS_A_JUDGE - 使用代码进行评估。",
+    "scoreTypes" : "按评分数据类型搜索，单选，可选项为 number - 数值 boolean - 布尔 enum - 枚举 string - 短标签。",
+    "orderBy" : "排序字段，可选项为 createdTimestamp - 创建时间 updatedTimestamp - 更新时间（默认）。",
+    "order" : "排序方向为选填，可选项为 asc - 升序 desc - 降序（默认）。",
+    "pageNo" : "页码，从1开始计数。",
+    "pageSize" : "每页数量，取值[1, 100]。"
+  }
+}

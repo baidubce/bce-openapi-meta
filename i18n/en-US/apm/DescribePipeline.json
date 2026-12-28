@@ -1,0 +1,5 @@
+{
+  "DescribePipeline" : {
+    "id" : "The ID of the data processing pipeline."
+  }
+}

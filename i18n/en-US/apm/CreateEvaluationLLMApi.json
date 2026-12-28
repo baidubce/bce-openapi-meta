@@ -1,0 +1,13 @@
+{
+  "CreateEvaluationLLMApi" : {
+    "name" : "API name, up to 128 characters, unique within the same source.",
+    "description" : "API description.",
+    "protocol" : "Protocol, available option: OPEN_AI - OpenAI-compatible protocol.",
+    "endpoint" : "API endpoint, must start with http:// or https://.",
+    "apiKey" : "Access key for the model service. Replace with a valid key; it must be provided again when updating.",
+    "modelName" : "Model name.",
+    "timeoutSeconds" : "Call timeout threshold in seconds, range (0, 300]. If omitted or 0, defaults to 30.",
+    "maxPromptTokenCount" : "Maximum input token count, must be greater than 0. If omitted or 0, defaults to 4000.",
+    "maxCompletionTokenCount" : "Maximum output token count, must be greater than 0. If omitted or 0, defaults to 1000."
+  }
+}

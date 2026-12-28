@@ -1,0 +1,48 @@
+{
+  "name" : "CreateExperimentStrategy",
+  "method" : "POST",
+  "uri" : "/v1/apm?action=CreateExperimentStrategy",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateExperimentStrategy.name"
+  }, {
+    "name" : "description",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateExperimentStrategy.description"
+  }, {
+    "name" : "datasetId",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateExperimentStrategy.datasetId"
+  }, {
+    "name" : "evaluation",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "apm.CreateExperimentStrategy.evaluation",
+    "sub_parameters" : [ {
+      "name" : "evaluators",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "apm.CreateExperimentStrategy.evaluation.evaluators",
+      "sub_parameters" : [ {
+        "name" : "id",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "apm.CreateExperimentStrategy.evaluation.evaluators.id"
+      } ]
+    }, {
+      "name" : "llmApiId",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "apm.CreateExperimentStrategy.evaluation.llmApiId"
+    } ]
+  } ],
+  "desc_key" : "apm.CreateExperimentStrategy.desc"
+}

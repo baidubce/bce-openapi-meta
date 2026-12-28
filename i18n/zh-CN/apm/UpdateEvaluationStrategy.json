@@ -1,0 +1,8 @@
+{
+  "UpdateEvaluationStrategy" : {
+    "id" : "评估策略 ID。",
+    "datasource" : "评估数据源配置。",
+    "datasource.services" : "整体替换。不传或[]表示不限制应用。",
+    "datasource.filter" : "整体替换。不传或空字符串表示不过滤。"
+  }
+}

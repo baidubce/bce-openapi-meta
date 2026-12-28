@@ -1,0 +1,5 @@
+{
+  "DescribeEvaluationLLMApi" : {
+    "id" : "Evaluation model service ID."
+  }
+}
