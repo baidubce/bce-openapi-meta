@@ -1,5 +1,5 @@
 {
   "DescribeServicePodGroups" : {
-    "serviceId" : "Service ID"
+    "serviceId" : "Service ID. Only distributed services with workloadType \"fed\" are supported; other services return 400 with a message containing \"workload: not support\"."
   }
 }

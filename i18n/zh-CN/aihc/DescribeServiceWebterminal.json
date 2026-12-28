@@ -2,9 +2,9 @@
   "DescribeServiceWebterminal" : {
     "serviceId" : "服务ID",
     "instanceId" : "实例ID，即拉取服务pod列表返回的instanceId",
-    "resourcePoolId" : "自运维资源池传资源池ID（示例：cce-example），全托管资源池传aihc-serverless",
+    "resourcePoolId" : "自运维资源池传资源池ID（示例：cce-example），全托管资源池传aihc-serverless，此时resourcePoolType须传serverless",
     "queue" : "服务所属队列，自运维资源池填队列名称，全托管资源池填队列ID",
-    "resourcePoolType" : "资源池类型，取值为\"\"、serverless、public，空字符串为自运维资源池，serverless是全托管资源池，public预留字段暂未使用",
+    "resourcePoolType" : "资源池类型，取值为\"\"、serverless、public。全托管资源池（resourcePoolId为aihc-serverless）必须传serverless，不传会按自运维资源池处理并返回错误；自运维资源池传空字符串或不传；public预留字段暂未使用",
     "commandType" : "终端使用的shell，bash或sh，默认bash",
     "handshakeTimeoutSecond" : "连接超时，仅在建立连接时使用，单位秒，不填或为0时默认30，取值范围30～9999",
     "pingTimeoutSecond" : "心跳超时，单位秒，不填或为0时默认900，取值范围30～3600"
