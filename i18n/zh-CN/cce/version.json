@@ -3,125 +3,90 @@
   "style" : "rpc",
   "description" : "容器引擎",
   "apis" : {
+    "UpdateClusterDiskEncryp" : {
+      "title" : "配置集群KMS落盘加密",
+      "summary" : "配置集群KMS落盘加密",
+      "product_sub_category_name" : "集群管理相关接口"
+    },
+    "ListClusters" : {
+      "title" : "集群列表",
+      "summary" : "集群列表",
+      "product_sub_category_name" : "集群管理相关接口"
+    },
     "BatchCreateDiagnosisTasks" : {
       "title" : "批量创建诊断任务",
       "summary" : "批量创建诊断任务",
       "product_sub_category_name" : "故障诊断"
+    },
+    "UpdateClusterDeleteProtec" : {
+      "title" : "更新集群删除保护开关",
+      "summary" : "更新集群删除保护开关",
+      "product_sub_category_name" : "集群管理相关接口"
     },
     "GetDiagnosisReportDetail" : {
       "title" : "获取集群诊断报告详情",
       "summary" : "获取集群诊断报告详情",
       "product_sub_category_name" : "故障诊断"
     },
-    "CreateAShrinkingNodeGroupTaskV2" : {
-      "title" : "创建缩容节点组任务",
-      "summary" : "创建缩容节点组任务",
-      "product_sub_category_name" : "节点组相关接口"
-    },
     "CreateInspection" : {
       "title" : "发起集群巡检",
       "summary" : "发起集群巡检",
       "product_sub_category_name" : "集群巡检"
-    },
-    "GetNodeGroupDetailsV2" : {
-      "title" : "获取节点组详情",
-      "summary" : "获取节点组详情",
-      "product_sub_category_name" : "节点组相关接口"
-    },
-    "GetNodeDetailsV2" : {
-      "title" : "获取节点详情",
-      "summary" : "获取节点详情",
-      "product_sub_category_name" : "节点组相关接口"
-    },
-    "GetPackageListV2" : {
-      "title" : "获取套餐列表",
-      "summary" : "获取套餐列表",
-      "product_sub_category_name" : "节点组相关接口"
     },
     "HasInspectingTask" : {
       "title" : "判断是否有巡检中的任务",
       "summary" : "判断是否有巡检中的任务",
       "product_sub_category_name" : "集群巡检"
     },
-    "UpdateNodeAttributesV2" : {
-      "title" : "更新节点属性",
-      "summary" : "更新节点属性",
-      "product_sub_category_name" : "节点组相关接口"
-    },
     "GetInspectionItems" : {
       "title" : "获取集群巡检项列表",
       "summary" : "获取集群巡检项列表",
       "product_sub_category_name" : "集群巡检"
-    },
-    "GetTheListOfClusterNodesV2" : {
-      "title" : "获取集群节点列表",
-      "summary" : "获取集群节点列表",
-      "product_sub_category_name" : "节点组相关接口"
     },
     "UpdateInspectionItems" : {
       "title" : "更新巡检项开关",
       "summary" : "更新巡检项开关",
       "product_sub_category_name" : "集群巡检"
     },
-    "CreateExpansionNodeGroupTaskV2" : {
-      "title" : "创建扩容节点组任务",
-      "summary" : "创建扩容节点组任务",
-      "product_sub_category_name" : "节点组相关接口"
-    },
-    "RetrieveTheNodeGroupNodeListV2" : {
-      "title" : "获取节点组节点列表",
-      "summary" : "获取节点组节点列表",
-      "product_sub_category_name" : "节点组相关接口"
+    "GetComponentStatusV2" : {
+      "title" : "获取组件状态",
+      "summary" : "获取组件状态",
+      "product_sub_category_name" : "组件管理"
     },
     "GetReportConfig" : {
       "title" : "获取集群巡检报告发送配置",
       "summary" : "获取集群巡检报告发送配置",
       "product_sub_category_name" : "集群巡检"
     },
-    "StepsToObtainNodeEventsV2" : {
-      "title" : "获取节点事件步骤",
-      "summary" : "获取节点事件步骤",
-      "product_sub_category_name" : "节点组相关接口"
+    "UnInstallAddon" : {
+      "title" : "卸载组件",
+      "summary" : "卸载组件",
+      "product_sub_category_name" : "组件管理"
     },
-    "GetTheListOfClusterNodeGroupsV2" : {
-      "title" : "获取集群节点组列表",
-      "summary" : "获取集群节点组列表",
-      "product_sub_category_name" : "节点组相关接口"
+    "InstallAddon" : {
+      "title" : "安装组件",
+      "summary" : "安装组件",
+      "product_sub_category_name" : "组件管理"
+    },
+    "UpdateAddon" : {
+      "title" : "更新组件部署参数",
+      "summary" : "更新组件部署参数",
+      "product_sub_category_name" : "组件管理"
     },
     "RecommendClusterIPCIDR" : {
       "title" : "推荐集群 ClusterIP 网段",
       "summary" : "推荐集群 ClusterIP 网段",
       "product_sub_category_name" : "容器网络组相关接口"
     },
-    "QueryTheConfigurationOfAutoscalerV2" : {
-      "title" : "查询 Autoscaler 配置",
-      "summary" : "查询 Autoscaler 配置",
-      "product_sub_category_name" : "节点组相关接口"
+    "UpgradeAddon" : {
+      "title" : "升级组件",
+      "summary" : "升级组件",
+      "product_sub_category_name" : "组件管理"
     },
     "CheckAuxiliaryIPCIDR" : {
       "title" : "检查辅助网段冲突",
       "summary" : "检查辅助网段冲突",
       "product_sub_category_name" : "容器网络组相关接口"
-    },
-    "ModifyTheNumberOfNodeReplicasInANodeGroupV2" : {
-      "title" : "修改节点组节点副本数",
-      "summary" : "修改节点组节点副本数",
-      "product_sub_category_name" : "节点组相关接口"
-    },
-    "MoveIntoAnExistingNodeV2" : {
-      "title" : "移入已有节点",
-      "summary" : "移入已有节点",
-      "product_sub_category_name" : "节点组相关接口"
-    },
-    "GetReportList" : {
-      "title" : "获取集群巡检报告列表",
-      "summary" : "获取集群巡检报告列表",
-      "product_sub_category_name" : "集群巡检"
-    },
-    "ListDiagnosisReports" : {
-      "title" : "获取集群诊断任务列表",
-      "summary" : "获取集群诊断任务列表",
-      "product_sub_category_name" : "故障诊断"
     },
     "GetReportByTaskID" : {
       "title" : "获取集群巡检报告详情",
@@ -138,11 +103,6 @@
       "summary" : "更新集群巡检配置",
       "product_sub_category_name" : "集群巡检"
     },
-    "CheckClusterIPCIDR" : {
-      "title" : "检查集群 ClusterIP 网段冲突",
-      "summary" : "检查集群 ClusterIP 网段冲突",
-      "product_sub_category_name" : "容器网络组相关接口"
-    },
     "GetInspectionSubscriptionConfig" : {
       "title" : "获取集群巡检配置",
       "summary" : "获取集群巡检配置",
@@ -152,16 +112,6 @@
       "title" : "创建诊断任务",
       "summary" : "创建诊断任务",
       "product_sub_category_name" : "故障诊断"
-    },
-    "CheckContainerNetworkCIDR" : {
-      "title" : "检查集群容器网段冲突",
-      "summary" : "检查集群容器网段冲突",
-      "product_sub_category_name" : "容器网络组相关接口"
-    },
-    "RecommendContainerCIDR" : {
-      "title" : "推荐集群容器网段",
-      "summary" : "推荐集群容器网段",
-      "product_sub_category_name" : "容器网络组相关接口"
     },
     "SynchronizeNodeMetadataV2" : {
       "title" : "同步节点元信息",
@@ -193,11 +143,6 @@
       "summary" : "创建 Autoscaler",
       "product_sub_category_name" : "节点组相关接口"
     },
-    "ModifyIGAutoScaler" : {
-      "title" : "修改节点组节点自动扩缩容配置",
-      "summary" : "修改节点组节点自动扩缩容配置",
-      "product_sub_category_name" : "节点组相关接口"
-    },
     "DeleteNodeGroupV2" : {
       "title" : "删除节点组",
       "summary" : "删除节点组",
@@ -208,10 +153,135 @@
       "summary" : "删除节点（集群缩容）",
       "product_sub_category_name" : "节点组相关接口"
     },
+    "CreateAShrinkingNodeGroupTaskV2" : {
+      "title" : "创建缩容节点组任务",
+      "summary" : "创建缩容节点组任务",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "GetNodeGroupDetailsV2" : {
+      "title" : "获取节点组详情",
+      "summary" : "获取节点组详情",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "GetNodeDetailsV2" : {
+      "title" : "获取节点详情",
+      "summary" : "获取节点详情",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "DeleteCluster" : {
+      "title" : "删除集群",
+      "summary" : "删除集群",
+      "product_sub_category_name" : "集群管理相关接口"
+    },
+    "UpdateClusterCert" : {
+      "title" : "更新集群APIServer证书SAN",
+      "summary" : "更新集群APIServer证书SAN",
+      "product_sub_category_name" : "集群管理相关接口"
+    },
+    "GetPackageListV2" : {
+      "title" : "获取套餐列表",
+      "summary" : "获取套餐列表",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "GetCluster" : {
+      "title" : "集群详情",
+      "summary" : "集群详情",
+      "product_sub_category_name" : "集群管理相关接口"
+    },
+    "UpdateNodeAttributesV2" : {
+      "title" : "更新节点属性",
+      "summary" : "更新节点属性",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "CreateAClusterV2" : {
+      "title" : "创建集群",
+      "summary" : "创建集群",
+      "product_sub_category_name" : "集群管理相关接口"
+    },
+    "GetTheListOfClusterNodesV2" : {
+      "title" : "获取集群节点列表",
+      "summary" : "获取集群节点列表",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "GetAdminKubeconfig" : {
+      "title" : "查询集群 Admin KubeConfig",
+      "summary" : "查询集群 Admin KubeConfig",
+      "product_sub_category_name" : "集群管理相关接口"
+    },
+    "CreateExpansionNodeGroupTaskV2" : {
+      "title" : "创建扩容节点组任务",
+      "summary" : "创建扩容节点组任务",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "RetrieveTheNodeGroupNodeListV2" : {
+      "title" : "获取节点组节点列表",
+      "summary" : "获取节点组节点列表",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "StepsToObtainNodeEventsV2" : {
+      "title" : "获取节点事件步骤",
+      "summary" : "获取节点事件步骤",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "GetTheListOfClusterNodeGroupsV2" : {
+      "title" : "获取集群节点组列表",
+      "summary" : "获取集群节点组列表",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "QueryTheConfigurationOfAutoscalerV2" : {
+      "title" : "查询 Autoscaler 配置",
+      "summary" : "查询 Autoscaler 配置",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "ModifyTheNumberOfNodeReplicasInANodeGroupV2" : {
+      "title" : "修改节点组节点副本数",
+      "summary" : "修改节点组节点副本数",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "MoveIntoAnExistingNodeV2" : {
+      "title" : "移入已有节点",
+      "summary" : "移入已有节点",
+      "product_sub_category_name" : "节点组相关接口"
+    },
+    "GetReportList" : {
+      "title" : "获取集群巡检报告列表",
+      "summary" : "获取集群巡检报告列表",
+      "product_sub_category_name" : "集群巡检"
+    },
+    "ListDiagnosisReports" : {
+      "title" : "获取集群诊断任务列表",
+      "summary" : "获取集群诊断任务列表",
+      "product_sub_category_name" : "故障诊断"
+    },
+    "CheckClusterIPCIDR" : {
+      "title" : "检查集群 ClusterIP 网段冲突",
+      "summary" : "检查集群 ClusterIP 网段冲突",
+      "product_sub_category_name" : "容器网络组相关接口"
+    },
+    "CheckContainerNetworkCIDR" : {
+      "title" : "检查集群容器网段冲突",
+      "summary" : "检查集群容器网段冲突",
+      "product_sub_category_name" : "容器网络组相关接口"
+    },
+    "RecommendContainerCIDR" : {
+      "title" : "推荐集群容器网段",
+      "summary" : "推荐集群容器网段",
+      "product_sub_category_name" : "容器网络组相关接口"
+    },
+    "ModifyIGAutoScaler" : {
+      "title" : "修改节点组节点自动扩缩容配置",
+      "summary" : "修改节点组节点自动扩缩容配置",
+      "product_sub_category_name" : "节点组相关接口"
+    },
     "ViewTaskDetailsV2" : {
       "title" : "查看任务详情",
       "summary" : "查看任务详情",
       "product_sub_category_name" : "节点组相关接口"
+    },
+    "GetClusterEventSteps" : {
+      "title" : "获取集群事件步骤",
+      "summary" : "获取集群事件步骤",
+      "product_sub_category_name" : "集群管理相关接口"
     }
   }
 }

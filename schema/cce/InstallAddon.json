@@ -1,0 +1,31 @@
+{
+  "name" : "InstallAddon",
+  "method" : "POST",
+  "uri" : "/v2/cluster/{clusterID}/addon",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.InstallAddon.clusterID"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.InstallAddon.name"
+  }, {
+    "name" : "params",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.InstallAddon.params"
+  }, {
+    "name" : "version",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.InstallAddon.version"
+  } ],
+  "desc_key" : "cce.InstallAddon.desc"
+}

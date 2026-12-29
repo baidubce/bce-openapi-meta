@@ -1,0 +1,8 @@
+{
+  "UpdateAddon" : {
+    "clusterID" : "Cluster ID",
+    "name" : "Name of the component to update",
+    "instanceName" : "Name of the component instance to update. Only used for components that support multi-instance deployment, to specify the instance to update. This field is usually not used.",
+    "params" : "Deployment parameters to update"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "CreateAClusterV2" : {
+    "cluster" : "Cluster configuration",
+    "cluster.clusterID" : "Cluster ID. Not required when creating a cluster",
+    "cluster.clusterName" : "Cluster name. May only contain uppercase/lowercase letters, digits, -, ., and _; max 65 characters; required",
+    "cluster.clusterType" : "Cluster type. Currently only \"normal\" is supported. Default: normal",
+    "cluster.description" : "Cluster description",
+    "cluster.k8sVersion" : "Kubernetes version. Options: [ 1.18.9, 1.20.8, 1.21.14, 1.22.5, 1.24.4, 1.26.9 ]",
+    "cluster.runtimeType" : "Container runtime type. Options: [docker, containerd, bci]. Default: docker for standard clusters, BCI for Serverless clusters",
+    "cluster.runtimeVersion" : "Container runtime version. Currently only 18.9.2 is supported. Default: 18.9.2",
+    "cluster.vpcID" : "VPC ID",
+    "cluster.vpcCIDR" : "VPC CIDR. Not required when creating a cluster",
+    "cluster.vpcCIDRIPv6" : "VPC IPv6 CIDR. Not required when creating a cluster",
+    "cluster.plugins" : "Plugin list. Supported plugins: [ cce-ingress-controller, cluster-autoscaler, core-dns, core-dns-for-serverless, cronhpa, ip-masq-agent, kongming-nvidia, kube-proxy, kunlun-nvidia, metrics-adapter, metrics-server, network-inspector, nvidia-gpu, vpc-eni ]. core-dns, kube-proxy, and metrics-server are deployed by default on all clusters; GPU shared clusters deploy kongming-nvidia by default, otherwise nvidia-gpu",
+    "cluster.masterConfig" : "Master node configuration",
+    "cluster.containerNetworkConfig" : "Container network configuration",
+    "cluster.k8sCustomConfig" : "Kubernetes custom configuration",
+    "cluster.PluginsConfig" : "Plugin Helm install configuration",
+    "cluster.ForbidDelete" : "Cluster deletion protection flag. true: enable deletion protection; false: allow deletion",
+    "cluster.ResourceChargingOption" : "IaaS resource billing options",
+    "cluster.AuthenticateMode" : "APIServer authentication mode. Options: x509, oidc",
+    "cluster.Tags" : "Tags",
+    "masters" : "Cluster Master configuration. Supports heterogeneous combinations. Not required for managed clusters",
+    "masters.instanceSpec" : "Node spec",
+    "masters.count" : "Number of nodes using the above spec. Not required when the node spec refers to existing nodes",
+    "nodes" : "Cluster Worker configuration. Supports heterogeneous combinations. If omitted, a Master-only cluster is created",
+    "nodes.instanceSpec" : "Node spec",
+    "nodes.count" : "Number of nodes using the above spec. Not required when the node spec refers to existing nodes",
+    "options" : "Cluster creation options. Users can force-skip CIDR conflict checks",
+    "options.skipNetworkCheck" : "Whether to force-skip the container network check"
+  }
+}

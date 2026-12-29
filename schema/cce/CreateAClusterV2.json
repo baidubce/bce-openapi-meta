@@ -1,0 +1,2122 @@
+{
+  "name" : "CreateAClusterV2",
+  "method" : "POST",
+  "uri" : "/v2/cluster",
+  "parameters" : [ {
+    "name" : "cluster",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.CreateAClusterV2.cluster",
+    "sub_parameters" : [ {
+      "name" : "clusterID",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.clusterID"
+    }, {
+      "name" : "clusterName",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.clusterName"
+    }, {
+      "name" : "clusterType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.clusterType"
+    }, {
+      "name" : "description",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.description"
+    }, {
+      "name" : "k8sVersion",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.k8sVersion"
+    }, {
+      "name" : "runtimeType",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.runtimeType"
+    }, {
+      "name" : "runtimeVersion",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.runtimeVersion"
+    }, {
+      "name" : "vpcID",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.vpcID"
+    }, {
+      "name" : "vpcCIDR",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.vpcCIDR"
+    }, {
+      "name" : "vpcCIDRIPv6",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.vpcCIDRIPv6"
+    }, {
+      "name" : "plugins",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.plugins"
+    }, {
+      "name" : "masterConfig",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.masterConfig",
+      "sub_parameters" : [ {
+        "name" : "masterType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.masterConfig.masterType"
+      }, {
+        "name" : "clusterHA",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.masterConfig.clusterHA"
+      }, {
+        "name" : "exposedPublic",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.masterConfig.exposedPublic"
+      }, {
+        "name" : "clusterBLBVPCSubnetID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.masterConfig.clusterBLBVPCSubnetID"
+      }, {
+        "name" : "managedClusterMasterOption",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.masterConfig.managedClusterMasterOption"
+      } ]
+    }, {
+      "name" : "containerNetworkConfig",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.containerNetworkConfig",
+      "sub_parameters" : [ {
+        "name" : "mode",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.containerNetworkConfig.mode"
+      }, {
+        "name" : "lbServiceVPCSubnetID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.containerNetworkConfig.lbServiceVPCSubnetID"
+      }, {
+        "name" : "clusterPodCIDR",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.containerNetworkConfig.clusterPodCIDR"
+      }, {
+        "name" : "clusterIPServiceCIDR",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.containerNetworkConfig.clusterIPServiceCIDR"
+      }, {
+        "name" : "nodePortRangeMin",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.containerNetworkConfig.nodePortRangeMin"
+      }, {
+        "name" : "nodePortRangeMax",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.containerNetworkConfig.nodePortRangeMax"
+      }, {
+        "name" : "maxPodsPerNode",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.containerNetworkConfig.maxPodsPerNode"
+      }, {
+        "name" : "kubeProxyMode",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.containerNetworkConfig.kubeProxyMode"
+      } ]
+    }, {
+      "name" : "k8sCustomConfig",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.k8sCustomConfig",
+      "sub_parameters" : [ {
+        "name" : "kubeAPIQPS",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.k8sCustomConfig.kubeAPIQPS"
+      }, {
+        "name" : "kubeAPIBurst",
+        "type" : "Integer",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.k8sCustomConfig.kubeAPIBurst"
+      } ]
+    }, {
+      "name" : "PluginsConfig",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.PluginsConfig"
+    }, {
+      "name" : "ForbidDelete",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.ForbidDelete"
+    }, {
+      "name" : "ResourceChargingOption",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.ResourceChargingOption"
+    }, {
+      "name" : "AuthenticateMode",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.AuthenticateMode"
+    }, {
+      "name" : "Tags",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.cluster.Tags",
+      "sub_parameters" : [ {
+        "name" : "tagKey",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.Tags.tagKey"
+      }, {
+        "name" : "tagValue",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.cluster.Tags.tagValue"
+      } ]
+    } ]
+  }, {
+    "name" : "masters",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.CreateAClusterV2.masters",
+    "sub_parameters" : [ {
+      "name" : "instanceSpec",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec",
+      "sub_parameters" : [ {
+        "name" : "cceInstanceID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.cceInstanceID"
+      }, {
+        "name" : "instanceName",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceName"
+      }, {
+        "name" : "runtimeType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.runtimeType"
+      }, {
+        "name" : "runtimeVersion",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.runtimeVersion"
+      }, {
+        "name" : "clusterID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.clusterID"
+      }, {
+        "name" : "clusterRole",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.clusterRole"
+      }, {
+        "name" : "instanceGroupID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceGroupID"
+      }, {
+        "name" : "instanceGroupName",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceGroupName"
+      }, {
+        "name" : "masterType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.masterType"
+      }, {
+        "name" : "existed",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.existed"
+      }, {
+        "name" : "existedOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.existedOption",
+        "sub_parameters" : [ {
+          "name" : "existedTask",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.existedOption.existedTask"
+        }, {
+          "name" : "taskId",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.existedOption.taskId"
+        } ]
+      }, {
+        "name" : "machineType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.machineType"
+      }, {
+        "name" : "instanceType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceType"
+      }, {
+        "name" : "deploySetID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deploySetID"
+      }, {
+        "name" : "deploySetIDs",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deploySetIDs"
+      }, {
+        "name" : "autoSnapshotID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.autoSnapshotID"
+      }, {
+        "name" : "bbcOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bbcOption",
+        "sub_parameters" : [ {
+          "name" : "reserveData",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bbcOption.reserveData"
+        }, {
+          "name" : "raidID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bbcOption.raidID"
+        }, {
+          "name" : "sysDiskSize",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bbcOption.sysDiskSize"
+        }, {
+          "name" : "flavor",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bbcOption.flavor"
+        }, {
+          "name" : "diskInfo",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bbcOption.diskInfo"
+        } ]
+      }, {
+        "name" : "hpasOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.hpasOption",
+        "sub_parameters" : [ {
+          "name" : "appType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.hpasOption.appType"
+        }, {
+          "name" : "appPerformanceLevel",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.hpasOption.appPerformanceLevel"
+        }, {
+          "name" : "name",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.hpasOption.name"
+        }, {
+          "name" : "description",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.hpasOption.description"
+        } ]
+      }, {
+        "name" : "becOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.becOption",
+        "sub_parameters" : [ {
+          "name" : "becRegion",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.becOption.becRegion"
+        }, {
+          "name" : "becCity",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.becOption.becCity"
+        }, {
+          "name" : "becServiceProvider",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.becOption.becServiceProvider"
+        } ]
+      }, {
+        "name" : "aiInfraOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.aiInfraOption",
+        "sub_parameters" : [ {
+          "name" : "serverLessRelayIP",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.aiInfraOption.serverLessRelayIP"
+        }, {
+          "name" : "serverLessRelayPW",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.aiInfraOption.serverLessRelayPW"
+        }, {
+          "name" : "hostsFile",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.aiInfraOption.hostsFile"
+        }, {
+          "name" : "templateID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.aiInfraOption.templateID"
+        }, {
+          "name" : "clusterName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.aiInfraOption.clusterName"
+        } ]
+      }, {
+        "name" : "ultraServerOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.ultraServerOption",
+        "sub_parameters" : [ {
+          "name" : "ultraServerID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.ultraServerOption.ultraServerID"
+        } ]
+      }, {
+        "name" : "vpcConfig",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig",
+        "sub_parameters" : [ {
+          "name" : "vpcID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.vpcID"
+        }, {
+          "name" : "vpcSubnetID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.vpcSubnetID"
+        }, {
+          "name" : "securityGroupID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.securityGroupID"
+        }, {
+          "name" : "securityGroupType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.securityGroupType"
+        }, {
+          "name" : "securityGroup",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.securityGroup",
+          "sub_parameters" : [ {
+            "name" : "customSecurityGroups",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.securityGroup.customSecurityGroups"
+          }, {
+            "name" : "enableCCERequiredSecurityGroup",
+            "type" : "Boolean",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.securityGroup.enableCCERequiredSecurityGroup"
+          }, {
+            "name" : "enableCCEOptionalSecurityGroup",
+            "type" : "Boolean",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.securityGroup.enableCCEOptionalSecurityGroup"
+          } ]
+        }, {
+          "name" : "vpcSubnetType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.vpcSubnetType"
+        }, {
+          "name" : "vpcSubnetCIDR",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.vpcSubnetCIDR"
+        }, {
+          "name" : "vpcSubnetCIDRIPv6",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.vpcSubnetCIDRIPv6"
+        }, {
+          "name" : "availableZone",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.availableZone"
+        }, {
+          "name" : "optionalSubnetIDs",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.vpcConfig.optionalSubnetIDs"
+        } ]
+      }, {
+        "name" : "instanceResource",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource",
+        "sub_parameters" : [ {
+          "name" : "cpu",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.cpu"
+        }, {
+          "name" : "mem",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.mem"
+        }, {
+          "name" : "rootDiskType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.rootDiskType"
+        }, {
+          "name" : "rootDiskSize",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.rootDiskSize"
+        }, {
+          "name" : "localDiskSize",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.localDiskSize"
+        }, {
+          "name" : "cdsList",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.cdsList",
+          "sub_parameters" : [ {
+            "name" : "diskPath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.cdsList.diskPath"
+          }, {
+            "name" : "storageType",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.cdsList.storageType"
+          }, {
+            "name" : "cdsSize",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.cdsList.cdsSize"
+          }, {
+            "name" : "snapshotID",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.cdsList.snapshotID"
+          }, {
+            "name" : "dataDevice",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.cdsList.dataDevice"
+          } ]
+        }, {
+          "name" : "ephemeralDiskList",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.ephemeralDiskList",
+          "sub_parameters" : [ {
+            "name" : "diskPath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.ephemeralDiskList.diskPath"
+          }, {
+            "name" : "storageType",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.ephemeralDiskList.storageType"
+          }, {
+            "name" : "sizeInGB",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.ephemeralDiskList.sizeInGB"
+          }, {
+            "name" : "dataDevice",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.ephemeralDiskList.dataDevice"
+          } ]
+        }, {
+          "name" : "gpuType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.gpuType"
+        }, {
+          "name" : "gpuCount",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.gpuCount"
+        }, {
+          "name" : "machineSpec",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.machineSpec"
+        }, {
+          "name" : "cpuThreadConfig",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.cpuThreadConfig"
+        }, {
+          "name" : "numaConfig",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceResource.numaConfig"
+        } ]
+      }, {
+        "name" : "imageID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.imageID"
+      }, {
+        "name" : "instanceOS",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceOS",
+        "sub_parameters" : [ {
+          "name" : "imageType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceOS.imageType"
+        }, {
+          "name" : "imageName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceOS.imageName"
+        }, {
+          "name" : "osType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceOS.osType"
+        }, {
+          "name" : "osName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceOS.osName"
+        }, {
+          "name" : "osVersion",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceOS.osVersion"
+        }, {
+          "name" : "osArch",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceOS.osArch"
+        }, {
+          "name" : "osBuild",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceOS.osBuild"
+        } ]
+      }, {
+        "name" : "needEIP",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.needEIP"
+      }, {
+        "name" : "relationTag",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.relationTag"
+      }, {
+        "name" : "userData",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.userData"
+      }, {
+        "name" : "eipOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.eipOption",
+        "sub_parameters" : [ {
+          "name" : "eipName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.eipOption.eipName"
+        }, {
+          "name" : "eipChargeType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.eipOption.eipChargeType"
+        }, {
+          "name" : "eipPurchaseType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.eipOption.eipPurchaseType"
+        }, {
+          "name" : "eipBandwidth",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.eipOption.eipBandwidth"
+        } ]
+      }, {
+        "name" : "adminPassword",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.adminPassword"
+      }, {
+        "name" : "sshKeyID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.sshKeyID"
+      }, {
+        "name" : "instanceChargingType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instanceChargingType"
+      }, {
+        "name" : "instancePreChargingOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instancePreChargingOption",
+        "sub_parameters" : [ {
+          "name" : "purchaseTime",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instancePreChargingOption.purchaseTime"
+        }, {
+          "name" : "purchaseTimeUnit",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instancePreChargingOption.purchaseTimeUnit"
+        }, {
+          "name" : "autoRenew",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instancePreChargingOption.autoRenew"
+        }, {
+          "name" : "autoRenewTimeUnit",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instancePreChargingOption.autoRenewTimeUnit"
+        }, {
+          "name" : "autoRenewTime",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.instancePreChargingOption.autoRenewTime"
+        } ]
+      }, {
+        "name" : "deleteOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deleteOption",
+        "sub_parameters" : [ {
+          "name" : "moveOut",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deleteOption.moveOut"
+        }, {
+          "name" : "deleteResource",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deleteOption.deleteResource"
+        }, {
+          "name" : "deleteCDSSnapshot",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deleteOption.deleteCDSSnapshot"
+        }, {
+          "name" : "drainNode",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deleteOption.drainNode"
+        }, {
+          "name" : "rebuild",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deleteOption.rebuild"
+        }, {
+          "name" : "batchRefundResource",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deleteOption.batchRefundResource"
+        } ]
+      }, {
+        "name" : "deployCustomConfig",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig",
+        "sub_parameters" : [ {
+          "name" : "dockerConfig",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.dockerConfig",
+          "sub_parameters" : [ {
+            "name" : "dockerDataRoot",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.dockerConfig.dockerDataRoot"
+          }, {
+            "name" : "registryMirrors",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.dockerConfig.registryMirrors"
+          }, {
+            "name" : "insecureRegistries",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.dockerConfig.insecureRegistries"
+          }, {
+            "name" : "dockerLogMaxSize",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.dockerConfig.dockerLogMaxSize"
+          }, {
+            "name" : "dockerLogMaxFile",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.dockerConfig.dockerLogMaxFile"
+          }, {
+            "name" : "dockerBIP",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.dockerConfig.dockerBIP"
+          } ]
+        }, {
+          "name" : "containerdConfig",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.containerdConfig",
+          "sub_parameters" : [ {
+            "name" : "dataRoot",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.containerdConfig.dataRoot"
+          }, {
+            "name" : "registryMirrors",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.containerdConfig.registryMirrors"
+          }, {
+            "name" : "insecureRegistries",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.containerdConfig.insecureRegistries"
+          } ]
+        }, {
+          "name" : "kubeletRootDir",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.kubeletRootDir"
+        }, {
+          "name" : "registryPullQPS",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.registryPullQPS"
+        }, {
+          "name" : "registryBurst",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.registryBurst"
+        }, {
+          "name" : "podPidsLimit",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.podPidsLimit"
+        }, {
+          "name" : "eventRecordQPS",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.eventRecordQPS"
+        }, {
+          "name" : "eventBurst",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.eventBurst"
+        }, {
+          "name" : "kubeAPIQPS",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.kubeAPIQPS"
+        }, {
+          "name" : "kubeAPIBurst",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.kubeAPIBurst"
+        }, {
+          "name" : "maxPods",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.maxPods"
+        }, {
+          "name" : "cpuManagerPolicy",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.cpuManagerPolicy"
+        }, {
+          "name" : "topologyManagerScope",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.topologyManagerScope"
+        }, {
+          "name" : "topologyManagerPolicy",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.topologyManagerPolicy"
+        }, {
+          "name" : "cpuCFSQuota",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.cpuCFSQuota"
+        }, {
+          "name" : "postUserScriptFailedAutoCordon",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.postUserScriptFailedAutoCordon"
+        }, {
+          "name" : "kubeletBindAddressType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.kubeletBindAddressType"
+        }, {
+          "name" : "EnableResourceReserved",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.EnableResourceReserved"
+        }, {
+          "name" : "kubeReserved",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.kubeReserved"
+        }, {
+          "name" : "enableCordon",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.enableCordon"
+        }, {
+          "name" : "preUserScript",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.preUserScript"
+        }, {
+          "name" : "postUserScript",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.postUserScript"
+        }, {
+          "name" : "kataConfig",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.kataConfig",
+          "sub_parameters" : [ {
+            "name" : "dataRoot",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.kataConfig.dataRoot"
+          } ]
+        }, {
+          "name" : "resolvConf",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.resolvConf"
+        }, {
+          "name" : "allowedUnsafeSysctls",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.allowedUnsafeSysctls"
+        }, {
+          "name" : "serializeImagePulls",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.serializeImagePulls"
+        }, {
+          "name" : "evictionHard",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.evictionHard"
+        }, {
+          "name" : "evictionSoft",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.evictionSoft"
+        }, {
+          "name" : "evictionSoftGracePeriod",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.evictionSoftGracePeriod"
+        }, {
+          "name" : "containerLogMaxFiles",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.containerLogMaxFiles"
+        }, {
+          "name" : "containerLogMaxSize",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.containerLogMaxSize"
+        }, {
+          "name" : "featureGates",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.featureGates"
+        }, {
+          "name" : "readOnlyPort",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.readOnlyPort"
+        }, {
+          "name" : "cpuCFSQuotaPeriod",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.deployCustomConfig.cpuCFSQuotaPeriod"
+        } ]
+      }, {
+        "name" : "tags",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.tags",
+        "sub_parameters" : [ {
+          "name" : "tagKey",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.tags.tagKey"
+        }, {
+          "name" : "tagValue",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.tags.tagValue"
+        } ]
+      }, {
+        "name" : "labels",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.labels"
+      }, {
+        "name" : "taints",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.taints",
+        "sub_parameters" : [ {
+          "name" : "effect",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.taints.effect"
+        }, {
+          "name" : "key",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.taints.key"
+        }, {
+          "name" : "timeAdded",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.taints.timeAdded"
+        }, {
+          "name" : "value",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.taints.value"
+        } ]
+      }, {
+        "name" : "annotations",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.annotations"
+      }, {
+        "name" : "bid",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bid"
+      }, {
+        "name" : "bidOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bidOption",
+        "sub_parameters" : [ {
+          "name" : "bidMode",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bidOption.bidMode"
+        }, {
+          "name" : "bidPrice",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bidOption.bidPrice"
+        }, {
+          "name" : "bidTimeout",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bidOption.bidTimeout"
+        }, {
+          "name" : "bidReleaseEIP",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bidOption.bidReleaseEIP"
+        }, {
+          "name" : "bidReleaseCDS",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.bidOption.bidReleaseCDS"
+        } ]
+      }, {
+        "name" : "isOpenHostnameDomain",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.isOpenHostnameDomain"
+      }, {
+        "name" : "ehcClusterId",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.ehcClusterId"
+      }, {
+        "name" : "iamRole",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.iamRole",
+        "sub_parameters" : [ {
+          "name" : "roleName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.iamRole.roleName"
+        }, {
+          "name" : "roleID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.iamRole.roleID"
+        } ]
+      }, {
+        "name" : "kataType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.kataType"
+      }, {
+        "name" : "kataVersion",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.kataVersion"
+      }, {
+        "name" : "checkGPUDriver",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.checkGPUDriver"
+      }, {
+        "name" : "nvidiaContainerToolkitVersion",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.nvidiaContainerToolkitVersion"
+      }, {
+        "name" : "xpuContainerToolkitVersion",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.xpuContainerToolkitVersion"
+      }, {
+        "name" : "scaleDownDisabled",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.masters.instanceSpec.scaleDownDisabled"
+      } ]
+    }, {
+      "name" : "count",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.masters.count"
+    } ]
+  }, {
+    "name" : "nodes",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.CreateAClusterV2.nodes",
+    "sub_parameters" : [ {
+      "name" : "instanceSpec",
+      "type" : "Object",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec",
+      "sub_parameters" : [ {
+        "name" : "cceInstanceID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.cceInstanceID"
+      }, {
+        "name" : "instanceName",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceName"
+      }, {
+        "name" : "runtimeType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.runtimeType"
+      }, {
+        "name" : "runtimeVersion",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.runtimeVersion"
+      }, {
+        "name" : "clusterID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.clusterID"
+      }, {
+        "name" : "clusterRole",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.clusterRole"
+      }, {
+        "name" : "instanceGroupID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceGroupID"
+      }, {
+        "name" : "instanceGroupName",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceGroupName"
+      }, {
+        "name" : "masterType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.masterType"
+      }, {
+        "name" : "existed",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.existed"
+      }, {
+        "name" : "existedOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.existedOption",
+        "sub_parameters" : [ {
+          "name" : "existedTask",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.existedOption.existedTask"
+        }, {
+          "name" : "taskId",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.existedOption.taskId"
+        } ]
+      }, {
+        "name" : "machineType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.machineType"
+      }, {
+        "name" : "instanceType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceType"
+      }, {
+        "name" : "deploySetID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deploySetID"
+      }, {
+        "name" : "deploySetIDs",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deploySetIDs"
+      }, {
+        "name" : "autoSnapshotID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.autoSnapshotID"
+      }, {
+        "name" : "bbcOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bbcOption",
+        "sub_parameters" : [ {
+          "name" : "reserveData",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bbcOption.reserveData"
+        }, {
+          "name" : "raidID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bbcOption.raidID"
+        }, {
+          "name" : "sysDiskSize",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bbcOption.sysDiskSize"
+        }, {
+          "name" : "flavor",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bbcOption.flavor"
+        }, {
+          "name" : "diskInfo",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bbcOption.diskInfo"
+        } ]
+      }, {
+        "name" : "hpasOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.hpasOption",
+        "sub_parameters" : [ {
+          "name" : "appType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.hpasOption.appType"
+        }, {
+          "name" : "appPerformanceLevel",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.hpasOption.appPerformanceLevel"
+        }, {
+          "name" : "name",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.hpasOption.name"
+        }, {
+          "name" : "description",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.hpasOption.description"
+        } ]
+      }, {
+        "name" : "becOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.becOption",
+        "sub_parameters" : [ {
+          "name" : "becRegion",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.becOption.becRegion"
+        }, {
+          "name" : "becCity",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.becOption.becCity"
+        }, {
+          "name" : "becServiceProvider",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.becOption.becServiceProvider"
+        } ]
+      }, {
+        "name" : "aiInfraOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.aiInfraOption",
+        "sub_parameters" : [ {
+          "name" : "serverLessRelayIP",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.aiInfraOption.serverLessRelayIP"
+        }, {
+          "name" : "serverLessRelayPW",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.aiInfraOption.serverLessRelayPW"
+        }, {
+          "name" : "hostsFile",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.aiInfraOption.hostsFile"
+        }, {
+          "name" : "templateID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.aiInfraOption.templateID"
+        }, {
+          "name" : "clusterName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.aiInfraOption.clusterName"
+        } ]
+      }, {
+        "name" : "ultraServerOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.ultraServerOption",
+        "sub_parameters" : [ {
+          "name" : "ultraServerID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.ultraServerOption.ultraServerID"
+        } ]
+      }, {
+        "name" : "vpcConfig",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig",
+        "sub_parameters" : [ {
+          "name" : "vpcID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.vpcID"
+        }, {
+          "name" : "vpcSubnetID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.vpcSubnetID"
+        }, {
+          "name" : "securityGroupID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.securityGroupID"
+        }, {
+          "name" : "securityGroupType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.securityGroupType"
+        }, {
+          "name" : "securityGroup",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.securityGroup",
+          "sub_parameters" : [ {
+            "name" : "customSecurityGroups",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.securityGroup.customSecurityGroups"
+          }, {
+            "name" : "enableCCERequiredSecurityGroup",
+            "type" : "Boolean",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.securityGroup.enableCCERequiredSecurityGroup"
+          }, {
+            "name" : "enableCCEOptionalSecurityGroup",
+            "type" : "Boolean",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.securityGroup.enableCCEOptionalSecurityGroup"
+          } ]
+        }, {
+          "name" : "vpcSubnetType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.vpcSubnetType"
+        }, {
+          "name" : "vpcSubnetCIDR",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.vpcSubnetCIDR"
+        }, {
+          "name" : "vpcSubnetCIDRIPv6",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.vpcSubnetCIDRIPv6"
+        }, {
+          "name" : "availableZone",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.availableZone"
+        }, {
+          "name" : "optionalSubnetIDs",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.vpcConfig.optionalSubnetIDs"
+        } ]
+      }, {
+        "name" : "instanceResource",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource",
+        "sub_parameters" : [ {
+          "name" : "cpu",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.cpu"
+        }, {
+          "name" : "mem",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.mem"
+        }, {
+          "name" : "rootDiskType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.rootDiskType"
+        }, {
+          "name" : "rootDiskSize",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.rootDiskSize"
+        }, {
+          "name" : "localDiskSize",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.localDiskSize"
+        }, {
+          "name" : "cdsList",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.cdsList",
+          "sub_parameters" : [ {
+            "name" : "diskPath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.cdsList.diskPath"
+          }, {
+            "name" : "storageType",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.cdsList.storageType"
+          }, {
+            "name" : "cdsSize",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.cdsList.cdsSize"
+          }, {
+            "name" : "snapshotID",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.cdsList.snapshotID"
+          }, {
+            "name" : "dataDevice",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.cdsList.dataDevice"
+          } ]
+        }, {
+          "name" : "ephemeralDiskList",
+          "type" : "List",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.ephemeralDiskList",
+          "sub_parameters" : [ {
+            "name" : "diskPath",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.ephemeralDiskList.diskPath"
+          }, {
+            "name" : "storageType",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.ephemeralDiskList.storageType"
+          }, {
+            "name" : "sizeInGB",
+            "type" : "Integer",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.ephemeralDiskList.sizeInGB"
+          }, {
+            "name" : "dataDevice",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.ephemeralDiskList.dataDevice"
+          } ]
+        }, {
+          "name" : "gpuType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.gpuType"
+        }, {
+          "name" : "gpuCount",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.gpuCount"
+        }, {
+          "name" : "machineSpec",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.machineSpec"
+        }, {
+          "name" : "cpuThreadConfig",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.cpuThreadConfig"
+        }, {
+          "name" : "numaConfig",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceResource.numaConfig"
+        } ]
+      }, {
+        "name" : "imageID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.imageID"
+      }, {
+        "name" : "instanceOS",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceOS",
+        "sub_parameters" : [ {
+          "name" : "imageType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceOS.imageType"
+        }, {
+          "name" : "imageName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceOS.imageName"
+        }, {
+          "name" : "osType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceOS.osType"
+        }, {
+          "name" : "osName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceOS.osName"
+        }, {
+          "name" : "osVersion",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceOS.osVersion"
+        }, {
+          "name" : "osArch",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceOS.osArch"
+        }, {
+          "name" : "osBuild",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceOS.osBuild"
+        } ]
+      }, {
+        "name" : "needEIP",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.needEIP"
+      }, {
+        "name" : "relationTag",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.relationTag"
+      }, {
+        "name" : "userData",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.userData"
+      }, {
+        "name" : "eipOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.eipOption",
+        "sub_parameters" : [ {
+          "name" : "eipName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.eipOption.eipName"
+        }, {
+          "name" : "eipChargeType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.eipOption.eipChargeType"
+        }, {
+          "name" : "eipPurchaseType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.eipOption.eipPurchaseType"
+        }, {
+          "name" : "eipBandwidth",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.eipOption.eipBandwidth"
+        } ]
+      }, {
+        "name" : "adminPassword",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.adminPassword"
+      }, {
+        "name" : "sshKeyID",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.sshKeyID"
+      }, {
+        "name" : "instanceChargingType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instanceChargingType"
+      }, {
+        "name" : "instancePreChargingOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instancePreChargingOption",
+        "sub_parameters" : [ {
+          "name" : "purchaseTime",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instancePreChargingOption.purchaseTime"
+        }, {
+          "name" : "purchaseTimeUnit",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instancePreChargingOption.purchaseTimeUnit"
+        }, {
+          "name" : "autoRenew",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instancePreChargingOption.autoRenew"
+        }, {
+          "name" : "autoRenewTimeUnit",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instancePreChargingOption.autoRenewTimeUnit"
+        }, {
+          "name" : "autoRenewTime",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.instancePreChargingOption.autoRenewTime"
+        } ]
+      }, {
+        "name" : "deleteOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deleteOption",
+        "sub_parameters" : [ {
+          "name" : "moveOut",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deleteOption.moveOut"
+        }, {
+          "name" : "deleteResource",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deleteOption.deleteResource"
+        }, {
+          "name" : "deleteCDSSnapshot",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deleteOption.deleteCDSSnapshot"
+        }, {
+          "name" : "drainNode",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deleteOption.drainNode"
+        }, {
+          "name" : "rebuild",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deleteOption.rebuild"
+        }, {
+          "name" : "batchRefundResource",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deleteOption.batchRefundResource"
+        } ]
+      }, {
+        "name" : "deployCustomConfig",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig",
+        "sub_parameters" : [ {
+          "name" : "dockerConfig",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.dockerConfig",
+          "sub_parameters" : [ {
+            "name" : "dockerDataRoot",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.dockerConfig.dockerDataRoot"
+          }, {
+            "name" : "registryMirrors",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.dockerConfig.registryMirrors"
+          }, {
+            "name" : "insecureRegistries",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.dockerConfig.insecureRegistries"
+          }, {
+            "name" : "dockerLogMaxSize",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.dockerConfig.dockerLogMaxSize"
+          }, {
+            "name" : "dockerLogMaxFile",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.dockerConfig.dockerLogMaxFile"
+          }, {
+            "name" : "dockerBIP",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.dockerConfig.dockerBIP"
+          } ]
+        }, {
+          "name" : "containerdConfig",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.containerdConfig",
+          "sub_parameters" : [ {
+            "name" : "dataRoot",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.containerdConfig.dataRoot"
+          }, {
+            "name" : "registryMirrors",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.containerdConfig.registryMirrors"
+          }, {
+            "name" : "insecureRegistries",
+            "type" : "List",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.containerdConfig.insecureRegistries"
+          } ]
+        }, {
+          "name" : "kubeletRootDir",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.kubeletRootDir"
+        }, {
+          "name" : "registryPullQPS",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.registryPullQPS"
+        }, {
+          "name" : "registryBurst",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.registryBurst"
+        }, {
+          "name" : "podPidsLimit",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.podPidsLimit"
+        }, {
+          "name" : "eventRecordQPS",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.eventRecordQPS"
+        }, {
+          "name" : "eventBurst",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.eventBurst"
+        }, {
+          "name" : "kubeAPIQPS",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.kubeAPIQPS"
+        }, {
+          "name" : "kubeAPIBurst",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.kubeAPIBurst"
+        }, {
+          "name" : "maxPods",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.maxPods"
+        }, {
+          "name" : "cpuManagerPolicy",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.cpuManagerPolicy"
+        }, {
+          "name" : "topologyManagerScope",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.topologyManagerScope"
+        }, {
+          "name" : "topologyManagerPolicy",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.topologyManagerPolicy"
+        }, {
+          "name" : "cpuCFSQuota",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.cpuCFSQuota"
+        }, {
+          "name" : "postUserScriptFailedAutoCordon",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.postUserScriptFailedAutoCordon"
+        }, {
+          "name" : "kubeletBindAddressType",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.kubeletBindAddressType"
+        }, {
+          "name" : "EnableResourceReserved",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.EnableResourceReserved"
+        }, {
+          "name" : "kubeReserved",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.kubeReserved"
+        }, {
+          "name" : "enableCordon",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.enableCordon"
+        }, {
+          "name" : "preUserScript",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.preUserScript"
+        }, {
+          "name" : "postUserScript",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.postUserScript"
+        }, {
+          "name" : "kataConfig",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.kataConfig",
+          "sub_parameters" : [ {
+            "name" : "dataRoot",
+            "type" : "String",
+            "required" : false,
+            "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.kataConfig.dataRoot"
+          } ]
+        }, {
+          "name" : "resolvConf",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.resolvConf"
+        }, {
+          "name" : "allowedUnsafeSysctls",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.allowedUnsafeSysctls"
+        }, {
+          "name" : "serializeImagePulls",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.serializeImagePulls"
+        }, {
+          "name" : "evictionHard",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.evictionHard"
+        }, {
+          "name" : "evictionSoft",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.evictionSoft"
+        }, {
+          "name" : "evictionSoftGracePeriod",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.evictionSoftGracePeriod"
+        }, {
+          "name" : "containerLogMaxFiles",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.containerLogMaxFiles"
+        }, {
+          "name" : "containerLogMaxSize",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.containerLogMaxSize"
+        }, {
+          "name" : "featureGates",
+          "type" : "Object",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.featureGates"
+        }, {
+          "name" : "readOnlyPort",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.readOnlyPort"
+        }, {
+          "name" : "cpuCFSQuotaPeriod",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.deployCustomConfig.cpuCFSQuotaPeriod"
+        } ]
+      }, {
+        "name" : "tags",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.tags",
+        "sub_parameters" : [ {
+          "name" : "tagKey",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.tags.tagKey"
+        }, {
+          "name" : "tagValue",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.tags.tagValue"
+        } ]
+      }, {
+        "name" : "labels",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.labels"
+      }, {
+        "name" : "taints",
+        "type" : "List",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.taints",
+        "sub_parameters" : [ {
+          "name" : "effect",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.taints.effect"
+        }, {
+          "name" : "key",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.taints.key"
+        }, {
+          "name" : "timeAdded",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.taints.timeAdded"
+        }, {
+          "name" : "value",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.taints.value"
+        } ]
+      }, {
+        "name" : "annotations",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.annotations"
+      }, {
+        "name" : "bid",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bid"
+      }, {
+        "name" : "bidOption",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bidOption",
+        "sub_parameters" : [ {
+          "name" : "bidMode",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bidOption.bidMode"
+        }, {
+          "name" : "bidPrice",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bidOption.bidPrice"
+        }, {
+          "name" : "bidTimeout",
+          "type" : "Integer",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bidOption.bidTimeout"
+        }, {
+          "name" : "bidReleaseEIP",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bidOption.bidReleaseEIP"
+        }, {
+          "name" : "bidReleaseCDS",
+          "type" : "Boolean",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.bidOption.bidReleaseCDS"
+        } ]
+      }, {
+        "name" : "isOpenHostnameDomain",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.isOpenHostnameDomain"
+      }, {
+        "name" : "ehcClusterId",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.ehcClusterId"
+      }, {
+        "name" : "iamRole",
+        "type" : "Object",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.iamRole",
+        "sub_parameters" : [ {
+          "name" : "roleName",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.iamRole.roleName"
+        }, {
+          "name" : "roleID",
+          "type" : "String",
+          "required" : false,
+          "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.iamRole.roleID"
+        } ]
+      }, {
+        "name" : "kataType",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.kataType"
+      }, {
+        "name" : "kataVersion",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.kataVersion"
+      }, {
+        "name" : "checkGPUDriver",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.checkGPUDriver"
+      }, {
+        "name" : "nvidiaContainerToolkitVersion",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.nvidiaContainerToolkitVersion"
+      }, {
+        "name" : "xpuContainerToolkitVersion",
+        "type" : "String",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.xpuContainerToolkitVersion"
+      }, {
+        "name" : "scaleDownDisabled",
+        "type" : "Boolean",
+        "required" : false,
+        "desc_key" : "cce.CreateAClusterV2.nodes.instanceSpec.scaleDownDisabled"
+      } ]
+    }, {
+      "name" : "count",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.nodes.count"
+    } ]
+  }, {
+    "name" : "options",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.CreateAClusterV2.options",
+    "sub_parameters" : [ {
+      "name" : "skipNetworkCheck",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "cce.CreateAClusterV2.options.skipNetworkCheck"
+    } ]
+  } ],
+  "desc_key" : "cce.CreateAClusterV2.desc"
+}

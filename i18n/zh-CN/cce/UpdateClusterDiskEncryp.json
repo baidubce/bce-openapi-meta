@@ -1,0 +1,8 @@
+{
+  "UpdateClusterDiskEncryp" : {
+    "clusterID" : "集群 ID",
+    "configureKMSEncryption" : "KMS 加密配置对象",
+    "configureKMSEncryption.action" : "操作类型，可选值：`enable`（开启）、`disable`（关闭）",
+    "configureKMSEncryption.kmsKeyID" : "KMS 密钥 ID。当 action 为 `enable` 时必填"
+  }
+}

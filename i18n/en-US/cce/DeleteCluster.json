@@ -1,0 +1,8 @@
+{
+  "DeleteCluster" : {
+    "clusterID" : "Cluster ID",
+    "deleteResource" : "Whether to delete related resources (postpaid public IP and cloud disk), default is false",
+    "deleteCDSSnapshot" : "Whether to delete cloud disk snapshots, default is false",
+    "moveOut" : "Whether to retain nodes when deleting the cluster, default is false"
+  }
+}

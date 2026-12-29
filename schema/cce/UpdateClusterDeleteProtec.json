@@ -1,0 +1,19 @@
+{
+  "name" : "UpdateClusterDeleteProtec",
+  "method" : "PUT",
+  "uri" : "/v2/cluster/{clusterID}/forbiddelete",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.UpdateClusterDeleteProtec.clusterID"
+  }, {
+    "name" : "forbidDelete",
+    "type" : "Boolean",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.UpdateClusterDeleteProtec.forbidDelete"
+  } ],
+  "desc_key" : "cce.UpdateClusterDeleteProtec.desc"
+}

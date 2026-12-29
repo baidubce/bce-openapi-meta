@@ -1,0 +1,8 @@
+{
+  "InstallAddon" : {
+    "clusterID" : "Cluster ID",
+    "name" : "Name of the component to install",
+    "params" : "Component installation parameters. The required parameters vary by component; refer to the Appendix. Some components do not require installation parameters.",
+    "version" : "Version of the component to install. This parameter is usually not required."
+  }
+}

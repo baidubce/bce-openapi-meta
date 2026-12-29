@@ -1,0 +1,7 @@
+{
+  "UnInstallAddon" : {
+    "clusterID" : "Cluster ID",
+    "name" : "Name of the addon to uninstall",
+    "instanceName" : "Name of the addon instance to uninstall. Only used for addons that support multi-instance deployment, to specify which instance to uninstall. This field is typically not used."
+  }
+}

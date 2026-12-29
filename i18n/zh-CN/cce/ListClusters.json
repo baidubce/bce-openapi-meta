@@ -1,0 +1,10 @@
+{
+  "ListClusters" : {
+    "keywordType" : "集群模糊查询字段，可选 [ clusterName, clusterID ]，默认值为 clusterName",
+    "keyword" : "查询关键词，默认值为空字符串",
+    "orderBy" : "集群查询排序字段，可选 [ clusterName, clusterID, createdAt ]，默认值为 clusterName",
+    "order" : "排序方式，可选 [ ASC, DESC ]，ASC 为升序，DESC 为降序，默认值为 ASC",
+    "pageNo" : "页码，默认值为 1",
+    "pageSize" : "单页结果数，默认值为 10"
+  }
+}

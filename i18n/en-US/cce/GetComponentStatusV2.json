@@ -1,0 +1,6 @@
+{
+  "GetComponentStatusV2" : {
+    "clusterID" : "Cluster ID",
+    "addons" : "When empty, queries information of all components. When querying multiple components, separate them with commas, e.g. cce-ingress-controller,cce-gpu-controller. For available values, refer to the appendix at the end of the document."
+  }
+}

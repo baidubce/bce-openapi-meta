@@ -1,0 +1,13 @@
+{
+  "name" : "GetClusterEventSteps",
+  "method" : "GET",
+  "uri" : "/v2/event/cluster/{clusterID}",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetClusterEventSteps.clusterID"
+  } ],
+  "desc_key" : "cce.GetClusterEventSteps.desc"
+}

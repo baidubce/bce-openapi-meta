@@ -1,0 +1,8 @@
+{
+  "UpdateClusterCert" : {
+    "clusterID" : "Cluster ID",
+    "configureAPIServerCertSAN" : "APIServer certificate SAN configuration object",
+    "configureAPIServerCertSAN.clusterID" : "Cluster ID (must match the clusterID in the URL parameter)",
+    "configureAPIServerCertSAN.apiServerCertSAN" : "New certificate SAN list, supporting domain names or IP address formats"
+  }
+}

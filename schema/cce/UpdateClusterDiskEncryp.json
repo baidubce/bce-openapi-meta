@@ -1,0 +1,30 @@
+{
+  "name" : "UpdateClusterDiskEncryp",
+  "method" : "PUT",
+  "uri" : "/v2/cluster/{clusterID}/kmsencryption",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.UpdateClusterDiskEncryp.clusterID"
+  }, {
+    "name" : "configureKMSEncryption",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.UpdateClusterDiskEncryp.configureKMSEncryption",
+    "sub_parameters" : [ {
+      "name" : "action",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.UpdateClusterDiskEncryp.configureKMSEncryption.action"
+    }, {
+      "name" : "kmsKeyID",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.UpdateClusterDiskEncryp.configureKMSEncryption.kmsKeyID"
+    } ]
+  } ],
+  "desc_key" : "cce.UpdateClusterDiskEncryp.desc"
+}

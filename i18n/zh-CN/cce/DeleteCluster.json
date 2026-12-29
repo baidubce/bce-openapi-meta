@@ -1,0 +1,8 @@
+{
+  "DeleteCluster" : {
+    "clusterID" : "集群 ID",
+    "deleteResource" : "是否删除相关资源（后付费公网 IP 和云磁盘），默认值为 false",
+    "deleteCDSSnapshot" : "是否删除云磁盘快照，默认值为 false",
+    "moveOut" : "集群删除是否保留节点，默认值为 false"
+  }
+}

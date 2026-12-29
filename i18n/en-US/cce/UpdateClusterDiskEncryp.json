@@ -1,0 +1,8 @@
+{
+  "UpdateClusterDiskEncryp" : {
+    "clusterID" : "Cluster ID",
+    "configureKMSEncryption" : "KMS encryption configuration object",
+    "configureKMSEncryption.action" : "Operation type, options: `enable` (enable), `disable` (disable)",
+    "configureKMSEncryption.kmsKeyID" : "KMS key ID. Required when action is `enable`"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name" : "UpdateClusterCert",
+  "method" : "PUT",
+  "uri" : "/v2/cluster/{clusterID}/apiservercertsan",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.UpdateClusterCert.clusterID"
+  }, {
+    "name" : "configureAPIServerCertSAN",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.UpdateClusterCert.configureAPIServerCertSAN",
+    "sub_parameters" : [ {
+      "name" : "clusterID",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cce.UpdateClusterCert.configureAPIServerCertSAN.clusterID"
+    }, {
+      "name" : "apiServerCertSAN",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cce.UpdateClusterCert.configureAPIServerCertSAN.apiServerCertSAN"
+    } ]
+  } ],
+  "desc_key" : "cce.UpdateClusterCert.desc"
+}

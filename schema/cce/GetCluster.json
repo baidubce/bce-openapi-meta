@@ -1,0 +1,13 @@
+{
+  "name" : "GetCluster",
+  "method" : "GET",
+  "uri" : "/v2/cluster/{clusterID}",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetCluster.clusterID"
+  } ],
+  "desc_key" : "cce.GetCluster.desc"
+}

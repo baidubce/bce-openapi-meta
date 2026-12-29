@@ -1,0 +1,9 @@
+{
+  "UpgradeAddon" : {
+    "clusterID" : "Cluster ID",
+    "name" : "Name of the addon to upgrade",
+    "targetVersion" : "Target version to upgrade to. This field is usually not used; the target version is determined automatically by the backend",
+    "instanceName" : "Name of the addon instance to upgrade. Only used to specify the instance to upgrade for addons that support multi-instance deployment. This field is usually not used",
+    "params" : "Parameters to update at the same time during the upgrade. This field is usually not used"
+  }
+}

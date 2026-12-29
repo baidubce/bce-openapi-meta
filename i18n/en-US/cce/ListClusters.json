@@ -1,0 +1,10 @@
+{
+  "ListClusters" : {
+    "keywordType" : "Cluster fuzzy query field, optional [clusterName, clusterID], default clusterName",
+    "keyword" : "Query keyword, default empty string",
+    "orderBy" : "Cluster sorting field, optional [clusterName, clusterID, createdAt], default clusterName",
+    "order" : "Sort order, optional [ASC, DESC], ASC ascending, DESC descending, default ASC",
+    "pageNo" : "Page number, default 1",
+    "pageSize" : "Number of results per page, default 10"
+  }
+}

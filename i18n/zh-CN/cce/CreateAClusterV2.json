@@ -1,0 +1,32 @@
+{
+  "CreateAClusterV2" : {
+    "cluster" : "集群配置",
+    "cluster.clusterID" : "集群ID. 创建集群时不需要传递此字段",
+    "cluster.clusterName" : "集群名称. 集群名称只能包含英文大小写字母、数字、-、.、和_ 名称长度不超过65个字符，不可为空",
+    "cluster.clusterType" : "集群类型，目前仅支持 normal. 默认值 normal",
+    "cluster.description" : "集群描述",
+    "cluster.k8sVersion" : "K8S版本号，可选 [ 1.18.9, 1.20.8, 1.21.14, 1.22.5, 1.24.4, 1.26.9  ]",
+    "cluster.runtimeType" : "容器运行时类型，可选 [docker, containerd, bci] 一般集群默认值 docker, Serverless集群默认为BCI",
+    "cluster.runtimeVersion" : "容器运行时的版本，目前仅支持18.9.2. 默认值18.9.2",
+    "cluster.vpcID" : "VPC ID",
+    "cluster.vpcCIDR" : "VPC 网段 创建集群时无需设置此值",
+    "cluster.vpcCIDRIPv6" : "VPC IPv6 网段 创建集群时无需设置此值",
+    "cluster.plugins" : "插件列表 支持的插件包括 [ cce-ingress-controller，cluster-autoscaler，core-dns，core-dns-for-serverless，cronhpa，ip-masq-agent，kongming-nvidia，kube-proxy，kunlun-nvidia，metrics-adapter，metrics-server，network-inspector，nvidia-gpu，vpc-eni ] 其中core-dns、kube-proxy, metrics-server会在所有集群默认部署；GPU 共享型集群会默认部署kongming-nvidia，否则会部署nvidia-gpu；",
+    "cluster.masterConfig" : "Master节点配置",
+    "cluster.containerNetworkConfig" : "容器网络配置",
+    "cluster.k8sCustomConfig" : "K8S自定义配置",
+    "cluster.PluginsConfig" : "插件 Helm 安装配置",
+    "cluster.ForbidDelete" : "集群删除保护标识，true 表示开启删除保护不允许删除集群；false 表示关闭删除保护允许删除集群",
+    "cluster.ResourceChargingOption" : "IaaS资源付费选项",
+    "cluster.AuthenticateMode" : "APIServer 认证模式，可选x509、oidc",
+    "cluster.Tags" : "标签",
+    "masters" : "集群 Master 配置，支持异构组合。当集群类型为托管型时无需设置该参数",
+    "masters.instanceSpec" : "节点配置信息",
+    "masters.count" : "使用上述配置的节点数量. 当节点配置是已有节点时无需设置此值",
+    "nodes" : "集群 Worker 配置，支持异构组合。不设置此参数时将会创建仅有 Master 的集群",
+    "nodes.instanceSpec" : "节点配置信息",
+    "nodes.count" : "使用上述配置的节点数量. 当节点配置是已有节点时无需设置此值",
+    "options" : "集群创建选项。用户可以设置强制跳过网段冲突检查",
+    "options.skipNetworkCheck" : "是否强行跳过容器网络的检查"
+  }
+}

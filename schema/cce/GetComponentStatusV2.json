@@ -1,0 +1,19 @@
+{
+  "name" : "GetComponentStatusV2",
+  "method" : "GET",
+  "uri" : "/v2/cluster/{clusterID}/addon",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.GetComponentStatusV2.clusterID"
+  }, {
+    "name" : "addons",
+    "type" : "String",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.GetComponentStatusV2.addons"
+  } ],
+  "desc_key" : "cce.GetComponentStatusV2.desc"
+}

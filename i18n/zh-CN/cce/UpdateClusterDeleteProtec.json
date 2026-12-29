@@ -1,0 +1,6 @@
+{
+  "UpdateClusterDeleteProtec" : {
+    "clusterID" : "集群 ID",
+    "forbidDelete" : "是否打开或关闭集群删除保护，true 为打开，false 为关闭"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "UpdateClusterDeleteProtec" : {
+    "clusterID" : "Cluster ID",
+    "forbidDelete" : "Whether to enable or disable cluster deletion protection; true to enable, false to disable"
+  }
+}

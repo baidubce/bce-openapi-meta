@@ -1,0 +1,31 @@
+{
+  "name" : "DeleteCluster",
+  "method" : "DELETE",
+  "uri" : "/v2/cluster/{clusterID}",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.DeleteCluster.clusterID"
+  }, {
+    "name" : "deleteResource",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.DeleteCluster.deleteResource"
+  }, {
+    "name" : "deleteCDSSnapshot",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.DeleteCluster.deleteCDSSnapshot"
+  }, {
+    "name" : "moveOut",
+    "type" : "Boolean",
+    "required" : false,
+    "position" : "QUERY",
+    "desc_key" : "cce.DeleteCluster.moveOut"
+  } ],
+  "desc_key" : "cce.DeleteCluster.desc"
+}

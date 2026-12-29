@@ -1,0 +1,8 @@
+{
+  "UpdateClusterCert" : {
+    "clusterID" : "集群 ID",
+    "configureAPIServerCertSAN" : "APIServer 证书 SAN 配置对象",
+    "configureAPIServerCertSAN.clusterID" : "集群 ID（需与 URL 参数中的 clusterID 一致）",
+    "configureAPIServerCertSAN.apiServerCertSAN" : "新的证书 SAN 列表，支持域名或 IP 地址格式"
+  }
+}

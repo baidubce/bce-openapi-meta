@@ -1,0 +1,6 @@
+{
+  "GetComponentStatusV2" : {
+    "clusterID" : "集群 ID",
+    "addons" : "为空时查询所有组件的信息。查询多个组件时按逗号分隔，如 cce-ingress-controller,cce-gpu-controller。取值参考文档末尾附录"
+  }
+}

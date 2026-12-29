@@ -1,0 +1,25 @@
+{
+  "name" : "UnInstallAddon",
+  "method" : "DELETE",
+  "uri" : "/v2/cluster/{clusterID}/addon",
+  "parameters" : [ {
+    "name" : "clusterID",
+    "type" : "String",
+    "required" : true,
+    "position" : "URL",
+    "desc_key" : "cce.UnInstallAddon.clusterID"
+  }, {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cce.UnInstallAddon.name"
+  }, {
+    "name" : "instanceName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cce.UnInstallAddon.instanceName"
+  } ],
+  "desc_key" : "cce.UnInstallAddon.desc"
+}
