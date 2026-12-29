@@ -1,8 +1,0 @@
-{
-  "ExportDatasetRecords" : {
-    "id" : "数据集 ID。",
-    "query" : "查询语句，支持 BLS 语法。",
-    "exportFormat" : "下载文件格式。支持 CSV 和 JSONL，区分大小写。",
-    "exportCount" : "需要导出的记录数，取值 1 到 5000。"
-  }
-}

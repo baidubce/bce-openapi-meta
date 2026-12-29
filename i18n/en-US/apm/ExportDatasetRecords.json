@@ -1,8 +1,0 @@
-{
-  "ExportDatasetRecords" : {
-    "id" : "Dataset ID.",
-    "query" : "Query statement, supports BLS syntax.",
-    "exportFormat" : "Download file format. Supports CSV and JSONL, case-sensitive.",
-    "exportCount" : "Number of records to export, ranging from 1 to 5000."
-  }
-}

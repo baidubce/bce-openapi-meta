@@ -1,7 +1,0 @@
-{
-  "CreateSkill" : {
-    "name" : "Skill name, up to 128 characters, with no leading or trailing spaces and no control characters.",
-    "description" : "Skill description, up to 1000 bytes, fully overwritten on update.",
-    "file" : "Skill archive, upload a ZIP binary file, max 10 MB, with a case-insensitive file extension. This field is the binary file content."
-  }
-}

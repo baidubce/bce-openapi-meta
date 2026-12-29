@@ -1,7 +1,0 @@
-{
-  "UpdateSkill" : {
-    "id" : "Skill ID。",
-    "description" : "Skill 描述，最多 1000 字节，更新时整体覆盖。",
-    "file" : "Skill 压缩包，上传 ZIP 二进制文件，最大 10 MB，文件扩展名不区分大小写。此字段为文件二进制内容。"
-  }
-}

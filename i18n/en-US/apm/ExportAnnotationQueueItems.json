@@ -1,7 +1,0 @@
-{
-  "ExportAnnotationQueueItems" : {
-    "queueId" : "Annotation queue ID.",
-    "traceIds" : "Only export the selected Traces. Omit to export the entire queue; passing [], null, or a blank ID returns 400.",
-    "exportFormat" : "Download file format. Supports CSV and JSONL, case-sensitive."
-  }
-}

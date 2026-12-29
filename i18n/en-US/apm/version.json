@@ -18,11 +18,6 @@
       "summary" : "apmDescribeAlarmMetrics",
       "product_sub_category_name" : "APM-报警"
     },
-    "ApmExportAlarmPolicies" : {
-      "title" : "apmExportAlarmPolicies",
-      "summary" : "apmExportAlarmPolicies",
-      "product_sub_category_name" : "APM-报警"
-    },
     "CreateAgentApi" : {
       "title" : "createAgentApi",
       "summary" : "createAgentApi",
@@ -48,46 +43,6 @@
       "summary" : "deleteAgentApi",
       "product_sub_category_name" : "AC-Agent服务"
     },
-    "ExportTrajectories" : {
-      "title" : "exportTrajectories",
-      "summary" : "exportTrajectories",
-      "product_sub_category_name" : "AC-轨迹与指标"
-    },
-    "ExportAnnotationQueueItems" : {
-      "title" : "exportAnnotationQueueItems",
-      "summary" : "exportAnnotationQueueItems",
-      "product_sub_category_name" : "AC-标注管理"
-    },
-    "ExportCompareExperimentResults" : {
-      "title" : "exportCompareExperimentResults",
-      "summary" : "exportCompareExperimentResults",
-      "product_sub_category_name" : "AC-实验管理"
-    },
-    "CreateDataset" : {
-      "title" : "createDataset",
-      "summary" : "createDataset",
-      "product_sub_category_name" : "AC-数据集与管道"
-    },
-    "CreateSkill" : {
-      "title" : "createSkill",
-      "summary" : "createSkill",
-      "product_sub_category_name" : "AC-评估管理"
-    },
-    "ExportDatasetRecords" : {
-      "title" : "exportDatasetRecords",
-      "summary" : "exportDatasetRecords",
-      "product_sub_category_name" : "AC-数据集与管道"
-    },
-    "ExportExperimentResults" : {
-      "title" : "exportExperimentResults",
-      "summary" : "exportExperimentResults",
-      "product_sub_category_name" : "AC-实验管理"
-    },
-    "DeleteEvaluator" : {
-      "title" : "deleteEvaluator",
-      "summary" : "deleteEvaluator",
-      "product_sub_category_name" : "AC-评估管理"
-    },
     "DescribeEvaluator" : {
       "title" : "describeEvaluator",
       "summary" : "describeEvaluator",
@@ -96,11 +51,6 @@
     "UpdateEvaluator" : {
       "title" : "updateEvaluator",
       "summary" : "updateEvaluator",
-      "product_sub_category_name" : "AC-评估管理"
-    },
-    "UpdateSkill" : {
-      "title" : "updateSkill",
-      "summary" : "updateSkill",
       "product_sub_category_name" : "AC-评估管理"
     },
     "CreateEvaluator" : {
@@ -113,11 +63,6 @@
       "summary" : "updateEvaluationStrategy",
       "product_sub_category_name" : "AC-评估管理"
     },
-    "DeleteEvaluationStrategy" : {
-      "title" : "deleteEvaluationStrategy",
-      "summary" : "deleteEvaluationStrategy",
-      "product_sub_category_name" : "AC-评估管理"
-    },
     "DescribeEvaluatorTags" : {
       "title" : "describeEvaluatorTags",
       "summary" : "describeEvaluatorTags",
@@ -126,11 +71,6 @@
     "CreateEvaluationStrategy" : {
       "title" : "createEvaluationStrategy",
       "summary" : "createEvaluationStrategy",
-      "product_sub_category_name" : "AC-评估管理"
-    },
-    "DescribeEvaluationStrategy" : {
-      "title" : "describeEvaluationStrategy",
-      "summary" : "describeEvaluationStrategy",
       "product_sub_category_name" : "AC-评估管理"
     },
     "UpdateEvaluationRunStatus" : {
@@ -176,11 +116,6 @@
     "DescribeSkill" : {
       "title" : "describeSkill",
       "summary" : "describeSkill",
-      "product_sub_category_name" : "AC-评估管理"
-    },
-    "DeleteSkill" : {
-      "title" : "deleteSkill",
-      "summary" : "deleteSkill",
       "product_sub_category_name" : "AC-评估管理"
     },
     "DescribeSkills" : {
@@ -233,19 +168,9 @@
       "summary" : "describeTrajectoryPipeline",
       "product_sub_category_name" : "AC-轨迹与指标"
     },
-    "DescribeExperimentStrategy" : {
-      "title" : "describeExperimentStrategy",
-      "summary" : "describeExperimentStrategy",
-      "product_sub_category_name" : "AC-实验管理"
-    },
     "DescribeTrajectory" : {
       "title" : "describeTrajectory",
       "summary" : "describeTrajectory",
-      "product_sub_category_name" : "AC-轨迹与指标"
-    },
-    "DescribeTrajectories" : {
-      "title" : "describeTrajectories",
-      "summary" : "describeTrajectories",
       "product_sub_category_name" : "AC-轨迹与指标"
     },
     "CreateExperimentStrategy" : {
@@ -403,11 +328,6 @@
       "summary" : "describeTopology",
       "product_sub_category_name" : "APM-应用拓扑"
     },
-    "DescribeAnnotationQueue" : {
-      "title" : "describeAnnotationQueue",
-      "summary" : "describeAnnotationQueue",
-      "product_sub_category_name" : "AC-标注管理"
-    },
     "DescribeSpanFieldValues" : {
       "title" : "describeSpanFieldValues",
       "summary" : "describeSpanFieldValues",
@@ -453,11 +373,6 @@
       "summary" : "apmCreateAlarmPolicy",
       "product_sub_category_name" : "APM-报警"
     },
-    "CreateDatasetRecords" : {
-      "title" : "createDatasetRecords",
-      "summary" : "createDatasetRecords",
-      "product_sub_category_name" : "AC-数据集与管道"
-    },
     "ApmDescribeAlarmPolicies" : {
       "title" : "apmDescribeAlarmPolicies",
       "summary" : "apmDescribeAlarmPolicies",
@@ -488,30 +403,15 @@
       "summary" : "updateDatasetRecords",
       "product_sub_category_name" : "AC-数据集与管道"
     },
-    "DescribeExperimentRuns" : {
-      "title" : "describeExperimentRuns",
-      "summary" : "describeExperimentRuns",
-      "product_sub_category_name" : "AC-实验管理"
-    },
     "ApmUpdateAlarmPolicyState" : {
       "title" : "apmUpdateAlarmPolicyState",
       "summary" : "apmUpdateAlarmPolicyState",
       "product_sub_category_name" : "APM-报警"
     },
-    "DescribeEvaluationStrategies" : {
-      "title" : "describeEvaluationStrategies",
-      "summary" : "describeEvaluationStrategies",
-      "product_sub_category_name" : "AC-评估管理"
-    },
     "ApmUpdateAlarmPolicyAction" : {
       "title" : "apmUpdateAlarmPolicyAction",
       "summary" : "apmUpdateAlarmPolicyAction",
       "product_sub_category_name" : "APM-报警"
-    },
-    "DescribeExperimentRun" : {
-      "title" : "describeExperimentRun",
-      "summary" : "describeExperimentRun",
-      "product_sub_category_name" : "AC-实验管理"
     },
     "ApmDeleteAlarmPolicy" : {
       "title" : "apmDeleteAlarmPolicy",
@@ -522,11 +422,6 @@
       "title" : "previewDatasetRecords",
       "summary" : "previewDatasetRecords",
       "product_sub_category_name" : "AC-数据集与管道"
-    },
-    "DescribeExperimentStrategies" : {
-      "title" : "describeExperimentStrategies",
-      "summary" : "describeExperimentStrategies",
-      "product_sub_category_name" : "AC-实验管理"
     },
     "ApmDescribeAlarms" : {
       "title" : "apmDescribeAlarms",
@@ -562,11 +457,6 @@
       "title" : "describeDbStatement",
       "summary" : "describeDbStatement",
       "product_sub_category_name" : "APM-数据库查询"
-    },
-    "DeleteEvaluationLLMApi" : {
-      "title" : "deleteEvaluationLLMApi",
-      "summary" : "deleteEvaluationLLMApi",
-      "product_sub_category_name" : "AC-LLM API 管理"
     },
     "DescribeLLMTraces" : {
       "title" : "describeLLMTraces",
@@ -667,6 +557,76 @@
       "title" : "describeLLMSessionsStatistics",
       "summary" : "describeLLMSessionsStatistics",
       "product_sub_category_name" : "LLM-会话管理"
+    },
+    "CreateDatasetRecords" : {
+      "title" : "createDatasetRecords",
+      "summary" : "createDatasetRecords",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "CreateDataset" : {
+      "title" : "createDataset",
+      "summary" : "createDataset",
+      "product_sub_category_name" : "AC-数据集与管道"
+    },
+    "DescribeAnnotationQueue" : {
+      "title" : "describeAnnotationQueue",
+      "summary" : "describeAnnotationQueue",
+      "product_sub_category_name" : "AC-标注管理"
+    },
+    "DescribeEvaluationStrategy" : {
+      "title" : "describeEvaluationStrategy",
+      "summary" : "describeEvaluationStrategy",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DescribeEvaluationStrategies" : {
+      "title" : "describeEvaluationStrategies",
+      "summary" : "describeEvaluationStrategies",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DeleteEvaluator" : {
+      "title" : "deleteEvaluator",
+      "summary" : "deleteEvaluator",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DeleteEvaluationStrategy" : {
+      "title" : "deleteEvaluationStrategy",
+      "summary" : "deleteEvaluationStrategy",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DeleteSkill" : {
+      "title" : "deleteSkill",
+      "summary" : "deleteSkill",
+      "product_sub_category_name" : "AC-评估管理"
+    },
+    "DeleteEvaluationLLMApi" : {
+      "title" : "deleteEvaluationLLMApi",
+      "summary" : "deleteEvaluationLLMApi",
+      "product_sub_category_name" : "AC-LLM API 管理"
+    },
+    "DescribeExperimentStrategy" : {
+      "title" : "describeExperimentStrategy",
+      "summary" : "describeExperimentStrategy",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "DescribeExperimentStrategies" : {
+      "title" : "describeExperimentStrategies",
+      "summary" : "describeExperimentStrategies",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "DescribeExperimentRuns" : {
+      "title" : "describeExperimentRuns",
+      "summary" : "describeExperimentRuns",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "DescribeExperimentRun" : {
+      "title" : "describeExperimentRun",
+      "summary" : "describeExperimentRun",
+      "product_sub_category_name" : "AC-实验管理"
+    },
+    "DescribeTrajectories" : {
+      "title" : "describeTrajectories",
+      "summary" : "describeTrajectories",
+      "product_sub_category_name" : "AC-轨迹与指标"
     }
   }
 }
