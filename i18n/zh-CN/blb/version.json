@@ -163,11 +163,6 @@
       "summary" : "创建IP组协议",
       "product_sub_category_name" : "应用型BLB-IP组"
     },
-    "CreateBlb" : {
-      "title" : "创建实例",
-      "summary" : "创建实例",
-      "product_sub_category_name" : "普通型BLB-实例"
-    },
     "DeleteAppBlbIpGroupProtocol" : {
       "title" : "删除IP组协议",
       "summary" : "删除IP组协议",
@@ -373,11 +368,6 @@
       "summary" : "查询后端服务器列表",
       "product_sub_category_name" : "普通型BLB-后端服务器"
     },
-    "CreateAppBlb" : {
-      "title" : "创建实例",
-      "summary" : "创建实例",
-      "product_sub_category_name" : "应用型BLB-实例"
-    },
     "CreateBlbHttpsListener" : {
       "title" : "创建HTTPS监听器",
       "summary" : "创建HTTPS监听器",
@@ -542,6 +532,16 @@
       "title" : "修改策略",
       "summary" : "修改策略",
       "product_sub_category_name" : "应用型BLB-转发策略"
+    },
+    "CreateBlb" : {
+      "title" : "创建实例",
+      "summary" : "创建实例",
+      "product_sub_category_name" : "普通型BLB-实例"
+    },
+    "CreateAppBlb" : {
+      "title" : "创建实例",
+      "summary" : "创建实例",
+      "product_sub_category_name" : "应用型BLB-实例"
     }
   }
 }

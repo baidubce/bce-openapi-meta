@@ -1,7 +1,7 @@
 {
   "CreateBlb" : {
     "clientToken" : "幂等性Token，长度不超过64位",
-    "name" : "LoadBalancer的名称，方便记忆。长度1~65个字节，字母开头，可包含字母数字-\\_/.字符。若不传该参数，会自动生成",
+    "name" : "LoadBalancer的名称，支持大小写字母、数字、中文以及-_ /.特殊字符，必须以字母或者中文开头，长度1-256个字符。若不传该参数，会自动生成",
     "desc" : "LoadBalancer实例的描述，便于用户添加更详细的描述信息。长度0~450个字节，支持中文，默认为空",
     "vpcId" : "LoadBalancer实例所属VPC的ID",
     "subnetId" : "LoadBalancer实例所属子网的ID",
@@ -17,7 +17,7 @@
     "billing.reservation" : "保留信息，支付方式为后支付时不需要设置，预支付时必须设置",
     "performanceLevel" : "性能规格参数，默认为共享型。取值如下：\"small1\"标准型1，\"small2\"标准型2，\"medium1\"增强型1，\"medium2\"增强型1，\"large1\"超大型1，\"large2\"超大型2，\"large3\"超大型3,如果是后付费按使用量计费的时候还可以传\"unlimited\"不限速",
     "autoRenewLength" : "支持创建预付费BLB同时开通自动续费，根据autoRenewTimeUnit的取值有不同的范围，month 为1到9，year 为1到3",
-    "autoRenewTimeUnit" : "支持创建BLB同时开通自动续费，取值为 month 获 year （默认 month）",
+    "autoRenewTimeUnit" : "支持创建BLB同时开通自动续费，取值为 month 或 year （默认 month）",
     "resourceGroupId" : "支持创建BLB同时绑定资源分组id",
     "allowDelete" : "是否允许删除。缺省值为true，代表允许删除",
     "allowModify" : "默认true,表示关闭修改保护，允许通过控制台对实例进行变更。传递false表示开启修改保护，禁止通过控制台对实例进行变更（注意:OpenAPI调用不受限制）",
