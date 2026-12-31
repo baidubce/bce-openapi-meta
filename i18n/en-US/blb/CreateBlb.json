@@ -1,7 +1,7 @@
 {
   "CreateBlb" : {
     "clientToken" : "Idempotency token, max 64 characters.",
-    "name" : "The name of the LoadBalancer. Supports uppercase and lowercase letters, digits, Chinese characters, and the special characters -_ /. It must start with a letter or Chinese character and be 1-256 characters long. If not specified, it is auto-generated.",
+    "name" : "The name of the LoadBalancer for easy identification. 1-65 bytes, must start with a letter, may contain letters, digits, and -_/. characters. If not specified, a name is auto-generated.",
     "desc" : "Description of the LoadBalancer instance. Length 0–450 bytes, supports Chinese characters, defaults to empty.",
     "vpcId" : "ID of the VPC to which the LoadBalancer instance belongs.",
     "subnetId" : "ID of the subnet to which the LoadBalancer instance belongs.",
@@ -17,7 +17,7 @@
     "billing.reservation" : "Reservation details. Not required for postpaid; must be set for prepaid.",
     "performanceLevel" : "Performance specification. Defaults to shared. Valid values: \"small1\" (Standard 1), \"small2\" (Standard 2), \"medium1\" (Enhanced 1), \"medium2\" (Enhanced 2), \"large1\" (Ultra-large 1), \"large2\" (Ultra-large 2), \"large3\" (Ultra-large 3). \"unlimited\" (no speed limit) is also available for postpaid usage-based billing.",
     "autoRenewLength" : "Duration for auto-renewal when creating a prepaid blb. Range depends on autoRenewTimeUnit: 1–9 for month, 1–3 for year.",
-    "autoRenewTimeUnit" : "Enables auto-renewal when creating the BLB. Value is month or year (default month).",
+    "autoRenewTimeUnit" : "Enable auto-renewal when creating the BLB. Valid values: month or year (default: month).",
     "resourceGroupId" : "Resource group ID to bind when creating a blb.",
     "allowDelete" : "Whether deletion is allowed. Defaults to true (deletion permitted).",
     "allowModify" : "Defaults to true, meaning modification protection is disabled and instance changes via the console are allowed. Set to false to enable modification protection and block console changes (note: OpenAPI calls are not restricted).",

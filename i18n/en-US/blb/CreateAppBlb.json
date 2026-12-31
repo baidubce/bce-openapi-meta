@@ -1,7 +1,7 @@
 {
   "CreateAppBlb" : {
     "clientToken" : "Idempotency token, no more than 64 characters.",
-    "name" : "The name of the LoadBalancer. Supports uppercase/lowercase letters, digits, Chinese characters, and special characters -_ /. It must start with a letter or Chinese character and be 1-256 characters long. If not specified, it is generated automatically.",
+    "name" : "Name of the LoadBalancer for easy identification. 1-65 bytes, must start with a letter, and may contain letters, digits, and -_/. characters. If not provided, a name is generated automatically.",
     "type" : "Specifies the load balancer instance type. Defaults to application type if not provided; pass \"ipv6Application\" to create an IPv6 application-type BLB.",
     "desc" : "Description of the LoadBalancer instance for additional details. Length 0–450 bytes, supports Chinese characters. Defaults to empty.",
     "subnetId" : "Subnet to which the LoadBalancer instance belongs.",
@@ -17,7 +17,7 @@
     "billing.reservation" : "Reservation information. Not required for postpaid; must be set for prepaid.",
     "performanceLevel" : "Performance specification. Defaults to shared. Valid values: \"small1\" Standard 1, \"small2\" Standard 2, \"medium1\" Enhanced 1, \"medium2\" Enhanced 2, \"large1\" Ultra-large 1, \"large2\" Ultra-large 2, \"large3\" Ultra-large 3. \"unlimited\" (no speed limit) is also available for postpaid usage-based billing.",
     "autoRenewLength" : "Enables auto-renewal when creating a prepaid blb. Valid range depends on autoRenewTimeUnit: 1–9 for month, 1–3 for year.",
-    "autoRenewTimeUnit" : "Supports enabling auto-renewal when creating a BLB. Valid values are month or year (default: month).",
+    "autoRenewTimeUnit" : "Supports enabling auto-renewal when creating the BLB. Value: month or year (default month).",
     "resourceGroupId" : "Resource group ID to bind when creating the blb.",
     "allowDelete" : "Whether deletion is allowed. Defaults to true, meaning deletion is permitted.",
     "allowModify" : "Defaults to false, meaning modification protection is disabled and instance changes via the console are allowed. Set to true to enable modification protection and prohibit console-based changes (note: OpenAPI calls are not restricted).",

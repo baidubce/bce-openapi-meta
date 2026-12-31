@@ -163,6 +163,11 @@
       "summary" : "createAppBlbIpGroupProtocol",
       "product_sub_category_name" : "应用型BLB-IP组"
     },
+    "CreateBlb" : {
+      "title" : "createBlb",
+      "summary" : "createBlb",
+      "product_sub_category_name" : "普通型BLB-实例"
+    },
     "DeleteAppBlbIpGroupProtocol" : {
       "title" : "deleteAppBlbIpGroupProtocol",
       "summary" : "deleteAppBlbIpGroupProtocol",
@@ -368,6 +373,11 @@
       "summary" : "describeBlbServers",
       "product_sub_category_name" : "普通型BLB-后端服务器"
     },
+    "CreateAppBlb" : {
+      "title" : "createAppBlb",
+      "summary" : "createAppBlb",
+      "product_sub_category_name" : "应用型BLB-实例"
+    },
     "CreateBlbHttpsListener" : {
       "title" : "createBlbHttpsListener",
       "summary" : "createBlbHttpsListener",
@@ -532,16 +542,6 @@
       "title" : "updateAppBlbPolicy",
       "summary" : "updateAppBlbPolicy",
       "product_sub_category_name" : "应用型BLB-转发策略"
-    },
-    "CreateBlb" : {
-      "title" : "createBlb",
-      "summary" : "createBlb",
-      "product_sub_category_name" : "普通型BLB-实例"
-    },
-    "CreateAppBlb" : {
-      "title" : "createAppBlb",
-      "summary" : "createAppBlb",
-      "product_sub_category_name" : "应用型BLB-实例"
     }
   }
 }
