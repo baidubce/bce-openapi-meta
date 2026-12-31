@@ -1,0 +1,13 @@
+{
+  "name" : "ResumeMigrationTask",
+  "method" : "POST",
+  "uri" : "/v1/?resumeMigration",
+  "parameters" : [ {
+    "name" : "taskID",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cloudflow.ResumeMigrationTask.taskID"
+  } ],
+  "desc_key" : "cloudflow.ResumeMigrationTask.desc"
+}

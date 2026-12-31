@@ -1,0 +1,13 @@
+{
+  "name" : "RetryMigrationTask",
+  "method" : "POST",
+  "uri" : "/v1/?retryMigration",
+  "parameters" : [ {
+    "name" : "taskID",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cloudflow.RetryMigrationTask.taskID"
+  } ],
+  "desc_key" : "cloudflow.RetryMigrationTask.desc"
+}

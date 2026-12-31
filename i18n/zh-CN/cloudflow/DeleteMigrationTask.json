@@ -1,0 +1,5 @@
+{
+  "DeleteMigrationTask" : {
+    "taskID" : "迁移任务ID"
+  }
+}

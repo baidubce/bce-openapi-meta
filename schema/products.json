@@ -449,5 +449,11 @@
       "gz" : "cfc.gz.baidubce.com",
       "su" : "cfc.su.baidubce.com"
     }
+  }, {
+    "code" : "cloudflow",
+    "protocol" : "HTTP",
+    "endpoint" : {
+      "global" : "cloudflow.bj.baidubce.com"
+    }
   } ]
 }

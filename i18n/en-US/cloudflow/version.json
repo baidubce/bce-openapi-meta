@@ -1,0 +1,57 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "cloudflow",
+  "apis" : {
+    "PauseMigrationTask" : {
+      "title" : "pauseMigrationTask",
+      "summary" : "pauseMigrationTask",
+      "product_sub_category_name" : "默认分组"
+    },
+    "GetMigrationTask" : {
+      "title" : "getMigrationTask",
+      "summary" : "getMigrationTask",
+      "product_sub_category_name" : "默认分组"
+    },
+    "ListMigrationTasksSimple" : {
+      "title" : "listMigrationTasksSimple",
+      "summary" : "listMigrationTasksSimple",
+      "product_sub_category_name" : "默认分组"
+    },
+    "CreateMigrationTask" : {
+      "title" : "createMigrationTask",
+      "summary" : "createMigrationTask",
+      "product_sub_category_name" : "默认分组"
+    },
+    "CreateMigrationFromList" : {
+      "title" : "createMigrationFromList",
+      "summary" : "createMigrationFromList",
+      "product_sub_category_name" : "默认分组"
+    },
+    "ResumeMigrationTask" : {
+      "title" : "resumeMigrationTask",
+      "summary" : "resumeMigrationTask",
+      "product_sub_category_name" : "默认分组"
+    },
+    "DeleteMigrationTask" : {
+      "title" : "deleteMigrationTask",
+      "summary" : "deleteMigrationTask",
+      "product_sub_category_name" : "默认分组"
+    },
+    "GetMigrationResult" : {
+      "title" : "getMigrationResult",
+      "summary" : "getMigrationResult",
+      "product_sub_category_name" : "默认分组"
+    },
+    "ListAgents" : {
+      "title" : "listAgents",
+      "summary" : "listAgents",
+      "product_sub_category_name" : "默认分组"
+    },
+    "RetryMigrationTask" : {
+      "title" : "retryMigrationTask",
+      "summary" : "retryMigrationTask",
+      "product_sub_category_name" : "默认分组"
+    }
+  }
+}

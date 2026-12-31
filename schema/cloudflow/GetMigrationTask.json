@@ -1,0 +1,13 @@
+{
+  "name" : "GetMigrationTask",
+  "method" : "GET",
+  "uri" : "/v1/?migration",
+  "parameters" : [ {
+    "name" : "taskID",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cloudflow.GetMigrationTask.taskID"
+  } ],
+  "desc_key" : "cloudflow.GetMigrationTask.desc"
+}

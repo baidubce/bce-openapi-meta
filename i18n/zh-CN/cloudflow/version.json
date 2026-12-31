@@ -1,0 +1,57 @@
+{
+  "version" : "v1",
+  "style" : "rpc",
+  "description" : "数据流转平台",
+  "apis" : {
+    "PauseMigrationTask" : {
+      "title" : "pause_migration_task",
+      "summary" : "pause_migration_task",
+      "product_sub_category_name" : "默认分组"
+    },
+    "GetMigrationTask" : {
+      "title" : "get_migration_task",
+      "summary" : "get_migration_task",
+      "product_sub_category_name" : "默认分组"
+    },
+    "ListMigrationTasksSimple" : {
+      "title" : "list_migration_tasks_simple",
+      "summary" : "list_migration_tasks_simple",
+      "product_sub_category_name" : "默认分组"
+    },
+    "CreateMigrationTask" : {
+      "title" : "create_migration_task",
+      "summary" : "create_migration_task",
+      "product_sub_category_name" : "默认分组"
+    },
+    "CreateMigrationFromList" : {
+      "title" : "create_migration_from_list",
+      "summary" : "create_migration_from_list",
+      "product_sub_category_name" : "默认分组"
+    },
+    "ResumeMigrationTask" : {
+      "title" : "resume_migration_task",
+      "summary" : "resume_migration_task",
+      "product_sub_category_name" : "默认分组"
+    },
+    "DeleteMigrationTask" : {
+      "title" : "delete_migration_task",
+      "summary" : "delete_migration_task",
+      "product_sub_category_name" : "默认分组"
+    },
+    "GetMigrationResult" : {
+      "title" : "get_migration_result",
+      "summary" : "get_migration_result",
+      "product_sub_category_name" : "默认分组"
+    },
+    "ListAgents" : {
+      "title" : "list_agents",
+      "summary" : "list_agents",
+      "product_sub_category_name" : "默认分组"
+    },
+    "RetryMigrationTask" : {
+      "title" : "retry_migration_task",
+      "summary" : "retry_migration_task",
+      "product_sub_category_name" : "默认分组"
+    }
+  }
+}

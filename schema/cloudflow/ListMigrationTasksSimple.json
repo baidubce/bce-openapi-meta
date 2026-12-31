@@ -1,0 +1,7 @@
+{
+  "name" : "ListMigrationTasksSimple",
+  "method" : "GET",
+  "uri" : "/v1/?migrationList",
+  "parameters" : [ ],
+  "desc_key" : "cloudflow.ListMigrationTasksSimple.desc"
+}

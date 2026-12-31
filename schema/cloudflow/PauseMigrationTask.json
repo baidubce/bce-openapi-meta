@@ -1,0 +1,13 @@
+{
+  "name" : "PauseMigrationTask",
+  "method" : "POST",
+  "uri" : "/v1/?pauseMigration",
+  "parameters" : [ {
+    "name" : "taskID",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cloudflow.PauseMigrationTask.taskID"
+  } ],
+  "desc_key" : "cloudflow.PauseMigrationTask.desc"
+}

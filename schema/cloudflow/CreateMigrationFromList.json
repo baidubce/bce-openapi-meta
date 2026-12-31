@@ -1,0 +1,266 @@
+{
+  "name" : "CreateMigrationFromList",
+  "method" : "POST",
+  "uri" : "/v1/?migrationFromList",
+  "parameters" : [ {
+    "name" : "name",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.name"
+  }, {
+    "name" : "scheduleStartTime",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.scheduleStartTime"
+  }, {
+    "name" : "strategy",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.strategy"
+  }, {
+    "name" : "sourceConfig",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig",
+    "sub_parameters" : [ {
+      "name" : "provider",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig.provider"
+    }, {
+      "name" : "ak",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig.ak"
+    }, {
+      "name" : "sk",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig.sk"
+    }, {
+      "name" : "sessionToken",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig.sessionToken"
+    }, {
+      "name" : "endpoint",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig.endpoint"
+    }, {
+      "name" : "region",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig.region"
+    }, {
+      "name" : "bucket",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig.bucket"
+    }, {
+      "name" : "listFileURL",
+      "type" : "List",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig.listFileURL"
+    }, {
+      "name" : "objectListLocation",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig.objectListLocation"
+    }, {
+      "name" : "manifestURL",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig.manifestURL"
+    }, {
+      "name" : "keepPath",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.sourceConfig.keepPath"
+    } ]
+  }, {
+    "name" : "destinationConfig",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig",
+    "sub_parameters" : [ {
+      "name" : "ak",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.ak"
+    }, {
+      "name" : "sk",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.sk"
+    }, {
+      "name" : "sessionToken",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.sessionToken"
+    }, {
+      "name" : "bucket",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.bucket"
+    }, {
+      "name" : "prefix",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.prefix"
+    }, {
+      "name" : "region",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.region"
+    }, {
+      "name" : "acl",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.acl"
+    }, {
+      "name" : "storageClass",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.storageClass"
+    }, {
+      "name" : "endpoint",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.endpoint"
+    }, {
+      "name" : "provider",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.provider"
+    }, {
+      "name" : "renameMode",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.renameMode"
+    }, {
+      "name" : "appID",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.appID"
+    }, {
+      "name" : "spaceToken",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.destinationConfig.spaceToken"
+    } ]
+  }, {
+    "name" : "qps",
+    "type" : "Integer",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.qps"
+  }, {
+    "name" : "performanceSetting",
+    "type" : "List",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.performanceSetting",
+    "sub_parameters" : [ {
+      "name" : "startTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.performanceSetting.startTime"
+    }, {
+      "name" : "endTime",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.performanceSetting.endTime"
+    }, {
+      "name" : "qps",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.performanceSetting.qps"
+    }, {
+      "name" : "bandWidthInMb",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.performanceSetting.bandWidthInMb"
+    } ]
+  }, {
+    "name" : "migrationType",
+    "type" : "Object",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.migrationType",
+    "sub_parameters" : [ {
+      "name" : "type",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.migrationType.type"
+    }, {
+      "name" : "increaseScanIntervalInHours",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.migrationType.increaseScanIntervalInHours"
+    }, {
+      "name" : "increaseTimes",
+      "type" : "Integer",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.migrationType.increaseTimes"
+    } ]
+  }, {
+    "name" : "migrationMode",
+    "type" : "String",
+    "required" : true,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.migrationMode"
+  }, {
+    "name" : "dailySchedule",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.dailySchedule",
+    "sub_parameters" : [ {
+      "name" : "start",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.dailySchedule.start"
+    }, {
+      "name" : "end",
+      "type" : "String",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.dailySchedule.end"
+    } ]
+  }, {
+    "name" : "validationMethodConfig",
+    "type" : "Object",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.validationMethodConfig",
+    "sub_parameters" : [ {
+      "name" : "enableCRC64ECMAValidation",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.validationMethodConfig.enableCRC64ECMAValidation"
+    }, {
+      "name" : "enableMD5Validation",
+      "type" : "Boolean",
+      "required" : false,
+      "desc_key" : "cloudflow.CreateMigrationFromList.validationMethodConfig.enableMD5Validation"
+    } ]
+  }, {
+    "name" : "reportLocation",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.reportLocation"
+  }, {
+    "name" : "agentName",
+    "type" : "String",
+    "required" : false,
+    "position" : "BODY",
+    "desc_key" : "cloudflow.CreateMigrationFromList.agentName"
+  } ],
+  "desc_key" : "cloudflow.CreateMigrationFromList.desc"
+}

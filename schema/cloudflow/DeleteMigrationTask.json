@@ -1,0 +1,13 @@
+{
+  "name" : "DeleteMigrationTask",
+  "method" : "DELETE",
+  "uri" : "/v1/?migration",
+  "parameters" : [ {
+    "name" : "taskID",
+    "type" : "String",
+    "required" : true,
+    "position" : "QUERY",
+    "desc_key" : "cloudflow.DeleteMigrationTask.taskID"
+  } ],
+  "desc_key" : "cloudflow.DeleteMigrationTask.desc"
+}

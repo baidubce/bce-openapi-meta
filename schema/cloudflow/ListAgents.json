@@ -1,0 +1,7 @@
+{
+  "name" : "ListAgents",
+  "method" : "GET",
+  "uri" : "/v1/?agentList",
+  "parameters" : [ ],
+  "desc_key" : "cloudflow.ListAgents.desc"
+}
